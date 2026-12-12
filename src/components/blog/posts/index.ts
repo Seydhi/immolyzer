@@ -187,8 +187,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'sanierungskosten-tabelle-2026',
-    title: 'Sanierungskosten 2026 — Tabelle aller Gewerke',
-    description: 'Sanierungskosten 2026: Dach 15.000–30.000 €, Wärmepumpe 18.000–35.000 €, Bad 12.000–20.000 €, Kernsanierung 800–1.500 €/m² — alle Gewerke mit Förder-Hinweis.',
+    title: 'Sanierungskosten 2026: Tabelle mit Preisen je Gewerk',
+    description: 'Was kostet die Sanierung 2026? Dach 15.000–30.000 €, Wärmepumpe 18.000–35.000 €, Bad 12.000–20.000 €, Kernsanierung 800–1.500 €/m². Alle Gewerke, mit Förderung.',
     date: '13. Juli 2026',
     kurzantwort: 'Für ein Einfamilienhaus mit rund 140 m² Wohnfläche kostet 2026 eine neue Dacheindeckung 15.000 bis 30.000 €, eine Wärmepumpe 18.000 bis 35.000 € vor Förderung, ein Bad 12.000 bis 20.000 € und die Elektrik 8.000 bis 15.000 €. Eine Kernsanierung liegt bei 800 bis 1.500 € je m² Wohnfläche. Planen Sie zusätzlich einen Puffer von 10 bis 20 % ein.',
     quellen: [
@@ -1177,8 +1177,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'annuitaetendarlehen-erklaert',
-    title: 'Annuitätendarlehen erklärt: Zins, Tilgung und Rate',
-    description: 'Annuitätendarlehen einfach erklärt: Wie sich Zins, Tilgung und die monatliche Rate zusammensetzen, plus Faustformel und Beispielrechnung für Käufer.',
+    title: 'Annuitätendarlehen: Rate berechnen, mit Beispiel',
+    description: 'So setzt sich die Rate eines Annuitätendarlehens aus Zins und Tilgung zusammen: Formel, Beispielrechnung und was die Zinsbindung für Ihre Restschuld bedeutet.',
     date: '13. Juni 2026',
     updated: '10. November 2026',
     kurzantwort: 'Beim Annuitätendarlehen zahlen Sie über die gesamte Zinsbindung eine konstante monatliche Rate aus Zins und Tilgung, wobei der Zinsanteil sinkt und der Tilgungsanteil steigt. Als Faustformel gilt: Darlehen mal (Sollzins plus anfänglicher Tilgungssatz), geteilt durch 12. Bei 320.000 €, 3,6 % Sollzins und 2,0 % Tilgung ergeben sich rund 1.493 € pro Monat.',
@@ -1276,8 +1276,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'provisionsfrei-immobilie-bedeutung',
-    title: 'Provisionsfrei: Was es bedeutet und ob es günstiger ist',
-    description: 'Provisionsfrei beim Immobilienkauf: Was das Label bedeutet, die 50/50-Regel seit 2020 und warum ein provisionsfreies Objekt nicht automatisch günstiger ist.',
+    title: 'Provisionsfrei: Was bedeutet das beim Wohnungskauf?',
+    description: 'Provisionsfrei heißt: Sie zahlen keine Maklerprovision, bei 400.000 € bis zu 14.280 € gespart. Warum die Wohnung trotzdem nicht automatisch günstiger ist.',
     date: '13. Juni 2026',
     kurzantwort: 'Provisionsfrei bedeutet, dass Sie als Käufer keine Maklerprovision zahlen, etwa beim Privatverkauf, beim Kauf direkt vom Bauträger oder wenn der Verkäufer die Provision vollständig trägt. Automatisch günstiger ist das nicht, weil Verkäufer ihre Maklerkosten in den Angebotspreis einkalkulieren können. Üblich wäre sonst ein Käuferanteil zwischen 2,98 und 3,57 Prozent des Kaufpreises. Entscheidend ist der Gesamtpreis im Marktvergleich.',
     quellen: [
@@ -1296,8 +1296,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'grundbuch-lesen',
-    title: 'Grundbuch lesen: Abteilungen I, II und III einfach erklärt',
-    description: 'Grundbuch lesen leicht gemacht: Was in Abteilung I, II und III steht, worauf Käufer bei Lasten und Grundschulden achten und wie Sie an einen Auszug kommen.',
+    title: 'Grundbuch lesen: Abteilung 1, 2 und 3 einfach erklärt',
+    description: 'Was steht in Abteilung 1, 2 und 3 des Grundbuchs? Eigentümer, Wegerecht, Grundschuld: worauf Sie vor dem Kauf achten und wie Sie an einen Grundbuchauszug kommen.',
     date: '13. Juni 2026',
     kurzantwort: 'Ein Grundbuchblatt besteht aus dem Bestandsverzeichnis und drei Abteilungen: Abteilung I nennt Eigentümer und Eigentumsverhältnisse, Abteilung II Lasten und Beschränkungen wie Wegerechte, Wohnrechte oder Nießbrauch, Abteilung III Grundpfandrechte wie Hypotheken und Grundschulden. Einsicht erhält nur, wer ein berechtigtes Interesse nachweist. Verlangen Sie als Käufer einen vollständigen Auszug, der nicht älter als drei Monate ist.',
     quellen: [
@@ -1362,8 +1362,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'grunderwerbsteuer-2026-bundeslaender',
-    title: 'Grunderwerbsteuer 2026: Tabelle aller Bundesländer',
-    description: 'Grunderwerbsteuer 2026 im Überblick: Steuersätze aller 16 Bundesländer als Tabelle, Beispielrechnung für 400.000 € Kaufpreis und 4 legale Spartipps für Käufer.',
+    title: 'Grunderwerbsteuer 2026: Tabelle aller 16 Bundesländer',
+    description: 'Grunderwerbsteuer 2026 von 3,5 % (Bayern) bis 6,5 % (u. a. NRW): alle 16 Bundesländer als Tabelle, Beispiel für 400.000 € Kaufpreis und 4 legale Spartipps.',
     date: '12. Juni 2026',
     updated: '13. Juli 2026',
     kurzantwort: 'Die Grunderwerbsteuer beträgt 2026 je nach Bundesland zwischen 3,5 % und 6,5 %: Am niedrigsten ist sie mit 3,5 % in Bayern, am höchsten mit 6,5 % in Brandenburg, Nordrhein-Westfalen, dem Saarland und Schleswig-Holstein. Bei 400.000 € Kaufpreis sind das zwischen 14.000 € und 26.000 €. Maßgeblich ist das Bundesland, in dem die Immobilie liegt, nicht Ihr Wohnsitz.',
@@ -1450,8 +1450,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'notarkosten-grundbuchkosten-immobilienkauf',
-    title: 'Notarkosten & Grundbuchkosten: Höhe und Beispiele',
-    description: 'Notar und Grundbuch kosten beim Hauskauf 1,5 bis 2 % vom Kaufpreis. Mit Beispielrechnungen für 300.000 bis 500.000 €, Ablauf, Zuständigkeiten und Sparpotenzial.',
+    title: 'Notarkosten beim Hauskauf: Höhe, Beispiele, verhandelbar?',
+    description: 'Notar und Grundbuch kosten 1,5 bis 2 % des Kaufpreises, bei 400.000 € rund 7.000 bis 8.000 €. Beispiele, wer zahlt und warum Notarkosten nicht verhandelbar sind.',
     date: '12. Juni 2026',
     updated: '10. November 2026',
     kurzantwort: 'Notar- und Grundbuchkosten betragen beim Immobilienkauf zusammen etwa 1,5 bis 2,0 Prozent des Kaufpreises: ca. 1,0 bis 1,5 Prozent für den Notar und ca. 0,5 Prozent für das Grundbuchamt. Bei 400.000 Euro Kaufpreis sind das 7.000 bis 8.000 Euro. Die Gebühren sind im Gerichts- und Notarkostengesetz bundeseinheitlich geregelt, nicht verhandelbar und werden üblicherweise vom Käufer getragen.',
@@ -1515,8 +1515,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'altbau-oder-neubau-kaufen',
-    title: 'Altbau oder Neubau? Kosten & Risiken im Vergleich',
-    description: 'Altbau oder Neubau? Kaufpreis, Sanierungskosten nach Baujahr, Nachrüstpflichten und Gewährleistung im Vergleich — so finden Sie den echten Gesamtpreis.',
+    title: 'Altbau kaufen oder Neubau? Kosten und Risiken',
+    description: 'Ein Altbau lohnt sich nur mit Sanierungsbudget: Kaufpreis, Sanierungskosten nach Baujahr, Nachrüstpflichten und Förderung im direkten Vergleich zum Neubau.',
     date: '12. Juni 2026',
     updated: '27. Juli 2026',
     kurzantwort: 'Ein Neubau kostet je nach Region etwa 20 bis 40 % mehr pro Quadratmeter als ein vergleichbares Bestandsobjekt, bietet aber fünf Jahre Gewährleistung, niedrige Energiekosten und in der Regel keinen Sanierungsbedarf für 15 bis 20 Jahre. Beim Altbau kommen häufig Sanierungskosten in fünf- bis sechsstelliger Höhe hinzu. Entscheidend ist der Vollkostenvergleich: Kaufpreis plus Nebenkosten plus Sanierung minus Förderung.',
@@ -1629,8 +1629,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'fristen-immobilienkauf',
-    title: 'Fristen beim Immobilienkauf: Termine & Checkliste',
-    description: 'Notartermin, 14 Tage Bedenkzeit, Kaufpreisfälligkeit, Widerruf, Übergabe: die 12 wichtigsten Fristen chronologisch erklärt — mit Checkliste zum Abhaken.',
+    title: 'Fristen beim Hauskauf: 12 Termine bis zur Übergabe',
+    description: 'Vom Vertragsentwurf 14 Tage vor dem Notartermin bis zur Übergabe: die 12 wichtigsten Fristen beim Immobilienkauf in Reihenfolge, mit Checkliste zum Abhaken.',
     date: '19. April 2026',
     kurzantwort: 'Die wichtigsten Fristen beim Immobilienkauf: Der Notar muss Verbrauchern den Vertragsentwurf mindestens zwei Wochen vor der Beurkundung zur Verfügung stellen, der Kaufpreis ist üblicherweise 10 bis 20 Werktage nach der Fälligkeitsmitteilung des Notars zu zahlen und die Grunderwerbsteuer innerhalb eines Monats nach Zugang des Steuerbescheids. Die Umschreibung im Grundbuch dauert 2 bis 6 Monate nach Beurkundung.',
     readTime: '14 Min',
@@ -2183,8 +2183,8 @@ export const BLOG_POSTS: BlogMeta[] = [
   },
   {
     slug: 'sanierungsbedarf-erkennen',
-    title: 'Sanierungsbedarf erkennen: Signale im Exposé',
-    description: 'Baujahr, Energieklasse, fehlende Modernisierungs-Angaben: Diese Exposé-Signale verraten versteckten Sanierungsbedarf — samt realistischer Kostenspannen.',
+    title: 'Sanierungsbedarf erkennen: 6 Warnsignale im Exposé',
+    description: 'Baujahr, Energieklasse, „saniert“ ohne Jahreszahl: 6 Exposé-Signale für versteckten Sanierungsbedarf, Schadstoff-Risiken und eine Kosten-Faustregel.',
     date: '11. April 2026',
     updated: '13. Juli 2026',
     kurzantwort: 'Sanierungsbedarf erkennen Sie im Exposé vor allem am Baujahr, an einer Energieeffizienzklasse D oder schlechter, an Öl- oder Gasheizungen ohne Altersangabe, an Formulierungen wie „gepflegt“ und an fehlenden Sanierungsangaben mit Jahreszahl. Unsanierte Gebäude von 1960 bis 1979 verursachen geschätzt 50.000 bis 100.000 € Kosten. Ein Kaufbegleitgutachten kostet 400 bis 1.500 €.',
