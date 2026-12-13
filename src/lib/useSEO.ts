@@ -235,6 +235,11 @@ export function organizationSchema(): object {
     description: 'ImmoPrüf ist ein Online-Tool für Immobilienkäufer und Kapitalanleger in Deutschland: Aus einem Exposé-Link oder PDF entsteht eine KI-gestützte Ersteinschätzung zu Preis, Kaufnebenkosten, Standort, Risiken und Finanzierung. Dazu kostenlose Immobilien-Rechner und Ratgeber.',
     foundingDate: '2026',
     areaServed: { '@type': 'Country', name: 'Deutschland' },
+    sameAs: [
+      'https://www.instagram.com/immopruef/',
+      'https://www.facebook.com/profile.php?id=61596874402026',
+      'https://www.youtube.com/channel/UCSeDldAz1glg3eDa18S4XWQ',
+    ],
     knowsAbout: ['Immobilienkauf', 'Exposé-Prüfung', 'Kaufnebenkosten', 'Grunderwerbsteuer', 'Baufinanzierung', 'Bodenrichtwert'],
     founder: {
       '@type': 'Person',

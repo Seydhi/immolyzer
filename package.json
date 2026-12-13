@@ -9,6 +9,8 @@
     "build:no-prerender": "tsc -b && npm run sitemap && vite build",
     "prerender": "node scripts/prerender.mjs",
     "sitemap": "node scripts/sitemap.mjs",
+    "lastmod": "node scripts/lastmod.mjs",
+    "stats": "node scripts/stats.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "lint": "eslint .",
     "preview": "vite preview"

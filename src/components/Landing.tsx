@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, useEffect } from 'react'
 import type { Package } from '../lib/types'
 import { PACKAGE_CONFIG } from '../lib/types'
 import { isValidPropertyUrl, normalizePropertyUrl } from '../lib/validation'
@@ -8,6 +8,7 @@ import { useSEO, organizationSchema, webSiteSchema, productSchema, faqSchema } f
 import PricingToggle from './PricingToggle'
 import UrlInputGroup from './UrlInputGroup'
 import HeroSection from './landing/HeroSection'
+import { track } from '../lib/track'
 import FeatureGrid from './landing/FeatureGrid'
 import AnalysisPreview from './landing/AnalysisPreview'
 import FAQ, { FAQS } from './landing/FAQ'
@@ -15,8 +16,8 @@ import BlogPreview from './landing/BlogPreview'
 
 export default function Landing() {
   useSEO({
-    title: 'Immobilienangebote strukturiert einordnen — ImmoPrüf',
-    description: 'Strukturierte Ersteinschätzung zu Angebotspreis, Standort, Risiken und offenen Prüfpunkten — vor Besichtigung und Kauf. Ab 19 €, Premium-Report 79 €.',
+    title: 'ImmoPrüf: Immobilie vor dem Kauf prüfen, ab 19 €',
+    description: 'Immobilie vor dem Kauf prüfen lassen: Preisvergleich, Nebenkosten, Risiken und Verhandlungsschreiben aus Link oder PDF. Ab 19 €, Sofort-Check kostenlos.',
     canonical: 'https://immopruef.de/',
     type: 'website',
     modifiedTime: '2026-11-10',
@@ -29,6 +30,14 @@ export default function Landing() {
   })
   const formRef = useRef<HTMLDivElement>(null)
   const scrollToForm = () => formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+
+  // Links wie /#analyse-form (z. B. aus dem Sofort-Check) direkt zum Formular führen
+  useEffect(() => {
+    if (window.location.hash === '#analyse-form') {
+      const t = setTimeout(() => formRef.current?.scrollIntoView({ block: 'start' }), 150)
+      return () => clearTimeout(t)
+    }
+  }, [])
   const [pkg, setPkg] = useState<Package>('single')
   const [urls, setUrls] = useState<string[]>([''])
   const [errors, setErrors] = useState<string[]>([])
@@ -117,7 +126,7 @@ export default function Landing() {
           newErrors[i] = 'Bitte einen Link eingeben.'
           valid = false
         } else if (!isValidPropertyUrl(url)) {
-          newErrors[i] = 'Bitte einen Link von einer unterstützten Plattform eingeben.'
+          newErrors[i] = 'Dieses Portal können wir nicht automatisch lesen. Laden Sie das Exposé stattdessen als PDF oder Foto hoch.'
           valid = false
         } else {
           newErrors[i] = ''
@@ -140,6 +149,7 @@ export default function Landing() {
   const handleSubmit = async () => {
     setGlobalError('')
     if (!validate()) return
+    track('bestellung_geklickt')
 
     setLoading(true)
     try {
@@ -200,7 +210,7 @@ export default function Landing() {
           Analyse starten
         </h2>
         <p className="text-ink-light text-sm">
-          Strukturierte Ersteinschätzung in wenigen Minuten
+          Ergebnis per E-Mail, meist innerhalb von 30 Minuten
         </p>
         <p className="text-[12px] text-green/90 font-medium mt-1.5">
           Käuferseitig · keine Makler-Leads · keine Werbeanrufe
@@ -215,27 +225,7 @@ export default function Landing() {
         </p>
       </div>
 
-      <div ref={formRef} id="analyse-form" className="bg-white border border-ink/20 rounded-xl p-6 shadow-sm">
-        <PricingToggle selected={pkg} onChange={handlePackageChange} />
-
-        <div className="mb-4">
-          <label className="block text-[13px] font-medium text-ink-mid mb-1.5">
-            E-Mail-Adresse <span className="text-ink-light font-normal">— Ihre Analyse wird an diese Adresse gesendet</span>
-          </label>
-          <input
-            type="email"
-            value={email}
-            onChange={(e) => { setEmail(e.target.value); setEmailError('') }}
-            placeholder="ihre@email.de"
-            className={`w-full border rounded-lg px-3.5 py-2.5 text-sm bg-cream placeholder:text-ink-light/50 focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors ${
-              emailError ? 'border-red-400 bg-red-50/50' : 'border-ink/20'
-            }`}
-          />
-          {emailError && (
-            <p className="text-red-600 text-[11px] mt-1">{emailError}</p>
-          )}
-        </div>
-
+      <div ref={formRef} id="analyse-form" onFocusCapture={(e) => { if (e.target instanceof HTMLInputElement) track('formular_gestartet') }} className="scroll-mt-20 bg-white border border-ink/20 rounded-xl p-6 shadow-sm">
         {urlCount === 1 && (
           <div className="mb-4 grid grid-cols-2 gap-1 bg-cream border border-ink/15 rounded-lg p-1" role="tablist" aria-label="Eingabeart">
             <button
@@ -273,6 +263,27 @@ export default function Landing() {
             count={urlCount}
           />
         )}
+
+        <div className="mt-6" />
+        <PricingToggle selected={pkg} onChange={handlePackageChange} />
+
+        <div className="mb-4">
+          <label className="block text-[13px] font-medium text-ink-mid mb-1.5">
+            E-Mail-Adresse <span className="text-ink-light font-normal">— Ihre Analyse wird an diese Adresse gesendet</span>
+          </label>
+          <input
+            type="email"
+            value={email}
+            onChange={(e) => { setEmail(e.target.value); setEmailError('') }}
+            placeholder="ihre@email.de"
+            className={`w-full border rounded-lg px-3.5 py-2.5 text-sm bg-cream placeholder:text-ink-light/50 focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors ${
+              emailError ? 'border-red-400 bg-red-50/50' : 'border-ink/20'
+            }`}
+          />
+          {emailError && (
+            <p className="text-red-600 text-[11px] mt-1">{emailError}</p>
+          )}
+        </div>
 
         <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 text-[12px] text-ink-light">
           <span className="inline-flex items-center gap-1">
@@ -407,6 +418,9 @@ export default function Landing() {
           )}
         </button>
 
+        <p className="text-[12px] text-ink-mid text-center mt-3">
+          Einmalzahlung per PayPal, Klarna, Karte oder Apple Pay. Kein Abo, kein Konto.
+        </p>
         <p className="text-[11px] text-ink-light text-center mt-2">
           Mit Ihrer Bestellung erklären Sie sich mit unserer{' '}
           <a href="/datenschutz" target="_blank" rel="noopener noreferrer" className="underline hover:text-ink-mid">Datenschutzerklärung</a>

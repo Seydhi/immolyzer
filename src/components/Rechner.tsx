@@ -279,7 +279,7 @@ export default function Rechner() {
               {REGIO.map((x) => (
                 <tr key={x.slug} className="border-b border-ink/5">
                   <th scope="row" className="py-1.5 pr-2 text-left font-normal">
-                    <a href={`/kaufnebenkosten-${x.slug}`} className="text-green hover:text-green-mid underline">{x.land}</a>
+                    {x.land}
                   </th>
                   <td className="py-1.5 px-2 text-right font-medium text-ink">{pct(x.satz)}</td>
                   <td className="py-1.5 px-2 text-right text-ink-mid">{eur((MODELL * x.satz) / 100)}</td>

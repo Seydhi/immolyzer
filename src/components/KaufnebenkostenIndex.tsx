@@ -1,19 +1,21 @@
+import { useState } from 'react'
 import { STAND_ISO, QUELLEN } from '../lib/quellen'
 import { useSEO, faqSchema, breadcrumbSchema } from '../lib/useSEO'
 import { eur, pct } from '../lib/kaufnebenkosten'
 import { REGIO, nkQuote, GUENSTIGSTER, TEUERSTER, NOTAR_SATZ, GRUNDBUCH_SATZ, MAKLER_DEFAULT } from '../lib/regional'
-import { FaqSection, type FaqItem } from './calcUi'
+import { Field, FaqSection, type FaqItem } from './calcUi'
 
 const MODELL = 400000
 
 export default function KaufnebenkostenIndex() {
+  const [preis, setPreis] = useState(MODELL)
   // Sortiert nach Gesamt-Nebenkosten (= nach GrESt-Satz) aufsteigend
   const ranked = [...REGIO]
     .map((r) => ({
       ...r,
-      grest: (MODELL * r.satz) / 100,
-      totalMit: (MODELL * nkQuote(r.satz, true)) / 100,
-      totalOhne: (MODELL * nkQuote(r.satz, false)) / 100,
+      grest: (preis * r.satz) / 100,
+      totalMit: (preis * nkQuote(r.satz, true)) / 100,
+      totalOhne: (preis * nkQuote(r.satz, false)) / 100,
       rang: REGIO.filter((x) => x.satz < r.satz).length + 1,
     }))
     .sort((a, b) => a.satz - b.satz || a.land.localeCompare(b.land))
@@ -74,23 +76,30 @@ export default function KaufnebenkostenIndex() {
       </header>
 
       <div className="bg-white border border-ink/15 rounded-xl p-5 shadow-sm overflow-x-auto">
+        <div className="max-w-[260px] mb-4">
+          <Field label="Ihr Kaufpreis" value={preis} onChange={setPreis} suffix="€" step={10000} sub="Die Tabelle rechnet sofort mit." />
+        </div>
         <table className="w-full text-sm tabular-nums">
           <thead>
             <tr className="text-[11px] text-ink-light text-left border-b border-ink/10">
               <th className="font-medium py-1.5 pr-2">#</th>
               <th className="font-medium py-1.5 px-2">Bundesland</th>
-              <th className="font-medium py-1.5 px-2 text-right">GrESt</th>
-              <th className="font-medium py-1.5 pl-2 text-right">Nebenkosten (400.000 €)</th>
+              <th className="font-medium py-1.5 px-2 text-right">Steuersatz</th>
+              <th className="font-medium py-1.5 px-2 text-right">Steuer</th>
+              <th className="font-medium py-1.5 px-2 text-right">Nebenkosten ohne Makler</th>
+              <th className="font-medium py-1.5 pl-2 text-right">mit Makler</th>
             </tr>
           </thead>
           <tbody>
             {ranked.map((r) => (
-              <tr key={r.slug} className="border-b border-ink/5">
+              <tr key={r.slug} id={r.slug} className="border-b border-ink/5 scroll-mt-24">
                 <td className="py-1.5 pr-2 text-ink-light">{r.rang}</td>
                 <td className="py-1.5 px-2">
-                  <a href={`/kaufnebenkosten-${r.slug}`} className="text-green hover:text-green-mid underline">{r.land}</a>
+                  {r.land}
                 </td>
                 <td className="py-1.5 px-2 text-right text-ink-mid">{pct(r.satz)}</td>
+                <td className="py-1.5 px-2 text-right text-ink-mid">{eur(r.grest)}</td>
+                <td className="py-1.5 px-2 text-right text-ink-mid">{eur(r.totalOhne)}</td>
                 <td className="py-1.5 pl-2 text-right font-medium text-ink">{eur(r.totalMit)}</td>
               </tr>
             ))}
@@ -98,10 +107,23 @@ export default function KaufnebenkostenIndex() {
         </table>
       </div>
 
+      <section className="mt-8">
+        <h2 className="font-display text-xl font-medium text-green mb-3">Was sich in den Ländern zuletzt geändert hat</h2>
+        <ul className="space-y-2 text-sm text-ink-mid leading-relaxed list-disc pl-5">
+          {REGIO.filter((r) => r.histNote).map((r) => <li key={r.slug}>{r.histNote}</li>)}
+        </ul>
+        <p className="text-sm text-ink-mid leading-relaxed mt-3">
+          Für die Kalkulation heißt das: Bei gleichem Kaufpreis entscheidet allein der Standort über mehrere tausend Euro
+          Eigenkapital. An Landesgrenzen lohnt der Vergleich besonders, etwa zwischen Thüringen und Hessen oder zwischen
+          Bayern und Baden-Württemberg. Den Boden- und Gebäudeanteil eines Angebots zeigt die Seite{' '}
+          <a href="/bodenrichtwerte" className="text-green hover:text-green-mid underline">Bodenrichtwerte aller Bundesländer</a>.
+        </p>
+      </section>
+
       <div className="mt-5 bg-cream border border-ink/10 rounded-xl p-5">
         <div className="text-[10px] text-ink-light font-medium tracking-wider uppercase mb-2">Methodik</div>
         <p className="text-[13px] text-ink-mid leading-relaxed">
-          Modell-Kaufpreis {eur(MODELL)}. Kaufnebenkosten = Grunderwerbsteuer (Landessatz, Stand 2026) + Notar
+          Voreingestellter Modell-Kaufpreis {eur(MODELL)}. Kaufnebenkosten = Grunderwerbsteuer (Landessatz, Stand 2026) + Notar
           (ca. {pct(NOTAR_SATZ)}) + Grundbuch (ca. {pct(GRUNDBUCH_SATZ)}) + Maklerprovision Käuferanteil ({pct(MAKLER_DEFAULT)}).
           Notar- und Grundbuchkosten sind bundeseinheitlich im GNotKG geregelt; die Grunderwerbsteuer legt jedes
           Bundesland selbst fest. Werte gerundet. Daten frei nutzbar mit Quellenangabe „ImmoPrüf (immopruef.de)".

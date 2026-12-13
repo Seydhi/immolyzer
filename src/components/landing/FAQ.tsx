@@ -11,7 +11,7 @@ export const FAQS = [
   },
   {
     q: 'Wie lange dauert eine Analyse?',
-    a: 'Eine Analyse dauert ca. 2–3 Minuten. Sie erhalten das Ergebnis direkt auf der Seite und zusätzlich per E-Mail. Bei mehreren Immobilien läuft die Analyse nacheinander.',
+    a: 'Meist rund 30 Minuten, weil die Analyse aktuelle Vergleichsdaten im Internet recherchiert. Sie können die Seite schließen: Das Ergebnis kommt per E-Mail und ist über den Link 180 Tage abrufbar. Bei mehreren Immobilien läuft die Analyse nacheinander.',
   },
   {
     q: 'Wie genau sind die Ergebnisse?',

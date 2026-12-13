@@ -23,7 +23,7 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Wie schnell bekomme ich das Ergebnis?',
-    answer: 'In der Regel innerhalb weniger Minuten nach der Bestellung. Sie erhalten den vollständigen Report direkt im Browser und zusätzlich als Link per E-Mail — auch abends und am Wochenende, wenn Besichtigungstermine anstehen.',
+    answer: 'Meist innerhalb von 30 Minuten nach der Bestellung. Sie erhalten den vollständigen Report direkt im Browser und zusätzlich als Link per E-Mail — auch abends und am Wochenende, wenn Besichtigungstermine anstehen.',
   },
   {
     question: 'Was wird beim Exposé-Check geprüft?',
@@ -50,15 +50,15 @@ const FAQ_ITEMS = [
 const VERGLEICH = [
   { methode: 'Selbst prüfen', kosten: '0 €', dauer: 'Mehrere Stunden', staerke: 'Kostenlos, Lerneffekt', grenze: 'Vergleichswerte und Vollständigkeit schwer einzuschätzen' },
   { methode: 'ChatGPT & Co.', kosten: '0–23 €/Monat', dauer: 'Minuten', staerke: 'Schnell, flexibel', grenze: 'Rechenfehler und erfundene Marktwerte möglich — jede Zahl muss selbst geprüft werden' },
-  { methode: 'ImmoPrüf', kosten: '19–79 € einmalig', dauer: 'Wenige Minuten', staerke: 'Käuferseitig, nachgerechnete Finanzen, Quellenangaben, Schätzwerte markiert', grenze: 'Keine Vor-Ort-Begehung — ersetzt kein Gutachten' },
+  { methode: 'ImmoPrüf', kosten: '19–79 € einmalig', dauer: 'ca. 30 Minuten', staerke: 'Käuferseitig, nachgerechnete Finanzen, Quellenangaben, Schätzwerte markiert', grenze: 'Keine Vor-Ort-Begehung — ersetzt kein Gutachten' },
   { methode: 'Gutachter / Kaufberatung', kosten: 'ca. 300–2.000 €', dauer: 'Tage bis Wochen', staerke: 'Vor-Ort-Prüfung, gerichtsfest (Vollgutachten)', grenze: 'Teuer und langsam — für die Vorauswahl mehrerer Objekte unpraktisch' },
 ]
 
 export default function ExposePruefenLassen() {
   useSEO({
-    title: 'Exposé prüfen lassen: unabhängiger Check in Minuten',
+    title: 'Exposé prüfen lassen: unabhängiger Check ab 19 €',
     description:
-      'Immobilien-Exposé prüfen lassen ab 19 €: Preis, Kaufnebenkosten, Warnsignale und Finanzierung — käuferseitig, ohne Makler-Leads. Ergebnis in Minuten.',
+      'Immobilien-Exposé prüfen lassen ab 19 €: Preis, Kaufnebenkosten, Warnsignale und Finanzierung — käuferseitig, ohne Makler-Leads. Ergebnis per E-Mail.',
     canonical: 'https://immopruef.de/expose-pruefen-lassen',
     type: 'website',
     modifiedTime: STAND_ISO,
@@ -94,7 +94,7 @@ export default function ExposePruefenLassen() {
         </h1>
         {/* AEO-Definitionsabsatz: direkte 50-Wörter-Antwort für Featured Snippets / AI Overviews */}
         <p className="text-ink-mid text-[15px] leading-relaxed">
-          Wer ein Immobilien-Exposé prüfen lassen will, bekommt bei ImmoPrüf in wenigen Minuten eine
+          Wer ein Immobilien-Exposé prüfen lassen will, bekommt bei ImmoPrüf meist innerhalb von 30 Minuten eine
           strukturierte Ersteinschätzung: Preisplausibilität mit regionalen Vergleichswerten, vollständige
           Kaufnebenkosten, Warnsignale, Energie- und Standortanalyse sowie drei Finanzierungsszenarien —
           ab 19 €, käuferseitig und ohne Weitergabe Ihrer Daten an Makler.
@@ -103,7 +103,7 @@ export default function ExposePruefenLassen() {
 
       {/* Trust-Leiste */}
       <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-ink-mid mb-8">
-        {['Käuferseitig — Sie bezahlen uns, nicht der Verkäufer', 'Ergebnis in Minuten statt Wochen', 'Link ODER PDF/Fotos hochladen'].map((t) => (
+        {['Käuferseitig — Sie bezahlen uns, nicht der Verkäufer', 'Ergebnis meist in 30 Minuten', 'Link ODER PDF/Fotos hochladen'].map((t) => (
           <span key={t} className="inline-flex items-center gap-1.5">
             <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="text-green shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
             {t}
@@ -117,7 +117,7 @@ export default function ExposePruefenLassen() {
           <div className="mb-4 sm:mb-0">
             <div className="font-display text-lg font-medium mb-1">Exposé jetzt prüfen lassen</div>
             <p className="text-cream/75 text-[13px] leading-relaxed">
-              Link zum Inserat einfügen oder Exposé-PDF hochladen — Report ab 19 €, in wenigen Minuten per E-Mail.
+              Link zum Inserat einfügen oder Exposé-PDF hochladen — Report ab 19 €, meist innerhalb von 30 Minuten per E-Mail.
             </p>
           </div>
           <a
@@ -160,7 +160,7 @@ export default function ExposePruefenLassen() {
           {[
             ['Exposé übergeben', 'Link von ImmoScout24, Immowelt, Immonet oder Kleinanzeigen einfügen — oder das Makler-PDF bzw. bis zu 8 Fotos hochladen (gleicher Preis).'],
             ['Analyse läuft', 'Preis, Kosten, Risiken, Energie, Standort und Finanzierung werden geprüft; Marktdaten per Web-Recherche belegt.'],
-            ['Report erhalten', 'Vollständiger Report in wenigen Minuten — im Browser und als Link per E-Mail, beim Premium-Report inklusive PDF-Export.'],
+            ['Report erhalten', 'Vollständiger Report meist innerhalb von 30 Minuten, im Browser und als Link per E-Mail, beim Premium-Report inklusive PDF-Export.'],
           ].map(([titel, text], i) => (
             <li key={titel} className="flex gap-3 bg-white border border-ink/10 rounded-xl p-4">
               <span className="bg-green text-cream font-display font-semibold w-7 h-7 rounded-full flex items-center justify-center text-sm shrink-0">{i + 1}</span>
@@ -221,7 +221,7 @@ export default function ExposePruefenLassen() {
           <a href="https://www.gesetze-im-internet.de/bbaug/__194.html" className="underline" target="_blank" rel="noopener noreferrer">§ 194 BauGB</a>),
           keine Rechts- oder Steuerberatung. Die Analyse
           beantwortet die Frage <em>davor</em>: Ist dieses Angebot eine Besichtigung wert — und mit welchen
-          Fragen, Kosten und Verhandlungsargumenten gehen Sie hinein? Genau dafür ist sie in Minuten da,
+          Fragen, Kosten und Verhandlungsargumenten gehen Sie hinein? Genau dafür ist sie in rund 30 Minuten da,
           statt in Wochen.
         </p>
       </section>

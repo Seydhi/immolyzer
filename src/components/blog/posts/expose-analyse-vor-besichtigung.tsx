@@ -176,7 +176,7 @@ export default function ExposeAnalyseVorBesichtigung() {
         Die beste Besichtigung ist die, die Sie nicht machen müssen — weil Sie vorher erkannt haben, dass das Objekt nicht passt. Und die zweitbeste ist eine, bei der Sie genau wissen, worauf Sie achten müssen. Beides erreichen Sie durch eine systematische Exposé-Analyse vor dem Ortstermin.
       </p>
       <p>
-        <strong>ImmoPrüf</strong> macht genau das: Sie geben den Link zum Exposé ein und erhalten in wenigen Minuten eine vollständige Voranalyse — Preis im Marktvergleich, Energiebewertung, Standort-Score, Kaufnebenkosten, Risikobewertung und einen personalisierten Fragenkatalog für die Besichtigung. So filtern Sie Angebote effizienter und gehen nur zu Besichtigungen, die sich wirklich lohnen.
+        <strong>ImmoPrüf</strong> macht genau das: Sie geben den Link zum Exposé ein und erhalten meist innerhalb von 30 Minuten eine vollständige Voranalyse — Preis im Marktvergleich, Energiebewertung, Standort-Score, Kaufnebenkosten, Risikobewertung und einen personalisierten Fragenkatalog für die Besichtigung. So filtern Sie Angebote effizienter und gehen nur zu Besichtigungen, die sich wirklich lohnen.
       </p>
     </>
   )

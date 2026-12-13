@@ -348,8 +348,8 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
         <h3 className="font-display text-xl font-medium mb-2">Immobilie gefunden?</h3>
         <p className="text-cream/70 text-sm mb-4">
           {normalize(meta.slug + meta.title).includes('expose')
-            ? 'Lassen Sie das Exposé in wenigen Minuten unabhängig prüfen — Link oder PDF genügt.'
-            : 'Lassen Sie Ihr Wunschobjekt in 2 Minuten analysieren.'}
+            ? 'Lassen Sie das Exposé unabhängig prüfen. Link oder PDF genügt, das Ergebnis kommt per E-Mail.'
+            : 'Preis, Nebenkosten und Risiken Ihres Wunschobjekts auf einen Blick, ab 19 €.'}
         </p>
         <a
           href={normalize(meta.slug + meta.title).includes('expose') ? '/expose-pruefen-lassen' : '/'}
@@ -357,6 +357,11 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
         >
           {normalize(meta.slug + meta.title).includes('expose') ? 'Exposé prüfen lassen' : 'Jetzt Analyse starten'}
         </a>
+        <p className="mt-4 text-sm">
+          <a href="/kostenloser-expose-check" className="text-cream/90 underline underline-offset-4 hover:text-cream">
+            Erst einmal kostenlos: Sofort-Check ohne Anmeldung
+          </a>
+        </p>
       </div>
     </article>
   )

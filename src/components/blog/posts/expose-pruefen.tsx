@@ -145,7 +145,7 @@ export default function ExposePruefen() {
         Ein Immobilienkauf ist für die meisten Menschen die größte finanzielle Entscheidung ihres Lebens. Umso wichtiger ist es, das Exposé nicht nur zu überfliegen, sondern systematisch auszuwerten. Prüfen Sie Kennzahlen, hinterfragen Sie Formulierungen und fordern Sie fehlende Unterlagen aktiv ein.
       </p>
       <p>
-        Mit <strong>ImmoPrüf</strong> können Sie diesen Prozess beschleunigen: Geben Sie einfach den Link zum Exposé ein und erhalten Sie in wenigen Minuten eine umfassende Analyse — inklusive Preisbewertung, Standortanalyse, Energiebewertung und konkreten Verhandlungstipps. So gehen Sie bestens vorbereitet in jede Besichtigung.
+        Mit <strong>ImmoPrüf</strong> können Sie diesen Prozess beschleunigen: Geben Sie einfach den Link zum Exposé ein und erhalten Sie meist innerhalb von 30 Minuten eine umfassende Analyse — inklusive Preisbewertung, Standortanalyse, Energiebewertung und konkreten Verhandlungstipps. So gehen Sie bestens vorbereitet in jede Besichtigung.
       </p>
     </>
   )

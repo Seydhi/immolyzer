@@ -43,7 +43,7 @@ export default function LoadingView({ error, onRetry, timedOut, progress }: Load
       <div className="text-center py-16">
         <div className="bg-amber-50 border border-amber-200 rounded-lg px-5 py-4 inline-block mb-4">
           <div className="text-amber-800 text-sm font-medium mb-1">Die Analyse dauert etwas länger als erwartet</div>
-          <div className="text-amber-700 text-xs">Keine Sorge — Ihre Zahlung wurde erfasst. Bitte versuchen Sie es in ein paar Minuten erneut.</div>
+          <div className="text-amber-700 text-xs">Ihre Zahlung wurde erfasst. Sie erhalten das Ergebnis per E-Mail, sobald es fertig ist. Dieses Fenster können Sie schließen.</div>
         </div>
         {onRetry && (
           <div>
@@ -138,7 +138,7 @@ export default function LoadingView({ error, onRetry, timedOut, progress }: Load
 
         {/* Info text */}
         <p className="text-ink-light text-xs">
-          Die Analyse dauert ca. 2–3 Minuten pro Immobilie. Bitte haben Sie einen Moment Geduld.
+          Die Analyse dauert meist rund 30 Minuten. Sie können dieses Fenster schließen, wir schicken Ihnen das Ergebnis per E-Mail.
         </p>
       </div>
     </div>

@@ -88,8 +88,8 @@ async function getRoutes() {
     '/wohnflaechen-rechner',
     '/kaufnebenkosten-index',
     '/expose-pruefen-lassen',
-    ...REGIO_SLUGS.map(s => `/kaufnebenkosten-${s}`),
-    ...REGIO_SLUGS.map(s => `/bodenrichtwert-${s}`),
+    '/bodenrichtwerte',
+    '/kostenloser-expose-check',
     '/ueber-uns',
     ...blogSlugs.map(s => `/blog/${s}`),
   ]

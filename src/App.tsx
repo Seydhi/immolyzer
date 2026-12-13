@@ -28,12 +28,12 @@ import MietrenditeRechner from './components/MietrenditeRechner'
 import InstandhaltungRechner from './components/InstandhaltungRechner'
 import WohnflaechenRechner from './components/WohnflaechenRechner'
 import RechnerHub from './components/RechnerHub'
-import RegionalKaufnebenkosten from './components/RegionalKaufnebenkosten'
-import BodenrichtwertLand from './components/BodenrichtwertLand'
+import Bodenrichtwerte from './components/Bodenrichtwerte'
+import SofortCheck from './components/SofortCheck'
 import KaufnebenkostenIndex from './components/KaufnebenkostenIndex'
 import ExposePruefenLassen from './components/ExposePruefenLassen'
 import UeberUns from './components/UeberUns'
-import { regioForSlug } from './lib/regional'
+import { track } from './lib/track'
 import { Suspense } from 'react'
 import { BLOG_POSTS, POST_COMPONENTS } from './components/blog/posts'
 
@@ -62,8 +62,8 @@ type AppView =
   | { type: 'rechner-hub' }
   | { type: 'kaufnebenkosten-index' }
   | { type: 'expose-pruefen-lassen' }
-  | { type: 'regional'; slug: string }
-  | { type: 'bodenrichtwert'; slug: string }
+  | { type: 'bodenrichtwerte' }
+  | { type: 'sofort-check' }
   | { type: 'ueber-uns' }
   | { type: 'blog' }
   | { type: 'blog-kategorie'; slug: string }
@@ -95,10 +95,8 @@ function resolveRoute(rawPath: string): AppView | null {
   if (path === '/rechner') return { type: 'rechner-hub' }
   if (path === '/kaufnebenkosten-index') return { type: 'kaufnebenkosten-index' }
   if (path === '/expose-pruefen-lassen') return { type: 'expose-pruefen-lassen' }
-  const regioMatch = path.match(/^\/kaufnebenkosten-([a-z-]+)$/)
-  if (regioMatch && regioForSlug(regioMatch[1])) return { type: 'regional', slug: regioMatch[1] }
-  const bodenMatch = path.match(/^\/bodenrichtwert-([a-z-]+)$/)
-  if (bodenMatch && regioForSlug(bodenMatch[1])) return { type: 'bodenrichtwert', slug: bodenMatch[1] }
+  if (path === '/bodenrichtwerte') return { type: 'bodenrichtwerte' }
+  if (path === '/kostenloser-expose-check') return { type: 'sofort-check' }
   if (path === '/ueber-uns') return { type: 'ueber-uns' }
 
   // Blog routing — Kategorie-Hubs VOR dem Artikel-Catch-all matchen
@@ -183,6 +181,9 @@ export default function App() {
 
   const viewRef = useRef<AppView>(view)
   useEffect(() => { viewRef.current = view }, [view])
+
+  // Anonyme Zählung des Seitenaufrufs (ohne Cookies und Kennung, siehe lib/track.ts)
+  useEffect(() => { track('seite') }, [view])
   const pollRun = useRef(0)
 
   const startPolling = useCallback(async (sessionId: string, mode: 'foreground' | 'background' = 'foreground') => {
@@ -459,7 +460,7 @@ export default function App() {
           </div>
         )}
 
-        {(view.type === 'rechner' || view.type === 'budgetrechner' || view.type === 'tilgungsrechner' || view.type === 'notarkosten' || view.type === 'mieten-oder-kaufen' || view.type === 'mietrendite' || view.type === 'instandhaltung' || view.type === 'wohnflaechen' || view.type === 'rechner-hub' || view.type === 'kaufnebenkosten-index' || view.type === 'expose-pruefen-lassen' || view.type === 'regional' || view.type === 'bodenrichtwert' || view.type === 'ueber-uns') && (
+        {(view.type === 'rechner' || view.type === 'budgetrechner' || view.type === 'tilgungsrechner' || view.type === 'notarkosten' || view.type === 'mieten-oder-kaufen' || view.type === 'mietrendite' || view.type === 'instandhaltung' || view.type === 'wohnflaechen' || view.type === 'rechner-hub' || view.type === 'kaufnebenkosten-index' || view.type === 'expose-pruefen-lassen' || view.type === 'bodenrichtwerte' || view.type === 'sofort-check' || view.type === 'ueber-uns') && (
           <div>
             <button
               onClick={() => { window.history.pushState({}, '', '/'); setView({ type: 'landing' }) }}
@@ -478,8 +479,8 @@ export default function App() {
             {view.type === 'rechner-hub' && <RechnerHub />}
             {view.type === 'kaufnebenkosten-index' && <KaufnebenkostenIndex />}
             {view.type === 'expose-pruefen-lassen' && <ExposePruefenLassen />}
-            {view.type === 'regional' && <RegionalKaufnebenkosten slug={view.slug} />}
-            {view.type === 'bodenrichtwert' && <BodenrichtwertLand slug={view.slug} />}
+            {view.type === 'bodenrichtwerte' && <Bodenrichtwerte />}
+            {view.type === 'sofort-check' && <SofortCheck />}
             {view.type === 'ueber-uns' && <UeberUns />}
           </div>
         )}
@@ -521,6 +522,8 @@ export default function App() {
       <footer className="text-center text-[11px] text-ink-light py-6 border-t border-ink/10 mt-10 mx-6">
         <p className="mb-2">KI-Analyse auf Basis öffentlich verfügbarer Daten · Keine Gewähr für Vollständigkeit oder Richtigkeit</p>
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 max-w-full">
+          <a href="/kostenloser-expose-check" onClick={(e) => { e.preventDefault(); window.history.pushState({}, '', '/kostenloser-expose-check'); setView({ type: 'sofort-check' }); window.scrollTo(0, 0) }} className="hover:text-green transition-colors">Kostenloser Exposé-Check</a>
+          <span className="text-ink/20">·</span>
           <a href="/expose-pruefen-lassen" onClick={(e) => { e.preventDefault(); window.history.pushState({}, '', '/expose-pruefen-lassen'); setView({ type: 'expose-pruefen-lassen' }); window.scrollTo(0, 0) }} className="hover:text-green transition-colors">Exposé prüfen lassen</a>
           <span className="text-ink/20">·</span>
           <a href="/blog" onClick={(e) => { e.preventDefault(); window.history.pushState({}, '', '/blog'); setView({ type: 'blog' }); window.scrollTo(0, 0) }} className="hover:text-green transition-colors">Blog</a>

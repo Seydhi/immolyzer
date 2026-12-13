@@ -147,7 +147,7 @@ export default function RaeumeRichtigNutzen() {
         Der Grundriss setzt den Rahmen, die Einrichtung füllt ihn. Kleine Räume lassen sich durch kluge Möbelwahl und Stauraumkonzepte deutlich besser nutzen als durch Fläche allein. Flexible Einrichtung (modulare Regale, Schlafsofas, Klapptische, Raumteiler) verschiebt die Grenzen dessen, was in einem gegebenen Grundriss möglich ist.
       </p>
       <p>
-        Wer sich vor oder nach dem Kauf einen Überblick über getestete Einrichtungs- und Organisations-Lösungen verschaffen möchte — etwa ergonomische Schreibtisch-Setups, platzsparende Betten, smarte Lichtkonzepte oder Organisations-Systeme für kleine Räume — findet bei unabhängigen Bewertungsportalen wie <a href="https://luna-goods.de" target="_blank" rel="sponsored noopener noreferrer">Luna Goods</a> strukturierte Empfehlungen. Das ersetzt keine Grundriss-Analyse, hilft aber, aus einem durchschnittlich geschnittenen Grundriss mehr herauszuholen.
+        Testen Sie den Grundriss vor dem Kauf mit Ihren eigenen Möbeln: Zeichnen Sie Bett, Schrank, Esstisch und Schreibtisch maßstäblich in den Plan ein und achten Sie auf Türanschläge, Heizkörper und Laufwege. Das ersetzt keine Grundriss-Analyse, zeigt aber schnell, ob aus einem durchschnittlich geschnittenen Grundriss mehr herauszuholen ist oder ob die Fläche nur auf dem Papier großzügig wirkt.
       </p>
       <p>
         Wichtig bleibt: Einrichtung kann einen Grundriss verbessern, nicht retten. Ein Durchgangszimmer wird auch mit dem besten Raumteiler kein echtes Wohnzimmer. Ein 2,40 m schmaler Raum wird auch mit dem cleversten Multifunktionsbett kein Schlafzimmer für zwei Personen.

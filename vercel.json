@@ -11,6 +11,16 @@
       "source": "/kaufnebenkosten-rechner",
       "destination": "/grunderwerbsteuer-rechner",
       "permanent": true
+    },
+    {
+      "source": "/kaufnebenkosten-:land(baden-wuerttemberg|bayern|berlin|brandenburg|bremen|hamburg|hessen|mecklenburg-vorpommern|niedersachsen|nordrhein-westfalen|rheinland-pfalz|saarland|sachsen|sachsen-anhalt|schleswig-holstein|thueringen)",
+      "destination": "/kaufnebenkosten-index",
+      "permanent": true
+    },
+    {
+      "source": "/bodenrichtwert-:land(baden-wuerttemberg|bayern|berlin|brandenburg|bremen|hamburg|hessen|mecklenburg-vorpommern|niedersachsen|nordrhein-westfalen|rheinland-pfalz|saarland|sachsen|sachsen-anhalt|schleswig-holstein|thueringen)",
+      "destination": "/bodenrichtwerte",
+      "permanent": true
     }
   ],
   "rewrites": [

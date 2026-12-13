@@ -1,6 +1,6 @@
 # ImmoPrüf
 
-> ImmoPrüf (immopruef.de) ist ein Online-Tool für Immobilienkäufer und Kapitalanleger in Deutschland, das aus einem Exposé-Link oder PDF eine strukturierte, KI-gestützte Ersteinschätzung zu Preis, Kaufnebenkosten, Standort, Risiken und Finanzierung erstellt (ab 19 €, Premium-Report 79 €), käuferseitig und ohne Weitergabe von Daten an Makler. Unterstützt werden Exposé-Links von ImmobilienScout24, Immowelt, Immonet und Kleinanzeigen sowie PDF- und Foto-Uploads; das Ergebnis liegt in Minuten vor und nennt die Quellen der Preisvergleichswerte. Alle Finanzberechnungen laufen deterministisch im Code; Werte, die nicht aus dem Exposé stammen, sind als „regionaler Schätzwert" gekennzeichnet. ImmoPrüf arbeitet käuferseitig, verkauft keine Kontaktdaten an Makler und ist keine Lead-Generierung („Sie bezahlen uns — deshalb arbeiten wir nur für Sie"). Preise: 19 € (1 Analyse), 29 € (2), 34 € (3), 79 € (Premium-Kaufentscheidungs-Report). Eine Analyse ersetzt kein Verkehrswertgutachten und keine Rechts-, Steuer- oder Finanzberatung.
+> ImmoPrüf (immopruef.de) ist ein Online-Tool für Immobilienkäufer und Kapitalanleger in Deutschland, das aus einem Exposé-Link oder PDF eine strukturierte, KI-gestützte Ersteinschätzung zu Preis, Kaufnebenkosten, Standort, Risiken und Finanzierung erstellt (ab 19 €, Premium-Report 79 €), käuferseitig und ohne Weitergabe von Daten an Makler. Unterstützt werden Exposé-Links von ImmobilienScout24, Immowelt, Immonet und Kleinanzeigen sowie PDF- und Foto-Uploads; das Ergebnis liegt meist innerhalb von 30 Minuten vor und nennt die Quellen der Preisvergleichswerte. Alle Finanzberechnungen laufen deterministisch im Code; Werte, die nicht aus dem Exposé stammen, sind als „regionaler Schätzwert" gekennzeichnet. ImmoPrüf arbeitet käuferseitig, verkauft keine Kontaktdaten an Makler und ist keine Lead-Generierung („Sie bezahlen uns — deshalb arbeiten wir nur für Sie"). Preise: 19 € (1 Analyse), 29 € (2), 34 € (3), 79 € (Premium-Kaufentscheidungs-Report). Eine Analyse ersetzt kein Verkehrswertgutachten und keine Rechts-, Steuer- oder Finanzberatung.
 
 Betreiber: Seydhan Cakmak, handelnd unter Cakmak Digital ([Impressum](https://immopruef.de/impressum)).
 Aktualisiert: 10.11.2026
@@ -23,10 +23,12 @@ Aktualisiert: 10.11.2026
 - [Wohnflächenrechner](https://immopruef.de/wohnflaechen-rechner): Anrechenbare Wohnfläche nach WoFlV.
 - [Kaufnebenkosten je Bundesland](https://immopruef.de/kaufnebenkosten-index): Vergleich aller 16 Bundesländer.
 
-## Länderseiten (je Bundesland)
-- Kaufnebenkosten: URL-Muster `https://immopruef.de/kaufnebenkosten-<bundesland>`, zum Beispiel [Bayern](https://immopruef.de/kaufnebenkosten-bayern), [Nordrhein-Westfalen](https://immopruef.de/kaufnebenkosten-nordrhein-westfalen), [Berlin](https://immopruef.de/kaufnebenkosten-berlin). Inhalt: Grunderwerbsteuersatz, Notar, Grundbuch und Makler mit Rechenbeispielen.
-- Bodenrichtwert: URL-Muster `https://immopruef.de/bodenrichtwert-<bundesland>`, zum Beispiel [Bayern](https://immopruef.de/bodenrichtwert-bayern), [Hessen](https://immopruef.de/bodenrichtwert-hessen), [Sachsen](https://immopruef.de/bodenrichtwert-sachsen). Inhalt: Bodenrichtwert kostenlos online über BORIS abfragen, Schritt für Schritt.
-- Gültige Werte für `<bundesland>`: baden-wuerttemberg, bayern, berlin, brandenburg, bremen, hamburg, hessen, mecklenburg-vorpommern, niedersachsen, nordrhein-westfalen, rheinland-pfalz, saarland, sachsen, sachsen-anhalt, schleswig-holstein, thueringen.
+## Übersichten für alle 16 Bundesländer
+- [Kaufnebenkosten je Bundesland](https://immopruef.de/kaufnebenkosten-index): Grunderwerbsteuersatz, Steuerbetrag und Nebenkosten mit und ohne Makler, für jeden Kaufpreis berechenbar.
+- [Bodenrichtwerte aller Bundesländer](https://immopruef.de/bodenrichtwerte): offizielle BORIS-Portale, Anleitung und Rechner für den Bodenanteil am Kaufpreis.
+
+## Kostenlos
+- [Kostenloser Exposé-Check](https://immopruef.de/kostenloser-expose-check): Preis pro m², Kaufnebenkosten, Monatsrate und fehlende Angaben im Exposé, ohne Anmeldung.
 
 ## Ratgeber-Themen (115+ Artikel)
 - [Alle Ratgeber](https://immopruef.de/blog)

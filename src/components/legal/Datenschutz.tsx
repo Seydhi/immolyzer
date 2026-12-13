@@ -207,9 +207,21 @@ export default function Datenschutz() {
           <h2 className="text-base font-heading font-semibold text-ink mb-2">8. Cookies</h2>
           <p>
             Diese Website verwendet <strong>keine Tracking-Cookies</strong> und keine
-            Analyse-Tools (kein Google Analytics, kein Facebook Pixel). Es werden nur technisch
+            Analyse-Tools von Drittanbietern (kein Google Analytics, kein Facebook Pixel). Es werden nur technisch
             notwendige Cookies gesetzt, die für die Funktionalität der Website erforderlich sind
             (z.B. Stripe Checkout).
+          </p>
+          <h3 className="font-semibold text-ink mt-3 mb-1">Anonyme Reichweitenzählung</h3>
+          <p>
+            Wir zählen, wie oft unsere Seiten aufgerufen und bestimmte Schaltflächen genutzt werden.
+            Gespeichert werden ausschließlich <strong>Tagessummen</strong> je Seite, je Schaltfläche und
+            je verweisender Website (nur die Domain, z.B. „google.com“). Wir speichern dabei keine
+            IP-Adresse, keine Kennung und keine Angaben zu Ihrem Gerät, setzen kein Cookie und legen
+            nichts auf Ihrem Gerät ab. Ein Rückschluss auf einzelne Personen ist aus diesen Summen nicht
+            möglich. Bei der Übertragung wird Ihre IP-Adresse technisch bedingt verarbeitet, sie wird von uns
+            nicht mit der Zählung gespeichert. Die Zählung läuft über unsere Datenbank bei Supabase
+            (siehe Abschnitt 4). Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung
+            des Angebots (Art. 6 Abs. 1 lit. f DSGVO).
           </p>
         </section>
 
@@ -332,7 +344,7 @@ export default function Datenschutz() {
         </section>
 
         <p className="text-xs text-ink-light pt-4 border-t border-ink/10">
-          Stand: April 2026
+          Stand: Dezember 2026
         </p>
       </div>
     </div>

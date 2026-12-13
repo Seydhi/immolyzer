@@ -5,6 +5,7 @@ import { FaqSection, type FaqItem } from './calcUi'
 interface Tool { href: string; name: string; desc: string }
 
 const TOOLS: Tool[] = [
+  { href: '/kostenloser-expose-check', name: 'Kostenloser Exposé-Check', desc: 'Preis pro m², Gesamtkosten, Monatsrate und fehlende Angaben im Exposé, mit fertigen Fragen an den Makler.' },
   { href: '/grunderwerbsteuer-rechner', name: 'Kaufnebenkosten- & Grunderwerbsteuer-Rechner', desc: 'Grunderwerbsteuer je Bundesland, Notar, Grundbuch und Maklerprovision für Ihren Kaufpreis.' },
   { href: '/notarkosten-rechner', name: 'Notarkosten-Rechner (GNotKG)', desc: 'Notar- und Grundbuchkosten exakt nach GNotKG-Gebührentabelle — Kaufvertrag, Grundschuld und USt einzeln aufgeschlüsselt.' },
   { href: '/budgetrechner', name: 'Budgetrechner', desc: 'Wie viel Immobilie kann ich mir leisten? Aus Einkommen, Eigenkapital, Zins und Tilgung.' },
@@ -13,6 +14,7 @@ const TOOLS: Tool[] = [
   { href: '/mietrendite-rechner', name: 'Mietrendite- & Kaufpreisfaktor-Rechner', desc: 'Brutto- und Nettomietrendite, Kaufpreisfaktor und Quadratmeterpreis für die Kapitalanlage.' },
   { href: '/instandhaltungsruecklage-rechner', name: 'Instandhaltungsrücklage-Rechner', desc: 'Empfohlene Rücklage je Monat nach Faustregel und Peterscher Formel — mit Ampel.' },
   { href: '/wohnflaechen-rechner', name: 'Wohnflächenrechner (WoFlV)', desc: 'Anrechenbare Wohnfläche und echter Quadratmeterpreis — deckt zu großzügige Angaben auf.' },
+  { href: '/bodenrichtwerte', name: 'Bodenrichtwerte aller Bundesländer', desc: 'Offizielle BORIS-Portale der 16 Länder und Rechner für Boden- und Gebäudeanteil am Kaufpreis.' },
   { href: '/kaufnebenkosten-index', name: 'Kaufnebenkosten je Bundesland', desc: 'Vergleich der Kaufnebenkosten aller 16 Bundesländer — wo Käufer am meisten zahlen.' },
 ]
 
