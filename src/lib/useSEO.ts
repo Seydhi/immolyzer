@@ -55,7 +55,7 @@ export function useSEO(meta: SEOMeta): void {
     setMetaProp('og:description', meta.description)
     setMetaProp('og:url', canonical)
     setMetaProp('og:type', meta.type || 'website')
-    setMetaProp('og:image', meta.image || DEFAULT_IMAGE)
+    setMetaProp('og:image', absoluteUrl(meta.image) || DEFAULT_IMAGE)
     setMetaProp('og:site_name', SITE_NAME)
     setMetaProp('og:locale', 'de_DE')
 
@@ -89,7 +89,7 @@ export function useSEO(meta: SEOMeta): void {
     setMeta('twitter:card', 'summary_large_image', 'name')
     setMeta('twitter:title', fullTitle, 'name')
     setMeta('twitter:description', meta.description, 'name')
-    setMeta('twitter:image', meta.image || DEFAULT_IMAGE, 'name')
+    setMeta('twitter:image', absoluteUrl(meta.image) || DEFAULT_IMAGE, 'name')
 
     // JSON-LD Strukturierte Daten
     // Erst ALLE bestehenden useSEO-managed Scripts löschen (von vorheriger Seite)
@@ -185,7 +185,7 @@ export function articleSchema(opts: {
       : {}),
     headline: opts.title,
     description: opts.description,
-    image: opts.image || DEFAULT_IMAGE,
+    image: absoluteUrl(opts.image) || DEFAULT_IMAGE,
     url: opts.url,
     datePublished: opts.datePublished,
     dateModified: opts.dateModified || opts.datePublished,
@@ -334,4 +334,9 @@ export function faqSchema(items: { question: string; answer: string }[]): object
       acceptedAnswer: { '@type': 'Answer', text: item.answer },
     })),
   }
+}
+
+/** Eigene Bildpfade (/blog-img/…) für OpenGraph und JSON-LD als vollständige URL. */
+function absoluteUrl(p?: string): string | undefined {
+  return p && p.startsWith('/') ? `${SITE_URL}${p}` : p
 }

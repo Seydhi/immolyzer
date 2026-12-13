@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+/* Schriften vom eigenen Server (SIL Open Font License), keine Verbindung zu Google */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url('/fonts/dm-sans.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('/fonts/playfair-display.woff2') format('woff2');
+}
+
 /* Blog prose styles */
 .prose-immo h2 {
   font-family: var(--font-display);

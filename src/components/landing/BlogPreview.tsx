@@ -38,7 +38,7 @@ export default function BlogPreview() {
             {p.image && (
               <div className="h-32 overflow-hidden bg-cream">
                 <img
-                  src={p.image}
+                  src={p.image.replace('.jpg', '-680.jpg')}
                   alt={p.title}
                   width={400}
                   height={128}

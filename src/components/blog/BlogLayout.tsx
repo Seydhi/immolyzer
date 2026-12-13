@@ -227,7 +227,7 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
       {meta.image && (
         <AiImage
           src={meta.image}
-          srcSet={`${meta.image.replace('h=627', 'h=356').replace('w=1200', 'w=680')} 680w, ${meta.image} 1200w`}
+          srcSet={`${meta.image.replace('.jpg', '-680.jpg')} 680w, ${meta.image} 1200w`}
           sizes="(max-width: 720px) 100vw, 680px"
           alt={meta.title}
           ai={meta.aiImage}
@@ -316,7 +316,7 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
                 {p.image && (
                   <div className="h-24 overflow-hidden bg-cream">
                     <img
-                      src={p.image}
+                      src={p.image.replace('.jpg', '-680.jpg')}
                       alt={p.title}
                       width={400}
                       height={96}

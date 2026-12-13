@@ -16,7 +16,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Recht'],
-    image: 'https://images.pexels.com/photos/4819052/pexels-photo-4819052.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4819052.jpg',
     faq: [
       { question: 'Ab wann gelten die neuen Regeln für den Energieausweis?', answer: 'Ab dem 1. Januar 2027. Die Änderungen stehen in Artikel 2 des Gebäudemodernisierungsgesetzes, das am 28. Juli 2026 verkündet wurde (BGBl. 2026 I Nr. 226). Artikel 2 tritt nach Artikel 9 Absatz 2 am ersten Tag des sechsten Kalendermonats nach der Verkündung in Kraft.' },
       { question: 'Muss ein alter Energieausweis 2027 ersetzt werden?', answer: 'Nein. Ein Energieausweis wird für zehn Jahre ausgestellt und bleibt bis zum Ablauf gültig. Für Anzeigen mit einem Ausweis, der vor dem 1. Januar 2027 ausgestellt wurde, gelten weiter die bisherigen Pflichtangaben mit dem Endenergiewert.' },
@@ -40,7 +40,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Recht'],
-    image: 'https://images.pexels.com/photos/5487403/pexels-photo-5487403.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5487403.jpg',
     faq: [
       { question: 'Was ist ein entschuldigter Überbau?', answer: 'Von einem entschuldigten Überbau spricht man, wenn jemand bei der Errichtung eines Gebäudes über die Grundstücksgrenze gebaut hat, ohne dass ihm Vorsatz oder grobe Fahrlässigkeit vorzuwerfen ist (§ 912 Abs. 1 BGB). Der Nachbar muss den Überbau dann dulden, sofern er nicht vor oder sofort nach der Grenzüberschreitung widersprochen hat. Als Ausgleich erhält er eine jährlich im Voraus zu zahlende Überbaurente.' },
       { question: 'Was hat der BGH am 26. Juni 2026 zum Überbau entschieden?', answer: 'Der Bundesgerichtshof hat entschieden, dass ein entschuldigter Überbau beim Grundstückskauf keinen Rechtsmangel begründet, sondern ausschließlich einen Sachmangel (Az. V ZR 78/25). Maßgeblich ist, dass die nachbarrechtliche Bindung an die tatsächliche Beschaffenheit des Grundstücks anknüpft. Der BGH hat die Entscheidung des Oberlandesgerichts Rostock aufgehoben und die Sache zur neuen Verhandlung dorthin zurückverwiesen.' },
@@ -61,7 +61,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/5511085/pexels-photo-5511085.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5511085.jpg',
     faq: [
       { question: 'Wie viel Kredit gibt es bei „Jung kauft Alt" seit dem 3. August 2026?', answer: 'Die KfW hat die Höchstbeträge im Programm 308 deutlich angehoben: 140.000 € bei einem Kind (vorher 100.000 €), 160.000 € bei zwei Kindern (vorher 125.000 €) und 180.000 € ab drei Kindern (vorher 150.000 €). Der Kreditbetrag ist zusätzlich auf die Höhe des Kaufpreises begrenzt.' },
       { question: 'Welche Immobilien sind bei KfW 308 förderfähig?', answer: 'Gefördert wird der Kauf einer selbst genutzten Bestandsimmobilie, die zum Zeitpunkt der Antragstellung laut gültigem Energiebedarfs- oder verbrauchsausweis in die Energieeffizienzklasse F, G oder H fällt. Förderfähig ist der Kaufpreis inklusive Grundstückskosten; die Sanierungskosten selbst sind in diesem Produkt nicht förderfähig.' },
@@ -82,7 +82,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Recht'],
-    image: 'https://images.pexels.com/photos/12577414/pexels-photo-12577414.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/12577414.jpg',
     faq: [
       { question: 'Gilt die 50/50-Regel bei der Maklerprovision auch beim Zweifamilienhaus?', answer: 'Nein. Der Halbteilungsgrundsatz des § 656c BGB gilt nur für den Kauf einer Wohnung oder eines Einfamilienhauses durch einen Verbraucher. Der BGH hat am 16. Juli 2026 (Az. I ZR 111/25) bestätigt, dass ein an zwei Mietparteien vermietetes Haus kein Einfamilienhaus in diesem Sinne ist. Der Käufer kann dann die volle Provision schulden.' },
       { question: 'Was hat der BGH am 16. Juli 2026 zur Maklerprovision entschieden?', answer: 'Entscheidend ist der Zeitpunkt des Maklervertrags: Für die Einordnung als Einfamilienhaus muss bei dessen Abschluss für den Makler erkennbar sein, dass der Erwerb vorrangig den Wohnzwecken eines einzelnen Haushalts dient. Eine erst danach offenbarte Selbstnutzungsabsicht genügt nicht. Die Revision des Käufers blieb ohne Erfolg.' },
@@ -105,7 +105,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Energie'],
-    image: 'https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7859953.jpg',
     faq: [
       { question: 'Wurde das Heizungsgesetz 2026 abgeschafft?', answer: 'Der Bundestag hat am 10. Juli 2026 mit 323 zu 271 Stimmen das Gebäudemodernisierungsgesetz beschlossen und die zentrale 65-Prozent-Erneuerbare-Regel gestrichen. Verkündet wurde das Gesetz am 28. Juli 2026 im Bundesgesetzblatt (BGBl. 2026 I Nr. 226); die Heizungsregeln gelten seit dem 29. Juli 2026. Weitere Teile treten gestaffelt später in Kraft.' },
       { question: 'Muss ich nach dem Kauf eine alte Gas- oder Ölheizung austauschen?', answer: 'Nein. Eine funktionierende Bestandsheizung darf weiterlaufen und bei einem Defekt repariert werden. Seit dem 29. Juli 2026 gibt es auch für sehr alte Kessel keine gesetzliche Austauschpflicht mehr: Das frühere Betriebsverbot für Konstanttemperaturkessel über 30 Jahre (§ 72 GEG) wurde ersatzlos aufgehoben. Wirtschaftlich bleibt ein alter Kessel aber ein Kostenrisiko.' },
@@ -122,7 +122,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Für die Prüfung eines Immobilienangebots gibt es 2026 vier Wege: kostenlose Portal-Bewertungen für den ersten Marktüberblick (bezahlt mit Kontaktdaten), ChatGPT für Textarbeit am Exposé, eine käuferseitige KI-Analyse ab 19 € je Objekt als Ersteinschätzung vor Besichtigung und Verhandlung sowie den Bausachverständigen für 300 bis 2.000 € für die Substanz vor Ort. Die Werkzeuge ergänzen sich je Phase.',
     readTime: '10 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/7173015/pexels-photo-7173015.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7173015.jpg',
     faq: [
       { question: 'Sind kostenlose Immobilienbewertungen seriös?', answer: 'Die Wertspannen selbst sind meist plausible Modellrechnungen aus Lage- und Metadaten — aber sie kennen den Objektzustand nicht, und das Geschäftsmodell ist fast immer Lead-Gewinnung: Die Bewertung ist gratis, weil die Kontaktdaten anschließend an Makler oder Finanzierungsvermittler gehen. Für ein erstes Marktgefühl brauchbar, als Kaufentscheidungs-Grundlage ungeeignet.' },
       { question: 'Was kostet ein Gutachter beim Hauskauf?', answer: 'Eine Besichtigungsbegleitung oder ein Kurzgutachten kostet rund 300 bis 800 €, ein ausführliches schriftliches Gutachten 800 bis 2.000 €, Stundensätze liegen meist bei 100 bis 150 €. Gut investiert ist das beim Favoriten, bei Altbauten und bei sichtbarem Sanierungsstau — nicht bei jedem der fünf Kandidaten.' },
@@ -139,7 +139,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Hausgeld von 3,00 bis 4,50 € je m² und Monat ist normal, für eine 80-m²-Wohnung also 240 bis 360 €. Unter 2,50 € je m² ist das Hausgeld verdächtig niedrig, meist wegen einer zu geringen Zuführung zur Rücklage, über 6,00 € ist es hoch und erklärungsbedürftig. Prüfen Sie zusätzlich die Instandhaltungsrücklage der Eigentümergemeinschaft, bevor Sie eine Eigentumswohnung kaufen.',
     readTime: '9 Min',
     tags: ['Finanzierung', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/28295552/pexels-photo-28295552.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/28295552.jpg',
     faq: [
       { question: 'Wie hoch ist ein normales Hausgeld pro Quadratmeter?', answer: 'Im Durchschnitt 3,00 bis 4,50 € je Quadratmeter und Monat — bei einer 80-m²-Wohnung also 240 bis 360 €. Werte unter 2,50 €/m² sind verdächtig niedrig (meist unterfinanzierte Rücklage), Werte über 6,00 €/m² deuten auf Luxusausstattung oder ein Problemgebäude hin. Entscheidend ist immer die Aufschlüsselung, nicht die Gesamtsumme.' },
       { question: 'Ist ein niedriges Hausgeld beim Wohnungskauf ein Vorteil?', answer: 'Meist nicht. Unter 2,50 €/m² wird in der Regel zu wenig in die Instandhaltungsrücklage eingezahlt — die Kosten kommen später als Sonderumlage zurück, bei Dach- oder Heizungssanierung typisch 8.000 bis 20.000 € je Einheit. Ein ehrlich kalkuliertes Hausgeld ist langfristig günstiger als ein künstlich niedriges.' },
@@ -159,7 +159,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '11 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/12955837/pexels-photo-12955837.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/12955837.jpg',
     faq: [
       { question: 'Was bedeutet „renovierungsbedürftig" wirklich?', answer: 'Meist: Oberflächen fällig — Böden, Tapeten, Malerarbeiten. Das ist die günstigste Stufe. Abzugrenzen von „modernisierungsbedürftig" (Technik wie Heizung, Fenster, Bad veraltet — schnell ein mittlerer fünfstelliger Betrag) und „sanierungsbedürftig" (Eingriff in die Substanz, Kernsanierung 800–1.500 €/m²). Fragen Sie konkret, welche Gewerke gemeint sind.' },
       { question: 'Was heißt „gepflegt" bei einer Immobilie?', answer: 'Bewohnbar und optisch in Ordnung — aber technisch in der Regel nichts erneuert. Heizung, Elektrik und Fenster sind oft noch auf dem Stand des Baujahrs. „Gepflegt" beschreibt den Eindruck, nicht den Modernisierungsstand; fragen Sie nach der Sanierungshistorie mit Jahreszahlen.' },
@@ -176,7 +176,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Als Merkregel können Sie sich ein Haus zum 65- bis 95-fachen Monatsnetto leisten, gerechnet mit 35 % des Nettohaushaltseinkommens als Rate, 3,8 % Zins und 2 % Tilgung. Bei 3.000 € netto sind das grob 196.000 bis 287.000 €, bei 5.000 € netto 327.000 bis 418.000 €. Hinzu kommen Bewirtschaftungskosten von 400 bis 700 € monatlich.',
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/30139520/pexels-photo-30139520.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/30139520.jpg',
     faq: [
       { question: 'Wie viel Haus kann ich mir bei 3.000 € netto leisten?', answer: 'Bei 35 % Rate-Anteil (1.050 €), 3,8 % Zins und 2 % Tilgung trägt das Einkommen ein Darlehen von rund 217.000 €. Ohne Eigenkapital entspricht das etwa 196.000 € Kaufpreis, mit 50.000 € Eigenkapital rund 242.000 €, mit 100.000 € rund 287.000 € — jeweils nach Abzug von 10,6 % Kaufnebenkosten.' },
       { question: 'Wie viel Haus kann ich mir bei 4.000 € netto leisten?', answer: 'Die maximale Rate liegt bei 1.400 € (35 %), das mögliche Darlehen bei rund 290.000 € (3,8 % Zins, 2 % Tilgung). Daraus ergibt sich ein leistbarer Kaufpreis von etwa 262.000 € ohne Eigenkapital, 307.000 € mit 50.000 € und 352.000 € mit 100.000 € Eigenkapital.' },
@@ -197,7 +197,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '10 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/4756489/pexels-photo-4756489.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4756489.jpg',
     faq: [
       { question: 'Was kostet eine Kernsanierung pro Quadratmeter?', answer: 'Eine Kernsanierung — alles neu bis auf den Rohbau — kostet 2026 üblicherweise 800 bis 1.500 € je Quadratmeter Wohnfläche, bei einem 140-m²-Haus also 112.000 bis 210.000 €. Eine Teilmodernisierung (Heizung, Fenster, Bad, Elektrik) liegt bei 400 bis 800 €/m². Ab etwa 1.500 €/m² lohnt der Vergleich mit dem Neubau.' },
       { question: 'Was kostet ein neues Dach beim Einfamilienhaus?', answer: 'Das reine Neueindecken kostet 100 bis 200 € je Quadratmeter Dachfläche — beim typischen Einfamilienhaus 15.000 bis 30.000 €. Mit Aufsparrendämmung nach gesetzlichem Dämmstandard sind es 200 bis 350 €/m², also 25.000 bis 50.000 €. Der Zustand des Dachstuhls entscheidet über das obere oder untere Ende der Spanne.' },
@@ -214,7 +214,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Grunderwerbsteuer lässt sich sparen, indem bewegliches Inventar wie Einbauküche, Möbel oder Sauna im Kaufvertrag getrennt ausgewiesen wird, denn die Steuer fällt nur auf Grundstück und Gebäude an. Die Ersparnis entspricht Inventarwert mal Steuersatz: Bei 15.000 € Inventar sind es in NRW (6,5 %) 975 €. Maßgeblich ist der Zeitwert, der Inventaranteil sollte unter etwa 15 % des Kaufpreises bleiben.',
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/7031617/pexels-photo-7031617.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7031617.jpg',
     faq: [
       { question: 'Wie spare ich mit Inventar Grunderwerbsteuer?', answer: 'Indem der Kaufvertrag den Gesamtpreis aufteilt: Immobilie und mitverkaufte bewegliche Sachen (Einbauküche, Möbel, Sauna, Markise) werden getrennt beziffert. Die Grunderwerbsteuer fällt nur auf den Immobilienanteil an. Bei 15.000 € Inventar spart das je nach Bundesland 525 € (3,5 %) bis 975 € (6,5 %).' },
       { question: 'Wie viel Inventar akzeptiert das Finanzamt?', answer: 'Eine gesetzliche Grenze gibt es nicht, aber eine Praxis-Faustregel: Bis etwa 15 % des Kaufpreises bleiben Angaben meist ohne vertiefte Prüfung. Entscheidend ist der realistische Zeitwert der gebrauchten Sachen — nicht der Neupreis — und eine nachvollziehbare Inventarliste als Anlage zum Vertrag.' },
@@ -231,7 +231,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die zweite Besichtigung ist die eigentliche Inspektion der Immobilie: Sie prüfen mit System, was beim ersten Termin offen blieb. Wählen Sie eine andere Tageszeit, idealerweise werktags, und nehmen Sie Zollstock, Taschenlampe und Wasserwaage mit. Prüfen Sie gezielt Feuchtigkeit, Heizung, Elektrik, Fenster, Wasser sowie Böden und Wände. Warnsignale sind frisch gestrichene Einzelstellen, ein ausweichender Makler und zugesagte Unterlagen, die weiterhin fehlen.',
     readTime: '10 Min',
     tags: ['Kaufratgeber', 'Besichtigung'],
-    image: 'https://images.pexels.com/photos/7641860/pexels-photo-7641860.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7641860.jpg',
     faq: [
       { question: 'Ist eine zweite Besichtigung vor dem Hauskauf sinnvoll?', answer: 'Ja, fast immer. Die erste Besichtigung ist emotional geprägt und dient dem Gesamteindruck; erst beim zweiten, nüchternen Termin prüfen Sie gezielt Substanz, Maße und Mängel. Der zweite Termin ist auch der richtige Moment, um einen Bausachverständigen gezielt auf vorher entdeckte Auffälligkeiten anzusetzen.' },
       { question: 'Worauf sollte ich bei der zweiten Besichtigung achten?', answer: 'Auf die technische Substanz — Feuchtigkeit, Heizungsalter, Elektrik, Fenster, Wasserdruck und Risse —, auf die Raummaße im Abgleich mit dem Grundriss und auf die Lage zu einer anderen Tageszeit. Prüfen Sie außerdem, ob zugesagte Unterlagen jetzt vorliegen und ob offene Fragen aus dem ersten Termin beantwortet werden.' },
@@ -248,7 +248,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Eine Preissenkung im Immobilienportal bedeutet, dass der ursprüngliche Preis vom Markt nicht akzeptiert wurde. Sie ist kein Kaufsignal, sondern ein Informationssignal, das Ihre Verhandlungsposition stärkt. Typische Ursachen sind ein zu hoch angesetzter Preis, schwache Nachfrage oder Zeitdruck des Verkäufers. Bei einer großen Einzelsenkung über 10 % oder einer Standdauer über 6 Monate sollten Sie die Ursache prüfen, etwa verdeckte Mängel.',
     readTime: '9 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/20208884/pexels-photo-20208884.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/20208884.jpg',
     faq: [
       { question: 'Was bedeutet eine Preissenkung bei einer Immobilie?', answer: 'Dass der ursprüngliche Preis vom Markt nicht akzeptiert wurde — bei ausreichender Nachfrage wäre das Objekt zum Erstpreis verkauft worden. Eine Senkung signalisiert also schwache oder zögerliche Nachfrage und verschiebt die Verhandlungsmacht in Richtung Käufer.' },
       { question: 'Ist eine Immobilie mit Preissenkung ein gutes Angebot?', answer: 'Nicht automatisch. Die Senkung korrigiert oft nur einen von Anfang an zu hohen Preis, sodass auch der neue Preis noch über dem fairen Wert liegen kann. Bestimmen Sie den fairen Wert unabhängig über Quadratmeterpreis, Bodenrichtwert und Kaufpreisfaktor, statt sich am gesenkten Angebotspreis zu orientieren.' },
@@ -265,7 +265,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Meldet sich der Makler nicht, liegt das meist an der Masse: Ein attraktives Inserat erhält in den ersten 48 Stunden oft 40 bis über 100 Anfragen. Warten Sie 3 bis 4 Werktage, fassen Sie dann einmal freundlich nach und wechseln Sie den Kanal, etwa per Anruf. Nach zwei bis drei Versuchen ohne Reaktion sollten Sie weiterziehen.',
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Besichtigung'],
-    image: 'https://images.pexels.com/photos/4114774/pexels-photo-4114774.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4114774.jpg',
     faq: [
       { question: 'Warum meldet sich der Makler nach der Anfrage nicht?', answer: 'Meist wegen Masse: Ein attraktives Inserat erhält in den ersten 48 Stunden oft 40 bis über 100 Anfragen, von denen nur ein Bruchteil ernsthaft bearbeitet wird. Häufig ist das Objekt auch schon reserviert, oder der Makler sortiert nach Ernsthaftigkeit vor — unverbindliche Ein-Satz-Anfragen ohne Finanzierungshinweis landen unten im Stapel.' },
       { question: 'Was kann ich tun, wenn der Makler nicht auf meine Anfrage reagiert?', answer: 'Fassen Sie nach 3 bis 4 Werktagen einmal freundlich nach und wechseln Sie den Kanal — kam per E-Mail nichts, rufen Sie zur Bürozeit an. Wiederholen Sie dabei Ihr Kaufinteresse und Ihren Finanzierungsstand und bieten Sie konkrete Besichtigungstermine an. Bleibt es nach zwei bis drei Versuchen still, ziehen Sie weiter.' },
@@ -282,7 +282,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'ChatGPT eignet sich bei der Exposé-Prüfung für Textarbeit: Eckdaten strukturieren, fehlende Angaben auflisten, Maklersprache einordnen und Besichtigungsfragen erstellen. Als Bewertungsinstrument ist es unzuverlässig, weil es Marktwerte häufig erfindet, Finanzmathematik fehleranfällig ist, Daten außerhalb des Exposés fehlen und Schätzungen nicht gekennzeichnet werden. Preis, Kosten und Risiken brauchen deshalb eine Quelle, die ihre Zahlen belegt und nachrechnet.',
     readTime: '11 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6248959.jpg',
     faq: [
       { question: 'Kann ChatGPT ein Immobilien-Exposé bewerten?', answer: 'Teilweise: Als Textassistent ist es stark — Eckdaten extrahieren, fehlende Pflichtangaben auflisten, Maklersprache übersetzen, Besichtigungsfragen generieren. Als Bewertungsinstrument scheitert es an erfundenen Marktwerten, unzuverlässiger Finanzmathematik und daran, dass Schätzungen nicht als solche gekennzeichnet werden.' },
       { question: 'Warum sind Marktwerte aus ChatGPT unzuverlässig?', answer: 'Sprachmodelle haben keinen verlässlichen Zugriff auf aktuelle Marktdaten — sie liefern plausibel klingende, aber häufig veraltete oder erfundene Quadratmeterpreise. Da die Vergleichszahl der Kern jeder Preisbewertung ist, ist eine darauf gestützte Einschätzung wertlos. Belastbar sind nur Werte mit nachprüfbarer Quelle.' },
@@ -303,7 +303,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/31988955/pexels-photo-31988955.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/31988955.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Verkehrswert und Kaufpreis?', answer: 'Der Verkehrswert ist der von Sachverständigen nach § 194 BauGB ermittelte objektive Marktwert — was ein sachverständiger Käufer im gewöhnlichen Geschäftsverkehr zahlen würde. Der Kaufpreis ist das tatsächliche Verhandlungsergebnis im notariellen Vertrag; er kann je nach Marktlage über oder unter dem Verkehrswert liegen.' },
       { question: 'Ist der Angebotspreis der Marktwert?', answer: 'Nein — der Angebotspreis ist eine strategische Forderung des Verkäufers, kein ermittelter Wert. Nach den Preiskorrekturen 2022 bis 2024 liegen Angebotspreise im Schnitt 5 bis 15 Prozent über den tatsächlich beurkundeten Kaufpreisen. Er ist der Startpunkt einer Verhandlung, nicht ihr Maßstab.' },
@@ -320,7 +320,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Haus ist überteuert, wenn der Preis im Verhältnis nicht passt: mehr als 15 Prozent über vergleichbaren Angeboten, weit über Bodenwert plus Gebäudewert, ein Kaufpreisfaktor über 25, Neubaupreis trotz Sanierungsstau oder schlechter Energieklasse. Auch eine Standdauer von über drei Monaten und Preissenkungen sprechen dafür. Maßgeblich ist die Gesamtinvestition aus Kaufpreis, Nebenkosten und Sanierung.',
     readTime: '10 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/6614789/pexels-photo-6614789.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6614789.jpg',
     faq: [
       { question: 'Woran erkenne ich, dass ein Haus überteuert ist?', answer: 'An messbaren Verhältnissen statt am Gefühl: Quadratmeterpreis mehr als 15 Prozent über vergleichbaren Objekten ohne erkennbaren Grund, Kaufpreisfaktor über 30, unsanierter Altbau nahe Neubauniveau, schlechte Energieklasse ohne Preisabschlag und eine Standdauer über 3 bis 6 Monate — treffen zwei oder mehr Signale zu, ist der Preis zu hoch.' },
       { question: 'Welcher Kaufpreisfaktor ist zu hoch?', answer: 'Kaufpreis geteilt durch erzielbare Jahreskaltmiete: unter 20 günstig, 20 bis 25 fair, 25 bis 30 teuer, über 30 sehr teuer — dann ist Mieten finanziell meist die bessere Wahl. Rechnen Sie mit der ortsüblichen Vergleichsmiete aus dem Mietspiegel, nicht mit optimistischen Portal-Mieten.' },
@@ -342,7 +342,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Recht', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/261621/pexels-photo-261621.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/261621.jpg',
     faq: [
       { question: 'Kann ich den Hauskauf vor dem Notartermin noch absagen?', answer: 'Ja — ein Immobilienkauf wird erst mit der notariellen Beurkundung wirksam (§ 311b BGB). Mündliche Zusagen, E-Mails, Kaufangebote und einfache Reservierungen binden Sie nicht. Vorsicht nur bei bereits notariell beurkundeten Erklärungen, etwa einem beurkundeten Angebot mit Bindungsfrist.' },
       { question: 'Welche Kosten entstehen bei einer Absage?', answer: 'Möglich sind: Notarkosten für einen bereits erstellten Vertragsentwurf (trägt üblicherweise, wer den Notar beauftragt hat — oft mehrere Hundert bis über tausend Euro), selbst beauftragte Prüfkosten wie Gutachter, und nur in engen Ausnahmefällen Schadensersatz, wenn ohne triftigen Grund nach langem konkretem Kaufsignal abgesprungen wird.' },
@@ -360,7 +360,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Beim Immobilienkauf sind je nach Marktlage 0 bis 5 Prozent Nachlass bei gefragten Objekten, 5 bis 10 Prozent im normalen Markt und 10 bis 15 Prozent oder mehr bei Objekten mit Schwächen üblich. Entscheidend sind belegbare Argumente wie Sanierungsbedarf, Energieklasse, Flächenabweichung und lange Standdauer. Bestimmen Sie zuerst den fairen Wert, legen Sie Ihr Limit fest und eröffnen Sie mit Begründung.',
     readTime: '14 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/33175650/pexels-photo-33175650.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/33175650.jpg',
     faq: [
       { question: 'Wie viel unter dem Angebotspreis kann ich bieten?', answer: 'Als Orientierungsrahmen: In gefragten Lagen 0 bis 5 Prozent, im normalen Markt 5 bis 10 Prozent, bei langer Standdauer oder belegbarem Sanierungsstau 10 bis 15 Prozent und mehr. Ein realistisches Erstgebot liegt mit Begründung 5 bis 10 Prozent unter dem Angebotspreis — pauschale 20 Prozent ohne Argumente beenden das Gespräch meist.' },
       { question: 'Liegt der Angebotspreis über dem echten Kaufpreis?', answer: 'In der Regel ja: Angebotspreise liegen im Schnitt 5 bis 15 Prozent über den tatsächlich beurkundeten Transaktionspreisen. Der Angebotspreis ist eine Forderung, kein Marktwert — Verhandeln ist üblich, braucht aber eine eigene Werteinschätzung und belegbare Argumente.' },
@@ -378,7 +378,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Hauskauf verläuft in sechs Phasen: Vorbereitung und Suche, Besichtigung und Prüfung, Finanzierung, Reservierung und Verhandlung, Kaufvertrag und Notartermin sowie Zahlung, Grundbuch und Übergabe. Der gesamte Ablauf dauert meist drei bis neun Monate. Verbindlich wird der Kauf erst mit der notariellen Beurkundung, Eigentümer werden Sie erst mit der Eintragung im Grundbuch. Den Kaufpreis zahlen Sie erst nach der Fälligkeitsmitteilung.',
     readTime: '12 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/8292791/pexels-photo-8292791.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8292791.jpg',
     faq: [
       { question: 'Wie lange dauert ein Hauskauf in Deutschland?', answer: 'Realistisch dauert ein Hauskauf vom Beginn der ernsthaften Suche bis zur Schlüsselübergabe drei bis neun Monate. Wie lange es konkret dauert, hängt vom lokalen Markt, der Geschwindigkeit Ihrer Finanzierung sowie der Arbeitsweise von Notar, Grundbuchamt und Gemeinde ab. Besonders die letzte Phase zieht sich oft länger als erwartet.' },
       { question: 'In welchen Phasen läuft ein Immobilienkauf ab?', answer: 'Ein Immobilienkauf läuft in sechs Phasen ab: Vorbereitung und Suche, Besichtigung und Prüfung des Angebots, Finanzierung sichern, Reservierung und Verhandlung, Kaufvertrag und Notartermin sowie Zahlung, Grundbuch und Übergabe. Wer diese Reihenfolge einhält und keinen Schritt überspringt, vermeidet die teuersten Fehler beim Hauskauf.' },
@@ -400,7 +400,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/8292895/pexels-photo-8292895.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8292895.jpg',
     faq: [
       { question: 'Wie viel Eigenkapital brauche ich für eine Baufinanzierung 2026?', answer: 'Als verbreitete Faustregel sollten Sie mindestens die Kaufnebenkosten und idealerweise rund 20 Prozent des Kaufpreises aus eigenen Mitteln einbringen. Das ist eine Orientierung, kein gesetzliches Muss. Mehr Eigenkapital senkt meist den Zinssatz und das Risiko. Ein Kauf mit wenig oder ohne Eigenkapital ist möglich, aber teurer und anspruchsvoller.' },
       { question: 'Wie hoch sind die Bauzinsen 2026?', answer: 'Stand November 2026 liegen die Bauzinsen für zehnjährige Zinsbindungen bei rund 4,0 bis 4,4 Prozent effektivem Jahreszins, je nach Beleihungsauslauf (Quellen: Interhyp-Zinstabelle mit Konditionen vom 2. bis 8. November 2026, Dr. Klein mit Stand 9. November 2026). Das ist ein Orientierungswert und keine Garantie. Ihr konkreter Zinssatz hängt von Eigenkapital, Bonität, dem Objekt und der jeweiligen Bank ab und sollte stets individuell mit aktuellen Angeboten verglichen werden.' },
@@ -418,7 +418,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Den Zustand einer Immobilie prüfen Sie vor dem Hauskauf in fester Reihenfolge: erst den Gesamteindruck, dann die teuren Gewerke Dach, Feuchtigkeit, Statik und Elektrik, anschließend Schadstoffe wie Asbest und die Energieeffizienz anhand des Energieausweises. Rechnen Sie die absehbaren Investitionen der nächsten fünf bis zehn Jahre zum Kaufpreis hinzu. Im Zweifel sollten Sie einen Sachverständigen hinzuziehen, bevor Sie sich festlegen.',
     readTime: '12 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/8293635/pexels-photo-8293635.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8293635.jpg',
     faq: [
       { question: 'Wie prüfe ich den baulichen Zustand einer Immobilie vor dem Kauf?', answer: 'Gehen Sie systematisch vor: Beginnen Sie mit dem Gesamteindruck, prüfen Sie dann die teuren Gewerke wie Dach, Feuchtigkeit, Risse im Mauerwerk und Elektrik, anschließend Schadstoffe und Energieeffizienz. Achten Sie auf Warnsignale wie frisch überstrichene Stellen und fehlende Nachweise. Im Zweifel sollten Sie einen Bausachverständigen hinzuziehen.' },
       { question: 'Welche Bauteile verursachen die höchsten Folgekosten?', answer: 'Zu den teuersten Posten zählen Dacherneuerung, Heizungstausch, Fenster, eine komplette Elektroerneuerung und die Beseitigung von Feuchtigkeit oder Schadstoffen wie Asbest. Statisch relevante Risse können ebenfalls hohe Kosten verursachen. Konkrete Beträge lassen sich nur objektbezogen ermitteln, da sie stark von Größe, Region und Ausführung abhängen.' },
@@ -440,7 +440,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/4792498/pexels-photo-4792498.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4792498.jpg',
     faq: [
       { question: 'Wie bewerte ich ein Immobilienangebot objektiv?', answer: 'Gehen Sie systematisch vor: Lesen Sie zuerst das Exposé und trennen Sie Fakten von Werbung, erkennen Sie Warnsignale, prüfen Sie dann Wohnfläche, Quadratmeterpreis, Lage und Bodenrichtwert. Ordnen Sie den Angebotspreis anhand vergleichbarer Objekte ein und rechnen Sie Nebenkosten sowie gegebenenfalls die Mietrendite mit. Erst das Zusammenspiel ergibt ein belastbares Gesamtbild.' },
       { question: 'Ist der Quadratmeterpreis allein aussagekräftig?', answer: 'Nein. Der Quadratmeterpreis ist nur dann aussagekräftig, wenn Sie ihn mit Objekten derselben Lage, Größe, Art und Zustand sowie desselben Zeitpunkts vergleichen. Ein Neubau in zentraler Lage und ein sanierungsbedürftiges Haus am Ortsrand haben naturgemäß sehr unterschiedliche Werte. Prüfen Sie außerdem, welche Fläche dem Preis zugrunde liegt.' },
@@ -461,7 +461,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/5077049/pexels-photo-5077049.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5077049.jpg',
     faq: [
       { question: 'Sind kostenlose Online-Immobilienbewertungen seriös?', answer: 'Nicht per se unseriös — aber die meisten sind Lead-Generierung: Das Ergebnis gibt es meist erst gegen Name, Telefonnummer und E-Mail-Adresse, und das Geschäftsziel ist der Verkaufs-Lead. Plattformen verkaufen Kontakte an Partnermakler weiter, Maklerunternehmen wie Homeday oder McMakler nutzen sie für die eigene Akquise.' },
       { question: 'Was passiert mit meinen Daten bei Gratis-Bewertungen?', answer: 'Sie werden als möglicher Verkäufer eingestuft. Je nach Einwilligung (Vorsicht bei vorausgewählten Häkchen) folgen Anrufe und E-Mails von Maklern oder Finanzierungsvermittlern — genau daran setzt die Kritik der Verbraucherzentralen an: Vielen Nutzern ist nicht klar, dass am Ende ein Vermittlungsgeschäft steht.' },
@@ -478,7 +478,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Eine KI-gestützte Immobilienbewertung ist 2026 ein schneller, günstiger erster Filter, kein Vollgutachten. Sie kann die Preisplausibilität prüfen, die Lage grob einordnen, Risiken aus dem Exposé sichten und Kaufnebenkosten sowie Finanzierungs-Szenarien überschlagen. Bausubstanz, Kaufvertrag, Grundbuch und individuelle Steuer- und Finanzberatung kann sie nicht ersetzen, dafür brauchen Sie Sachverständige, Notar und Berater.',
     readTime: '9 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/1921326/pexels-photo-1921326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/1921326.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen AVM und strukturierter Ersteinschätzung?', answer: 'Ein AVM (Automated Valuation Model) ist ein statistisches Verfahren: Es vergleicht Eckdaten mit großen Preisdatenmengen und liefert eine Zahl. Eine strukturierte Ersteinschätzung nimmt das ganze Exposé ins Visier: Preisplausibilität, Risikohinweise, fehlende Unterlagen, offene Fragen — statt einer Zahl entsteht eine geordnete Übersicht mit Fragenliste für die Besichtigung.' },
       { question: 'Was kann eine KI-Immobilienbewertung 2026 zuverlässig?', answer: 'Vier Dinge: die Preisplausibilität grob einordnen (auffällig teuer, plausibel, verdächtig günstig), Standort und Lage anhand von Datenmustern sortieren, Risiken aus dem Exposé-Text screenen (Sanierungsstau-Hinweise, fehlende Angaben) und Kaufnebenkosten sowie Finanzierungsszenarien exakt durchrechnen — das ist Mathematik, keine Spekulation.' },
@@ -495,7 +495,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die Grundsteuer B zahlen Käufer nach der Reform jährlich, solange sie Eigentümer sind. Seit dem 1. Januar 2025 gilt im Bundesmodell die Formel Grundsteuerwert × Steuermesszahl × Hebesatz, mit einer Steuermesszahl von 0,31 ‰ für Wohngrundstücke. Den Hebesatz legt jede Gemeinde selbst fest. Die verlässlichste Quelle für die tatsächliche Belastung ist der aktuelle Grundsteuerbescheid des Verkäufers.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/6928994/pexels-photo-6928994.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6928994.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Grunderwerbsteuer und Grundsteuer?', answer: 'Die Grunderwerbsteuer zahlen Sie einmal, die Grundsteuer immer wieder. Die Grunderwerbsteuer wird einmalig beim Kauf nach der notariellen Beurkundung fällig und liegt je nach Bundesland zwischen 3,5 und 6,5 Prozent des Kaufpreises. Die Grundsteuer B dagegen ist eine jährlich wiederkehrende Halte- und Betriebskostenposition, die Sie zahlen, solange Ihnen die Immobilie gehört.' },
       { question: 'Wie wird die Grundsteuer B seit der Reform 2025 berechnet?', answer: 'Im Bundesmodell gilt seit dem 1. Januar 2025 die Formel: Grundsteuerwert mal Steuermesszahl mal Hebesatz ergibt die jährliche Grundsteuer. Der Grundsteuerwert wird vom Finanzamt festgestellt und ersetzt den alten Einheitswert. Die Steuermesszahl beträgt für Wohngrundstücke 0,31 Promille. Der Hebesatz wird von jeder Gemeinde selbst festgelegt.' },
@@ -513,7 +513,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Eine gesetzliche Pflicht zur Wohngebäudeversicherung gibt es in Deutschland nicht, praktisch jede finanzierende Bank verlangt aber einen Versicherungsnachweis. Nach § 95 VVG treten Käufer mit der Eigentumsumschreibung im Grundbuch automatisch in den Vertrag des Verkäufers ein und können ihn nach § 96 VVG innerhalb eines Monats kündigen. Elementarschäden wie Überschwemmung oder Starkregen sind nur über einen Zusatzbaustein versichert.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/36833262/pexels-photo-36833262.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/36833262.jpg',
     faq: [
       { question: 'Ist eine Wohngebäudeversicherung beim Hauskauf gesetzlich Pflicht?', answer: 'Nein, eine allgemeine gesetzliche Pflicht zur Wohngebäudeversicherung gibt es in Deutschland nicht. Anders als bei der Kfz-Haftpflicht schreibt kein Bundesgesetz vor, dass ein Wohnhaus versichert sein muss. In der Praxis ist sie aber unverzichtbar: Praktisch jede finanzierende Bank verlangt einen Versicherungsnachweis und zahlt das Darlehen ohne ihn meist gar nicht aus.' },
       { question: 'Muss ich beim Hauskauf eine neue Wohngebäudeversicherung abschließen?', answer: 'Nein, in der Regel nicht. Nach § 95 VVG treten Sie als Erwerber automatisch in den bestehenden Wohngebäudevertrag des Verkäufers ein, mit allen Rechten und Pflichten. Maßgeblich ist die Eigentumsumschreibung im Grundbuch, nicht die Unterschrift beim Notar. So entsteht keine Deckungslücke: Ab dem Tag des Grundbucheintrags sind Sie versichert, ohne selbst aktiv zu werden.' },
@@ -535,7 +535,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/36054139/pexels-photo-36054139.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/36054139.jpg',
     faq: [
       { question: 'Wie lange habe ich nach dem Kauf eines Altbaus Zeit, die GEG-Pflichten zu erfüllen?', answer: 'In der Regel zwei Jahre ab dem Eigentumsübergang. Bei einem bislang selbst genutzten Ein- oder Zweifamilienhaus ruhte der Bestandsschutz nach Paragraf 35 Absatz 3 und Paragraf 69 Absatz 3 GModG (früher Paragraf 73 GEG), entfällt aber mit dem Eigentümerwechsel durch Kauf, Schenkung oder Erbschaft. Maßgeblich ist die Eigentumsumschreibung im Grundbuch; ab diesem Stichtag läuft typischerweise die Zwei-Jahres-Frist für die offenen Maßnahmen.' },
       { question: 'Muss ich meinen alten Gas- oder Ölkessel nach dem Hauskauf austauschen?', answer: 'Nein. Das früher in Paragraf 72 GEG geregelte Betriebsverbot für Konstanttemperatur-Kessel mit Einbau vor dem 1. Januar 1991 oder über 30 Jahren Alter wurde durch das Gebäudemodernisierungsgesetz ersatzlos aufgehoben; die Aufhebung gilt seit dem 29. Juli 2026. Wirtschaftlich bleibt ein alter, ineffizienter Kessel aber ein Kostenrisiko, das in die Kaufkalkulation gehört.' },
@@ -556,7 +556,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/12243093/pexels-photo-12243093.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/12243093.jpg',
     faq: [
       { question: 'Gehört die PV-Anlage automatisch zum Haus?', answer: 'Nicht unbedingt — das ist die wichtigste Frage vor dem Kauf. Bei Pacht- oder Mietmodellen bleibt der Anbieter Eigentümer der Technik, Sie übernehmen einen laufenden Vertrag mit fester Monatsrate über oft 15 bis 20 Jahre. Solche Verträge sind häufig über eine Dienstbarkeit in Grundbuch-Abteilung II abgesichert, die Sie mitübernehmen. Vertrag vor dem Notartermin vollständig prüfen.' },
       { question: 'Wie lange halten Solarmodule und Wechselrichter?', answer: 'Module rund 25 bis 30 Jahre mit etwa 0,5 Prozent Leistungsverlust pro Jahr — ein 15 Jahre altes Modul liefert noch ungefähr 90 Prozent. Der Wechselrichter ist die Schwachstelle: nur etwa 10 bis 15 Jahre Lebensdauer. Bei einer 12 bis 15 Jahre alten Anlage steht der Austausch (niedriger vierstelliger Bereich) oft kurz bevor — ein realistischer Verhandlungspunkt.' },
@@ -572,7 +572,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die meisten Risse im Mauerwerk sind harmlos, weil sie nur im Putz oder in der Tapete sitzen. Feine Haarrisse bis etwa 0,2 mm gelten meist als unkritisch. Ein Risiko sind durchgehende, diagonal oder treppenförmig verlaufende, klaffende oder aktive Risse. Solche Risse sowie breite Risse ab etwa 2 bis 3 mm in tragenden Wänden sollte ein Statiker oder Bausachverständiger beurteilen.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/34763353/pexels-photo-34763353.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/34763353.jpg',
     faq: [
       { question: 'Welche Risse in der Wand sind harmlos?', answer: 'Die meisten sichtbaren Risse sitzen nur im Putz oder in der Tapete: feine, netzartige Schwind- und Putzrisse bis etwa 0,2 mm Breite, entstanden durch Trocknung, Temperaturwechsel oder normale Alterung. Sie sind in aller Regel ungefährlich — auch wenn sie optisch stören.' },
       { question: 'Welche Risse muss ich prüfen lassen?', answer: 'Diagonal oder treppenförmig über Fenster- und Türöffnungen verlaufende Risse (typisch für Setzungen), Risse, die durch das Mauerwerk gehen und innen wie außen sichtbar sind, klaffende oder breiter werdende Risse — besonders in Kombination mit klemmenden Türen, Fenstern oder schiefen Böden. Dann gehört ein Bausachverständiger oder Statiker hinzu.' },
@@ -590,7 +590,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Eine veraltete Elektroinstallation im Altbau erkennen Sie an alten Schraubsicherungen, fehlenden FI-Schutzschaltern, zu wenigen Steckdosen und Leitungen ohne Schutzleiter. Für bestehende Anlagen gilt Bestandsschutz, der bei Austausch des Sicherungskastens oder Erweiterungen endet. Ein neuer Sicherungskasten kostet häufig ca. 1.000 bis 2.000 €, eine vollständige Neuverkabelung im Altbau rund 12.000 bis 18.000 €.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/10065200/pexels-photo-10065200.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/10065200.jpg',
     faq: [
       { question: 'Woran erkenne ich eine veraltete Elektroinstallation?', answer: 'Ein Blick in den Sicherungskasten genügt oft: alte Porzellan-Schraubsicherungen statt moderner Kipphebel-Automaten und kein FI-Schutzschalter (erkennbar an der Prüftaste) sind deutliche Indizien. Weitere Warnzeichen: nur ein bis zwei Steckdosen pro Raum, stoffummantelte oder Aluminium-Leitungen, fehlender grün-gelber Schutzleiter, kein FI im Bad.' },
       { question: 'Was ist ein FI-Schutzschalter und wann ist er Pflicht?', answer: 'Der FI (fachlich RCD) erkennt Fehlerströme und trennt den Stromkreis in Sekundenbruchteilen — mit 30 Milliampere Bemessungsdifferenzstrom kann er tödliche Stromschläge verhindern. Nach DIN VDE 0100-410 ist er seit 2007 für Laien-Steckdosenkreise vorgeschrieben (2018 auf Stromkreise bis 32 Ampere erweitert); für Bäder gilt die Forderung schon länger.' },
@@ -611,7 +611,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/5389188/pexels-photo-5389188.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5389188.jpg',
     faq: [
       { question: 'Wie hoch ist der Erbschaftsteuer-Freibetrag für Kinder beim geerbten Haus?', answer: 'Kinder und Stiefkinder haben 2026 einen persönlichen Freibetrag von 400.000 Euro (Steuerklasse I). Erst der darüber liegende Teil des geerbten Vermögens wird besteuert. Ehegatten und eingetragene Lebenspartner haben 500.000 Euro, Enkel bei lebenden Eltern 200.000 Euro, Geschwister und Neffen nur 20.000 Euro. Im reinen Erbfall steht der Freibetrag einmalig zur Verfügung.' },
       { question: 'Muss ich beim Verkauf eines geerbten Hauses Spekulationssteuer zahlen?', answer: 'Nein, wenn der Erblasser die Immobilie vor mehr als zehn Jahren gekauft hat. Beim geerbten Objekt zählt nicht der Erbfall, sondern das Anschaffungsdatum des Erblassers laut notariellem Kaufvertrag. Der Erbe übernimmt dessen laufende Frist. Liegt der Kauf weniger als zehn Jahre zurück, kann beim Verkauf innerhalb der Restfrist Spekulationssteuer auf den Wertzuwachs anfallen.' },
@@ -635,7 +635,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/5637720/pexels-photo-5637720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5637720.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Wohnrecht und Nießbrauch?', answer: 'Das Wohnungsrecht (§ 1093 BGB) erlaubt der berechtigten Person nur, selbst dort zu wohnen — vermieten darf sie grundsätzlich nicht. Der Nießbrauch (§ 1030 BGB) geht viel weiter: Der Berechtigte darf die Immobilie umfassend nutzen, auch vermieten und die Mieteinnahmen behalten. Beide Rechte sind höchstpersönlich, meist lebenslang und erlöschen mit dem Tod des Berechtigten.' },
       { question: 'Darf ich einziehen, wenn ich ein Haus mit Wohnrecht kaufe?', answer: 'In die vom Wohnrecht erfassten Räume: nein. Sie erwerben zwar das Eigentum, aber der Berechtigte nutzt die Wohnung unter Ausschluss des Eigentümers — solange er lebt und das Recht nicht aufgibt. Selbst einziehen, frei vermieten oder ungehindert verkaufen ist bis dahin meist nicht möglich.' },
@@ -652,7 +652,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Bausparvertrag lohnt sich vor allem, wenn Sie erst in einigen Jahren kaufen, bauen oder modernisieren und sich den Darlehenszins schon heute sichern wollen. Für einen sofortigen Kauf ist meist ein Annuitätendarlehen passender. Nachteile sind niedrige Guthabenzinsen, eine Abschlussgebühr von rund 1 % der Bausparsumme und die lange Vorlaufzeit bis zum Mindestguthaben von oft rund 40 bis 50 %.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/4056856/pexels-photo-4056856.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4056856.jpg',
     faq: [
       { question: 'Wie funktioniert ein Bausparvertrag?', answer: 'In zwei Phasen: In der Sparphase zahlen Sie ein, bis das Mindestguthaben erreicht ist — oft rund 40 bis 50 Prozent der Bausparsumme. Dann kann der Vertrag zugeteilt werden, und in der Darlehensphase erhalten Sie Guthaben plus das zinsgünstige Bauspardarlehen. Die Verwendung ist zweckgebunden: nur für Kauf, Bau oder Modernisierung von Wohnraum.' },
       { question: 'Lohnt sich ein Bausparvertrag für den sofortigen Hauskauf?', answer: 'Meist nicht — bis zur Zuteilung vergeht wegen des Mindestguthabens viel Zeit. Seine Stärke ist die Zinssicherheit für ein Vorhaben in einigen Jahren: Der Darlehenszins wird schon bei Abschluss festgelegt. Steigen die Zinsen bis dahin, profitieren Sie; sinken sie, war der Vertrag im Nachhinein teurer.' },
@@ -668,7 +668,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Bausachverständiger kostet beim Hauskauf je nach Umfang rund 300 bis 2.000 € (Stand 2026): Begleitung zur Besichtigung oder Kurzgutachten rund 300 bis 800 €, ein ausführliches schriftliches Gutachten etwa 800 bis 2.000 €, Stundensätze meist 100 bis 150 €. Er lohnt sich besonders bei Altbauten, sichtbarem Sanierungsstau, hohem Kaufpreis oder eigener Unsicherheit.',
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/28101526/pexels-photo-28101526.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/28101526.jpg',
     faq: [
       { question: 'Was kostet ein Bausachverständiger beim Hauskauf?', answer: 'Als Orientierung (Stand 2026): Besichtigungsbegleitung oder Kurzgutachten rund 300 bis 800 €, ausführliches schriftliches Gutachten etwa 800 bis 2.000 €, Stundensatz meist 100 bis 150 €. Die Höhe hängt von Region, Objektgröße und Detailgrad ab. Für viele Käufer ist die Begleitung zur zweiten Besichtigung der beste Einstieg.' },
       { question: 'Lohnt sich ein Baugutachten finanziell?', answer: 'Häufig ja — ein Rechenbeispiel: 1.500 € Gutachten deckt ein sanierungsbedürftiges Dach auf (rund 40.000 €); mit dem dokumentierten Befund verhandeln Sie 25.000 € Nachlass. Selbst ohne Befund gewinnen Sie Sicherheit bei der größten Investition Ihres Lebens. Besonders lohnend bei Altbauten, sichtbarem Sanierungsstau und hohen Kaufpreisen.' },
@@ -685,7 +685,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Übergabeprotokoll hält den Zustand des Hauses bei der Schlüsselübergabe schriftlich fest und schützt Käufer und Verkäufer vor späterem Streit. Eine gesetzliche Pflicht gibt es beim Hauskauf nicht. In das Protokoll gehören Datum und anwesende Personen, alle Zählerstände mit Zählernummer, Anzahl und Art der Schlüssel, der Zustand der Räume mit Mängeln, übergebene Unterlagen, offene Punkte und die Unterschriften beider Parteien.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/7415097/pexels-photo-7415097.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7415097.jpg',
     faq: [
       { question: 'Ist ein Übergabeprotokoll beim Hauskauf Pflicht?', answer: 'Nein, gesetzlich vorgeschrieben ist es nicht — aber dringend zu empfehlen: Es dokumentiert den Zustand bei der Schlüsselübergabe und schützt beide Seiten. Ohne Protokoll steht im Streitfall Aussage gegen Aussage, etwa bei Nebenkosten oder angeblichen Schäden nach der Übergabe.' },
       { question: 'Wann findet die Hausübergabe statt?', answer: 'In der Regel direkt nach Eingang der vollständigen Kaufpreiszahlung — ab diesem Zeitpunkt gehen Besitz, Nutzen und Lasten auf Sie über: Sie tragen die laufenden Kosten und haften für das Gebäude. Vereinbaren Sie den Termin bei Tageslicht und planen Sie ausreichend Zeit ein.' },
@@ -702,7 +702,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Beim Hauskauf sollten Sie das Dach von außen und vom Dachboden aus prüfen und nach dem Alter der Eindeckung fragen. Eine Ziegeleindeckung hält rund 40 bis 60 Jahre, eine Flachdach-Abdichtung rund 20 bis 30 Jahre. Eine Komplettsanierung eines Steildachs beim Einfamilienhaus liegt häufig bei rund 20.000 bis 50.000 €, eine Flachdachsanierung bei etwa 100 bis 250 € pro Quadratmeter.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/29114658/pexels-photo-29114658.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/29114658.jpg',
     faq: [
       { question: 'Wie lange hält ein Dach?', answer: 'Eine Ziegeleindeckung auf dem Steildach hält grob 40 bis 60 Jahre, der hölzerne Dachstuhl darunter meist deutlich länger — kritisch wird er nur bei Feuchte oder Befall. Eine Flachdach-Abdichtung ist mit rund 20 bis 30 Jahren deutlich kürzer haltbar. Fragen Sie deshalb immer nach dem Alter der Eindeckung beziehungsweise Abdichtung.' },
       { question: 'Was kostet eine Dachsanierung?', answer: 'Die Komplettsanierung eines Steildachs beim Einfamilienhaus — neue Eindeckung samt Lattung und Dämmung — liegt häufig bei rund 20.000 bis 50.000 €. Eine Flachdachsanierung wird oft mit etwa 100 bis 250 € pro Quadratmeter angesetzt. Reine Teilreparaturen wie einzelne Ziegel sind deutlich günstiger.' },
@@ -722,7 +722,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/6474204/pexels-photo-6474204.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6474204.jpg',
     faq: [
       { question: 'Welche Baujahre sind von Asbest betroffen?', answer: 'Die kritische Bauperiode liegt grob zwischen 1950 und 1990; verboten wurde Asbest in Deutschland 1993. Vorsicht: Auch Sanierungen aus den 1970er- und 1980er-Jahren können asbesthaltige Materialien eingebracht haben — eine pauschale Entwarnung allein über das Baujahr gibt es nicht.' },
       { question: 'Wo steckt Asbest im Haus typischerweise?', answer: 'In Faserzement-Platten an Dach und Fassade (bekannt als Eternit), alten Bodenbelägen wie Vinyl-Asbest-Fliesen (Floor-Flex) und Cushion-Vinyl, Fliesenklebern und Spachtelmassen, Rohrisolierungen, Nachtspeicheröfen, Fensterkitt und Brandschutzplatten. Auch unter neuem Laminat kann eine alte belastete Schicht liegen.' },
@@ -739,7 +739,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Das Hochwasserrisiko einer Immobilie prüfen Sie kostenlos über die Hochwassergefahrenkarten der Bundesländer und die Starkregen-Hinweiskarten der Kommunen. Liegt das Grundstück innerhalb der HQ100-Fläche, besteht ein nennenswertes Überflutungsrisiko. Versicherer stufen Adressen im ZÜRS-System in die Gefährdungsklassen GK1 bis GK4 ein. In GK3 und GK4 ist die nötige Elementarschadenversicherung teuer oder nur schwer zu bekommen.',
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Standort'],
-    image: 'https://images.pexels.com/photos/14823609/pexels-photo-14823609.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/14823609.jpg',
     faq: [
       { question: 'Wie prüfe ich das Hochwasserrisiko einer Adresse kostenlos?', answer: 'Über die Hochwassergefahrenkarten der Bundesländer (online, kostenlos): zur Adresse navigieren und prüfen, ob das Grundstück in einer Überschwemmungsfläche liegt. Ergänzend die Starkregen-Hinweiskarten der Kommune ansehen — sie zeigen, wo sich Wasser bei Extremregen sammelt, auch fernab von Flüssen.' },
       { question: 'Was bedeutet HQ100?', answer: 'Ein Hochwasser, das statistisch einmal in 100 Jahren auftritt. Liegt ein Grundstück in der HQ100-Fläche, gilt ein nennenswertes Überflutungsrisiko. Wichtig: „statistisch" heißt im langjährigen Mittel — ein solches Ereignis kann auch zweimal kurz hintereinander eintreten.' },
@@ -760,7 +760,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/27938318/pexels-photo-27938318.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/27938318.jpg',
     faq: [
       { question: 'Wie zahle ich beim Kauf vom Bauträger?', answer: 'Nicht auf einen Schlag, sondern in Raten nach Baufortschritt: Die Makler- und Bauträgerverordnung erlaubt höchstens 7 Raten (§ 3 Abs. 2 MaBV), zusammengesetzt aus einem gesetzlichen Katalog von 13 Bauabschnitten — etwa nach Erdarbeiten, Rohbau, Dach, Fenstern, Innenputz, Bezugsfertigkeit und Fertigstellung. Eine Rate wird erst fällig, wenn der Abschnitt nachweislich erreicht ist.' },
       { question: 'Welche Sicherheiten müssen vor der ersten Rate vorliegen?', answer: 'Zwei entscheidende: die eingetragene Auflassungsvormerkung (sichert Ihren Eigentumsanspruch im Grundbuch) und die Freistellungserklärung der Bauträger-Bank (garantiert die lastenfreie Übergabe nach Zahlung, damit Sie nicht auf den Grundschulden des Bauträgers sitzen bleiben). Verlangt der Bauträger Geld ohne diese Voraussetzungen: nicht zahlen.' },
@@ -780,7 +780,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Standort'],
-    image: 'https://images.pexels.com/photos/16753029/pexels-photo-16753029.png?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/16753029.jpg',
     faq: [
       { question: 'Wie finde ich heraus, was ich auf einem Grundstück bauen darf?', answer: 'Über den Bebauungsplan der Gemeinde (meist kostenlos oder gegen geringe Gebühr): Er regelt Grundflächenzahl (GRZ 0,3 = 30 Prozent überbaubar), Geschossflächenzahl, Baufenster und oft die Dachform. Ohne Bebauungsplan gilt im unbeplanten Innenbereich § 34 BauGB — Ihr Vorhaben muss sich in die Umgebung einfügen. Bei Unsicherheit: Bauvoranfrage stellen.' },
       { question: 'Was bedeutet „erschlossen" beim Grundstückskauf?', answer: 'Dass Straße, Wasser, Abwasser, Strom und meist Telekommunikation anliegen und die Beiträge typischerweise gezahlt sind. „Teilerschlossen" heißt: weitere Arbeiten und Kosten stehen aus; „unerschlossen": die volle Erschließung kommt noch auf Sie zu. Entscheidend ist, was die Gemeinde tatsächlich abgerechnet hat — schriftlich bestätigen lassen.' },
@@ -801,7 +801,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5668473.jpg',
     faq: [
       { question: 'Wie viel Sicherheitsleistung brauche ich bei einer Zwangsversteigerung?', answer: '10 Prozent des gerichtlich festgesetzten Verkehrswerts — bei 400.000 € Verkehrswert also 40.000 €, vorab per Überweisung an die Gerichtskasse oder bankbestätigtem Scheck (Bargeld wird in der Regel nicht akzeptiert). Ohne nachgewiesene Sicherheit werden Ihre Gebote im Termin nicht zugelassen; bleiben Sie nicht Höchstbietender, erhalten Sie die Sicherheit zurück.' },
       { question: 'Welche Wertgrenzen gelten im ersten Versteigerungstermin?', answer: 'Zwei gesetzliche Grenzen schützen vor Verschleuderung: Liegt das Höchstgebot unter 50 Prozent des Verkehrswerts, muss das Gericht den Zuschlag von Amts wegen versagen (§ 85a ZVG); zwischen 50 und 70 Prozent kann ein Gläubiger die Versagung beantragen (§ 74a ZVG). Wichtig: Im zweiten Termin entfallen diese Grenzen komplett.' },
@@ -823,7 +823,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Standort'],
-    image: 'https://images.pexels.com/photos/5802821/pexels-photo-5802821.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5802821.jpg',
     faq: [
       { question: 'Was ist der Bodenrichtwert?', answer: 'Der durchschnittliche Lagewert des unbebauten Bodens je Quadratmeter innerhalb einer Bodenrichtwertzone. Er wird von den amtlichen Gutachterausschüssen aus tatsächlich beurkundeten Kaufpreisen ermittelt (§ 196 BauGB) und in der Regel zum Stichtag 1. Januar fortgeschrieben — er basiert also auf echten Verkäufen, nicht auf Angebotspreisen.' },
       { question: 'Wo kann ich den Bodenrichtwert kostenlos abfragen?', answer: 'Über die BORIS-Portale der Bundesländer oder den bundesweiten Einstieg BORIS-D: Adresse in der Karte suchen, Bodenrichtwertzone anklicken, Wert je Quadratmeter ablesen. Notieren Sie auch Stichtag und Nutzungsart der Zone, um den Wert richtig einzuordnen.' },
@@ -845,7 +845,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/261621/pexels-photo-261621.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/261621.jpg',
     faq: [
       { question: 'Was kostet der Notartermin beim Hauskauf?', answer: 'Notar und Grundbuch zusammen kosten beim Hauskauf typischerweise rund 1,5 bis 2 Prozent des Kaufpreises. Bei 400.000 Euro Kaufpreis sind das ungefähr 6.000 bis 8.000 Euro, je nach Umfang der Eintragungen. Die Gebühren sind im GNotKG gesetzlich festgelegt und nicht verhandelbar; jeder Notar rechnet gleich ab. Diese Summe trägt in der Regel der Käufer.' },
       { question: 'Wie lange habe ich Zeit, den Kaufvertrag vor dem Notartermin zu prüfen?', answer: 'Als Verbraucher muss Ihnen der Vertragsentwurf typischerweise mindestens 14 Tage vor der Beurkundung vorliegen. Das regelt Paragraf 17 Absatz 2a BeurkG und soll verhindern, dass Sie unter Zeitdruck unterschreiben. Nutzen Sie die zwei Wochen aktiv, lesen Sie den Entwurf gründlich und sprechen Sie offene Fragen oder gewünschte Änderungen vorab mit dem Notar ab.' },
@@ -866,7 +866,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/8962381/pexels-photo-8962381.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8962381.jpg',
     faq: [
       { question: 'Prüft der Notar, ob der Kaufpreis angemessen ist?', answer: 'Nein, der Notar bewertet den Kaufpreis nicht. Er ist zur Neutralität verpflichtet und prüft weder, ob der Preis angemessen ist, noch ob die Konditionen für Sie günstig sind. Diese inhaltliche Bewertung müssen Sie als Käufer selbst leisten und den Vertragsentwurf vor dem Notartermin gründlich prüfen, bevor Sie unterschreiben.' },
       { question: 'Was bedeutet gekauft wie gesehen im Kaufvertrag?', answer: 'Gekauft wie gesehen bedeutet den vollständigen Ausschluss der Sachmängelhaftung, bei gebrauchten Immobilien der Normalfall. Entdecken Sie nach dem Kauf einen Mangel wie feuchte Wände oder einen defekten Heizkessel, können Sie den Verkäufer im Grundsatz nicht mehr haftbar machen. Eine Ausnahme gilt nur für arglistig verschwiegene Mängel.' },
@@ -888,7 +888,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/37739217/pexels-photo-37739217.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/37739217.jpg',
     faq: [
       { question: 'Wie hoch ist der Erbbauzins beim Erbbaurecht pro Jahr?', answer: 'Der jährliche Erbbauzins liegt üblicherweise bei etwa 3 bis 5 Prozent des Grundstückswerts. Bei einem Grundstückswert von 200.000 Euro und einem Zinssatz von 4 Prozent zahlen Sie also rund 8.000 Euro pro Jahr, das entspricht etwa 667 Euro im Monat allein für die Grundstücksnutzung. Dieser Betrag läuft über die gesamte Vertragslaufzeit.' },
       { question: 'Steigt der Erbbauzins über die Jahre an?', answer: 'Ja, der Erbbauzins bleibt meist nicht konstant. Viele Verträge enthalten eine Anpassungsklausel, oft eine Indexierung etwa an die Verbraucherpreise. Dadurch steigt der Zins über die Jahre, und bei langen Laufzeiten kann sich die jährliche Belastung deutlich erhöhen. Prüfen Sie genau, nach welcher Regel und in welchen Abständen der Zins angepasst werden darf.' },
@@ -909,7 +909,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/17374615/pexels-photo-17374615.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/17374615.jpg',
     faq: [
       { question: 'Woran erkenne ich Feuchtigkeit bei der Besichtigung?', answer: 'Muffiger, kellerartiger Geruch (oft das erste Signal), Stockflecken und dunkle Punkte in Raumecken und an Fensterlaibungen, abblätternde Farbe oder Tapete, weiße Salzausblühungen an Kellerwänden. Besonders misstrauisch sollten Sie bei einzelnen frisch überstrichenen Wänden sein — ein einfaches Feuchtemessgerät gibt erste Anhaltspunkte.' },
       { question: 'Was kostet eine Feuchtesanierung?', answer: 'Je nach Ursache sehr unterschiedlich (Stand 2026): eine oberflächliche Behandlung bei begrenztem Befall 500 bis 2.000 €, eine nachträgliche Horizontalsperre gegen aufsteigende Feuchtigkeit 5.000 bis 15.000 €, eine Kellerabdichtung von außen gegen drückendes Wasser 10.000 bis 30.000 €.' },
@@ -930,7 +930,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '9 Min',
     tags: ['Kaufratgeber', 'Energie'],
-    image: 'https://images.pexels.com/photos/12644994/pexels-photo-12644994.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/12644994.jpg',
     faq: [
       { question: 'Was kostet eine neue Wärmepumpe in der Anschaffung?', answer: 'Eine Wärmepumpe kostet in der Anschaffung grob zwischen 18.000 und 35.000 Euro und ist damit vergleichsweise teuer. Über den KfW-Zuschuss 458 sind je nach Voraussetzungen aber bis zu 70 Prozent der förderfähigen Kosten möglich, was die effektive Anschaffung erheblich senkt. Am effizientesten arbeitet sie in gut gedämmten Gebäuden.' },
       { question: 'Lohnt sich eine Wärmepumpe oder eine Gasheizung beim Hauskauf?', answer: 'Das hängt vom Gebäude ab. Die Wärmepumpe punktet mit niedrigen Betriebskosten, hoher Förderung und guter Zukunftssicherheit, setzt aber eine ordentliche Dämmung voraus. Die Gasheizung ist mit 8.000 bis 12.000 Euro günstig in der Anschaffung, durch steigenden CO2-Preis und die ab 2029 steigende Beimischpflicht für neue fossile Heizungen aber weniger zukunftssicher.' },
@@ -952,7 +952,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/7642008/pexels-photo-7642008.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7642008.jpg',
     faq: [
       { question: 'Wie hoch ist eine übliche Reservierungsgebühr?', answer: 'Üblich sind etwa 5 bis 10 Prozent der Maklerprovision oder grob 0,3 Prozent des Kaufpreises — bei einem 400.000-€-Objekt meist rund 700 bis 1.400 €. Übersteigt die Gebühr etwa 0,3 Prozent des Kaufpreises, sieht die Rechtsprechung darin schnell einen faktischen Kaufzwang; dann wäre die Vereinbarung ohne notarielle Beurkundung formunwirksam (§ 311b BGB).' },
       { question: 'Ist eine Reservierungsgebühr überhaupt zulässig?', answer: 'Der Bundesgerichtshof hat entschieden, dass Reservierungsvereinbarungen in Makler-AGB regelmäßig unwirksam sind, wenn sie den Kunden unangemessen benachteiligen — typischerweise dann, wenn keine echte Gegenleistung gegenübersteht und die Gebühr auch verfällt, wenn der Kauf ohne Verschulden des Käufers scheitert.' },
@@ -975,7 +975,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/10958528/pexels-photo-10958528.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/10958528.jpg',
     faq: [
       { question: 'Was ist eine Vorfälligkeitsentschädigung?', answer: 'Ein Schadensersatz (kein Strafzins) für die Zinsen, die der Bank entgehen, wenn Sie ein Immobiliendarlehen während der laufenden Zinsbindung vorzeitig ablösen — etwa bei Verkauf oder Umschuldung. Rechtsgrundlage sind unter anderem § 490 und § 502 BGB. Je nach Restschuld und Restlaufzeit kann sie vier- bis fünfstellig ausfallen.' },
       { question: 'Gibt es eine gesetzliche Obergrenze von 1 Prozent?', answer: 'Nicht bei Baufinanzierungen: Die prozentuale Deckelung nach § 502 Absatz 3 BGB gilt nur für Allgemein-Verbraucherdarlehen wie Ratenkredite. Immobiliar-Verbraucherdarlehen sind ausdrücklich ausgenommen — begrenzt wird die Entschädigung allein durch den tatsächlichen, nachweisbaren Zinsschaden der Bank.' },
@@ -992,7 +992,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Grundschuld und Hypothek sind beide Grundpfandrechte in Abteilung III des Grundbuchs, unterscheiden sich aber in der Bindung an das Darlehen. Die Hypothek ist akzessorisch, sinkt mit der Tilgung und erlischt bei vollständiger Rückzahlung. Die Grundschuld ist abstrakt, bleibt in voller eingetragener Höhe bestehen und lässt sich für Anschlussfinanzierung oder Umschuldung wiederverwenden. Deshalb ist sie heute Standard.',
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/8293764/pexels-photo-8293764.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8293764.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Grundschuld und Hypothek?', answer: 'Beide sind Grundpfandrechte in Abteilung III des Grundbuchs. Die Hypothek ist akzessorisch: fest ans Darlehen gebunden, sie sinkt mit jeder Tilgung und erlischt bei vollständiger Rückzahlung. Die Grundschuld ist abstrakt: Sie bleibt in voller eingetragener Höhe bestehen und lässt sich für Anschlussfinanzierung oder Umschuldung wiederverwenden — deshalb ist sie heute der Standard.' },
       { question: 'Warum steht die volle Grundschuld noch im Grundbuch, obwohl ich schon getilgt habe?', answer: 'Das ist normal und kein Fehler: Die Grundschuld sinkt nicht automatisch mit der Tilgung. Ihre tatsächliche Restschuld ergibt sich aus dem Darlehensvertrag, nicht aus der im Grundbuch eingetragenen Höhe. Genau diese Eigenschaft macht die Grundschuld bei einem späteren Bankwechsel flexibel.' },
@@ -1012,7 +1012,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/7414952/pexels-photo-7414952.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7414952.jpg',
     faq: [
       { question: 'Wer wird beim KfW-Programm Wohneigentum für Familien (300) gefördert?', answer: 'Gefördert werden Familien mit mindestens einem minderjährigen Kind im Haushalt, die ein selbst genutztes, klimafreundliches Wohngebäude neu bauen oder als Ersterwerb kaufen. Voraussetzungen sind Selbstnutzung, kein bestehendes Wohneigentum bei Antragstellung sowie ein hoher Energiestandard von mindestens Effizienzhaus 40. Eine reine Vermietung ist nicht förderfähig.' },
       { question: 'Bis zu welchem Einkommen wird beim WEF-Programm gefördert?', answer: 'Maßgeblich ist das zu versteuernde Jahreshaushaltseinkommen, nicht Brutto oder Netto. Bei einem Kind liegt die Grenze bei maximal 90.000 Euro, je weiterem Kind erhöht sie sich um 10.000 Euro: 100.000 Euro bei zwei, 110.000 Euro bei drei und 120.000 Euro bei vier Kindern. Gerechnet wird der Durchschnitt aus dem zweiten und dritten Jahr vor Antragstellung.' },
@@ -1030,7 +1030,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Bei der Baufinanzierung prüft die Bank vor allem die Kapitaldienstfähigkeit: Als Faustregel sollte die monatliche Rate rund 35 bis 40 % des Nettohaushaltseinkommens nicht überschreiten. Daneben zählen Eigenkapital, Beschäftigungsverhältnis, bestehende Kredite und der SCHUFA-Score, der auch den Zins beeinflusst. Prüfen Sie Ihre SCHUFA-Daten vorab über die kostenlose Datenkopie nach Art. 15 DSGVO und stellen Sie Konditionsanfragen statt Kreditanfragen.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/7821529/pexels-photo-7821529.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7821529.jpg',
     faq: [
       { question: 'Wie hoch darf die monatliche Rate im Verhältnis zum Einkommen sein?', answer: 'Als Faustregel sollte die monatliche Rate rund 35 bis 40 Prozent des Nettohaushaltseinkommens nicht überschreiten. Bei 4.500 Euro netto im Monat liegt die Obergrenze je nach Bank zwischen etwa 1.575 Euro und 1.800 Euro. Die Grenze ist keine starre Vorschrift, sondern eine Orientierung, die je nach Bank und Ausgabenstruktur unterschiedlich gehandhabt wird.' },
       { question: 'Was prüft die Bank bei einer Baufinanzierung zuerst?', answer: 'Zuerst prüft die Bank die Kapitaldienstfähigkeit, also ob Ihr Einkommen reicht, um die monatliche Rate dauerhaft ohne finanzielle Überlastung zu zahlen. Erst danach kommen weitere Bausteine wie Eigenkapital, Beschäftigungsverhältnis, bestehende Kredite und der SCHUFA-Score hinzu. Diese Faktoren ergeben zusammen Ihr Risikoprofil und greifen ineinander.' },
@@ -1051,7 +1051,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/29274530/pexels-photo-29274530.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/29274530.jpg',
     faq: [
       { question: 'Was ist der Erschließungsbeitrag?', answer: 'Der Anteil der Anlieger an den Kosten der öffentlichen Erschließung (Straße, Gehweg, Beleuchtung). Nach §§ 127 ff. BauGB darf die Gemeinde bis zu 90 Prozent der beitragsfähigen Kosten auf die Grundstückseigentümer umlegen; mindestens 10 Prozent trägt sie selbst. Die Höhe richtet sich u. a. nach Grundstücksgröße und zulässiger Bebauung.' },
       { question: 'Kann ich Jahre nach dem Kauf noch einen Beitragsbescheid bekommen?', answer: 'Ja — das ist das zentrale Risiko: Der Beitrag entsteht erst mit der endgültigen Herstellung der Erschließungsanlage, und der Bescheid geht an den dann eingetragenen Eigentümer. Beispiel: Grundstück für 200.000 € gekauft, zwei Jahre später kommt der Bescheid über 18.000 €. Nachzahlungen von mehreren Tausend bis über 20.000 € sind möglich.' },
@@ -1070,7 +1070,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/13846532/pexels-photo-13846532.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/13846532.jpg',
     faq: [
       { question: 'Wann hat die Gemeinde ein Vorkaufsrecht?', answer: 'Nur in eng umrissenen Gebietskulissen nach §§ 24 ff. BauGB — vor allem in förmlich festgelegten Sanierungsgebieten und in Gebieten mit Erhaltungssatzung (Milieuschutz). Außerhalb solcher Gebiete spielt das kommunale Vorkaufsrecht für den typischen Privatkauf keine Rolle. Die Ausübung ist zudem an das Wohl der Allgemeinheit gebunden.' },
       { question: 'Wie läuft das Vorkaufsrecht nach dem Notartermin ab?', answer: 'Der Notar legt den beurkundeten Kaufvertrag der Gemeinde vor; diese prüft, ob ein Vorkaufsrecht besteht und ob sie es ausübt. Verzichtet sie, stellt sie ein Negativzeugnis aus — erst danach kann die Eigentumsumschreibung vollständig fortgesetzt werden. Kalkulieren Sie dafür mehrere Wochen Verzögerung ein.' },
@@ -1087,7 +1087,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Grunddienstbarkeiten und Baulasten erkennen Sie nur, wenn Sie zwei Register prüfen: Grunddienstbarkeiten wie Wege- oder Leitungsrechte stehen im Grundbuch in Abteilung II, Baulasten wie Abstandsflächen-, Zuwegungs- oder Stellplatzbaulasten im Baulastenverzeichnis der Gemeinde. Beide wirken auch gegen den neuen Eigentümer. In Bayern gibt es kein Baulastenverzeichnis, dort werden vergleichbare Sicherungen über Grundbuch oder Bebauungsplan geregelt.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/33583881/pexels-photo-33583881.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/33583881.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Baulast und Grunddienstbarkeit?', answer: 'Eine Grunddienstbarkeit ist ein privatrechtliches Recht und steht im Grundbuch in Abteilung II, etwa als Wege-, Geh- und Fahrtrecht oder Leitungsrecht zugunsten eines Nachbargrundstücks. Eine Baulast ist dagegen eine öffentlich-rechtliche Verpflichtung gegenüber der Baubehörde und steht im Baulastenverzeichnis der Gemeinde, nicht im Grundbuch. Beide wirken auch gegen den neuen Eigentümer.' },
       { question: 'Muss ich vor dem Hauskauf wirklich beide Register prüfen?', answer: 'Ja, prüfen Sie vor dem Kauf immer beide Register, nicht nur eines. Grunddienstbarkeiten stehen im Grundbuch in Abteilung II, Baulasten im Baulastenverzeichnis beim Bauordnungsamt der Gemeinde. Wer nur eine Quelle einsieht, übersieht möglicherweise die entscheidende Beschränkung. Lassen Sie sich einen aktuellen Grundbuchauszug vorlegen und fragen Sie zusätzlich beim zuständigen Bauordnungsamt nach eingetragenen Baulasten.' },
@@ -1109,7 +1109,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/1370294/pexels-photo-1370294.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/1370294.jpg',
     faq: [
       { question: 'Was ist eine Auflassungsvormerkung, einfach erklärt?', answer: 'Ein Schutzeintrag nach § 883 BGB, der kurz nach der Beurkundung in Abteilung II des Grundbuchs eingetragen wird. Er sichert Ihren Anspruch auf die Eigentumsübertragung in der Wochen dauernden Phase zwischen Kaufvertrag und endgültiger Eintragung — die Immobilie ist damit faktisch für Sie reserviert.' },
       { question: 'Wovor schützt die Auflassungsvormerkung?', answer: 'Vor drei Risiken: Ein Zweitverkauf an einen Dritten wäre Ihnen gegenüber unwirksam, der Verkäufer kann die Immobilie nicht mehr zusätzlich belasten (etwa mit einer weiteren Grundschuld), und bei einer Insolvenz des Verkäufers fällt Ihr Anspruch nicht in die Insolvenzmasse.' },
@@ -1126,7 +1126,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Wer eine Wohnung kauft und vermietet, sollte Bruttomietrendite, Nettomietrendite, Kaufpreisfaktor und Cashflow nüchtern rechnen. Im Beispiel ergibt eine Wohnung für 300.000 € mit 1.000 € Kaltmiete pro Monat eine Bruttomietrendite von 4,0 % und einen Kaufpreisfaktor von 25. Für nicht-umlagefähige Kosten werden oft 20 bis 25 % der Kaltmiete angesetzt. Entscheidend sind Lage und eine realistische Mietannahme.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/12029115/pexels-photo-12029115.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/12029115.jpg',
     faq: [
       { question: 'Wie berechne ich die Mietrendite einer Eigentumswohnung?', answer: 'Bruttomietrendite = Jahreskaltmiete geteilt durch Kaufpreis (12.000 € zu 300.000 € = 4,0 Prozent). Aussagekräftiger ist die Nettomietrendite: Nettomiete nach nicht-umlagefähigen Kosten geteilt durch Gesamtaufwand inklusive Kaufnebenkosten — im Beispiel rund 3,2 Prozent. Der Kaufpreisfaktor (Kaufpreis geteilt durch Jahreskaltmiete, hier 25) ordnet das Preisniveau ein.' },
       { question: 'Was bedeutet negativer Cashflow bei einer vermieteten Wohnung?', answer: 'Dass Sie monatlich zuschießen — im Beispiel 320 € (1.000 € Miete minus 220 € nicht-umlagefähige Kosten minus 650 € Zins minus 450 € Tilgung). Das ist nicht automatisch schlecht: Der Zins ist echter Aufwand, die Tilgung dagegen erzwungenes Sparen. Solange die Tilgung über dem Zuschuss liegt, wächst Ihr Vermögen trotzdem.' },
@@ -1148,7 +1148,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/1115155/pexels-photo-1115155.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/1115155.jpg',
     faq: [
       { question: 'Was darf ich an einem denkmalgeschützten Haus verändern?', answer: 'Veränderungen an Substanz und Erscheinungsbild sind genehmigungspflichtig — oft nicht nur an Fassade, Fenstern und Dach, sondern auch innen (Treppenhäuser, Stuckdecken, Grundriss). Jede Maßnahme muss vorab mit der Denkmalschutzbehörde abgestimmt werden; sie gibt Materialien, Farben und Ausführung vor. Was konkret geschützt ist, steht im Denkmaleintrag.' },
       { question: 'Wie funktioniert die Denkmal-AfA bei Vermietung?', answer: 'Nach § 7i EStG schreiben Vermieter die mit der Behörde abgestimmten Sanierungskosten über zwölf Jahre zu 100 Prozent ab: acht Jahre je 9 Prozent, dann vier Jahre je 7 Prozent. Bei 200.000 € begünstigten Kosten sind das erst 18.000 €, später 14.000 € pro Jahr — zusätzlich zur normalen Gebäudeabschreibung. Begünstigt sind nur die Sanierungskosten, nicht der Kaufpreis.' },
@@ -1165,7 +1165,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Hauskauf ohne Eigenkapital ist möglich, aber deutlich teurer: Je nach Bank müssen Sie grob mit einem Zinsaufschlag von 0,5 bis 1,0 Prozentpunkten rechnen. Im Beispiel eines Objekts für 400.000 € liegt die Monatsrate der 110-Prozent-Finanzierung rund 884 € über der Finanzierung mit 20 Prozent Eigenkapital. Banken verlangen sehr gute Bonität, sicheres Einkommen und ein werthaltiges Objekt.',
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/31330436/pexels-photo-31330436.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/31330436.jpg',
     faq: [
       { question: 'Kann man ein Haus ohne Eigenkapital finanzieren?', answer: 'Ja, technisch ist ein Hauskauf ohne Eigenkapital möglich, aber nur unter bestimmten Voraussetzungen und deutlich teurer als mit eigenem Geld. Banken vergeben sogenannte 100- oder 110-Prozent-Finanzierungen, wenn Bonität, Einkommen und Objekt stimmen. Es ist kein Standardprodukt, sondern eine Konstruktion für eine klar umrissene Gruppe von Käufern.' },
       { question: 'Was ist der Unterschied zwischen einer 100- und einer 110-Prozent-Finanzierung?', answer: 'Bei der 100-Prozent-Finanzierung deckt das Darlehen den vollständigen Kaufpreis, die Kaufnebenkosten von rund 10 bis 12 Prozent bringen Sie selbst auf. Die 110-Prozent-Finanzierung deckt zusätzlich die Nebenkosten ab, sodass Sie rechnerisch gar kein eigenes Geld mitbringen. Diese echte Vollfinanzierung ohne Eigenkapital ist am schwersten zu bekommen und am teuersten.' },
@@ -1184,7 +1184,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Beim Annuitätendarlehen zahlen Sie über die gesamte Zinsbindung eine konstante monatliche Rate aus Zins und Tilgung, wobei der Zinsanteil sinkt und der Tilgungsanteil steigt. Als Faustformel gilt: Darlehen mal (Sollzins plus anfänglicher Tilgungssatz), geteilt durch 12. Bei 320.000 €, 3,6 % Sollzins und 2,0 % Tilgung ergeben sich rund 1.493 € pro Monat.',
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/8293750/pexels-photo-8293750.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8293750.jpg',
     faq: [
       { question: 'Was ist ein Annuitätendarlehen einfach erklärt?', answer: 'Ein Annuitätendarlehen ist die häufigste Baufinanzierung in Deutschland. Sie zahlen über die gesamte Zinsbindung eine konstante monatliche Rate, die Annuität. Diese setzt sich aus Zins und Tilgung zusammen. Die Summe bleibt gleich, doch das Verhältnis verschiebt sich: Der Zinsanteil sinkt mit der Zeit, der Tilgungsanteil steigt.' },
       { question: 'Wie berechne ich die monatliche Rate eines Annuitätendarlehens?', answer: 'Nutzen Sie die Faustformel: Jahresrate gleich Darlehen mal Sollzins plus anfänglicher Tilgungssatz, geteilt durch 12. Beispiel: 320.000 Euro bei 3,6 Prozent Sollzins und 2,0 Prozent Tilgung ergeben 5,6 Prozent, also 17.920 Euro pro Jahr oder rund 1.493 Euro pro Monat. Der Wert ist ein guter erster Überschlag.' },
@@ -1202,7 +1202,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Eine Sondertilgung lohnt sich vor allem bei hohem Sollzins (etwa über 3,5 %), wenn eine Liquiditätsreserve von rund drei Netto-Monatsgehältern vorhanden ist, keine teureren Kredite offen sind und das Sondertilgungsrecht im Vertrag vereinbart ist. Sie verzinst sich steuerfrei mit Ihrem Sollzins: 10.000 € Sondertilgung sparen bei 3,5 % rund 350 € Zinsen im ersten Jahr.',
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/11391951/pexels-photo-11391951.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/11391951.jpg',
     faq: [
       { question: 'Wie viel darf ich pro Jahr kostenlos sondertilgen?', answer: 'Viele Banken räumen kostenlos eine Sondertilgung von bis zu 5 Prozent der ursprünglichen Darlehenssumme pro Jahr ein. Bei einem Darlehen über 320.000 Euro wären das bis zu 16.000 Euro jährlich. Voraussetzung ist allerdings, dass dieses Recht im Darlehensvertrag vereinbart ist. Der konkrete Umfang variiert je nach Bank, deshalb lohnt der Blick in die Unterlagen.' },
       { question: 'Wie viel Zinsen spare ich mit einer Sondertilgung von 10.000 Euro?', answer: 'Eine Sondertilgung verzinst sich genau mit Ihrem Sollzins, und zwar steuerfrei. Bei 3,5 Prozent Sollzins sparen 10.000 Euro Sondertilgung rund 350 Euro Zinsen im ersten Jahr. Bei 2 Prozent sind es etwa 200 Euro, bei 4,5 Prozent rund 450 Euro. Da die ersparten Zinsen in den Folgejahren mittilgen, summiert sich der Effekt über die Laufzeit deutlich.' },
@@ -1223,7 +1223,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/4397907/pexels-photo-4397907.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4397907.jpg',
     faq: [
       { question: 'Was kostet eine 15-jährige Zinsbindung mehr als eine 10-jährige?', answer: 'Eine 15-jährige Zinsbindung kostet meist einen kleinen Zinsaufschlag. Im Beispiel des Artikels liegt der Sollzins bei 10 Jahren bei 3,5 Prozent und bei 15 Jahren bei 3,7 Prozent. Bei 300.000 Euro Darlehen und 2 Prozent Tilgung bedeutet das rund 1.425 Euro statt 1.375 Euro Monatsrate, also etwa 50 Euro mehr pro Monat für fünf zusätzliche Jahre Sicherheit.' },
       { question: 'Kann ich ein Darlehen mit 15 Jahren Zinsbindung schon nach 10 Jahren kündigen?', answer: 'Ja. Nach Paragraf 489 Abs. 1 Nr. 2 BGB darf der Darlehensnehmer jedes Darlehen mit gebundenem Sollzins nach 10 Jahren ab vollständiger Auszahlung mit einer Frist von 6 Monaten kündigen, ohne Vorfälligkeitsentschädigung. Dieses Recht gilt auch bei einer vereinbarten Zinsbindung von 15 oder 20 Jahren. Sie kommen also nach zehn Jahren heraus, wenn es sich lohnt.' },
@@ -1244,7 +1244,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/19375387/pexels-photo-19375387.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/19375387.jpg',
     faq: [
       { question: 'Was ist eine Anschlussfinanzierung beim Immobilienkredit?', answer: 'Die Anschlussfinanzierung ist die Weiterfinanzierung der Restschuld nach Ablauf der Zinsbindung. Ein Annuitätendarlehen mit fester Zinsbindung von meist 10 oder 15 Jahren ist am Ende oft nicht vollständig getilgt. Die verbleibende Summe wird mit einem neuen Darlehensvertrag, neuem Zinssatz und neuer Zinsbindung weiterfinanziert.' },
       { question: 'Was ist der Unterschied zwischen Prolongation und Umschuldung?', answer: 'Bei der Prolongation bleiben Sie bei Ihrer bisherigen Bank und unterschreiben ein neues Angebot für die Restschuld; die Grundschuld bleibt bestehen und es fallen keine Notarkosten an. Bei der Umschuldung wechseln Sie zu einer Bank mit besseren Konditionen, wobei die Grundschuld abgetreten wird und geringe Notarkosten entstehen.' },
@@ -1265,7 +1265,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/13627494/pexels-photo-13627494.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/13627494.jpg',
     faq: [
       { question: 'Ist mein Gebot im Bieterverfahren rechtlich bindend?', answer: 'Nein. Ein Immobilienkauf wird in Deutschland erst mit der notariellen Beurkundung wirksam (§ 311b BGB). Bis dahin können Sie Ihr Gebot grundsätzlich zurückziehen — und umgekehrt ist auch der Verkäufer frei: Er muss das höchste Gebot nicht annehmen und kann das Verfahren jederzeit abbrechen.' },
       { question: 'Was ist der Unterschied zwischen Bieterverfahren und Versteigerung?', answer: 'Das Bieterverfahren ist keine Versteigerung im rechtlichen Sinn, sondern ein freies Verkaufsformat, dessen Regeln der Verkäufer selbst bestimmt — etwa ob es eine oder mehrere Bietrunden gibt und ob Gebote offen oder verdeckt abgegeben werden. Es gibt keine gesetzlich festgelegte Form; lesen Sie die Bedingungen vor jeder Teilnahme genau.' },
@@ -1286,7 +1286,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/8469940/pexels-photo-8469940.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8469940.jpg',
     faq: [
       { question: 'Was bedeutet „provisionsfrei" bei Immobilien genau?', answer: 'Sie als Käufer zahlen keine Maklerprovision. Drei typische Fälle: Privatverkauf ohne Makler, Direktvertrieb vom Bauträger oder der Verkäufer trägt die Courtage komplett. Wichtig: Grunderwerbsteuer, Notar und Grundbuch fallen trotzdem an — „provisionsfrei" ist nicht „nebenkostenfrei".' },
       { question: 'Wie viel spare ich bei einem provisionsfreien Angebot?', answer: 'Der übliche Käuferanteil liegt bei 2,98 bis 3,57 Prozent des Kaufpreises inklusive Mehrwertsteuer — bei 400.000 € also bis zu 14.280 €. Ein realer Zusatzvorteil: Die Provision wird von Banken in der Regel nicht mitfinanziert, entfällt sie, sinkt Ihr Eigenkapitalbedarf entsprechend.' },
@@ -1305,7 +1305,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/8236200/pexels-photo-8236200.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8236200.jpg',
     faq: [
       { question: 'Was steht in den drei Abteilungen des Grundbuchs?', answer: 'Das Grundbuch besteht aus Bestandsverzeichnis und drei Abteilungen. Das Bestandsverzeichnis nennt Lage, Flurstück und Größe des Grundstücks. Abteilung I führt die Eigentümer und Eigentumsverhältnisse. Abteilung II enthält Lasten und Beschränkungen wie Wohnrechte oder Wegerechte. Abteilung III listet Grundpfandrechte, also Hypotheken und Grundschulden der Banken.' },
       { question: 'Worauf muss ich als Käufer im Grundbuch besonders achten?', answer: 'Prüfen Sie vor allem Abteilung II und Abteilung III. In Abteilung II stehen Lasten wie Wohnrechte, Nießbrauch oder Wegerechte, die die Nutzung einschränken oder den Wert mindern können. In Abteilung III achten Sie darauf, dass alte Grundschulden des Verkäufers im Zuge des Kaufs gelöscht oder abgelöst werden, damit Sie ein lastenfreies Objekt erhalten.' },
@@ -1326,7 +1326,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/4792483/pexels-photo-4792483.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4792483.jpg',
     faq: [
       { question: 'Wer zahlt bei einer Eigentumswohnung Reparaturen am Fenster oder Balkon?', answer: 'In den meisten Teilungserklärungen gehören Fenster (Rahmen und Glas) sowie der Balkon (Konstruktion, Abdichtung, Brüstung) zum Gemeinschaftseigentum. Damit trägt die Eigentümergemeinschaft die Sanierungskosten gemeinsam, finanziert aus Hausgeld und Instandhaltungsrücklage. Eigenmächtig verändern dürfen Sie diese Bauteile nicht, denn über ihre Sanierung entscheidet die Eigentümerversammlung, nicht Sie allein.' },
       { question: 'Wie hoch sind meine Kosten bei einer Dachsanierung als Wohnungseigentümer?', answer: 'Ihr Kostenanteil richtet sich nach Ihrem Miteigentumsanteil. Beispiel aus dem Artikel: Eine 80-Quadratmeter-Wohnung in einem Haus mit 800 Quadratmetern Gesamtfläche entspricht rund 100 von 1.000 Anteilen, also 10 Prozent. Bei einer Dachsanierung für 200.000 Euro entfielen rechnerisch etwa 20.000 Euro auf Sie, finanziert aus Rücklage und gegebenenfalls Sonderumlage.' },
@@ -1350,7 +1350,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Energie'],
-    image: 'https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6124239.jpg',
     faq: [
       { question: 'Wie hoch ist der Zuschuss beim Heizungstausch 2026?', answer: 'Seit der BEG-Richtlinie vom 21. Juli 2026 sind bis zu 80 Prozent Zuschuss von der KfW möglich. Er setzt sich zusammen aus 30 Prozent Grundförderung, 16 Prozent Klimageschwindigkeitsbonus und einem gestaffelten Einkommensbonus von 40, 30 oder 10 Prozent. Die Obergrenze liegt bei 70 Prozent, für Selbstnutzer mit zu versteuerndem Haushaltsjahreseinkommen bis 30.000 Euro bei 80 Prozent. Förderfähig sind Kosten bis 28.000 Euro, also maximal 22.400 Euro.' },
       { question: 'Was kostet eine neue Wärmepumpe nach Abzug der Förderung?', answer: 'Bei einer Investition von 32.000 Euro sind höchstens 28.000 Euro förderfähig. Selbstnutzer mit einem zu versteuernden Haushaltsjahreseinkommen bis 30.000 Euro erhalten 80 Prozent, also 22.400 Euro Zuschuss, und tragen 9.600 Euro selbst. Bei 30.000 bis 40.000 Euro Einkommen sind es 70 Prozent oder 19.600 Euro. Ohne Einkommensbonus bleiben 46 Prozent, das entspricht 12.880 Euro.' },
@@ -1372,7 +1372,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/29031562/pexels-photo-29031562.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/29031562.jpg',
     faq: [
       { question: 'Wie hoch ist die Grunderwerbsteuer 2026 in den einzelnen Bundesländern?', answer: 'Die Grunderwerbsteuer liegt 2026 je nach Bundesland zwischen 3,5 % und 6,5 % des Kaufpreises. Den niedrigsten Satz hat Bayern mit 3,5 %, den höchsten Brandenburg, Nordrhein-Westfalen, das Saarland und Schleswig-Holstein mit jeweils 6,5 %. Bei einem Kaufpreis von 400.000 Euro bedeutet das eine Steuer zwischen 14.000 und 26.000 Euro.' },
       { question: 'Welches Bundesland zählt für die Grunderwerbsteuer, mein Wohnsitz oder die Lage der Immobilie?', answer: 'Maßgeblich ist immer das Bundesland, in dem die Immobilie liegt, nicht Ihr Wohnsitz. Wer etwa in Hamburg wohnt und ein Haus in Schleswig-Holstein kauft, zahlt 6,5 % statt 5,5 %. Bei 400.000 Euro Kaufpreis macht dieser Unterschied 4.000 Euro aus.' },
@@ -1394,7 +1394,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/6837789/pexels-photo-6837789.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6837789.jpg',
     faq: [
       { question: 'Wie lange dauert ein Hauskauf von der Suche bis zur Schlüsselübergabe?', answer: 'Realistisch dauert ein Hauskauf 3 bis 9 Monate von der ersten Suche bis zur Schlüsselübergabe. Die Vorbereitung braucht 2 bis 4 Wochen, Suche und Besichtigung 1 bis 5 Monate, Finanzierung und Kaufvertrag bis zum Notartermin 4 bis 6 Wochen sowie die Abwicklung bis zur Übergabe weitere 4 bis 8 Wochen. Die größte Stellschraube ist die Suchphase.' },
       { question: 'Wie hoch sollte die monatliche Kreditrate beim Hauskauf maximal sein?', answer: 'Als Faustregel sollten höchstens 35 bis 40 Prozent des Nettohaushaltseinkommens in die Kreditrate fließen. Bei 4.000 Euro netto im Monat entspricht das 1.400 bis 1.600 Euro. Rechnen Sie ehrlich mit allen laufenden Verpflichtungen, Rücklagen für Instandhaltung und einem Puffer für Unvorhergesehenes.' },
@@ -1413,7 +1413,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ob Kaufen oder Mieten 2026 besser ist, lässt sich nicht allgemeingültig beantworten, sondern hängt von Kaufpreis, Vergleichsmiete, Zinssatz, Nebenkosten und Haltedauer ab. Erste Orientierung gibt der Kaufpreisfaktor: Unter 20 spricht eher für Kaufen, 20 bis 25 ist neutral, über 25 spricht eher für Mieten. Kaufen lohnt sich typischerweise bei einer Haltedauer über 10 bis 15 Jahre.',
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/6990404/pexels-photo-6990404.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6990404.jpg',
     faq: [
       { question: 'Lohnt sich Kaufen oder Mieten 2026 mehr?', answer: 'Das hängt nicht von Überzeugungen ab, sondern von konkreten Zahlen: Kaufpreis, Vergleichsmiete, Zinssatz, Nebenkosten, Haltedauer und Lebenssituation. Stand November 2026 liegen die Bauzinsen bei rund 4,0 bis 4,4 Prozent effektivem Jahreszins für zehn Jahre Zinsbindung (Quellen: Interhyp, Dr. Klein). Kaufen lohnt sich typischerweise bei Haltedauer über 10 bis 15 Jahren, stabiler Lebenssituation und einem Kaufpreisfaktor unter 25.' },
       { question: 'Wie berechne ich den Kaufpreisfaktor einer Immobilie?', answer: 'Sie teilen den Kaufpreis durch die Jahreskaltmiete einer vergleichbaren Wohnung. Das Ergebnis zeigt, wie viele Jahresmieten Sie für das Objekt zahlen. Ein Faktor unter 20 spricht eher für Kaufen, 20 bis 25 ist neutral, über 25 spricht eher für Mieten. In deutschen Großstädten liegen die Faktoren oft bei 25 bis 35.' },
@@ -1438,7 +1438,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/7937330/pexels-photo-7937330.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7937330.jpg',
     faq: [
       { question: 'Wie viel Maklerprovision zahlt der Käufer beim Wohnungs- oder Hauskauf?', answer: 'Beim Kauf einer Eigentumswohnung oder eines Einfamilienhauses zahlt der Käufer höchstens die Hälfte der Maklerprovision. Üblich ist ein Käuferanteil von 2,98 bis 3,57 Prozent des Kaufpreises. Der häufigste Satz liegt bei 3,57 Prozent, also 3,0 Prozent Honorar plus 19 Prozent Mehrwertsteuer. Bei 400.000 Euro Kaufpreis sind das rund 14.280 Euro.' },
       { question: 'Muss der Käufer die ganze Maklerprovision allein zahlen?', answer: 'Nein. Seit der Reform vom 23. Dezember 2020 (§§ 656c und 656d BGB) darf dem Käufer einer Wohnung oder eines Einfamilienhauses höchstens die Hälfte der Gesamtprovision in Rechnung gestellt werden. Ist der Makler für beide Seiten tätig, zahlen Käufer und Verkäufer gleich viel. Verträge, die mehr als 50 Prozent abwälzen, sind unwirksam.' },
@@ -1463,7 +1463,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/955392/pexels-photo-955392.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/955392.jpg',
     faq: [
       { question: 'Wie hoch sind Notar- und Grundbuchkosten beim Immobilienkauf?', answer: 'Notar und Grundbuchamt kosten zusammen etwa 1,5 bis 2,0 Prozent des Kaufpreises. Davon entfallen rund 1,0 bis 1,5 Prozent auf den Notar (mit Grundschuldbestellung eher 1,5 Prozent) und etwa 0,5 Prozent auf das Grundbuchamt. Bei 400.000 Euro Kaufpreis sind das rund 7.000 bis 8.000 Euro, die zusätzlich anfallen.' },
       { question: 'Sind Notarkosten verhandelbar?', answer: 'Nein. Nach Paragraf 125 GNotKG sind Vereinbarungen über die Höhe der Notarkosten unwirksam, und nach Paragraf 17 der Bundesnotarordnung muss der Notar die gesetzlichen Gebühren erheben. Rabatte oder Pauschalpreise sind ausgeschlossen. Verhandelbar ist nur, wer die Kosten trägt; beeinflussbar sind der Umfang der Leistungen und der Geschäftswert.' },
@@ -1485,7 +1485,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/9821387/pexels-photo-9821387.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/9821387.jpg',
     faq: [
       { question: 'Wie viel Eigenkapital brauche ich für den Immobilienkauf?', answer: 'Die verbreitete Empfehlung lautet: mindestens 20 Prozent des Kaufpreises plus die vollständigen Kaufnebenkosten aus eigenen Mitteln, ideal sind 30 Prozent. Die Kaufnebenkosten von etwa 10 bis 12 Prozent des Kaufpreises sollten immer aus Eigenkapital stammen, weil Banken sie ungern mitfinanzieren. Wer diese Leitplanken einhält, finanziert günstiger und sicherer.' },
       { question: 'Wie viel Eigenkapital brauche ich bei einer Immobilie für 400.000 Euro?', answer: 'Bei einem 400.000-Euro-Objekt betragen die Kaufnebenkosten etwa 40.000 bis 48.000 Euro. Der Gesamtbedarf liegt damit bei rund 85.000 Euro für 10 Prozent Eigenkapital, rund 125.000 Euro für 20 Prozent und rund 165.000 Euro für 30 Prozent. Die Nebenkosten erhöhen die nötige Summe um mehr als die Hälfte gegenüber den reinen 20 Prozent vom Kaufpreis.' },
@@ -1503,7 +1503,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Der Kaufpreisfaktor ist der Kaufpreis geteilt durch die Jahreskaltmiete und zeigt, wie viele Jahreskaltmieten eine Immobilie kostet. Die Bruttomietrendite ist sein Kehrwert. Ein Faktor unter 20 gilt als günstig, 20 bis 25 als solide, 25 bis 30 als teuer und über 30 als sehr teuer. Die Nettomietrendite liegt typischerweise 1 bis 1,5 Prozentpunkte unter der Bruttomietrendite.',
     readTime: '7 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/7580757/pexels-photo-7580757.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7580757.jpg',
     faq: [
       { question: 'Wie berechne ich den Kaufpreisfaktor einer Immobilie?', answer: 'Der Kaufpreisfaktor ergibt sich aus Kaufpreis geteilt durch Jahreskaltmiete. Maßgeblich ist die Kaltmiete ohne Betriebskosten, hochgerechnet auf zwölf Monate. Ein Faktor von 25 bedeutet, dass der Kaufpreis 25 Jahreskaltmieten entspricht. Rechnerisch dauert es also 25 Jahre, bis die Mieteinnahmen den Kaufpreis erreicht haben.' },
       { question: 'Welcher Kaufpreisfaktor gilt als günstig und welcher als teuer?', answer: 'Ein Faktor unter 20 gilt als günstig, oft aber in strukturschwächeren Regionen mit höherem Risiko. Werte von 20 bis 25 sind solide und ausgewogen. Faktoren zwischen 25 und 30 gelten als teuer und sind typisch für gefragte Großstadtlagen. Über 30 ist sehr teuer, hier ist der Kauf primär eine Wette auf Wertsteigerung.' },
@@ -1526,7 +1526,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '8 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/14943770/pexels-photo-14943770.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/14943770.jpg',
     faq: [
       { question: 'Wie viel teurer ist ein Neubau gegenüber dem Altbau?', answer: 'Je nach Region rund 20 bis 40 Prozent mehr pro Quadratmeter: Kostet der Bestand 3.500 €/m², liegt der Neubau bei etwa 4.200 bis 4.900 €/m² — bei 120 m² ein Unterschied von 84.000 bis 168.000 €. Aber: Der Markt preist Sanierungsstau bereits ein; ein Altbau, der 100.000 € günstiger ist, aber 90.000 € Sanierung braucht, ist kein Schnäppchen.' },
       { question: 'Mit welchen Sanierungskosten muss ich beim Altbau rechnen?', answer: 'Typische EFH-Größenordnungen: Heizungstausch 18.000 bis 35.000 €, Fenster komplett 10.000 bis 25.000 €, Fassadendämmung 15.000 bis 30.000 €, Badsanierung 12.000 bis 20.000 €, Elektrik 8.000 bis 15.000 €. Ein unsaniertes 70er-Jahre-Haus mit allen Posten summiert sich auf rund 63.000 bis 125.000 € — vor Förderung.' },
@@ -1543,7 +1543,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Den Innenausbau einer Immobilie bewerten Sie vor dem Kauf, indem Sie Bodenbeläge, Wandflächen, Innentüren, Sanitärausstattung, Heizkörper und Elektrik nach Material, Alter und Zustand erfassen. Auf den Innenausbau entfallen 20 bis 35 % der Herstellungskosten. Bodenbeläge sind die teuerste Einzelposition: Laminat hält 10 bis 20 Jahre, Fliesen und Feinsteinzeug 30 bis 50 Jahre, Massivparkett 40 bis 80 Jahre. Ein versteckter Wasserschaden im Bad kann 10.000 bis 25.000 Euro kosten.',
     readTime: '14 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/36035073/pexels-photo-36035073.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/36035073.jpg',
     faq: [
       { question: 'Wie lange halten Bodenbeläge, Türen und Sanitär?', answer: 'Richtgrößen: Teppich 10 bis 15 Jahre, Laminat 10 bis 20, Vinyl 15 bis 25, Massivparkett 40 bis 80 (mehrfach schleifbar), Fliesen 30 bis 50, Innentüren 30 bis 50, Sanitärobjekte 20 bis 40, Heizkörper 25 bis 40 Jahre. Stehen die Hauptgewerke am Ende ihres Zyklus, gehört die Modernisierung ins Kaufbudget.' },
       { question: 'Was kostet die Erneuerung des Innenausbaus?', answer: 'Richtwerte: Bodenbeläge 40 bis 150 €/m² je nach Material, Wandbeläge 15 bis 35 €/m², Innentüren 250 bis 800 € pro Stück inklusive Einbau, Sanitär 1.500 bis 4.000 € je Bad, Heizkörper mit Verteilung 3.000 bis 8.000 € pro Wohnung, sichtbare Elektrik 5.000 bis 15.000 € für die Komplettwohnung.' },
@@ -1558,7 +1558,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Fliesen zeigen beim Hauskauf, wie gut eine Immobilie gebaut und gepflegt wurde. Prüfen Sie Material, Fugen, Silikonfugen und Rutschklasse und klopfen Sie Bodenfliesen ab: Ein hohler Klang bedeutet Ablösung vom Untergrund. Bei Immobilien aus den 1960er- bis frühen 1990er-Jahren besteht ein Asbest-Risiko, denn asbesthaltige Fliesenkleber waren bis 1993 verbreitet. Ein komplett neu gefliestes Bad kostet typischerweise 4.000 bis 10.000 €.',
     readTime: '13 Min',
     tags: ['Kaufratgeber', 'Zustand'],
-    image: 'https://images.pexels.com/photos/8141966/pexels-photo-8141966.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8141966.jpg',
     faq: [
       { question: 'Was verraten Fliesen über eine Immobilie?', answer: 'Mehr als die meisten Bauteile: Sie zeigen die ursprüngliche Bauqualität UND den Pflegezustand — und sie sind schwer zu kaschieren. Hochwertige Fliesen halten 30 bis 50 Jahre, einfache 15 bis 25; wer früher tauschen muss, hat Material- oder Verlegefehler vor sich. Ein neu zu fliesendes Bad kostet 4.000 bis 10.000 €.' },
       { question: 'Woran erkenne ich schlechte Fliesenverlegung?', answer: 'Fünf Warnsignale: stark schwankende Fugenbreiten (Standard 2 bis 5 mm), rissige oder poröse Fugen (Feuchtigkeit wandert dahinter), spürbarer Höhenversatz zwischen Fliesen, schadhafte Silikonfugen in Dusch-/Wannenecken (Schimmel-Vorstufe, Neu-Silikonierung 200 bis 500 €) und hohler Klang beim Klopfen — der bedeutet Ablösung vom Untergrund.' },
@@ -1573,7 +1573,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Wie gut sich Räume nutzen lassen, entscheidet der Grundriss stärker als die Quadratmeterzahl: Maßgeblich sind Wegeführung, Raumhierarchie und die Übergänge zwischen den Funktionen. Prüfen Sie im Grundriss, ob Ihre drei wichtigsten Möbelstücke pro Raum sinnvoll hineinpassen. Besonders kritisch sind Durchgangszimmer sowie Räume unter 12 m² oder mit weniger als 2,60 m in einer Richtung.',
     readTime: '13 Min',
     tags: ['Kaufratgeber', 'Grundriss'],
-    image: 'https://images.pexels.com/photos/3284980/pexels-photo-3284980.png?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/3284980.jpg',
     faq: [
       { question: 'Warum fühlen sich gleich große Wohnungen unterschiedlich an?', answer: 'Weil Fläche nicht gleich Nutzen ist: Verkehrsflächen, ungünstige Ecken, Nischen hinter Türen und schmale Räume werden mitbezahlt, aber nicht gelebt. Drei Prinzipien entscheiden: Wegeführung (kurze Wege statt Slalom), Raumhierarchie (klarer Hauptraum) und funktionierende Schnittstellen zwischen den Bereichen.' },
       { question: 'Was ist ein Durchgangszimmer und warum ist es problematisch?', answer: 'Ein Raum, der nur über einen anderen Wohnraum erreichbar ist oder selbst als Durchgang dient — er verliert als eigenständiger Raum fast immer an Wert, weil er halb Flur ist. Für Familien, Paare mit unterschiedlichen Rhythmen und WGs meist ungeeignet. Im Grundriss erkennbar: die täglichen Wege gedanklich nachzeichnen.' },
@@ -1588,7 +1588,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die Wohnqualität einer Immobilie bestimmen acht Alltagsfaktoren: Raumaufteilung, Tageslicht, Lärm, Lage, Flexibilität, Stauraum, Außenflächen und Klima. Als Faustregeln gelten: Verkehrsflächen machen in effizienten Grundrissen 10 bis 15 % der Wohnfläche aus, die Fensterfläche sollte mindestens 1/8 bis 1/10 der Raumgrundfläche betragen, und Lärmwerte über 55 dB(A) tagsüber sind ein Warnsignal. Kennzahlen aus dem Exposé decken davon maximal ein Drittel ab.',
     readTime: '14 Min',
     tags: ['Kaufratgeber', 'Standort'],
-    image: 'https://images.pexels.com/photos/7836571/pexels-photo-7836571.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7836571.jpg',
     faq: [
       { question: 'Was macht die Wohnqualität einer Immobilie aus?', answer: 'Die Summe aus drei Gruppen: räumliche Qualität (Grundriss, Licht, Privatsphäre), Umgebungsqualität (Lage, Lärm, Nachbarschaft) und Nutzungsqualität (Flexibilität, Stauraum, Außenflächen). Exposé-Kennzahlen decken davon maximal ein Drittel ab — der Rest muss über Grundriss, Besichtigung und öffentliche Daten erschlossen werden.' },
       { question: 'Wie viel Tageslicht braucht ein Raum?', answer: 'Als Faustregel sollte die Fensterfläche mindestens ein Achtel bis ein Zehntel der Raumgrundfläche betragen — darunter wirkt ein Raum selbst bei Sonne matt. Achten Sie auch auf Verschattung durch Nachbargebäude: Ein formal nach Süden ausgerichteter Raum kann im Winter trotzdem dunkel sein (per Street View prüfbar).' },
@@ -1604,7 +1604,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ob eine Immobilie für das Homeoffice taugt, zeigen acht Prüfpunkte: Grundriss, Tageslicht, Lärm, Rückzug, Internet, Elektrik, flexible Nutzung und Klima. Wichtig ist ein abschließbarer Arbeitsraum abseits der Hauptwege. Für Arbeit im Homeoffice sind etwa 50 Mbit/s Download und 10 Mbit/s Upload nötig, alltagstauglich sind vier bis sechs Steckdosen an mindestens zwei Wänden. Lärmwerte über 55 dB(A) tags gelten als problematisch.',
     readTime: '13 Min',
     tags: ['Kaufratgeber', 'Grundriss'],
-    image: 'https://images.pexels.com/photos/1128207/pexels-photo-1128207.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/1128207.jpg',
     faq: [
       { question: 'Warum ist Homeoffice-Tauglichkeit ein Kaufkriterium?', answer: 'Hybride Arbeit ist normal geworden — viele arbeiten 2 bis 3 Tage zu Hause. Eine Immobilie ohne abgrenzbaren Arbeitsbereich kostet im Alltag Energie und beim Wiederverkauf Wert: Größere Flächen, getrennte Zimmer und gute Breitbandanschlüsse werden zunehmend eingepreist.' },
       { question: 'Wie viele Zimmer brauche ich für Homeoffice?', answer: 'Ein Zimmer über dem minimalen Wohnbedarf: 3 Zimmer beim Paar, 4 bei einer Familie mit einem Kind. Arbeiten beide Vollzeit im Homeoffice, braucht es idealerweise zwei räumlich getrennte Arbeitsbereiche — sonst wird jedes Meeting zum Konflikt. Alternativ funktionieren gut zonierbare Bereiche mit Schiebetür oder tiefe Erker.' },
@@ -1620,7 +1620,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Rauchspuren in einer Wohnung erkennen Sie an gelblich-bräunlichen Verfärbungen von Wänden und Decken, vergilbten Fensterrahmen, Lichtschaltern und Heizkörpern sowie an Geruch in Textilien. Die Sanierung kostet bei geringfügigen Spuren 2.000 bis 5.000 Euro in Eigenregie für eine 80-m²-Wohnung, bei mittlerer Belastung 8.000 bis 15.000 Euro und bei starker Belastung 18.000 bis 35.000 Euro.',
     readTime: '13 Min',
     tags: ['Kaufratgeber', 'Besichtigung'],
-    image: 'https://images.pexels.com/photos/10254323/pexels-photo-10254323.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/10254323.jpg',
     faq: [
       { question: 'Was verrät der Geruch einer Wohnung bei der Besichtigung?', answer: 'Viel — die Nase ist ein belastbarer Datenpunkt: Muffig-erdig deutet auf Feuchtigkeit (kritisch, wenn er nach Querlüftung wiederkehrt), penetranter Rauchgeruch auf jahrelange Nikotinablagerungen, Lösemittelgeruch auf frische Renovierung — möglicherweise, um etwas zu überdecken. Vorsicht: Duftkerzen und Lufterfrischer können täuschen.' },
       { question: 'Wie erkenne ich eine ehemalige Raucherwohnung?', answer: 'Am hartnäckigen Geruch in Textilien und Fugen und an gelblich-bräunlichen Verfärbungen heller Oberflächen — gut sichtbar beim Abhängen von Bildern oder Verrücken von Möbeln. Wichtig: Ein einfacher Neuanstrich reicht oft nicht; ohne Tiefensanierung (Reinigung plus Isolationsanstrich) kehren die Gerüche zurück.' },
@@ -1635,7 +1635,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die wichtigsten Fristen beim Immobilienkauf: Der Notar muss Verbrauchern den Vertragsentwurf mindestens zwei Wochen vor der Beurkundung zur Verfügung stellen, der Kaufpreis ist üblicherweise 10 bis 20 Werktage nach der Fälligkeitsmitteilung des Notars zu zahlen und die Grunderwerbsteuer innerhalb eines Monats nach Zugang des Steuerbescheids. Die Umschreibung im Grundbuch dauert 2 bis 6 Monate nach Beurkundung.',
     readTime: '14 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/11773871/pexels-photo-11773871.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/11773871.jpg',
     faq: [
       { question: 'Wie lange habe ich Zeit, den Kaufvertragsentwurf zu prüfen?', answer: 'Bei Verträgen mit Verbrauchern gilt eine gesetzliche Regelfrist von 14 Tagen: Der Notar muss den Entwurf mindestens zwei Wochen vor der Beurkundung zur Verfügung stellen. Ein Verzicht auf diese Prüffrist ist in bestimmten Konstellationen möglich, aber selten ratsam — er bedeutet fast immer, dass der Vertrag nicht gründlich gelesen wurde.' },
       { question: 'Wann muss ich den Kaufpreis bezahlen?', answer: 'Erst nach der schriftlichen Fälligkeitsmitteilung des Notars, die bestätigt, dass alle Voraussetzungen erfüllt sind (Auflassungsvormerkung eingetragen, Lastenfreistellung gesichert). Ab Zugang läuft die vertraglich vereinbarte Zahlungsfrist, üblich sind 10 bis 20 Werktage. Bei Versäumnis fallen automatisch Verzugszinsen an, üblich 5 Prozentpunkte über dem Basiszinssatz.' },
@@ -1652,7 +1652,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Immobilienanfragen bearbeiten Sie effizient mit einem Ampel-Raster aus acht Merkmalen: Grün bei mindestens sechs deutlich erfüllten Merkmalen, Gelb bei drei bis fünf, Rot bei zwei oder weniger. Der Prozess umfasst fünf Schritte: zentraler Eingangskanal, Sofort-Autoresponder, Triage in Blöcken, Antwortvorlagen und Status-Tracking. Die inhaltliche Antwort sollte innerhalb von 24 bis 72 Stunden erfolgen.',
     readTime: '13 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/374074/pexels-photo-374074.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/374074.jpg',
     faq: [
       { question: 'Wie viele Anfragen kommen auf ein Immobilieninserat?', answer: 'Ein durchschnittliches Exposé in einer mittelgroßen Stadt bringt 25 bis 60 Anfragen in der ersten Woche; unterpreisige oder sehr gute Objekte in Ballungsräumen 80 bis 200, mit Spitzen über 300. Privatverkäufe ohne Makler erhalten oft noch mehr, weil die Anfrageschwelle niedriger ist.' },
       { question: 'Woran erkenne ich eine qualifizierte Kaufanfrage?', answer: 'An der Kombination aus acht Merkmalen: vollständige Kontaktdaten, konkreter Objektbezug (keine Copy-Paste-Mail), genannter Kaufhintergrund, Finanzierungsstand, realistischer Zeithorizont, regionale Nähe, sachliche Tonalität und realistisches Preisverständnis. Wer schon in der Erstanfrage 15 Prozent Rabatt fordert, hat meist kein Budget oder kein ernsthaftes Interesse.' },
@@ -1671,7 +1671,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Checkliste', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/7654588/pexels-photo-7654588.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7654588.jpg',
     faq: [
       { question: 'Welche Unterlagen brauche ich vor der ersten Besichtigung?', answer: 'Drei Dokumente sollten Sie schon vor dem Ortstermin anfordern: den vollständigen Energieausweis (nicht nur die Pflichtangaben aus dem Inserat — er enthält Modernisierungsempfehlungen), den Grundriss mit Maßen und die Wohnflächenberechnung mit Berechnungsgrundlage. Ein seriöser Verkäufer hat alle drei parat.' },
       { question: 'Welche Unterlagen sind beim Wohnungskauf entscheidend?', answer: 'Bei Eigentumswohnungen zusätzlich: Teilungserklärung mit Aufteilungsplan (was ist Sonder-, was Gemeinschaftseigentum), WEG-Protokolle der letzten drei Jahre, Hausgeldabrechnung mit Aufschlüsselung, Wirtschaftsplan und der Kontostand der Instandhaltungsrücklage — die wichtigste einzelne Zahl beim Wohnungskauf.' },
@@ -1688,7 +1688,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Beim Immobilienkauf mit Familie zählen vor allem Zimmeranzahl, Grundriss, Schulnähe, Garten und Alltagstauglichkeit, denn Familien kaufen für 15 bis 20 Jahre. Als Mindestformel gilt: Anzahl Familienmitglieder + 1 Zimmer, ein Kinderzimmer sollte mindestens 10 m² haben. Der Schulweg zur Grundschule liegt idealerweise unter 15 Minuten zu Fuß, ein Garten ist ab 100 m² für Kinder sinnvoll nutzbar.',
     readTime: '14 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/4868600/pexels-photo-4868600.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4868600.jpg',
     faq: [
       { question: 'Wie viele Zimmer braucht eine Familie?', answer: 'Mindestformel: Anzahl der Familienmitglieder plus 1. Eine vierköpfige Familie braucht also mindestens 5 Zimmer (Eltern, zwei Kinderzimmer, Wohnzimmer, Arbeits-/Gästezimmer). Achtung bei der Zählung im Exposé: Ein 7-m²-Durchgangszimmer ist kein vollwertiges Zimmer — Kinderzimmer unter 10 m² sind funktional kaum nutzbar.' },
       { question: 'Was macht einen Grundriss familientauglich?', answer: 'Eigenständige Kinderzimmer ab 10 m² mit Fenster (keine Durchgangszimmer), Elternschlafzimmer ab 14 m² (Platz fürs Beistellbett), zwei Bäder oder Bad plus Gäste-WC (ein Bad für vier Personen bedeutet Morgenchaos), Essplatz in der Küche und Flure mit Platz für Kinderwagen und Garderobe. Tipp: Grundriss ausdrucken und den Morgenablauf einzeichnen — wo kreuzen sich die Wege?' },
@@ -1704,7 +1704,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die Infrastruktur beim Hauskauf prüfen Sie in acht Bereichen: Nahversorgung, ÖPNV, Schulen und Kinderbetreuung, ärztliche Versorgung, Pendelstrecke, Freizeit, Internet sowie Sicherheit. Ideal sind ein Supermarkt unter 5 Min. zu Fuß, ein Schulweg unter 15 Minuten und ein Hausarzt unter 10 Min. Als Faustregel kostet jede Minute Fußweg zur U-/S-Bahn ca. 1 bis 3 % Wertverlust.',
     readTime: '13 Min',
     tags: ['Standort', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/19798157/pexels-photo-19798157.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/19798157.jpg',
     faq: [
       { question: 'Was bedeutet „gute Infrastruktur" im Exposé?', answer: 'Nichts Definiertes — der Begriff hat keine Norm. Prüfen Sie selbst mit Google Maps: Supermarkt idealerweise unter 5 Minuten zu Fuß, Apotheke unter 10, Bäcker unter 5. Entscheidend ist, was zu IHREM Alltag passt: Familie braucht Schule und Kinderarzt, Pendler die Bahnanbindung, Ältere kurze Wege ohne Auto.' },
       { question: 'Wie stark beeinflusst der ÖPNV den Immobilienwert?', answer: 'Deutlich: Als Faustregel kostet jede Minute Fußweg zur U-/S-Bahn etwa 1 bis 3 Prozent Wert. Eine Bahn unter 5 Minuten bringt 5 bis 15 Prozent Aufschlag, ein Bus im 30-Minuten-Takt 5 bis 10 Prozent Abschlag. Prüfen Sie neben der Entfernung auch die Taktung.' },
@@ -1720,7 +1720,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die laufenden Kosten beim Hauskauf liegen typischerweise bei 400 bis 1.200 € pro Monat zusätzlich zur Kreditrate. Für eine Eigentumswohnung mit 80 m² sind es 388 bis 608 € monatlich, für ein Einfamilienhaus mit 130 m² 618 bis 1.205 €. Über 20 Jahre sind die laufenden Kosten drei- bis achtmal so hoch wie die einmaligen Kaufnebenkosten.',
     readTime: '14 Min',
     tags: ['Finanzierung', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/3806749/pexels-photo-3806749.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/3806749.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Kaufnebenkosten und laufenden Kosten?', answer: 'Kaufnebenkosten zahlen Sie einmal beim Kauf (5,5 bis rund 12 Prozent des Kaufpreises, meist aus Eigenkapital); laufende Kosten zahlen Sie jeden Monat dauerhaft — typischerweise 400 bis 1.200 € zusätzlich zur Kreditrate. Über die Tragbarkeit entscheiden oft die laufenden Kosten stärker als der Kaufpreis.' },
       { question: 'Wie viel Kaufnebenkosten fallen bei 350.000 € an?', answer: 'Zwischen 17.500 und 42.245 €: Grunderwerbsteuer 12.250 bis 22.750 € (3,5 bis 6,5 Prozent je Bundesland), Notar 3.500 bis 5.250 €, Grundbuch rund 1.750 €, Makler 0 bis 12.495 €. Bayern mit provisionsfreiem Kauf: rund 5 Prozent; Brandenburg mit voller Provision: über 12 Prozent — 25.000 € Unterschied nur durch den Standort.' },
@@ -1736,7 +1736,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Exposé-Fotos zeigen eine inszenierte Version der Realität: Weitwinkelobjektive (10 bis 16 mm) lassen Räume 20 bis 30 % größer wirken, HDR lässt jeden Raum gleich hell erscheinen und Home Staging arbeitet teils mit kleineren Möbeln. Gleichen Sie deshalb jedes Foto mit dem Grundriss ab und werten Sie fehlende Fotos von Bad, Keller, Heizungsraum oder Flur als Warnsignal.',
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/34613043/pexels-photo-34613043.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/34613043.jpg',
     faq: [
       { question: 'Wie stark verzerren Weitwinkel-Fotos die Raumgröße?', answer: 'Weitwinkelobjektive lassen Räume 20 bis 30 Prozent größer wirken als in der Realität — ein 12-m²-Schlafzimmer sieht aus wie 16 m². Erkennbar an leicht gebogenen Tür- und Fensterrahmen am Bildrand. Verlassen Sie sich deshalb auf Grundriss und Quadratmeterangabe, nicht auf den Bildeindruck.' },
       { question: 'Was bedeutet es, wenn Räume auf den Exposé-Fotos fehlen?', answer: 'Fehlende Fotos von Bad, Küche, Keller oder Flur haben meist einen Grund: Diese Räume sind nicht vorzeigbar. Zählen Sie, ob jeder Raum abgebildet ist, und notieren Sie fehlende Räume als Fragen für die Besichtigung. Bei ausschließlich Außenfotos sollten Sie nur mit einem Sachverständigen besichtigen.' },
@@ -1754,7 +1754,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Das Hausgeld ist die monatliche Vorauszahlung an die Wohnungseigentümergemeinschaft und liegt im Durchschnitt bei 3,00 bis 4,50 €/m² pro Monat. Ein Teil fließt in die Instandhaltungsrücklage, für deren Kontostand als Faustregel 50 bis 100 € pro m² Gesamtwohnfläche gelten. Reicht die Rücklage nicht, beschließt die Eigentümerversammlung eine Sonderumlage, bei einer Dachsanierung etwa 8.000 bis 15.000 € pro Einheit.',
     readTime: '14 Min',
     tags: ['Finanzierung', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/29274535/pexels-photo-29274535.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/29274535.jpg',
     faq: [
       { question: 'Was ist ein normales Hausgeld?', answer: 'Im Durchschnitt 3,00 bis 4,50 €/m² pro Monat — bei einer 80-m²-Wohnung also 240 bis 360 €. Unter 2,50 €/m² ist verdächtig niedrig (Rücklage wahrscheinlich zu gering), über 6,00 €/m² deutet auf ein Luxusobjekt oder ein Problemgebäude hin. Entscheidend ist immer die Aufschlüsselung, nicht die Gesamtsumme.' },
       { question: 'Woraus setzt sich das Hausgeld zusammen?', answer: 'Betriebskosten wie Wasser, Müll, Versicherung und Reinigung machen 40 bis 55 Prozent aus (bei Vermietung umlagefähig), die Heizkosten-Vorauszahlung 15 bis 25 Prozent, die Instandhaltungsrücklage 15 bis 25 Prozent und die Verwaltung etwa 25 bis 40 € je Einheit — Rücklage und Verwaltung sind nicht umlagefähig.' },
@@ -1774,7 +1774,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/4048078/pexels-photo-4048078.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4048078.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen WoFlV und DIN 277?', answer: 'Die Wohnflächenverordnung rechnet Balkone nur zu 25 Prozent, Dachschrägen zwischen 1 und 2 m zur Hälfte, unter 1 m gar nicht und Keller nie mit. DIN 277 zählt fast alles voll — typischer Unterschied: 10 bis 15 Prozent. Dieselbe Dachgeschosswohnung kann so „95 m²" nach DIN oder 82 m² nach WoFlV haben.' },
       { question: 'Wie zählen Balkon und Terrasse zur Wohnfläche?', answer: 'Nach WoFlV zählen Balkon und Terrasse zu 25 Prozent, eine Loggia und ein unbeheizter Wintergarten zu 50 Prozent. Ein zu 100 Prozent angerechneter 15-m²-Balkon erzeugt 11,25 m² Phantomfläche — bei 4.000 €/m² entspricht das 45.000 €, die Sie für nicht existente Wohnfläche zahlen.' },
@@ -1791,7 +1791,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Einen Grundriss lesen Sie anhand von acht Prüfpunkten: Verkehrsflächen, Durchgangszimmer, Belichtung, Möblierbarkeit, Raumproportionen, Küche, Bad und Stauraum. In effizienten Grundrissen machen Verkehrsflächen 10 bis 15 % der Wohnfläche aus, in schlecht geschnittenen können es 20 bis 25 % sein. Das Verhältnis Breite zu Länge eines Raums sollte nicht schlechter als 1:1,5 sein, ein Doppelbett braucht 2,80 m Wandlänge.',
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/6615086/pexels-photo-6615086.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6615086.jpg',
     faq: [
       { question: 'Was bedeuten die Linien und Symbole im Grundriss?', answer: 'Dicke durchgezogene Linien sind tragende Wände (nicht entfernbar — begrenzen Umbauten), dünne Linien nicht tragende Wände, ein Viertelkreis-Bogen zeigt die Türöffnungsrichtung, gestrichelte Linien markieren Dachschrägen oder Stürze mit reduzierter Raumhöhe, Rechtecke an den Wänden sind Fenster.' },
       { question: 'Was sind Verkehrsflächen und wie viel ist normal?', answer: 'Flure, Dielen und Durchgangsbereiche — sie kosten Wohnfläche, bieten aber keinen Wohnwert. Effiziente Grundrisse kommen mit 10 bis 15 Prozent aus, schlecht geschnittene erreichen 20 bis 25 Prozent. Beispiel: 85 m² mit 20 Prozent Verkehrsfläche bedeuten nur 68 m² nutzbare Fläche — ein halbes Zimmer weniger als beim effizienten Schnitt.' },
@@ -1809,7 +1809,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Baujahr und Modernisierung müssen Sie zusammen bewerten, denn entscheidend ist, welche Bauteile wann erneuert wurden. Prüfen Sie sechs Bauteile einzeln: Heizung, Fenster, Dach, Fassade und Dämmung, Elektrik sowie Wasserleitungen. Ein unsaniertes Haus von 1975 kann 70.000 bis 120.000 € Sanierungsbedarf haben. Ein kernsanierter Altbau erreicht 85 bis 100 % des Neubaupreises.',
     readTime: '14 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/5798984/pexels-photo-5798984.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/5798984.jpg',
     faq: [
       { question: 'Warum reicht das Baujahr allein nicht zur Bewertung?', answer: 'Weil zwei Häuser gleichen Baujahrs völlig verschieden sein können: Ein 1975er ohne Sanierung hat Original-Ölheizung, undichte Fenster und Klasse F bis G mit 70.000 bis 120.000 € Bedarf — dasselbe Haus, 2020 saniert, hat Brennwerttechnik, Dreifachverglasung und Klasse B mit 0 bis 5.000 €. Die erste Frage lautet daher nicht „Wie alt?", sondern „Was wurde wann erneuert?".' },
       { question: 'Welche Bauteile muss ich einzeln bewerten?', answer: 'Sechs Positionen mit eigener Lebensdauer: Heizung, Fenster, Dach, Fassade/Dämmung, Elektrik sowie Bäder und Leitungen. „Saniert" kann bedeuten, dass alle erneuert wurden — oder nur eines. Lassen Sie sich jede Maßnahme mit Jahreszahl und Beleg nennen.' },
@@ -1826,7 +1826,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Den Zustand einer Immobilie schätzen Sie so ein: Im Exposé geben Zustandsbeschreibung, Fotos, Baujahr und Energieklasse erste Indizien, bei der Besichtigung prüfen Sie systematisch Außenbereich, Keller, Wohnräume, Bäder und Dachgeschoss. „Guter Zustand“ bedeutet meist bewohnbar, aber nicht modernisiert, mit 15.000 bis 50.000 € erwartbarem Aufwand. Bei Altbauten vor 1990 ist eine Kaufberatung für 400 bis 1.500 € dringend empfohlen.',
     readTime: '14 Min',
     tags: ['Kaufratgeber', 'Checkliste'],
-    image: 'https://images.pexels.com/photos/30226733/pexels-photo-30226733.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/30226733.jpg',
     faq: [
       { question: 'Was bedeutet „gepflegt" im Exposé wirklich?', answer: 'Optisch sauber — technisch möglicherweise veraltet, erwartbarer Aufwand 20.000 bis 60.000 €. Zum Vergleich: „gut erhalten" heißt meist, dass seit Jahren nichts investiert wurde (30.000 bis 80.000 €), „sanierungsbedürftig" 50.000 bis 120.000 €, „Liebhaberobjekt" 80.000 bis 200.000 € und mehr. Ohne Jahreszahl und Maßnahmenliste ist jede Zustandsbeschreibung wertlos.' },
       { question: 'Wie leite ich den Zustand vom Baujahr ab?', answer: 'Über die Lebensdauern der Bauteile: Heizung 15 bis 25 Jahre, Bäder 20 bis 30, Fenster 25 bis 40, Elektrik 30 bis 40, Wasserleitungen 30 bis 50, Dach 40 bis 60 Jahre. Ist keine Sanierung dokumentiert, sind bei entsprechendem Alter diese Posten fällig — das Baujahr ersetzt die Frage nach der Sanierungshistorie aber nie.' },
@@ -1844,7 +1844,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die 10 Fehler privater Käufer beim Hauskauf sind zu schnelle emotionale Bindung, unkritisches Lesen des Exposés, ungeprüfte Lage, unterschätzte Kaufnebenkosten, falsch eingeschätzter Sanierungsbedarf, unvorbereitete Besichtigung, ungeklärte Finanzierung, fehlender Vergleich, ignorierte WEG und Zeitdruck. Besichtigen Sie mindestens 3 Objekte und treffen Sie keine Entscheidung am Tag der Erstbesichtigung. Jeder Fehler lässt sich mit 15 bis 30 Minuten Vorbereitung pro Objekt vermeiden.',
     readTime: '14 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/9052797/pexels-photo-9052797.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/9052797.jpg',
     faq: [
       { question: 'Warum machen private Käufer systematisch Fehler?', answer: 'Wegen des Erfahrungsgefälles: Private kaufen ein- bis zweimal im Leben, während Makler und Verkäufer den Markt täglich erleben. Dazu übernehmen Emotionen die Analyse — nicht aus Dummheit, sondern aus fehlender Routine.' },
       { question: 'Was ist der Bestätigungsfehler beim Hauskauf?', answer: 'Sobald Sie sich emotional festgelegt haben („Das ist es!"), filtern Sie unbewusst: Positives bestätigt die Entscheidung, Negatives wird wegrationalisiert. Die Folge: Sie zahlen den Angebotspreis ohne zu verhandeln (5.000 bis 30.000 € verschenkt) und übersehen Mängel (10.000 bis 50.000 € Überraschungen).' },
@@ -1862,7 +1862,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Beim Kauf eines Einfamilienhauses sollten Sie vor allem Grundstück, Dach, Fassade, Heizung, Fenster, Keller, Elektrik und Leitungen prüfen, weil Sie alle Kosten allein tragen. Eine Sanierung am Steildach mit Ziegeln kostet 15.000 bis 30.000 €, ein Fenstertausch 500 bis 800 € pro Fenster. Baulasten stehen nicht im Grundbuch. Für die Instandhaltung sollten Sie 200 bis 400 € pro Monat zurücklegen.',
     readTime: '14 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/3958954/pexels-photo-3958954.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/3958954.jpg',
     faq: [
       { question: 'Was muss ich beim Grundstück eines Einfamilienhauses prüfen?', answer: 'Sieben Punkte: Bodenrichtwert über BORIS (passt der Preis zur Lage?), Zuschnitt und Hanglage, Ausrichtung (Südgarten = Aufschlag), Bebauungsplan der Gemeinde, Erschließungsstand (Nachforderungen bis 30.000 € möglich), Baulastenverzeichnis beim Bauamt und Altlastenkataster (Sanierungspflicht geht auf den Käufer über).' },
       { question: 'Warum stehen Baulasten nicht im Grundbuch?', answer: 'Baulasten sind öffentlich-rechtliche Verpflichtungen und stehen nur im Baulastenverzeichnis des Bauamts — viele Käufer erfahren erst nach dem Kauf davon, wenn der geplante Anbau nicht genehmigt wird. Fordern Sie vor dem Kauf einen Auszug an.' },
@@ -1881,7 +1881,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/16110999/pexels-photo-16110999.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/16110999.jpg',
     faq: [
       { question: 'Woraus setzt sich das Hausgeld zusammen?', answer: 'Betriebskosten 50 bis 60 Prozent (Wasser, Müll, Versicherung — bei Vermietung umlagefähig), Heizkosten-Vorauszahlung 15 bis 25 Prozent, Instandhaltungsrücklage 15 bis 25 Prozent (mindestens 1,50 €/m² beim Altbau — der wichtigste Posten) und Verwaltung 25 bis 35 € je Einheit. Fordern Sie die Abrechnung mit Aufschlüsselung und den Wirtschaftsplan an.' },
       { question: 'Wie viel Instandhaltungsrücklage sollte die WEG haben?', answer: 'Faustregel: 50 bis 100 € pro Quadratmeter Gesamtwohnfläche — bei einem 10-Parteien-Haus mit 800 m² also 40.000 bis 80.000 €. Ein 1975er-Gebäude mit nur 30.000 € Rücklage ist unterfinanziert: Allein eine Dachsanierung kostet 80.000 bis 150.000 €. Zuführung unter 1 €/m² beim Altbau ist definitiv zu wenig.' },
@@ -1900,7 +1900,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/8636589/pexels-photo-8636589.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8636589.jpg',
     faq: [
       { question: 'Warum versagt das Bauchgefühl bei Immobilien?', answer: 'Aus drei Gründen: fehlende Erfahrung (die meisten kaufen ein- bis zweimal im Leben — Intuition braucht aber Übung), kognitive Verzerrungen (Ankereffekt, Halo-Effekt, Bestätigungsfehler, Torschlusspanik) und Informationsasymmetrie: Verkäufer und Makler kennen Objekt und Markt, Sie haben 30 Minuten Besichtigung.' },
       { question: 'Welche Datenpunkte sollte jeder Käufer kennen?', answer: 'Zehn selbst erhebbare, darunter: der bereinigte Quadratmeterpreis, die Gesamtinvestition (Kaufpreis plus Steuer, Notar, Makler, Renovierung), die monatliche Gesamtbelastung, Energiekennwert und Heizkosten, der abgeleitete Sanierungsbedarf und der Bodenrichtwert über das BORIS-Portal.' },
@@ -1920,7 +1920,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '12 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/10599784/pexels-photo-10599784.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/10599784.jpg',
     faq: [
       { question: 'Ist ein günstiger Quadratmeterpreis ein gutes Zeichen?', answer: 'Nicht automatisch — der niedrige Preis hat einen Grund: Sanierungsstau (50.000 bis 100.000 €), schlechte Energieklasse (1.000 bis 2.000 € Mehr-Heizkosten pro Jahr), problematische Lage oder eine Fläche nach DIN 277 statt WoFlV (real 10 bis 15 Prozent kleiner). Rechenbeispiel: 2.800 €/m² werden nach Nebenkosten und 55.000 € Sanierung zu 3.740 €/m² — fast so teuer wie das sanierte Vergleichsobjekt.' },
       { question: 'Bedeutet ein junges Baujahr keinen Sanierungsbedarf?', answer: 'Nein — auch neuere Gebäude haben Zyklen: Eine Brennwerttherme von 2005 ist nach 15 bis 25 Jahren am Ende, die erste WDVS-Generation kann Risse oder Algenbefall zeigen. Baujahr 2005 heißt: Heizungstausch könnte kurz bevorstehen. Fragen Sie immer nach Wartungshistorie und bereits erneuerten Bauteilen.' },
@@ -1938,7 +1938,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Checkliste', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/19966758/pexels-photo-19966758.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/19966758.jpg',
     faq: [
       { question: 'Welche Fragen sollte ich bei der Besichtigung unbedingt stellen?', answer: 'Die wichtigsten: Warum wird verkauft? Wie lange steht das Objekt schon online, gab es Preissenkungen? Welche Sanierungen wurden in den letzten 15 Jahren durchgeführt — mit Belegen? Gibt es bekannte Mängel, die nicht im Exposé stehen? Wie alt ist die Heizung, wie hoch waren die tatsächlichen Heizkosten? Bei Eigentumswohnungen zusätzlich: Rücklagenstand, geplante Sonderumlagen, WEG-Protokolle.' },
       { question: 'Was sollte ich zur Besichtigung mitnehmen?', answer: 'Zollstock oder Laser-Entfernungsmesser, das Smartphone für Fotos, Ihre vorbereitete Fragenliste — und wenn möglich eine zweite Person, denn vier Augen sehen mehr als zwei. Vorher lohnen 15 Minuten Vorbereitung: Exposé-Lücken notieren, Lärmkarte und Street View prüfen.' },
@@ -1959,7 +1959,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '12 Min',
     tags: ['Kaufratgeber', 'Finanzierung'],
-    image: 'https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6419128.jpg',
     faq: [
       { question: 'Warum kann die günstigere Immobilie am Ende teurer sein?', answer: 'Ein Rechenbeispiel: Wohnung A (220.000 €, Baujahr 1974, Klasse F) wirkt 75.000 € günstiger als Wohnung B (295.000 €, Baujahr 2018, Klasse A). Mit Sanierung (42.000 €), vierfachen Heizkosten und höherem Hausgeld liegen beide über 20 Jahre fast gleichauf (388.600 gegenüber 390.170 €) — Wohnung A aber mit schlechterem Komfort und geringerem Wiederverkaufswert.' },
       { question: 'Wie hoch ist der Sanierungsstau eines unsanierten 70er-Jahre-Hauses?', answer: 'Nach 50 Jahren sind fast alle Bauteile am Ende: Heizung 15.000 bis 30.000 €, Fenster 10.000 bis 25.000 €, Dach 15.000 bis 30.000 €, Elektrik 8.000 bis 15.000 €, Wasserleitungen 5.000 bis 15.000 €, Bäder 10.000 bis 25.000 € je Bad, Fassade 15.000 bis 40.000 € — in Summe 78.000 bis 180.000 €. Die Kosten kommen, und sie kommen ungeplant.' },
@@ -1975,7 +1975,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Das Baujahr einer Immobilie verrät Bauweise, energetischen Standard, typische Schwachstellen und den erwartbaren Sanierungsbedarf. Gebäude vor 1920 liegen typisch in Klasse G bis H, Bauten ab 2010 in Klasse A bis B. Entscheidend ist immer die Kombination aus Baujahr und Sanierungshistorie: Ein Haus von 1975, das 2020 kernsaniert wurde, ist technisch jünger als ein Neubau von 2005 ohne jede Wartung.',
     readTime: '14 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/15524090/pexels-photo-15524090.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/15524090.jpg',
     faq: [
       { question: 'Was verrät das Baujahr über eine Immobilie?', answer: 'Mehr als fast jede andere Exposé-Angabe: die verwendeten Baumaterialien, den energetischen Standard der Epoche, die Grundrissphilosophie und die typischen Schwachstellen. Wer die Bauepoche kennt, erkennt wahrscheinlichen Sanierungsbedarf, bevor er das Haus betritt — die Sanierungshistorie muss aber immer mitgeprüft werden.' },
       { question: 'Welche Schwachstellen hat ein Altbau vor 1920?', answer: 'Typisch für Gründerzeit-Häuser: aufsteigende Feuchtigkeit durch fehlende Horizontalsperre, Holzbalkendecken (Tragfähigkeit und Schwammbefall prüfen), teils Bleileitungen, nicht normgerechte Elektrik und häufig Denkmalschutz mit Auflagen. Komplettsanierung: 1.200 bis 2.000 € je m² — dafür hoher Liebhaberwert und mögliche Denkmal-AfA.' },
@@ -1994,7 +1994,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '12 Min',
     tags: ['Checkliste', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/6981528/pexels-photo-6981528.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6981528.jpg',
     faq: [
       { question: 'Wie lange dauert ein Immobilien-Check vor dem Kauf?', answer: '30 bis 45 Minuten — mit dem Exposé, einem Internetzugang und ohne Gutachter oder Expertenwissen. Der Check umfasst sieben Prüfbereiche mit konkreten Prüfpunkten und klaren Warnsignalen, von Kaufpreis über Lage und Zustand bis zu den laufenden Kosten.' },
       { question: 'Welche Warnsignale gibt es beim Kaufpreis?', answer: 'Drei klassische: ein Preis deutlich über vergleichbaren Objekten ohne erkennbaren Mehrwert, ein Preis deutlich unter Marktwert (mögliche versteckte Mängel oder Betrug) und ein unsanierter Altbau zum Neubaupreis — dann sind die Sanierungskosten nicht eingepreist und werden Ihr Problem.' },
@@ -2015,7 +2015,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/7984773/pexels-photo-7984773.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7984773.jpg',
     faq: [
       { question: 'Was ist der teuerste Fehler beim Immobilienkauf?', answer: 'Nur den Kaufpreis zu sehen. Beispiel: Eine Wohnung für 320.000 € kostet mit Grunderwerbsteuer (Berlin 6 Prozent: 19.200 €), Notar und Grundbuch (5.760 €), Makler (11.424 €) und 15.000 € Renovierung tatsächlich 371.384 € — also 16 Prozent mehr als der Kaufpreis.' },
       { question: 'Wie hoch sind die Kaufnebenkosten je Bundesland?', answer: 'Zwischen 5,5 und rund 12 Prozent des Kaufpreises: bei 350.000 € also 19.250 bis rund 42.250 €. Am teuersten sind Brandenburg, Nordrhein-Westfalen, das Saarland und Schleswig-Holstein mit 6,5 Prozent Grunderwerbsteuer. Planen Sie zusätzlich 5 bis 10 Prozent für Renovierung und Einrichtung ein.' },
@@ -2032,7 +2032,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein systematischer Hauskauf läuft in fünf Phasen ab: Anforderungen definieren, Exposé-Vorprüfung, Besichtigung mit Checkliste, Nachbereitung mit Bewertung sowie Entscheidung und Verhandlung. Die Vorprüfung dauert 15 bis 20 Minuten pro Objekt, typischerweise passieren 3 bis 5 von 20 Exposés diesen Filter. Insgesamt kostet der Prozess pro Objekt ca. 3 bis 4 Stunden zusätzlich.',
     readTime: '13 Min',
     tags: ['Checkliste', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/6913186/pexels-photo-6913186.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6913186.jpg',
     faq: [
       { question: 'Warum schlägt System das Bauchgefühl beim Immobilienkauf?', answer: 'Die Entscheidungsforschung zeigt: Bei komplexen Entscheidungen mit vielen Variablen führt strukturiertes Vorgehen zu besseren Ergebnissen. Drei Effekte sabotieren die Intuition: der Ankereffekt (Angebotspreis wird zur Referenz), der Halo-Effekt (schöne Küche überstrahlt marode Technik) und Informationslücken. System heißt nicht, das Gefühl zu ignorieren — sondern ihm eine Faktengrundlage zu geben.' },
       { question: 'Womit beginnt ein systematischer Hauskauf?', answer: 'Mit nicht verhandelbaren Kriterien, bevor Sie das erste Exposé öffnen: maximaler Kaufpreis inklusive Nebenkosten, maximale Monatsbelastung, Mindestfläche und -zimmerzahl, maximaler Arbeitsweg, akzeptable Energieklasse, maximaler Sanierungsaufwand. Jedes Exposé, das eine Grenze verletzt, wird aussortiert — egal wie schön die Fotos sind.' },
@@ -2052,7 +2052,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '13 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/8293715/pexels-photo-8293715.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8293715.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Kaufpreis und Marktwert?', answer: 'Der Kaufpreis ist, was jemand zu zahlen bereit ist; der Marktwert, was ein sachverständiger Käufer unter normalen Umständen zahlen würde. Im Verkäufermarkt liegen Kaufpreise 5 bis 15 Prozent über dem Marktwert, im Käufermarkt darunter; Zwangsverkäufe (Erbschaft, Scheidung) oft unter Wert wegen Zeitdrucks.' },
       { question: 'Mit welchen Verfahren bewerten Profis Immobilien?', answer: 'Mit drei normierten Verfahren nach der Immobilienwertermittlungsverordnung (ImmoWertV): dem Vergleichswertverfahren (reale Kaufpreise ähnlicher Objekte — für Käufer am aussagekräftigsten), dem Sachwertverfahren (Neubaukosten minus Alterswertminderung plus Bodenwert) und dem Ertragswertverfahren (kapitalisierter Reinertrag).' },
@@ -2069,7 +2069,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ob ein Angebotspreis fair ist, prüfen Sie mit drei Methoden: dem Quadratmeterpreis im Vergleich zu ähnlichen Objekten derselben Lage, dem Bodenrichtwert als Anker für einen groben Sachwert und dem Verhältnis von Kaufpreis zu Jahresmiete (20 bis 25 gilt als fair). Der Angebotspreis ist eine Forderung des Verkäufers und kein Marktwert, Verhandeln ist üblich.',
     readTime: '12 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/1111319/pexels-photo-1111319.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/1111319.jpg',
     faq: [
       { question: 'Liegt der Angebotspreis über dem tatsächlichen Kaufpreis?', answer: 'In der Regel ja: Nach den Preiskorrekturen 2022 bis 2024 und der Stabilisierung liegen Angebotspreise im Schnitt 5 bis 15 Prozent über den tatsächlichen Transaktionspreisen. Der Angebotspreis ist eine Forderung, kein Marktwert — Verhandeln ist üblich, braucht aber fundierte Argumente.' },
       { question: 'Mit welchen Methoden prüfe ich, ob ein Angebotspreis fair ist?', answer: 'Drei Methoden ergänzen sich: der Quadratmeterpreis-Vergleich mit wirklich vergleichbaren Objekten (gleiche Lage, gleicher Zustand, gleiche Flächenberechnung), der Sachwert-Überschlag über den Bodenrichtwert aus dem BORIS-Portal plus Gebäudewert abzüglich Alterswertminderung, und das Kaufpreis-Miete-Verhältnis als Renditemaßstab.' },
@@ -2089,7 +2089,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '12 Min',
     tags: ['Checkliste', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/8369248/pexels-photo-8369248.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/8369248.jpg',
     faq: [
       { question: 'Wie lange dauert eine gute Exposé-Voranalyse?', answer: 'Etwa 15 bis 20 Minuten pro Exposé, sinnvoll gegliedert in drei Stufen: ein 2-Minuten-Grundcheck der Ausschlusskriterien, eine 10-Minuten-Kennzahlenanalyse (Quadratmeterpreis, Baujahr, Energie, Hausgeld) und eine 10-Minuten-Kontextrecherche zu Lage und Risiken. Verglichen mit 2 bis 3 Stunden pro Besichtigung ist das eine kleine Investition.' },
       { question: 'Wie viele Immobilien sollte man besichtigen, bevor man kauft?', answer: 'Käufer besichtigen im Schnitt 8 bis 12 Objekte — mindestens die Hälfte davon ließe sich durch gründliche Exposé-Analyse vorab aussortieren. Als Trichter-Faustregel: 20 bis 30 Exposés grob prüfen, die besten 8 bis 10 anhand der Kennzahlen analysieren, bei 4 bis 5 den Kontext recherchieren und nur 3 bis 4 tatsächlich besichtigen.' },
@@ -2109,7 +2109,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '12 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/17770333/pexels-photo-17770333.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/17770333.jpg',
     faq: [
       { question: 'Welche Unterlagen sollte ich vor der Besichtigung anfordern?', answer: 'Die Sanierungsliste mit Jahreszahlen und Belegen, Baujahr und Wartungshistorie der Heizung, den vollständigen Energieausweis, die Wohnflächenberechnung nach WoFlV sowie die Nebenkostenabrechnungen der letzten zwei bis drei Jahre. Bei Eigentumswohnungen zusätzlich Hausgeld-Aufschlüsselung, Rücklagen-Kontostand, Wirtschaftsplan und die WEG-Protokolle der letzten drei Jahre.' },
       { question: 'Warum sind WEG-Protokolle beim Wohnungskauf so wichtig?', answer: 'In den Protokollen der Eigentümerversammlung stehen geplante Sonderumlagen (10.000 bis 20.000 € je Einheit sind keine Seltenheit), beschlossene Sanierungen, Streitigkeiten und Hausgeld-Rückstände anderer Eigentümer. Eine beschlossene, noch nicht bezahlte Sonderumlage geht auf den neuen Eigentümer über — das steht in keinem Exposé.' },
@@ -2131,7 +2131,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '12 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/265642/pexels-photo-265642.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/265642.jpg',
     faq: [
       { question: 'Welche Zahlen im Exposé sind für Einsteiger am wichtigsten?', answer: 'Fünf Kennzahlen liefern rund 80 Prozent der Entscheidungsgrundlage: der Quadratmeterpreis (Kaufpreis geteilt durch Wohnfläche), das Baujahr, die Energieeffizienzklasse, bei Eigentumswohnungen das Hausgeld und die Maklerprovision. Wer diese fünf einordnen kann, erkennt die meisten überteuerten oder problematischen Angebote schon am Schreibtisch.' },
       { question: 'Was ist ein normaler Quadratmeterpreis in Deutschland?', answer: 'Anfang 2026 lag der Bundesdurchschnitt bei etwa 3.520 €/m² für Eigentumswohnungen und 3.009 €/m² für Einfamilienhäuser. Diese Werte streuen regional extrem — in München über 9.000 €/m², in Teilen Sachsen-Anhalts unter 1.200 €/m². Vergleichen Sie deshalb immer mit ähnlichen Angeboten in derselben Stadt, nie mit dem Bundesschnitt.' },
@@ -2152,7 +2152,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '11 Min',
     tags: ['Checkliste', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/7657877/pexels-photo-7657877.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7657877.jpg',
     faq: [
       { question: 'Wie viel lässt sich vor der Besichtigung prüfen?', answer: 'Rund 80 Prozent der relevanten Informationen lassen sich bereits am Schreibtisch prüfen — bevor Sie einen Fuß in die Immobilie setzen. Das bringt drei Vorteile: Sie besichtigen nur Objekte, die Ihre Grundkriterien erfüllen, Sie stellen gezieltere Fragen und Sie verhandeln mit Fakten statt Vermutungen.' },
       { question: 'Welche Pflichtangaben muss ein Immobilieninserat enthalten?', answer: 'Kaufpreis, Wohnfläche nach Wohnflächenverordnung, Zimmeranzahl, Baujahr, die Energieausweis-Angaben (Klasse, Kennwert, Heizungstyp, Energieträger) und die Provision mit Höhe und Aufteilung. Fehlt etwas davon, ist das ein erster Hinweis auf mangelnde Sorgfalt oder bewusstes Verschweigen.' },
@@ -2172,7 +2172,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '11 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/6194236/pexels-photo-6194236.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/6194236.jpg',
     faq: [
       { question: 'Warum ist der Kaufpreis allein nicht vergleichbar?', answer: 'Weil er weder Zustand noch Folgekosten abbildet: Eine Wohnung für 280.000 € mit 45.000 € Sanierungsbedarf und schlechter Energieklasse ist nicht günstiger als eine für 340.000 € in gutem Zustand. Für echte Vergleichbarkeit brauchen Sie gleiche Bezugsgrößen, gleichen Zeithorizont und alle Kosten.' },
       { question: 'Was ist die Gesamtinvestition pro Quadratmeter?', answer: 'Kaufpreis plus Kaufnebenkosten plus geschätzte Sanierung, geteilt durch die Wohnfläche. Im Beispiel schrumpft der scheinbare Unterschied von 60.000 € zwischen zwei Wohnungen auf real 85 €/m² (4.454 gegenüber 4.539 €/m²) — die vermeintlich günstigere ist fast gleich teuer, bei schlechterem Zustand.' },
@@ -2190,7 +2190,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Sanierungsbedarf erkennen Sie im Exposé vor allem am Baujahr, an einer Energieeffizienzklasse D oder schlechter, an Öl- oder Gasheizungen ohne Altersangabe, an Formulierungen wie „gepflegt“ und an fehlenden Sanierungsangaben mit Jahreszahl. Unsanierte Gebäude von 1960 bis 1979 verursachen geschätzt 50.000 bis 100.000 € Kosten. Ein Kaufbegleitgutachten kostet 400 bis 1.500 €.',
     readTime: '12 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/12207831/pexels-photo-12207831.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/12207831.jpg',
     faq: [
       { question: 'Welcher Sanierungsbedarf ist je nach Baujahr typisch?', answer: 'Ohne dokumentierte Sanierung als grobe Orientierung: vor 1960 Komplettsanierung mit 80.000 bis 150.000 € und mehr (plus mögliche Schadstoffe), 1960 bis 1979 etwa 50.000 bis 100.000 €, 1980 bis 1999 rund 30.000 bis 70.000 €, 2000 bis 2015 etwa 10.000 bis 30.000 €, ab 2016 in der Regel gering.' },
       { question: 'Was ist der Unterschied zwischen renoviert, modernisiert und saniert?', answer: 'Renoviert heißt kosmetisch aufgefrischt (Tapeten, Anstrich, Böden) — keine technische Erneuerung. Modernisiert heißt einzelne Bauteile erneuert, möglicherweise nur eines. Saniert meint substanzielle Erneuerung von Dach, Fassade oder Haustechnik, kernsaniert den Rückbau bis zur Grundstruktur. Entscheidend ist immer: Was genau wurde wann gemacht?' },
@@ -2210,7 +2210,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '11 Min',
     tags: ['Standort', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/14754006/pexels-photo-14754006.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/14754006.jpg',
     faq: [
       { question: 'Was ist der Unterschied zwischen Makro- und Mikrolage?', answer: 'Die Makrolage ist die Region: Bevölkerungsentwicklung, Wirtschaftskraft, Infrastrukturprojekte — sie bestimmt die langfristige Wertentwicklung. Die Mikrolage ist die Straße: ÖPNV-Entfernung, Lärm, Nahversorgung, Nachbarschaft — sie bestimmt Ihren Alltag. Zwei Wohnungen im selben Stadtteil können je nach Straße 20 bis 30 Prozent Preisunterschied haben.' },
       { question: 'Wie stark bestimmt die Lage den Immobilienwert?', answer: 'Bis zu 60 Prozent des Kaufpreises — und sie ist der einzige Faktor, der sich nach dem Kauf nicht ändern lässt. Deshalb gehört die Lageprüfung an den Anfang jeder Kaufentscheidung, nicht ans Ende.' },
@@ -2230,7 +2230,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '10 Min',
     tags: ['Finanzierung', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/7680696/pexels-photo-7680696.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7680696.jpg',
     faq: [
       { question: 'Wie hoch sind die Kaufnebenkosten beim Immobilienkauf?', answer: 'Die Kaufnebenkosten betragen je nach Bundesland und Situation 5,5 % bis über 15 % des Kaufpreises. Bei einer Immobilie für 400.000 € sind das rund 22.000 bis 60.000 €. Sie setzen sich aus Grunderwerbsteuer, Notar, Grundbuch und Maklergebühr zusammen. Banken finanzieren diese Nebenkosten selten mit, sodass Käufer sie meist aus Eigenkapital aufbringen müssen.' },
       { question: 'Wie viel Grunderwerbsteuer zahle ich beim Hauskauf?', answer: 'Die Grunderwerbsteuer ist der größte Nebenkosten-Posten und variiert je nach Bundesland von 3,5 % bis 6,5 % des Kaufpreises (Stand 2026). In Bayern gelten 3,5 %, in NRW, Brandenburg, Schleswig-Holstein und im Saarland 6,5 %. Bei 400.000 € Kaufpreis bedeutet das zwischen 14.000 € in Bayern und 26.000 € in NRW.' },
@@ -2254,7 +2254,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     ],
     readTime: '11 Min',
     tags: ['Energie', 'Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/3946152/pexels-photo-3946152.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/3946152.jpg',
     faq: [
       { question: 'Welche Energieangaben müssen im Immobilien-Exposé stehen?', answer: 'Das Gebäudemodernisierungsgesetz (GModG, früher GEG) schreibt fünf Pflichtangaben für jedes Immobilieninserat vor: Art des Energieausweises (Verbrauchs- oder Bedarfsausweis), Endenergiebedarf oder -verbrauch in kWh/m²a, Energieeffizienzklasse (A+ bis H), wesentlicher Energieträger (etwa Gas, Öl, Fernwärme oder Wärmepumpe) und das Baujahr. Fehlt eine Angabe, ist das eine Ordnungswidrigkeit und ein Warnsignal.' },
       { question: 'Was kostet eine schlechte Energieklasse beim Heizen pro Jahr?', answer: 'Die Effizienzklasse bestimmt direkt die Heizkosten. Für eine 85-m²-Wohnung mit Gasheizung kostet Klasse A rund 340 Euro pro Jahr, Klasse C etwa 765 Euro, Klasse E rund 1.233 Euro und Klasse H etwa 2.380 Euro. Über 20 Jahre summiert sich der Unterschied zwischen Klasse A und H auf über 40.000 Euro Mehrkosten allein fürs Heizen.' },
@@ -2272,7 +2272,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Die deutlichsten Warnsignale im Exposé sind ein Preis von 20 % oder mehr unter Marktniveau, eine verweigerte Besichtigung, geforderte Vorauszahlungen vor dem Notartermin, ein fehlender Energieausweis und fehlende Innenfotos. Subtilere Hinweise sind Werbesprache ohne Zahlen, ungenaue Wohnflächenangaben, auffällig niedriges Hausgeld und unklare Modernisierungsangaben. Kritisch wird es, wenn mehrere Signale zusammentreffen.',
     readTime: '10 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/4447140/pexels-photo-4447140.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/4447140.jpg',
     faq: [
       { question: 'Wann ist ein günstiger Immobilienpreis ein Warnsignal?', answer: 'Liegt der Kaufpreis 20 Prozent oder mehr unter vergleichbaren Angeboten derselben Lage, ist das selten ein Schnäppchen. Häufige Ursachen sind Betrugsinserate mit kopierten Fotos, verdeckte Mängel wie Altlasten oder Bauschäden oder ungeklärte Eigentumsverhältnisse. Prüfen Sie den Quadratmeterpreis immer gegen regionalen Durchschnitt und Bodenrichtwert.' },
       { question: 'Was bedeutet ein auffällig niedriges Hausgeld?', answer: 'Das durchschnittliche Hausgeld liegt bei 3,00 bis 4,50 €/m² pro Monat. Liegt es deutlich darunter, ist oft die Instandhaltungsrücklage zu niedrig oder Reparaturen werden aufgeschoben — dann drohen Sonderumlagen, bei vernachlässigten Gebäuden nicht selten 10.000 € oder mehr je Einheit. Fragen Sie nach dem Rücklagen-Kontostand und den WEG-Protokollen der letzten drei Jahre.' },
@@ -2289,7 +2289,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ob ein Quadratmeterpreis zu teuer oder fair ist, zeigt erst der Kontext aus Lage, Baujahr, Energieeffizienz, Wohnfläche, Ausstattung, Hausgeld und Kaufnebenkosten. Anfang 2026 lagen die Durchschnittspreise in Deutschland bei rund 3.520 €/m² für Eigentumswohnungen und 3.009 €/m² für Einfamilienhäuser im Bestand. Rechnen Sie immer die Gesamtinvestition inklusive Nebenkosten und Sanierung.',
     readTime: '9 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/19904351/pexels-photo-19904351.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/19904351.jpg',
     faq: [
       { question: 'Was ist ein guter Quadratmeterpreis 2026?', answer: 'Der Bundesdurchschnitt lag Anfang 2026 bei rund 3.520 €/m² für Eigentumswohnungen und 3.009 €/m² für Bestands-Einfamilienhäuser. Aussagekräftig ist aber nur der lokale Vergleich: In München werden über 9.000 €/m² aufgerufen, in Teilen Sachsen-Anhalts unter 1.200 €/m².' },
       { question: 'Warum ist ein niedriger Quadratmeterpreis nicht automatisch günstiger?', answer: 'Weil Sanierungskosten und Heizkosten dazukommen. Beispiel: 3.733 €/m² für eine Wohnung von 1968 mit Klasse F und 45.000 € Sanierungsbedarf ergeben real 4.333 €/m² plus über 1.000 € Mehr-Heizkosten pro Jahr — über 20 Jahre ist der nominell teurere Neubau die bessere Investition.' },
@@ -2306,7 +2306,7 @@ export const BLOG_POSTS: BlogMeta[] = [
     kurzantwort: 'Ein Exposé prüfen Sie in dieser Reihenfolge: Eckdaten und Wohnfläche kontrollieren, den Quadratmeterpreis mit der Region vergleichen, Energieausweis und Heizung bewerten, Maklersprache auf konkrete Fakten abklopfen und die Kaufnebenkosten einrechnen. Bei Eigentumswohnungen kommen Hausgeld, Rücklage und WEG-Protokolle hinzu, bei Häusern Grundbuch, Baulasten und Erschließung. Fehlende Angaben fragen Sie vor der Besichtigung beim Verkäufer nach.',
     readTime: '10 Min',
     tags: ['Kaufratgeber'],
-    image: 'https://images.pexels.com/photos/7821675/pexels-photo-7821675.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+    image: '/blog-img/7821675.jpg',
     faq: [
       { question: 'Was sollte ein vollständiges Immobilien-Exposé enthalten?', answer: 'Mindestens: Wohnfläche nach Wohnflächenverordnung, Grundstücksgröße bei Häusern, Zimmeranzahl, Baujahr und gegebenenfalls Sanierungsjahr, Kaufpreis sowie Energieausweis mit Effizienzklasse. Fehlt der Energieausweis, ist das bereits ein Warnsignal, denn er ist im Inserat gesetzlich vorgeschrieben. Fehlende Angaben sollten Sie vor der Besichtigung aktiv einfordern.' },
       { question: 'Wie erkenne ich, ob der Preis im Exposé fair ist?', answer: 'Teilen Sie den Kaufpreis durch die Wohnfläche und vergleichen Sie den Quadratmeterpreis mit ähnlichen Angeboten in derselben Lage und dem Bodenrichtwert. Anfang 2026 lag der Bundesdurchschnitt bei rund 3.520 €/m² für Eigentumswohnungen und 3.009 €/m² für Bestands-Einfamilienhäuser, regional mit enormer Spanne von unter 1.500 bis über 10.000 €/m².' },

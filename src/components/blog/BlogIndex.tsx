@@ -99,7 +99,7 @@ export function PostCard({ post, postIndex, onNavigate }: { post: BlogMeta; post
           {post.image ? (
             <AiImage
               /* Pexels-CDN skaliert serverseitig: kleine Karten-Variante statt 1200px (~73 KB → ~15 KB) */
-              src={post.image.replace('h=627', 'h=314').replace('w=1200', 'w=600')}
+              src={post.image.replace('.jpg', '-680.jpg')}
               alt={post.title}
               ai={post.aiImage}
               width={400}
