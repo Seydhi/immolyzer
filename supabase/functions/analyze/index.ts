@@ -1446,16 +1446,25 @@ function recomputeFinances(result: Record<string, unknown>, opts?: unknown): voi
         if (/nicht im (hausgeld|wohngeld)|zusätzlich zum (hausgeld|wohngeld)|nicht (über|durch) (das )?(hausgeld|wohngeld)/i.test(pos)) return false
         return /im (hausgeld|wohngeld) (bereits )?enthalten|bereits im (hausgeld|wohngeld)|(über|durch) (das )?(hausgeld|wohngeld)[^)]{0,60}(abgedeckt|gedeckt|abgerechnet)/i.test(pos)
       }
+      const jahre = zeilen.map((p) => parseEuroAmount(p?.betragJahr))
       let monat = 0
+      let jahrSpalte = 0
+      let gezaehlt = 0
       let ausgenommen = 0
       zeilen.forEach((p, i) => {
-        if (enthalten(p)) ausgenommen++
-        else monat += betraege[i] as number
+        if (enthalten(p)) { ausgenommen++; return }
+        gezaehlt++
+        monat += betraege[i] as number
+        jahrSpalte += jahre[i] ?? NaN
       })
+      // Beide Spalten sollen beim Nachaddieren aufgehen (Audit Dez. 2026: 8.181 € addiert,
+      // 8.172 € ausgewiesen). Die Jahresspalte gilt, solange sie nur um Rundung von Monat × 12
+      // abweicht (höchstens 6 € je Zeile), sonst zählt weiterhin Monat × 12.
+      const jahr = Math.abs(jahrSpalte - monat * 12) <= gezaehlt * 6 ? jahrSpalte : monat * 12
       const alt = gk.laufendeKostenGesamt as Record<string, unknown> | undefined
       merke(alt?.monat, monat, CTX_LAUFEND)
-      merke(alt?.jahr, monat * 12, CTX_LAUFEND)
-      gk.laufendeKostenGesamt = { monat: formatEuro(monat), jahr: formatEuro(monat * 12) }
+      merke(alt?.jahr, jahr, CTX_LAUFEND)
+      gk.laufendeKostenGesamt = { monat: formatEuro(monat), jahr: formatEuro(jahr) }
       if (ausgenommen > 0) {
         gk.laufendeKostenGesamt.hinweis = `Summe ohne ${ausgenommen} Aufschlüsselungs-Position${ausgenommen === 1 ? '' : 'en'}, die bereits im Hausgeld enthalten ${ausgenommen === 1 ? 'ist' : 'sind'} (keine Doppelzählung).`
       }
