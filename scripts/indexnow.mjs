@@ -34,24 +34,23 @@ const urlList = pfade.length
       ...Object.keys(alt).filter((u) => !(u in live)), // entfernt oder weitergeleitet
     ]
 
+// Kein process.exit(): unter Windows bricht Node sonst mit offenen Verbindungen ab.
 if (urlList.length === 0) {
   console.log('IndexNow: keine Änderungen seit der letzten Meldung.')
-  process.exit(0)
-}
-if (dry) {
+} else if (dry) {
   console.log(`IndexNow (Probelauf): ${urlList.length} URLs\n${urlList.join('\n')}`)
-  process.exit(0)
+} else {
+  const res = await fetch('https://api.indexnow.org/indexnow', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList }),
+  })
+  // 200 = verarbeitet, 202 = angenommen (Schlüsselprüfung folgt)
+  console.log(`IndexNow: ${urlList.length} geänderte URLs gemeldet → HTTP ${res.status} ${res.statusText}`)
+  if (res.status !== 200 && res.status !== 202) {
+    console.error(await res.text())
+    process.exitCode = 1
+  } else if (!pfade.length) {
+    writeFileSync(STATE, JSON.stringify(live, null, 1) + '\n')
+  }
 }
-
-const res = await fetch('https://api.indexnow.org/indexnow', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList }),
-})
-// 200 = verarbeitet, 202 = angenommen (Schlüsselprüfung folgt)
-console.log(`IndexNow: ${urlList.length} geänderte URLs gemeldet → HTTP ${res.status} ${res.statusText}`)
-if (res.status !== 200 && res.status !== 202) {
-  console.error(await res.text())
-  process.exit(1)
-}
-if (!pfade.length) writeFileSync(STATE, JSON.stringify(live, null, 1) + '\n')
