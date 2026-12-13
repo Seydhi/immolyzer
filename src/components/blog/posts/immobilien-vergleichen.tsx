@@ -5,7 +5,7 @@ export default function ImmobilienVergleichen() {
         Sie haben drei Immobilien in der engeren Auswahl. Die eine ist günstiger, die andere hat den besseren Energieausweis, die dritte liegt näher am Arbeitsplatz. Wie vergleichen Sie objektiv? Die meisten Käufer entscheiden nach Bauchgefühl — und bereuen es später. Denn ein sinnvoller Immobilienvergleich braucht mehr als den Kaufpreis und ein gutes Foto.
       </p>
       <p>
-        In diesem Ratgeber zeigen wir, welche Kennzahlen tatsächlich vergleichbar sind, wo typische Denkfehler lauern und wie Sie aus Einzelwerten eine belastbare Gesamteinschätzung ableiten. Wer beim Vergleich ein einzelnes „Schnäppchen" entdeckt, sollte vorher <a href="/blog/quadratmeterpreis-bewerten">Quadratmeterpreis bewerten</a> und <a href="/blog/daten-statt-bauchgefuehl">Daten statt Bauchgefühl</a> lesen.
+        In diesem Ratgeber zeigen wir, welche Kennzahlen tatsächlich vergleichbar sind, wo typische Denkfehler lauern und wie Sie aus Einzelwerten eine belastbare Gesamteinschätzung ableiten. Wer beim Vergleich ein einzelnes „Schnäppchen" entdeckt, sollte vorher <a href="/blog/quadratmeterpreis-bewerten">Quadratmeterpreis bewerten</a> und <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a> lesen.
       </p>
 
       <h2>Warum der Kaufpreis allein nicht vergleichbar ist</h2>
@@ -49,7 +49,7 @@ export default function ImmobilienVergleichen() {
         </tbody>
       </table>
       <p>
-        Der Unterschied schrumpft von scheinbar 60.000 € auf tatsächlich 85 €/m². Die vermeintlich günstigere Wohnung A ist fast genauso teuer — bei schlechterem Zustand.
+        Nach dem Kaufpreis liegen die Wohnungen 557 € pro Quadratmeter auseinander, nach der Gesamtinvestition nur noch 85 €. Die vermeintlich günstigere Wohnung A ist fast genauso teuer, aber in schlechterem Zustand.
       </p>
 
       <h3>3. Monatliche Gesamtbelastung</h3>
@@ -65,7 +65,7 @@ export default function ImmobilienVergleichen() {
 
       <h3>4. Energiekennwert (kWh/m²a)</h3>
       <p>
-        Der Energiekennwert ist eine der wenigen Kennzahlen die direkt zwischen Objekten vergleichbar ist — vorausgesetzt, es handelt sich um denselben Ausweistyp (beide Verbrauch oder beide Bedarf). Bei unterschiedlichen Typen ist der Vergleich eingeschränkt.
+        Der Energiekennwert ist eine der wenigen Kennzahlen, die direkt zwischen Objekten vergleichbar sind. Voraussetzung ist derselbe Ausweistyp (beide Verbrauch oder beide Bedarf). Achten Sie auch auf das Ausstellungsdatum: Bei Ausweisen nach neuem Recht nennt die Anzeige ab 2027 die Primärenergie statt der Endenergie. Alte und neue Werte sind dann <a href="/blog/energieausweis-2027-was-sich-aendert">nicht direkt vergleichbar</a>.
       </p>
       <p>
         Rechnen Sie den Kennwert in jährliche Heizkosten um: <strong>Wohnfläche × kWh/m²a × Energiepreis</strong>. Dann sehen Sie den Euro-Unterschied, nicht nur die Klasse.
@@ -130,6 +130,52 @@ export default function ImmobilienVergleichen() {
       <p>
         Diese Kennzahl funktioniert besonders gut beim Vergleich von Immobilien in unterschiedlichen Städten, weil sie den lokalen Mietmarkt einbezieht.
       </p>
+
+      <h2>Fünf Kennzahlen, die einzeln täuschen</h2>
+      <p>
+        Auch eine vergleichbare Kennzahl führt in die Irre, wenn Sie nur auf sie schauen. Das passiert vor allem bei diesen fünf Werten:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Kennzahl</th><th>Warum sie täuscht</th><th>Stattdessen prüfen</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Niedriger Quadratmeterpreis</td><td>Dahinter stecken oft Sanierungsstau, eine schlechte Energieklasse oder eine laute Lage.</td><td>Kennzahl 2: Gesamtinvestition pro Quadratmeter</td></tr>
+          <tr><td>Junges Baujahr</td><td>Auch in einem Haus von 2005 kann die erste Heizung fällig sein. Sie hält meist 15 bis 25 Jahre, eine Flachdachabdichtung 20 bis 30 Jahre.</td><td>Kennzahl 5: Was wurde wann zuletzt erneuert?</td></tr>
+          <tr><td>Gute Energieklasse</td><td>Die Klasse misst Energie, nicht Kosten. Strom kostet je kWh rund dreimal so viel wie Gas (<a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_345_61243.html" target="_blank" rel="noopener noreferrer">Destatis, 1. Halbjahr 2026</a>). Klasse B mit Stromheizung kann deshalb teurer sein als Klasse C mit Gas.</td><td>Energieträger, Ausweistyp und Heizkosten des letzten Jahres</td></tr>
+          <tr><td>Niedriger Kaufpreis</td><td>50.000 € Preisvorteil sind bei 300 € höheren Kosten im Monat nach rund 14 Jahren aufgebraucht.</td><td>Kennzahl 3: monatliche Gesamtbelastung</td></tr>
+          <tr><td>Große Wohnfläche</td><td>Flure zählen voll mit. Von 95 m² mit 20 m² Flur bleiben 75 m² für die Räume.</td><td><a href="/blog/grundriss-richtig-lesen">Grundriss</a> und Stellflächen</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Rechenbeispiel zum Quadratmeterpreis</h3>
+      <table>
+        <thead>
+          <tr><th></th><th>Objekt A</th><th>Objekt B</th><th>Abstand</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Kaufpreis und Wohnfläche</td><td>224.000 €, 80 m²</td><td>290.000 €, 82 m²</td><td></td></tr>
+          <tr><td>€/m² Kaufpreis</td><td>2.800 €</td><td>3.537 €</td><td>737 €</td></tr>
+          <tr><td>Nebenkosten (9 %)</td><td>20.160 €</td><td>26.100 €</td><td></td></tr>
+          <tr><td>Sanierungsbedarf</td><td>55.000 €</td><td>5.000 €</td><td></td></tr>
+          <tr><td><strong>€/m² Gesamt</strong></td><td><strong>3.740 €</strong></td><td><strong>3.916 €</strong></td><td><strong>176 €</strong></td></tr>
+        </tbody>
+      </table>
+      <p>
+        Nach dem Kaufpreis wirkt Objekt A deutlich günstiger. Mit Nebenkosten und Sanierung schrumpft der Abstand von 737 € auf 176 € pro Quadratmeter. Dafür ersparen Sie sich bei Objekt B die große Sanierung.
+      </p>
+
+      <h3>Wenn zwei Kennzahlen nicht zusammenpassen</h3>
+      <p>
+        Widersprüche zwischen zwei Werten sind ein Grund, nachzufragen:
+      </p>
+      <ul>
+        <li><strong>Hoher Quadratmeterpreis, schlechte Energieklasse:</strong> Die Sanierung ist vermutlich nicht eingepreist.</li>
+        <li><strong>Niedriger Quadratmeterpreis, angeblich guter Zustand:</strong> Lassen Sie sich Rechnungen über die Sanierungen zeigen.</li>
+        <li><strong>Junges Baujahr, hohe Heizkosten:</strong> Ein Baumangel oder ein falscher Energieausweis ist möglich.</li>
+        <li><strong>Altes Gebäude, niedriges Hausgeld:</strong> Die Rücklage ist oft zu klein. Dann droht eine Sonderumlage.</li>
+        <li><strong>Gute Lage, niedriger Preis:</strong> Fragen Sie nach Mängeln und nach Rechten Dritter im Grundbuch.</li>
+      </ul>
 
       <h2>Typische Vergleichsfehler</h2>
 

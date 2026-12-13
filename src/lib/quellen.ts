@@ -1,7 +1,7 @@
 // Stand- und Quellenangaben für Rechner- und Länderseiten.
 // STAND_ISO nur anheben, wenn die Inhalte (Steuersätze, Gebühren, Formeln) tatsächlich geprüft wurden.
-export const STAND_ISO = '2026-11-10'
-export const STAND_TEXT = '10. November 2026'
+export const STAND_ISO = '2026-12-13'
+export const STAND_TEXT = '13. Dezember 2026'
 
 export interface Quelle { label: string; url: string }
 

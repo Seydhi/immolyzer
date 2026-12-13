@@ -83,6 +83,59 @@
     display: block;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+    font-size: 0.78125rem;
+  }
+  /* Lange Wörter in Zellen trennen: Ohne Silbentrennung waren 108 von 225 Tabellen
+     breiter als der Bildschirm und die letzte Spalte blieb unsichtbar. */
+  .prose-immo th, .prose-immo td {
+    padding: 0.45rem 0.375rem;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+}
+
+/* Breite Tabellen werden am Handy zu Karten: eine Zeile = ein Block, jede Zelle mit Beschriftung
+   aus data-label. Nur am Bildschirm, der PDF-Druck behält die Tabelle. */
+@media screen and (max-width: 639.98px) {
+  .karten-handy, .karten-handy tbody { display: block; min-width: 0; }
+  .karten-handy thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .karten-handy tr { display: block; padding: 0.75rem 0.875rem; }
+  .karten-handy td {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.125rem 0;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+  }
+  .prose-immo .karten-handy tr { border: 1px solid #e5e5e0; border-bottom-width: 0; }
+  .prose-immo .karten-handy tr:last-child { border-bottom-width: 1px; }
+  .karten-handy td::before {
+    content: attr(data-label);
+    flex: 0 0 6.75rem;
+    color: var(--color-ink-light);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+  }
+  .karten-handy td:first-child {
+    display: block;
+    padding-bottom: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .karten-handy td:first-child::before { content: none; }
+  .karten-handy td:first-child[data-label]::before {
+    content: attr(data-label) ' ';
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
   }
 }
 

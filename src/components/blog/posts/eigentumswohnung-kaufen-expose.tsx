@@ -64,7 +64,7 @@ export default function EigentumswohnungKaufenExpose() {
       </p>
       <ul>
         <li><strong>Geplante Sanierungen:</strong> Dachsanierung in 2 Jahren? Heizungstausch? Fassadendämmung? Die Kosten werden als Sonderumlage auf alle Eigentümer verteilt.</li>
-        <li><strong>Beschlossene Sonderumlagen:</strong> Bereits beschlossen aber noch nicht bezahlt? Die Zahlungspflicht geht auf den neuen Eigentümer über.</li>
+        <li><strong>Beschlossene Sonderumlagen:</strong> Schon beschlossen, aber noch nicht bezahlt? Wird die Umlage erst fällig, wenn Sie im Grundbuch stehen, zahlen Sie. Regeln Sie im Kaufvertrag, wer welchen Teil übernimmt.</li>
         <li><strong>Streitigkeiten:</strong> Klagen gegen die Verwaltung, gegen einzelne Eigentümer, gegen Beschlüsse — all das zeigt die Qualität der Gemeinschaft.</li>
         <li><strong>Zahlungsrückstände:</strong> Eigentümer die ihr Hausgeld nicht zahlen, belasten die gesamte Gemeinschaft.</li>
         <li><strong>Verwalterwechsel:</strong> Häufiger Wechsel deutet auf Probleme hin.</li>
@@ -138,7 +138,7 @@ export default function EigentumswohnungKaufenExpose() {
         <li><strong>DIN 277 vs. WoFlV:</strong> DIN 277 ergibt 10–15 % mehr Fläche. Wenn im Exposé 95 m² steht, fragen Sie welche Berechnung zugrunde liegt.</li>
       </ul>
       <p>
-        Fordern Sie immer die Wohnflächenberechnung an und gleichen Sie sie mit der Teilungserklärung ab. Abweichungen über 10 % sind rechtlich relevant.
+        Fordern Sie immer die Wohnflächenberechnung an und gleichen Sie sie mit der Teilungserklärung ab. Lassen Sie die Fläche außerdem in den Kaufvertrag aufnehmen: Eine Angabe, die nur im Exposé steht, gilt <a href="/blog/wohnflaeche-richtig-einordnen">in aller Regel nicht als vereinbart</a>.
       </p>
 
       <h2>Stellplatz und Keller</h2>

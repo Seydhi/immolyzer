@@ -2,10 +2,10 @@ export default function LagebewertungHauskauf() {
   return (
     <>
       <p>
-        Im Exposé steht "begehrte Lage" oder "ruhiges Wohnviertel". Doch was bedeutet das konkret? Die Lage ist der wichtigste Wertfaktor einer Immobilie — sie bestimmt bis zu 60 % des Kaufpreises und lässt sich im Gegensatz zu Zustand oder Ausstattung nicht verändern. Trotzdem verlassen sich viele Käufer auf den Stadtteilnamen oder die Beschreibung des Maklers, ohne die Mikrolage tatsächlich zu prüfen.
+        Im Exposé steht "begehrte Lage" oder "ruhiges Wohnviertel". Doch was bedeutet das konkret? Die Lage ist der wichtigste Wertfaktor einer Immobilie und lässt sich im Gegensatz zu Zustand oder Ausstattung nicht verändern. Trotzdem verlassen sich viele Käufer auf den Stadtteilnamen oder die Beschreibung des Maklers, ohne die Mikrolage tatsächlich zu prüfen.
       </p>
       <p>
-        Dieser Ratgeber zeigt, welche Lagefaktoren wirklich zählen, wo Exposé-Sprache und Realität auseinanderklaffen und wie Sie die Lage einer Immobilie systematisch bewerten. Für die Alltagstauglichkeit ergänzt <a href="/blog/infrastruktur-pruefen">Infrastruktur rund um die Immobilie prüfen</a> diesen Beitrag. Den größeren Zusammenhang zeigt <a href="/blog/immobilie-bewerten-leitfaden">wie Sie ein Immobilienangebot richtig bewerten</a>.
+        Dieser Ratgeber zeigt, welche Lagefaktoren wirklich zählen, wo Exposé-Sprache und Realität auseinanderklaffen und wie Sie die Lage einer Immobilie systematisch bewerten. Für die Alltagstauglichkeit kommen Ärzte, Arbeitsweg und Freizeit dazu, gewichtet nach Ihrer Lebenssituation. Den größeren Zusammenhang zeigt <a href="/blog/immobilie-bewerten-leitfaden">wie Sie ein Immobilienangebot richtig bewerten</a>.
       </p>
 
       <h2>Makrolage vs. Mikrolage: Zwei verschiedene Welten</h2>
@@ -129,6 +129,29 @@ export default function LagebewertungHauskauf() {
         In ländlichen Gebieten kann die Internetversorgung ein echter Dealbreaker sein — besonders wenn Sie auf Homeoffice angewiesen sind.
       </p>
 
+      <h2>Infrastruktur im Alltag: Ärzte, Arbeitsweg, Freizeit</h2>
+      <p>
+        "Gute Infrastruktur" im Exposé sagt nichts Konkretes. Prüfen Sie diese drei Punkte selbst.
+      </p>
+
+      <h3>Ärztliche Versorgung</h3>
+      <p>
+        Mit dem Alter wird dieser Punkt wichtiger. Auf dem Land kann die Versorgung lückenhaft sein, vor allem bei Fachärzten. Messen Sie die Fahrzeit zu Hausarzt, Kinderarzt, Zahnarzt und zur nächsten Notaufnahme. Haus- und Fachärzte in der Umgebung zeigt die Arztsuche der Kassenärztlichen Vereinigungen unter 116117.de.
+      </p>
+
+      <h3>Arbeitsweg und Pendelkosten</h3>
+      <p>
+        Prüfen Sie die Fahrzeit im Routenplaner mit Abfahrt am Montag um 7:30 Uhr, nicht am Sonntagnachmittag. Rechnen Sie Hin- und Rückweg zusammen. Mit dem Auto zählen auch Stau und Parkplatzsuche, mit Bus und Bahn Umstiege und Takt.
+      </p>
+      <p>
+        <strong>Rechenbeispiel:</strong> 25 km einfache Strecke mit dem Auto sind 50 km am Tag. Bei 220 Arbeitstagen und angenommenen 0,35 € je Kilometer für Sprit und Verschleiß kostet das 3.850 € im Jahr. Dazu kommen 200 bis 300 Stunden Fahrzeit. Eine Immobilie, die 10 km näher liegt, spart 1.540 € im Jahr. Ist sie 30.000 € teurer, dauert es ohne Zinsen und Steuern gerechnet gut 19 Jahre, bis die Fahrtkosten den Aufpreis ausgleichen. Für den kürzeren Weg spricht also eher die gewonnene Zeit als das gesparte Geld.
+      </p>
+
+      <h3>Freizeit und Erholung</h3>
+      <p>
+        Messen Sie die Wege zu den Orten, die Sie wirklich nutzen: Park, Wald, See, Sportverein, Schwimmbad, Spielplatz, Restaurants. Ein Park in Laufweite ist vor allem in der Innenstadt ein Plus.
+      </p>
+
       <h2>Exposé-Sprache vs. Realität: Typische Diskrepanzen</h2>
       <table>
         <thead>
@@ -164,6 +187,29 @@ export default function LagebewertungHauskauf() {
         <li>Baurecht: Was dürfen Nachbarn auf ihrem Grundstück bauen?</li>
         <li>Breitband: In ländlichen Lagen oft kritisch</li>
       </ul>
+
+      <h2>Welche Lagefaktoren für wen zählen</h2>
+      <p>
+        Nicht jeder Faktor ist für alle gleich wichtig. Die Tabelle gibt eine grobe Orientierung:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Faktor</th><th>Singles und Paare</th><th>Familien</th><th>Ältere Käufer</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>ÖPNV</td><td>Sehr wichtig</td><td>Wichtig</td><td>Sehr wichtig</td></tr>
+          <tr><td>Supermarkt</td><td>Wichtig</td><td>Wichtig</td><td>Sehr wichtig, zu Fuß</td></tr>
+          <tr><td>Schulen und Kitas</td><td>Für den Wiederverkauf</td><td>Sehr wichtig</td><td>Für den Wiederverkauf</td></tr>
+          <tr><td>Ärzte</td><td>Normal</td><td>Kinderarzt wichtig</td><td>Sehr wichtig</td></tr>
+          <tr><td>Grünflächen</td><td>Wichtig</td><td>Sehr wichtig</td><td>Sehr wichtig</td></tr>
+          <tr><td>Gastronomie und Kultur</td><td>Sehr wichtig</td><td>Normal</td><td>Normal</td></tr>
+          <tr><td>Schnelles Internet</td><td>Sehr wichtig</td><td>Wichtig</td><td>Normal</td></tr>
+          <tr><td>Stellplatz</td><td>Wichtig</td><td>Sehr wichtig</td><td>Wichtig</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Gewichten Sie nach Ihrem eigenen Alltag. Denken Sie aber an den Wiederverkauf: Dann zählt, was andere Käufer suchen. Was Familien im Einzelnen brauchen, zeigt <a href="/blog/immobilienkauf-mit-familie">Immobilienkauf mit Familie</a>.
+      </p>
 
       <h2>Praktische Checkliste: Lage bewerten in 30 Minuten</h2>
       <ol>

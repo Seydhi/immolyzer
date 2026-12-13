@@ -1,250 +1,118 @@
 export default function FristenImmobilienkauf() {
   return (
     <>
-      <p>
-        Beim Immobilienkauf scheitern mehr Käufe an verpassten Fristen als an unerwarteten Mängeln. Eine zu spät eingereichte Finanzierungsunterlage, ein nicht rechtzeitig angeforderter Grundbuchauszug, eine übersehene Zahlungsfrist nach Notartermin — und aus einem strukturierten Kauf wird plötzlich eine Kette aus Mahnungen, Nachträgen und Mehrkosten. Gleichzeitig sind die meisten Fristen beim Immobilienkauf vorhersehbar, sobald man weiß, wann welches Dokument fällig ist und welches Zeitfenster dahinter steht.
-      </p>
-      <p>
-        Dieser Ratgeber zeigt die wichtigsten Fristen und Unterlagen im Kaufprozess in chronologischer Reihenfolge, erklärt die typischen Fallen und gibt ein praktikables System an die Hand, mit dem auch Erstkäufer den Überblick behalten. Welche Dokumente inhaltlich zu prüfen sind, behandelt ergänzend <a href="/blog/unterlagen-vor-immobilienkauf">Vor dem Immobilienkauf Unterlagen prüfen</a>; den übergeordneten Ablauf strukturiert <a href="/blog/hauskauf-mit-system">Hauskauf mit System</a>.
-      </p>
+      <p>Beim Hauskauf laufen drei Arten von Fristen. Manche stehen im Gesetz, manche im Kaufvertrag, und manche sind nur Erfahrungswerte. Teuer wird es bei den ersten beiden: Wer sie verpasst, zahlt Zinsen oder verliert Rechte.</p>
+      <p>Hier stehen die zwölf wichtigsten Fristen, ungefähr in der Reihenfolge, in der sie auf Sie zukommen. Wie der Kauf insgesamt abläuft, zeigt der <a href="/blog/hauskauf-ablauf-leitfaden">Leitfaden zum Ablauf des Hauskaufs</a>.</p>
 
-      <h2>Warum Fristen beim Immobilienkauf den größten Unterschied machen</h2>
-      <p>
-        Ein Immobilienkauf ist keine einzelne Transaktion, sondern eine Kette aus rund zwei Dutzend miteinander verknüpften Schritten. Jeder Schritt hat eine eigene Frist — und viele Fristen sind voneinander abhängig. Verzögert sich die Finanzierungsbestätigung, rutscht der Notartermin. Verschiebt sich der Notartermin, verlängert sich die Zahlungsfrist. Fehlt ein Dokument beim Notar, platzt unter Umständen die Beurkundung.
-      </p>
-      <p>
-        Die Folge sind nicht nur Ärger und Zeitverlust, sondern oft konkrete Kosten: Bereitstellungszinsen der Bank, verlängerte Zwischenmieten, nachträglich eingekaufte Sachverständige, neu bestellte Notartermine. Wer die Fristen im Blick hat, spart nicht nur Nerven — sondern schnell vierstellige Beträge.
-      </p>
+      <h2>Alle Fristen beim Hauskauf in einer Tabelle</h2>
+      <table>
+        <thead>
+          <tr><th>Was</th><th>Frist</th><th>Wer sie festlegt</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Darlehensvertrag widerrufen</td><td>14 Tage</td><td>Gesetz (§ 355 BGB)</td></tr>
+          <tr><td>Vertragsentwurf prüfen, Kauf vom Unternehmer</td><td>in der Regel 2 Wochen vor der Beurkundung</td><td>Gesetz (§ 17 Abs. 2a BeurkG)</td></tr>
+          <tr><td>Vertragsentwurf prüfen, Kauf von privat</td><td>keine feste Frist, 2 Wochen sind sinnvoll</td><td>Absprache mit dem Notar</td></tr>
+          <tr><td>Vorkaufsrecht der Gemeinde (nur Haus und Grundstück)</td><td>bis zu 3 Monate</td><td>Gesetz (§ 28 BauGB)</td></tr>
+          <tr><td>Kaufpreis zahlen</td><td>meist 10 bis 14 Tage nach der Fälligkeitsmitteilung</td><td>Kaufvertrag</td></tr>
+          <tr><td>Grunderwerbsteuer zahlen</td><td>1 Monat nach Bekanntgabe des Bescheids</td><td>Gesetz (§ 15 GrEStG)</td></tr>
+          <tr><td>Eigene Mietwohnung kündigen</td><td>knapp 3 Monate</td><td>Gesetz (§ 573c BGB)</td></tr>
+          <tr><td>Wohnsitz ummelden</td><td>2 Wochen nach dem Einzug</td><td>Gesetz (§ 17 BMG)</td></tr>
+          <tr><td>Gebäudeversicherung des Verkäufers kündigen</td><td>1 Monat nach dem Eigentumserwerb</td><td>Gesetz (§ 96 VVG)</td></tr>
+          <tr><td>Geschossdecke und Rohre dämmen</td><td>2 Jahre ab dem Eigentumsübergang</td><td>Gesetz (§§ 35 und 69 GModG)</td></tr>
+          <tr><td>Kauf wegen arglistiger Täuschung anfechten</td><td>1 Jahr ab der Entdeckung</td><td>Gesetz (§ 124 BGB)</td></tr>
+          <tr><td>Mängel am Gebäude geltend machen</td><td>5 Jahre ab der Übergabe, wenn die Haftung nicht ausgeschlossen ist</td><td>Gesetz (§ 438 BGB)</td></tr>
+        </tbody>
+      </table>
 
-      <h2>Die zwölf wichtigsten Fristen im chronologischen Ablauf</h2>
+      <h2>Vor dem Notartermin</h2>
 
-      <h3>1. Reaktion auf das Exposé</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 24 bis 72 Stunden. <strong>Was passiert:</strong> Makler und Verkäufer sortieren eingehende Anfragen in der Regel in der ersten Woche. Wer sich später meldet, landet häufig hinter bereits gesetzten Besichtigungsterminen. Bei gesuchten Objekten entscheiden die ersten 48 Stunden.
-      </p>
+      <h3>Finanzierung: erst die Zusage, dann der Notar</h3>
+      <p>Bis zur verbindlichen Zusage dauert es je nach Bank etwa ein bis vier Wochen, sobald alle Unterlagen vorliegen. Vereinbaren Sie den Notartermin erst, wenn Sie die Zusage schriftlich haben. Mit der Beurkundung schulden Sie den Kaufpreis, auch wenn die Bank später ablehnt.</p>
+      <p>Den Darlehensvertrag können Sie 14 Tage lang widerrufen (<a href="https://www.gesetze-im-internet.de/bgb/__355.html" target="_blank" rel="noopener noreferrer">§ 355 BGB</a>). Unterschreiben Sie ihn möglichst kurz vor dem Notartermin. Platzt der Kauf in dieser Zeit, kommen Sie aus dem Darlehen wieder heraus.</p>
 
-      <h3>2. Anforderung vollständiger Unterlagen</h3>
-      <p>
-        <strong>Zeitfenster:</strong> sofort nach der Besichtigung, spätestens drei bis fünf Werktage danach. <strong>Was passiert:</strong> Energieausweis, Grundriss, Wohnflächenberechnung, bei Wohnungen Teilungserklärung, WEG-Protokolle und Hausgeldabrechnung. Viele Verkäufer reichen Unterlagen nur auf Nachfrage nach — und brauchen dafür teils ein bis zwei Wochen. Wer später dran ist, verliert Zeit im Entscheidungsprozess.
-      </p>
+      <h3>Vertragsentwurf: zwei Wochen zum Prüfen</h3>
+      <p>Die bekannte Zwei-Wochen-Frist gilt nicht für jeden Kauf. Das Gesetz sieht sie nur vor, wenn Sie als Verbraucher von einem Unternehmer kaufen, zum Beispiel von einem Bauträger. Dann soll Ihnen der Entwurf in der Regel zwei Wochen vor der Beurkundung vorliegen (<a href="https://www.gesetze-im-internet.de/beurkg/__17.html" target="_blank" rel="noopener noreferrer">§ 17 Absatz 2a BeurkG</a>).</p>
+      <p>Beim Kauf von privat gibt es keine feste Frist. Nehmen Sie sich die zwei Wochen trotzdem, und sagen Sie das dem Notariat gleich, wenn der Termin vergeben wird. Drängt der Makler, können Sie den <a href="/blog/hauskauf-absagen-vor-notartermin">Notartermin verschieben oder absagen</a>. Worauf es im Entwurf ankommt, steht in <a href="/blog/kaufvertrag-immobilie-pruefen">Kaufvertrag prüfen</a>.</p>
 
-      <h3>3. Finanzierungsanfrage bei der Bank</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 5 bis 15 Werktage für eine belastbare Finanzierungsbestätigung. <strong>Was passiert:</strong> Eine erste Finanzierungszusage gibt es oft binnen 24 Stunden, eine formale Bestätigung mit konkreten Konditionen dauert länger. Verkäufer erwarten in der Regel eine schriftliche Finanzierungsbestätigung, bevor sie das Objekt reservieren. Ohne Bestätigung kein Notartermin.
-      </p>
+      <h3>Unterlagen: gleich nach der Besichtigung anfordern</h3>
+      <p>Eine gesetzliche Frist gibt es hier nicht, aber manche Papiere brauchen Wochen. Fordern Sie sie direkt nach der ersten Besichtigung schriftlich an und nennen Sie ein Datum. Welche Dokumente Sie für Haus oder Wohnung brauchen, zeigt die <a href="/blog/unterlagen-vor-immobilienkauf">Checkliste zu den Unterlagen beim Hauskauf</a>.</p>
+      <p>Den <a href="/blog/grundbuch-lesen">Grundbuchauszug</a> besorgt meist der Verkäufer oder der Makler. Selbst bekommen Sie ihn nur, wenn Sie ein berechtigtes Interesse darlegen (<a href="https://www.gesetze-im-internet.de/gbo/__12.html" target="_blank" rel="noopener noreferrer">§ 12 GBO</a>). Der Notar sieht vor der Beurkundung selbst im Grundbuch nach.</p>
 
-      <h3>4. Grundbuchauszug einholen</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 1 bis 10 Werktage — je nach Grundbuchamt und Bundesland. <strong>Was passiert:</strong> Online-Zugänge liefern einen einfachen Auszug innerhalb von Stunden, beglaubigte Auszüge dauern länger. Der Auszug ist für die Bank und den Notar Pflicht. Wer ihn zu spät anfordert, verzögert den gesamten Ablauf.
-      </p>
+      <h3>Vollmacht: vorher mit dem Notariat klären</h3>
+      <p>Kann einer der Käufer nicht zum Termin kommen, braucht er eine Vollmacht. Fragen Sie das Notariat früh, in welcher Form. Fehlt sie am Tag der Beurkundung, kann er den Vertrag auch nachträglich genehmigen. Bis dahin ist der Kauf aber nicht wirksam.</p>
 
-      <h3>5. Notarielle Kaufvertrags-Entwurf-Prüfung</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 14 Tage vor dem Beurkundungstermin — gesetzliche Regelfrist bei Verträgen mit Verbrauchern. <strong>Was passiert:</strong> Der Notar muss dem Käufer den Vertragsentwurf mindestens zwei Wochen vor der Beurkundung zur Verfügung stellen. Diese Frist schützt den Käufer vor Überrumpelung. Ein kürzerer Vorlauf ist zwar möglich, aber rechtlich kritisch und selten ratsam.
-      </p>
+      <h2>Vom Notartermin bis zur Zahlung</h2>
+      <p>Zwischen Notartermin und Übergabe liegen meist vier bis acht Wochen. In dieser Zeit lässt der Notar die Vormerkung für Sie eintragen, besorgt die Löschungsunterlagen für alte Grundschulden und fragt die Gemeinde nach ihrem Vorkaufsrecht. Die Gemeinde hat dafür bis zu drei Monate Zeit (<a href="https://www.gesetze-im-internet.de/bbaug/__28.html" target="_blank" rel="noopener noreferrer">§ 28 BauGB</a>). Bei Eigentumswohnungen gibt es dieses Recht nicht. Wann es sonst besteht, erklärt der Ratgeber zum <a href="/blog/vorkaufsrecht-gemeinde-milieuschutz">Vorkaufsrecht der Gemeinde</a>.</p>
+      <p>Auch ein Mieter kann ein Vorkaufsrecht haben, wenn seine Wohnung erst nach seinem Einzug in Eigentum umgewandelt wurde. Er muss sich innerhalb von zwei Monaten entscheiden, nachdem er den Inhalt des Kaufvertrags erfahren hat (<a href="https://www.gesetze-im-internet.de/bgb/__577.html" target="_blank" rel="noopener noreferrer">§ 577</a> und <a href="https://www.gesetze-im-internet.de/bgb/__469.html" target="_blank" rel="noopener noreferrer">§ 469 BGB</a>).</p>
 
-      <h3>6. Vollmachten und Erklärungen einreichen</h3>
-      <p>
-        <strong>Zeitfenster:</strong> spätestens 3 bis 5 Werktage vor dem Notartermin. <strong>Was passiert:</strong> Kauft ein Ehepaar gemeinsam oder handelt ein Käufer über eine Vollmacht, müssen entsprechende Dokumente beglaubigt vorliegen. Fehlt eine Vollmacht am Tag der Beurkundung, findet der Termin nicht statt.
-      </p>
-
-      <h3>7. Eintragung der Auflassungsvormerkung</h3>
-      <p>
-        <strong>Zeitfenster:</strong> wird nach Beurkundung durch den Notar veranlasst, Eintragung im Grundbuch dauert 2 bis 8 Wochen. <strong>Was passiert:</strong> Die Vormerkung sichert den Käufer gegen einen Zweitverkauf oder Zwangsversteigerung. Erst nach Eintragung wird regelmäßig die Fälligkeitsvoraussetzung für den Kaufpreis geschaffen.
-      </p>
-
-      <h3>8. Kaufpreisfälligkeit</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 10 bis 20 Werktage nach Erhalt der notariellen Fälligkeitsmitteilung. <strong>Was passiert:</strong> Der Notar bestätigt schriftlich, dass alle Voraussetzungen erfüllt sind (Auflassungsvormerkung eingetragen, Löschung bestehender Belastungen sichergestellt, Genehmigungen vorhanden). Ab Zugang dieser Mitteilung läuft die im Vertrag vereinbarte Zahlungsfrist — üblicherweise 10 bis 20 Werktage. Versäumnis bedeutet Verzugszinsen ab dem ersten Tag.
-      </p>
-
-      <h3>9. Grunderwerbsteuer bezahlen</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 4 Wochen nach Erhalt des Steuerbescheids. <strong>Was passiert:</strong> Das Finanzamt verschickt den Bescheid in der Regel 4 bis 10 Wochen nach der Beurkundung. Die Steuer ist innerhalb eines Monats nach Bescheid-Zugang fällig. Erst nach Zahlung stellt das Finanzamt die Unbedenklichkeitsbescheinigung aus — ohne die erfolgt keine Umschreibung im Grundbuch.
-      </p>
-
-      <h3>10. Eintragung der Grundschuld für die Bank</h3>
-      <p>
-        <strong>Zeitfenster:</strong> parallel zur Kaufabwicklung, Auszahlung durch die Bank nur gegen vorliegende Grundschuldbestellung. <strong>Was passiert:</strong> Ohne eingetragene oder zumindest zur Eintragung eingereichte Grundschuld zahlt keine Bank den Kaufpreis aus. Die Grundschuldbestellung erfolgt zeitgleich mit der Beurkundung beim Notar.
-      </p>
-
-      <h3>11. Übergabetermin und Nebenkosten-Übergang</h3>
-      <p>
-        <strong>Zeitfenster:</strong> in der Regel nach vollständiger Kaufpreiszahlung, oft binnen 1 bis 2 Wochen. <strong>Was passiert:</strong> Schlüsselübergabe, Zählerstände-Protokoll, Übergang der Versicherungspflicht, Ummeldung bei Versorgern. Ab dem Übergabetermin haftet der Käufer für Schäden — und zahlt Hausgeld, Grundsteuer und Versorgungskosten.
-      </p>
-
-      <h3>12. Umschreibung im Grundbuch</h3>
-      <p>
-        <strong>Zeitfenster:</strong> 2 bis 6 Monate nach Beurkundung. <strong>Was passiert:</strong> Erst mit der Umschreibung wird der Käufer rechtlich Eigentümer. Bis dahin steht lediglich die Auflassungsvormerkung im Grundbuch. Banken, Versicherungen und Behörden verlangen teilweise den aktualisierten Grundbuchauszug.
-      </p>
-
-      <h2>Unterlagen-Matrix: Was wann vorliegen muss</h2>
-      <p>
-        Wer im Kaufprozess den Überblick behalten will, sollte die Unterlagen nicht einzeln, sondern in drei Zeitblöcken denken.
-      </p>
-
-      <h3>Block A — vor der Kaufentscheidung</h3>
+      <h3>Kaufpreis: meist 10 bis 14 Tage Zeit</h3>
+      <p>Zahlen Sie nie vor der Fälligkeitsmitteilung des Notars. Sie bestätigt, dass Ihr Erwerb gesichert ist. Erst wenn sie bei Ihnen ankommt, beginnt die Zahlungsfrist aus dem Kaufvertrag. Üblich sind 10 bis 14 Tage, das ist knapp:</p>
       <ul>
-        <li>Exposé mit vollständigen Angaben.</li>
-        <li>Energieausweis (vollständig, nicht nur Auszug).</li>
-        <li>Grundriss mit Maßen und Flächenangaben.</li>
-        <li>Wohnflächenberechnung mit Rechenweg.</li>
-        <li>Bei Eigentumswohnungen: Teilungserklärung, Aufteilungsplan, WEG-Protokolle der letzten drei Jahre, Hausgeldabrechnung, Wirtschaftsplan, Stand Instandhaltungsrücklage.</li>
-        <li>Bei Einfamilienhäusern: Grundbuchauszug, Flurkarte, Baubeschreibung, Baugenehmigung, Abnahmebescheinigungen, Energieausweis.</li>
+        <li><strong>Bank sofort informieren:</strong> Vor der Auszahlung prüft sie noch Unterlagen, etwa die Grundschuld und den Nachweis über Ihr Eigenkapital.</li>
+        <li><strong>Eigenkapital bereithalten:</strong> Festgeld und Wertpapiere müssen rechtzeitig verfügbar sein.</li>
+        <li><strong>Überweisungslimit prüfen:</strong> Viele Konten haben ein Tageslimit, das weit unter dem Betrag liegt.</li>
       </ul>
 
-      <h3>Block B — vor dem Notartermin</h3>
+      <h3>Was passiert, wenn Sie zu spät zahlen?</h3>
+      <p>Sie geraten in der Regel ohne Mahnung in Verzug, weil sich das Ende der Frist nach dem Kalender berechnen lässt (<a href="https://www.gesetze-im-internet.de/bgb/__286.html" target="_blank" rel="noopener noreferrer">§ 286 BGB</a>). Der Verzugszins liegt fünf Prozentpunkte über dem <a href="https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820" target="_blank" rel="noopener noreferrer">Basiszinssatz</a>. Seit dem 1. Juli 2026 sind das 6,52 % im Jahr.</p>
+      <p>Bei 350.000 € Kaufpreis kostet jeder Tag rund 63 €, zwei Wochen also rund 875 €. Zahlen Sie auch nach einer Nachfrist nicht, kann der Verkäufer vom Vertrag zurücktreten und Schadensersatz verlangen.</p>
+
+      <h3>Bereitstellungszinsen: ein Blick in den Darlehensvertrag</h3>
+      <p>Verzögert sich die Zahlung, kann auch die Bank Geld verlangen: Bereitstellungszinsen für das Darlehen, das sie für Sie zurücklegt. Ab wann und wie viel, steht im Darlehensvertrag. Das trifft vor allem Käufer von Neubauten, die nach Baufortschritt zahlen. Vereinbaren Sie eine zinsfreie Zeit, die zum Bauplan passt.</p>
+
+      <h2>Steuer, Versicherung und Grundbuch</h2>
+
+      <h3>Grunderwerbsteuer: ein Monat ab dem Bescheid</h3>
+      <p>Der Notar meldet den Kauf dem Finanzamt, danach kommt der Bescheid. Einen Monat nach der Bekanntgabe ist die Steuer fällig (<a href="https://www.gesetze-im-internet.de/grestg_1983/__15.html" target="_blank" rel="noopener noreferrer">§ 15 GrEStG</a>). Erst danach stellt das Finanzamt in der Regel die Unbedenklichkeitsbescheinigung aus, und ohne sie trägt das Grundbuchamt Sie nicht als Eigentümer ein. Wie viel auf Sie zukommt, berechnet der <a href="/grunderwerbsteuer-rechner">Grunderwerbsteuer-Rechner</a>.</p>
+
+      <h3>Gebäudeversicherung: ein Monat für die Kündigung</h3>
+      <p>Die Versicherung des Verkäufers geht mit dem Eigentum auf Sie über. Sie können sie innerhalb eines Monats nach dem Erwerb kündigen (<a href="https://www.gesetze-im-internet.de/vvg_2008/__96.html" target="_blank" rel="noopener noreferrer">§ 96 VVG</a>). Maßgeblich ist die Umschreibung im Grundbuch, nicht der Notartermin.</p>
+      <p>Das Risiko tragen Sie schon früher: Brennt das Haus nach der Übergabe, trifft der Schaden Sie als Käufer (<a href="https://www.gesetze-im-internet.de/bgb/__446.html" target="_blank" rel="noopener noreferrer">§ 446 BGB</a>). Klären Sie deshalb vor der Übergabe, dass der Vertrag des Verkäufers weiterläuft. Mehr dazu steht in <a href="/blog/wohngebaeudeversicherung-hauskauf">Wohngebäudeversicherung beim Hauskauf</a>.</p>
+
+      <h3>Eintragung als Eigentümer: Wochen bis Monate</h3>
+      <p>Wann Sie im Grundbuch stehen, hängt davon ab, wie ausgelastet das Grundbuchamt ist. Eine gesetzliche Frist gibt es nicht. Bis dahin sichert Sie die Vormerkung ab, und nutzen dürfen Sie das Haus ab der Übergabe.</p>
+
+      <h2>Rund um den Einzug</h2>
       <ul>
-        <li>Vertragsentwurf des Notars (14 Tage Frist).</li>
-        <li>Finanzierungsbestätigung der Bank.</li>
-        <li>Personalausweis in Kopie an Notar.</li>
-        <li>Eventuelle Vollmachten in notariell beglaubigter Form.</li>
-        <li>Bei WEG-Objekten: Verwalterzustimmung, falls vertraglich vorgesehen.</li>
-        <li>Bei Erbbau: Zustimmung des Erbbauverpflichteten.</li>
+        <li><strong>Mietwohnung kündigen:</strong> Die Kündigung muss spätestens am dritten Werktag eines Monats beim Vermieter sein. Dann endet der Vertrag mit dem übernächsten Monat (<a href="https://www.gesetze-im-internet.de/bgb/__573c.html" target="_blank" rel="noopener noreferrer">§ 573c BGB</a>). Kündigen Sie erst nach der Beurkundung und planen Sie Luft ein, falls sich die Übergabe verschiebt.</li>
+        <li><strong>Übergabe:</strong> Sie findet meist statt, sobald der Kaufpreis beim Verkäufer eingegangen ist. Halten Sie Zählerstände und Mängel im <a href="/blog/uebergabeprotokoll-hauskauf">Übergabeprotokoll</a> fest.</li>
+        <li><strong>Ummelden:</strong> Dafür haben Sie zwei Wochen ab dem Einzug (<a href="https://www.gesetze-im-internet.de/bmg/__17.html" target="_blank" rel="noopener noreferrer">§ 17 BMG</a>).</li>
+        <li><strong>Grundsteuer:</strong> Sie richtet sich nach den Verhältnissen am Jahresanfang (<a href="https://www.gesetze-im-internet.de/grstg_1973/__9.html" target="_blank" rel="noopener noreferrer">§ 9 GrStG</a>). Für das laufende Jahr bekommt deshalb noch der Verkäufer den Bescheid. Im Kaufvertrag steht meist, dass Sie ihm den Anteil ab der Übergabe erstatten.</li>
+        <li><strong>Dämmung:</strong> Hat der Verkäufer schon am 1. Februar 2002 selbst in seinem Ein- oder Zweifamilienhaus gewohnt, haben Sie zwei Jahre Zeit, um fehlende Dämmung an der obersten Geschossdecke und an zugänglichen Rohren nachzuholen. Die Ausnahmen erklärt der Ratgeber zu den <a href="/blog/geg-sanierungspflichten-altbau-kauf">Sanierungspflichten beim Altbaukauf</a>.</li>
       </ul>
 
-      <h3>Block C — nach dem Notartermin</h3>
-      <ul>
-        <li>Fälligkeitsmitteilung des Notars.</li>
-        <li>Zahlungsbeleg über den Kaufpreis.</li>
-        <li>Grunderwerbsteuerbescheid und Zahlungsbeleg.</li>
-        <li>Unbedenklichkeitsbescheinigung des Finanzamts.</li>
-        <li>Löschungsbewilligungen der Gläubiger des Verkäufers (sofern alte Grundschulden bestanden).</li>
-        <li>Übergabeprotokoll mit Zählerständen.</li>
-        <li>Versicherungswechsel-Bestätigung (Gebäude, Haftpflicht).</li>
-      </ul>
+      <h2>Mängel nach dem Kauf: Diese Fristen gelten wirklich</h2>
+      <p>Beim Kauf eines gebrauchten Hauses ist die Haftung für Mängel im Vertrag fast immer ausgeschlossen. Der Verkäufer haftet dann nicht für Mängel, die Sie später finden. Anders ist es, wenn er einen Mangel arglistig verschwiegen oder eine Eigenschaft garantiert hat (<a href="https://www.gesetze-im-internet.de/bgb/__444.html" target="_blank" rel="noopener noreferrer">§ 444 BGB</a>).</p>
+      <table>
+        <thead>
+          <tr><th>Fall</th><th>Frist</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mangel am Gebäude, Haftung nicht ausgeschlossen</td><td>5 Jahre ab der Übergabe (<a href="https://www.gesetze-im-internet.de/bgb/__438.html" target="_blank" rel="noopener noreferrer">§ 438 BGB</a>)</td></tr>
+          <tr><td>Mangel arglistig verschwiegen</td><td>3 Jahre ab dem Ende des Jahres, in dem Sie davon erfahren. Bei Gebäuden endet die Frist aber nicht vor den 5 Jahren (<a href="https://www.gesetze-im-internet.de/bgb/__199.html" target="_blank" rel="noopener noreferrer">§ 199</a> und § 438 BGB)</td></tr>
+          <tr><td>Kaufvertrag wegen arglistiger Täuschung anfechten</td><td>1 Jahr ab der Entdeckung, höchstens 10 Jahre nach der Unterschrift (<a href="https://www.gesetze-im-internet.de/bgb/__124.html" target="_blank" rel="noopener noreferrer">§ 124 BGB</a>)</td></tr>
+          <tr><td>Baumangel am Neubau vom Bauträger</td><td>5 Jahre ab der Abnahme (<a href="https://www.gesetze-im-internet.de/bgb/__634a.html" target="_blank" rel="noopener noreferrer">§ 634a BGB</a>)</td></tr>
+        </tbody>
+      </table>
+      <p>Melden Sie einen Mangel trotzdem sofort schriftlich und machen Sie Fotos. Je länger Sie warten, desto schwerer lässt sich beweisen, dass der Verkäufer davon wusste. Bei größeren Schäden lohnt sich früh der Rat eines Fachanwalts.</p>
 
-      <h2>Typische Fristenfallen im Kaufprozess</h2>
+      <h2>So behalten Sie den Überblick</h2>
+      <p>Eine einfache Tabelle reicht. Tragen Sie jede Frist ein, sobald sie feststeht:</p>
+      <table>
+        <thead>
+          <tr><th>Frist</th><th>Beginnt mit</th><th>Endet</th><th>Erinnerung</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Kaufpreis zahlen</td><td>Zugang der Fälligkeitsmitteilung</td><td>laut Kaufvertrag</td><td>am selben Tag die Bank anrufen</td></tr>
+          <tr><td>Grunderwerbsteuer zahlen</td><td>Bescheid vom Finanzamt</td><td>1 Monat später</td><td>1 Woche vorher</td></tr>
+          <tr><td>Versicherung kündigen</td><td>Umschreibung im Grundbuch</td><td>1 Monat später</td><td>1 Woche vorher</td></tr>
+        </tbody>
+      </table>
+      <p>Unternehmen verwalten Verträge und Fristen mit eigener Software, zum Beispiel <a href="https://deal-strategy.de" rel="sponsored noopener" target="_blank">Deal-Strategy</a> (Anzeige). Für einen privaten Hauskauf genügt die Tabelle.</p>
 
-      <h3>Die 14-Tage-Regel wird unterlaufen</h3>
-      <p>
-        Bei Druck vom Verkäufer oder Makler wird der Käufer manchmal gebeten, auf die 14-tägige Prüffrist zu verzichten. Rechtlich ist das in bestimmten Konstellationen möglich, praktisch bedeutet es fast immer, dass der Käufer den Vertrag nicht gründlich gelesen hat. Ein Verzicht sollte eine seltene Ausnahme bleiben, nie die Regel.
-      </p>
-
-      <h3>Bereitstellungszinsen ab dem Darlehen</h3>
-      <p>
-        Die Bank stellt das Darlehen nach Vertragsabschluss bereit — gewährt aber typischerweise 6 bis 12 Monate zinsfreie Bereitstellung. Danach werden Bereitstellungszinsen fällig, meist 0,25 Prozent pro Monat auf den nicht abgerufenen Betrag. Bei Neubauten mit langer Bauzeit ein erheblicher Kostenfaktor, wenn die Bauphase sich streckt.
-      </p>
-
-      <h3>Verzugszinsen ab Kaufpreisfälligkeit</h3>
-      <p>
-        Wer die im Vertrag vereinbarte Zahlungsfrist nicht einhält, schuldet Verzugszinsen — ohne Mahnung, automatisch ab dem Fälligkeitstag. Üblich sind 5 Prozentpunkte über dem Basiszinssatz. Bei 350.000 Euro Kaufpreis und 14 Tagen Verspätung summiert sich das schnell auf mehrere Hundert Euro.
-      </p>
-
-      <h3>Vergessene Umschreibungsgebühren</h3>
-      <p>
-        Nach Umschreibung im Grundbuch erhält der Käufer eine Gerichtskostenrechnung — häufig erst Monate später. Diese Beträge sind Teil der Kaufnebenkosten, werden aber in der Budgetplanung oft übersehen. Einordnung liefert <a href="/blog/kaufnebenkosten-immobilienkauf">Kaufnebenkosten beim Immobilienkauf</a>.
-      </p>
-
-      <h3>Fristen bei Rücktritt und Wandlung</h3>
-      <p>
-        Der Kaufvertrag enthält häufig Klauseln zu Rücktrittsrechten bei verdeckten Mängeln, ausstehender Finanzierung oder fehlenden Genehmigungen. Diese Fristen sind individuell vereinbart — Gesetzesregelungen gelten nur subsidiär. Wer nach Vertragsabschluss einen Rücktrittsgrund entdeckt, hat meist nur wenige Wochen Zeit, die Ansprüche geltend zu machen.
-      </p>
-
-      <h2>Was sich Privatkäufer vom professionellen Vertragsmanagement abschauen können</h2>
-      <p>
-        In Unternehmen werden Verträge mit Fristen, Kündigungszeiträumen und Erneuerungsklauseln nicht per Excel und Outlook-Erinnerung verwaltet — zumindest nicht dort, wo es professionell läuft. Der Grund ist einfach: Sobald mehr als zehn Fristen parallel laufen, versagt jedes manuelle System. Immobilienkäufe haben, über den gesamten Prozess gerechnet, 20 bis 40 relevante Termine und Fristen. Das ist die gleiche Komplexitätsklasse wie ein mittelgroßer Geschäftsvertrag.
-      </p>
-      <p>
-        Professionelles Contract Lifecycle Management (CLM) basiert auf drei einfachen Prinzipien, die auch für Privatkäufer anwendbar sind:
-      </p>
-      <ul>
-        <li><strong>Zentrale Ablage:</strong> Alle Verträge, Dokumente und E-Mails zum Vorgang in einem strukturierten Ordner — nicht verteilt über Postfach, Cloud, Schreibtisch und Aktenordner.</li>
-        <li><strong>Systematische Fristenübersicht:</strong> Jede Frist wird mit Auslöseereignis, Fälligkeitsdatum, Vorwarnung und Zuständigkeit erfasst — nicht als lose Erinnerung im Kalender.</li>
-        <li><strong>Versions- und Statusverfolgung:</strong> Für jeden Vertragsentwurf wird dokumentiert, wer wann welche Änderung vorgeschlagen und wer sie akzeptiert hat.</li>
-      </ul>
-      <p>
-        Plattformen wie <a href="https://deal-strategy.de" rel="sponsored noopener" target="_blank">Deal-Strategy</a> (Anzeige) bilden genau dieses professionelle Vertragsmanagement für Unternehmen ab — mit zentraler Ablage, automatischer Fristenüberwachung und Versionsverfolgung. Für Privatkäufer ist der Einsatz solcher B2B-Lösungen in der Regel überdimensioniert, aber die zugrundeliegende Logik lässt sich auf ein einfaches Privatkauf-System übertragen: Ordnerstruktur, Fristen-Tabelle, klare Statuslabels.
-      </p>
-
-      <h2>Ein praktikables Fristen-System für Privatkäufer</h2>
-      <p>
-        Das folgende Minimalsystem genügt für den typischen Wohnungs- oder Hauskauf und lässt sich innerhalb einer Stunde aufsetzen.
-      </p>
-
-      <h3>Die Ordnerstruktur</h3>
-      <ul>
-        <li><strong>01 — Exposé und Recherche:</strong> Exposé-PDF, Screenshots, Vergleichsobjekte, eigene Notizen.</li>
-        <li><strong>02 — Unterlagen vom Verkäufer:</strong> Energieausweis, Grundriss, Wohnflächenberechnung, WEG-Dokumente, Grundbuch.</li>
-        <li><strong>03 — Finanzierung:</strong> Anfragen, Angebote, Bestätigung, Vertrag.</li>
-        <li><strong>04 — Notar und Kaufvertrag:</strong> Entwurf, finaler Vertrag, Vollmachten, Fälligkeitsmitteilung.</li>
-        <li><strong>05 — Zahlungen und Steuern:</strong> Kaufpreiszahlung, Grunderwerbsteuer, Notarkosten, Grundbuchgebühren.</li>
-        <li><strong>06 — Übergabe und danach:</strong> Übergabeprotokoll, Zählerstände, Versicherungen, Versorger-Ummeldung.</li>
-      </ul>
-
-      <h3>Die Fristen-Tabelle</h3>
-      <p>
-        Eine einfache Tabelle mit fünf Spalten genügt:
-      </p>
-      <ul>
-        <li><strong>Vorgang:</strong> Was ist zu tun?</li>
-        <li><strong>Auslöser:</strong> Was startet die Frist?</li>
-        <li><strong>Fälligkeit:</strong> Konkretes Datum.</li>
-        <li><strong>Vorwarnung:</strong> Datum 5 bis 7 Tage vor Fälligkeit als Kalendereintrag.</li>
-        <li><strong>Status:</strong> offen / in Arbeit / erledigt.</li>
-      </ul>
-      <p>
-        Das klingt banal — aber in der Praxis ist diese Tabelle der Unterschied zwischen einem geordneten Kaufprozess und hektischem Katastrophenmanagement im Endspurt.
-      </p>
-
-      <h3>Der wöchentliche Fristen-Check</h3>
-      <p>
-        Einmal pro Woche — zum Beispiel Montagmorgen, 15 Minuten — wird die Fristen-Tabelle durchgegangen: Was ist in den nächsten 14 Tagen fällig? Wo liegt ein Dokument in Arbeit? Wo fehlt noch etwas vom Verkäufer oder der Bank? Diese Viertelstunde verhindert die meisten Fristen-Pannen.
-      </p>
-
-      <h2>Wann es sich lohnt, Unterstützung einzuholen</h2>
-      <p>
-        Nicht jeder Käufer muss den gesamten Fristen-Dschungel allein bewältigen. Es gibt klare Konstellationen, in denen externe Unterstützung sinnvoll ist:
-      </p>
-      <ul>
-        <li><strong>Komplexe Objekte:</strong> Erbbau, Mehrfamilienhäuser, denkmalgeschützte Gebäude, Teileigentum.</li>
-        <li><strong>Mehrere Beteiligte:</strong> Kauf durch GbR, Kauf mit nicht verheirateten Partnern, Kauf im Rahmen einer Erbengemeinschaft.</li>
-        <li><strong>Auslandsbezug:</strong> Käufer oder Verkäufer im Ausland, ausländische Finanzierung, Steuerfragen über Ländergrenzen.</li>
-        <li><strong>Zeitknappheit:</strong> Parallel Umzug, Jobwechsel, Familienereignis — dann lohnt sich oft ein Immobilienanwalt oder Notar mit Beratungsleistung.</li>
-      </ul>
-      <p>
-        In weniger komplexen Fällen reicht die Kombination aus Notar (der ohnehin neutral berät), Bankberater und einer fundierten Vorab-Analyse des Objekts. Eine strukturierte Exposé-Auswertung — etwa mit der <a href="/">Analyse von immopruef.de</a> — liefert eine sachliche Einordnung von Preis, Zustand und Risiken, bevor der Kaufprozess und damit die Fristenkette überhaupt startet.
-      </p>
-
-      <h2>Fazit: Fristen sind kein Nebenprodukt, sondern der Taktgeber des Kaufs</h2>
-      <p>
-        Wer den Immobilienkauf als Projekt betrachtet — mit definierten Phasen, klaren Meilensteinen und überwachten Fristen — vermeidet fast alle typischen Fallen. Die Fristen beim Immobilienkauf sind nicht kompliziert, aber zahlreich und voneinander abhängig. Ohne System geht der Überblick verloren. Mit einem einfachen Ordner, einer Fristen-Tabelle und einem wöchentlichen Check ist das ganze Unterfangen gut beherrschbar.
-      </p>
-      <p>
-        Die professionellen Vertragsmanagement-Prinzipien aus der Geschäftswelt — zentrale Ablage, systematische Fristenübersicht, klarer Status — sind in abgespeckter Form genauso für Privatkäufer anwendbar. Die entscheidende Erkenntnis ist: Fristen verwalten ist kein Mehraufwand, sondern der Ersatz für später entstehenden Stress und vermeidbare Kosten.
-      </p>
-
-      <h2>Häufig gestellte Fragen</h2>
-
-      <h3>Wie lange dauert ein Immobilienkauf insgesamt?</h3>
-      <p>
-        Von der Besichtigung bis zur Schlüsselübergabe vergehen typischerweise 8 bis 16 Wochen. Bis zur Umschreibung im Grundbuch kommen weitere 2 bis 6 Monate hinzu. Verzögerungen durch fehlende Unterlagen, überlastete Grundbuchämter oder komplizierte Finanzierungen sind häufig und sollten im Zeitplan berücksichtigt werden. Den größeren Zusammenhang zeigt <a href="/blog/hauskauf-ablauf-leitfaden">den kompletten Hauskauf-Ablauf von der Suche bis zur Übergabe</a>.
-      </p>
-
-      <h3>Was ist die 14-Tage-Frist beim Notar?</h3>
-      <p>
-        Der Notar muss Verbrauchern den Vertragsentwurf mindestens zwei Wochen vor der Beurkundung zur Verfügung stellen. Diese gesetzliche Regelfrist soll die gründliche Prüfung des Vertrags ermöglichen. Ein Verzicht ist formal möglich, aber nur in sachlich begründeten Ausnahmefällen sinnvoll.
-      </p>
-
-      <h3>Wann genau wird der Kaufpreis fällig?</h3>
-      <p>
-        Der Kaufpreis wird nicht mit der Beurkundung fällig, sondern erst nach der schriftlichen Fälligkeitsmitteilung des Notars. Diese wird erst erstellt, wenn alle vertraglich vereinbarten Voraussetzungen erfüllt sind (Auflassungsvormerkung, Löschungsbewilligungen, Genehmigungen). Ab Zugang der Mitteilung läuft die im Vertrag vereinbarte Zahlungsfrist, üblich sind 10 bis 20 Werktage.
-      </p>
-
-      <h3>Was passiert bei verpasster Zahlungsfrist?</h3>
-      <p>
-        Mit Fristablauf gerät der Käufer automatisch in Verzug und schuldet Verzugszinsen — meist 5 Prozentpunkte über dem Basiszinssatz. Bei größeren Verzögerungen kann der Verkäufer vom Vertrag zurücktreten und Schadenersatz fordern. Verpasste Zahlungsfristen sind die häufigste und teuerste Fristenfalle.
-      </p>
-
-      <h3>Wann muss die Grunderwerbsteuer gezahlt werden?</h3>
-      <p>
-        Innerhalb eines Monats nach Zugang des Steuerbescheids. Das Finanzamt verschickt den Bescheid in der Regel 4 bis 10 Wochen nach der Beurkundung. Erst nach Zahlung stellt das Finanzamt die Unbedenklichkeitsbescheinigung aus — ohne diese erfolgt keine Umschreibung im Grundbuch.
-      </p>
-
-      <h3>Wie lange dauert die Umschreibung im Grundbuch?</h3>
-      <p>
-        Zwei bis sechs Monate — in stark frequentierten Grundbuchämtern auch länger. Entscheidend ist die Auslastung des zuständigen Amtes. Der Käufer ist bereits ab dem Übergabetermin wirtschaftlicher Eigentümer (Nutzung, Lasten, Steuern), wird aber erst mit der Umschreibung rechtlicher Eigentümer.
-      </p>
+      <h2>Vor allen Fristen steht die Entscheidung</h2>
+      <p>Der meiste Zeitdruck entsteht, wenn Fragen zum Haus erst kurz vor dem Notartermin auftauchen. Klären Sie Preis, Zustand und Nebenkosten deshalb, bevor Sie zusagen. <strong>ImmoPrüf</strong> wertet dafür das Exposé aus und nennt Ihnen die offenen Punkte, meist innerhalb von 30 Minuten.</p>
     </>
   )
 }

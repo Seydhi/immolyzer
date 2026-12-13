@@ -14,7 +14,7 @@ export default function BausachverstaendigerHauskaufKosten() {
       <li>Mängel an der Elektrik</li>
       </ul>
       <p>Über die reine Bestandsaufnahme hinaus schätzt ein guter Sachverständiger die zu erwartenden Sanierungskosten ab. Sie erfahren also nicht nur, dass ein Mangel vorliegt, sondern auch, mit welcher Größenordnung Sie für die Behebung rechnen müssen. Diese Einordnung ist für die Kaufentscheidung oft wichtiger als die bloße Mängelliste.</p>
-      <p>Welche Mängel sich überhaupt erkennen lassen und worauf Sie selbst achten können, lesen Sie ergänzend in den Beiträgen <a href="/blog/zustand-richtig-einschaetzen">Zustand richtig einschätzen</a> und <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.</p>
+      <p>Welche Mängel sich überhaupt erkennen lassen und worauf Sie selbst achten können, lesen Sie ergänzend im Beitrag <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.</p>
       
       <h2>Was ein Bausachverständiger kostet</h2>
       <p>Die Kosten hängen vor allem vom Umfang der Leistung ab. Als grobe Orientierung gelten für den deutschen Markt (Stand 2026) folgende Größenordnungen:</p>

@@ -10,14 +10,14 @@ export default function WohnflaecheRichtigEinordnen() {
 
       <h2>WoFlV vs. DIN 277: Zwei Zahlen, eine Wohnung</h2>
       <p>
-        Der wichtigste Grund warum Quadratmeter täuschen: Es gibt zwei verschiedene Berechnungsmethoden die zu erheblich unterschiedlichen Ergebnissen führen.
+        Der wichtigste Grund, warum Quadratmeter täuschen: Es gibt zwei verschiedene Berechnungsmethoden, die zu erheblich unterschiedlichen Ergebnissen führen.
       </p>
       <table>
         <thead>
           <tr><th></th><th><a href="https://www.gesetze-im-internet.de/woflv/" target="_blank" rel="noopener noreferrer">WoFlV (Wohnflächenverordnung)</a></th><th>DIN 277 (Grundfläche)</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Balkone/Terrassen</strong></td><td>25 % der Fläche</td><td>100 % der Fläche</td></tr>
+          <tr><td><strong>Balkone, Loggien, Terrassen</strong></td><td>In der Regel 25 %, höchstens 50 %</td><td>100 % der Fläche</td></tr>
           <tr><td><strong>Dachschrägen 1–2 m</strong></td><td>50 % der Fläche</td><td>100 % der Fläche</td></tr>
           <tr><td><strong>Dachschrägen unter 1 m</strong></td><td>0 % (zählt nicht)</td><td>100 % der Fläche</td></tr>
           <tr><td><strong>Keller</strong></td><td>Nicht enthalten</td><td>Oft enthalten</td></tr>
@@ -29,12 +29,12 @@ export default function WohnflaecheRichtigEinordnen() {
         <strong>Praxisbeispiel:</strong> Eine Dachgeschosswohnung wird mit "95 m²" beworben. Nach DIN 277 stimmt das. Nach WoFlV sind es nur 82 m² — weil 8 m² unter Schrägen und 5 m² Balkon korrekt angerechnet wurden. Der Quadratmeterpreis steigt von 3.684 €/m² auf 4.268 €/m² — ein Unterschied von 16 %.
       </p>
       <p>
-        <strong>Was Sie tun sollten:</strong> Fragen Sie immer nach der Berechnungsgrundlage. Fordern Sie die Wohnflächenberechnung an. Wenn dort "DIN 277" oder "Grundfläche" steht, rechnen Sie 10–15 % ab um die tatsächliche Wohnfläche nach WoFlV zu erhalten.
+        <strong>Was Sie tun sollten:</strong> Fragen Sie immer nach der Berechnungsgrundlage. Fordern Sie die Wohnflächenberechnung an. Wenn dort "DIN 277" oder "Grundfläche" steht, rechnen Sie 10–15 % ab, um die tatsächliche Wohnfläche nach WoFlV zu erhalten.
       </p>
 
       <h2>Dachschrägen: Die größte Flächenillusion</h2>
       <p>
-        Dachgeschosswohnungen sind die häufigste Quelle für Flächentäuschungen. Ein Raum mit 16 m² Grundfläche kann nur 10 m² nutzbare Fläche haben wenn die Hälfte unter 1,50 m Raumhöhe liegt.
+        Dachgeschosswohnungen sind die häufigste Quelle für Flächentäuschungen. Ein Raum mit 16 m² Grundfläche kann nur 10 m² nutzbare Fläche haben, wenn die Hälfte unter 1,50 m Raumhöhe liegt.
       </p>
 
       <h3>Was die Regeln sagen</h3>
@@ -74,22 +74,22 @@ export default function WohnflaecheRichtigEinordnen() {
 
       <h2>Balkon, Terrasse, Loggia: Was wie viel zählt</h2>
       <p>
-        Außenflächen werden nach WoFlV nur anteilig angerechnet — aber in vielen Exposés wird geschummelt:
+        Außenflächen zählen nach <a href="https://www.gesetze-im-internet.de/woflv/__4.html" target="_blank" rel="noopener noreferrer">§ 4 WoFlV</a> nur zum Teil. In Exposés werden sie trotzdem oft voll angesetzt:
       </p>
       <table>
         <thead>
           <tr><th>Außenfläche</th><th>Anrechnung nach WoFlV</th><th>Häufiger Fehler</th></tr>
         </thead>
         <tbody>
-          <tr><td>Balkon</td><td>25 %</td><td>50 % oder 100 % angerechnet</td></tr>
-          <tr><td>Loggia (überdacht, 3 Seiten geschlossen)</td><td>50 %</td><td>100 % angerechnet</td></tr>
-          <tr><td>Terrasse</td><td>25 %</td><td>50 % oder 100 % angerechnet</td></tr>
+          <tr><td>Balkon</td><td>In der Regel 25 %, höchstens 50 %</td><td>100 % angerechnet</td></tr>
+          <tr><td>Loggia</td><td>In der Regel 25 %, höchstens 50 %</td><td>100 % angerechnet</td></tr>
+          <tr><td>Terrasse, Dachgarten</td><td>In der Regel 25 %, höchstens 50 %</td><td>100 % angerechnet</td></tr>
           <tr><td>Wintergarten (unbeheizt)</td><td>50 %</td><td>100 % angerechnet</td></tr>
           <tr><td>Wintergarten (beheizt)</td><td>100 %</td><td>Korrekt, aber teuer zu heizen</td></tr>
         </tbody>
       </table>
       <p>
-        <strong>Rechenbeispiel:</strong> Ein 15-m²-Balkon zählt nach WoFlV als 3,75 m². Wenn er im Exposé zu 100 % angerechnet wurde, sind 11,25 m² zu viel — bei 4.000 €/m² entspricht das 45.000 € "Phantomfläche".
+        <strong>Rechenbeispiel:</strong> Ein 15-m²-Balkon zählt nach WoFlV in der Regel als 3,75 m². Wenn er im Exposé zu 100 % angerechnet wurde, sind 11,25 m² zu viel — bei 4.000 €/m² entspricht das 45.000 € "Phantomfläche".
       </p>
 
       <h2>Raumhöhe: Der vergessene Faktor</h2>
@@ -157,7 +157,7 @@ export default function WohnflaecheRichtigEinordnen() {
       <h3>Eigentumswohnung</h3>
       <ul>
         <li>Balkon-Anrechnung prüfen (häufigster Fehler)</li>
-        <li>Wohnfläche muss mit Teilungserklärung übereinstimmen — Abweichungen über 10 % sind juristisch relevant</li>
+        <li>Wohnfläche mit der Teilungserklärung vergleichen und bei Abweichungen nach der Berechnung fragen</li>
         <li>Kellerraum zählt nie zur Wohnfläche, auch wenn er als "Hobbyraum" angepriesen wird</li>
         <li>Tiefgaragenstellplatz zählt nicht zur Wohnfläche</li>
       </ul>
@@ -178,25 +178,25 @@ export default function WohnflaecheRichtigEinordnen() {
         <li>Treppenzugang: Wie steil und wie lang? Tägliche Belastung, Möbeltransport</li>
       </ul>
 
-      <h2>Abweichungen über 10 %: Ihre Rechte</h2>
+      <h2>Wohnfläche kleiner als angegeben: Ihre Rechte beim Kauf</h2>
       <p>
-        Weicht die tatsächliche Wohnfläche um mehr als 10 % von der im Kaufvertrag angegebenen ab, haben Sie als Käufer rechtliche Möglichkeiten:
+        Oft ist von einer Grenze von 10 Prozent die Rede. Sie stammt aus dem Mietrecht: Ist eine Wohnung mehr als 10 Prozent kleiner als im Mietvertrag angegeben, kann der Mieter die Miete mindern (<a href="https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=24.03.2004&Aktenzeichen=VIII%20ZR%20295%2F03" target="_blank" rel="noopener noreferrer">BGH, Urteil vom 24. März 2004, VIII ZR 295/03</a>). Für den Kauf gibt es keine solche feste Grenze. Hier zählt, was im notariellen Vertrag steht:
       </p>
       <ul>
-        <li><strong>Kaufpreisminderung:</strong> Anteilige Reduktion entsprechend der Abweichung</li>
-        <li><strong>Schadenersatz:</strong> Wenn der Verkäufer die falsche Fläche kannte</li>
-        <li><strong>Rücktritt:</strong> In extremen Fällen (Abweichung über 20 %)</li>
+        <li><strong>Die Fläche ist im Kaufvertrag vereinbart:</strong> Dann können Sie bei einer Abweichung Ansprüche haben, zum Beispiel auf Minderung des Kaufpreises.</li>
+        <li><strong>Die Fläche steht nur im Exposé:</strong> Sie gilt in aller Regel nicht als vereinbart (<a href="https://rewis.io/urteile/urteil/2ym-06-11-2015-v-zr-7814/" target="_blank" rel="noopener noreferrer">BGH, Urteil vom 6. November 2015, V ZR 78/14</a>). Im damaligen Fall standen rund 200 m² im Exposé, nach der Wohnflächenverordnung waren es 171,74 m². Die Käufer bekamen kein Geld zurück.</li>
+        <li><strong>Der Verkäufer hat Sie arglistig getäuscht:</strong> Dann hilft ihm auch ein Haftungsausschluss im Vertrag nicht (<a href="https://www.gesetze-im-internet.de/bgb/__444.html" target="_blank" rel="noopener noreferrer">§ 444 BGB</a>). Die Täuschung müssen Sie aber beweisen.</li>
       </ul>
       <p>
-        Deshalb ist es so wichtig, die Wohnflächenberechnung vor dem Kauf zu prüfen — nicht erst danach. Ein Sachverständiger kann die Fläche für 300–500 € nachmessen. Bei einem Kaufpreis von 350.000 € und 10 % Abweichung geht es um 35.000 €.
+        Prüfen Sie die Wohnflächenberechnung deshalb vor dem Kauf und lassen Sie die Fläche in den Vertrag aufnehmen. Ein Sachverständiger misst für 300 bis 500 € nach. Bei 350.000 € Kaufpreis und 10 Prozent Abweichung geht es um 35.000 €. Ob Sie nach dem Kauf noch Ansprüche haben, klärt im Einzelfall ein Anwalt.
       </p>
 
       <h2>Fazit: Quadratmeter sind nur der Anfang</h2>
       <p>
-        Die Wohnfläche im Exposé ist ein Ausgangspunkt — keine Wahrheit. Berechnungsgrundlage, Dachschrägen, Verkehrsflächen, Außenflächen und Raumhöhe bestimmen, wie viel Platz Sie wirklich haben. Wer nur die Zahl sieht, vergleicht Äpfel mit Birnen und zahlt möglicherweise für Fläche die nicht nutzbar ist.
+        Die Wohnfläche im Exposé ist ein Ausgangspunkt — keine Wahrheit. Berechnungsgrundlage, Dachschrägen, Verkehrsflächen, Außenflächen und Raumhöhe bestimmen, wie viel Platz Sie wirklich haben. Wer nur die Zahl sieht, vergleicht Äpfel mit Birnen und zahlt möglicherweise für Fläche, die nicht nutzbar ist.
       </p>
       <p>
-        <strong>ImmoPrüf</strong> setzt die Flächenangabe aus dem Exposé ins Verhältnis zum Kaufpreis und berechnet den Quadratmeterpreis — ein erster Plausibilitätscheck ob die angegebene Fläche zum Preis passt. Zusammen mit Baujahr, Energieklasse und Objekttyp ergibt sich ein realistischeres Bild als die nackte Quadratmeterzahl allein.
+        <strong>ImmoPrüf</strong> setzt die Flächenangabe aus dem Exposé ins Verhältnis zum Kaufpreis und berechnet den Quadratmeterpreis — ein erster Plausibilitätscheck, ob die angegebene Fläche zum Preis passt. Zusammen mit Baujahr, Energieklasse und Objekttyp ergibt sich ein realistischeres Bild als die nackte Quadratmeterzahl allein.
       </p>
     </>
   )

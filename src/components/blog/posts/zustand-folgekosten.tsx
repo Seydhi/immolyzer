@@ -5,7 +5,7 @@ export default function ZustandFolgekosten() {
         Das Exposé zeigt eine 3-Zimmer-Wohnung für 220.000 € — deutlich unter dem Marktdurchschnitt. Ein Schnäppchen? Vielleicht. Oder eine Kostenfalle die sich über die nächsten 10 Jahre in 50.000 € Zusatzkosten verwandelt. Denn was im Exposé günstig aussieht, wird in der Praxis teuer wenn Heizung, Fenster, Dach und Elektrik am Ende sind.
       </p>
       <p>
-        Dieser Ratgeber zeigt, warum der Zustand einer Immobilie wichtiger ist als ihr Kaufpreis — und wie Sie die wahren Kosten eines Angebots berechnen bevor Sie unterschreiben. Was Exposé und Besichtigung über den Zustand verraten, behandelt <a href="/blog/zustand-richtig-einschaetzen">Zustand richtig einschätzen</a>; konkrete Sanierungssignale erkennen Sie mit <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>. Den größeren Zusammenhang zeigt <a href="/blog/immobilie-zustand-pruefen-leitfaden">wie Sie Bausubstanz &amp; Zustand vor dem Kauf prüfen</a>.
+        Dieser Ratgeber zeigt, warum der Zustand einer Immobilie wichtiger ist als ihr Kaufpreis — und wie Sie die wahren Kosten eines Angebots berechnen bevor Sie unterschreiben. Konkrete Sanierungssignale erkennen Sie mit <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>. Den größeren Zusammenhang zeigt <a href="/blog/immobilie-zustand-pruefen-leitfaden">wie Sie Bausubstanz &amp; Zustand vor dem Kauf prüfen</a>.
       </p>
 
       <h2>Die Rechnung die viele Käufer nicht machen</h2>
@@ -135,7 +135,7 @@ export default function ZustandFolgekosten() {
       <ul>
         <li><strong>Der Preis den Sanierungsbedarf widerspiegelt.</strong> Kaufpreis + Sanierung liegt unter dem Marktpreis sanierter Vergleichsobjekte.</li>
         <li><strong>Sie die Sanierung selbst organisieren können.</strong> Eigenleistung spart 30–40 % der Handwerkerkosten bei einfachen Arbeiten.</li>
-        <li><strong>Fördermittel verfügbar sind.</strong> KfW/BAFA fördern energetische Sanierung mit 15–45 % Zuschuss. Das kann 20.000–40.000 € Förderung bedeuten.</li>
+        <li><strong>Fördermittel verfügbar sind.</strong> Für Dämmung und Fenster gibt es 15 % Zuschuss vom BAFA, für den Heizungstausch 30 bis 70 % von der KfW, bei niedrigem Einkommen bis zu 80 %. Beim Heizungstausch im Einfamilienhaus sind das höchstens 22.400 €. Die Einzelheiten stehen im Ratgeber <a href="/blog/energetische-sanierung-foerderung-2026">Förderung für energetische Sanierung 2026</a>.</li>
         <li><strong>Die Lage stimmt.</strong> Ein sanierungsbedürftiges Haus in Top-Lage ist langfristig wertvoller als ein gepflegtes in schlechter Lage — weil die Lage nicht veränderbar ist.</li>
         <li><strong>Der Sanierungsumfang klar ist.</strong> Ein Gutachten für 400–1.500 € zeigt genau, was gemacht werden muss. Keine Überraschungen.</li>
       </ul>

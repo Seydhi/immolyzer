@@ -3,7 +3,7 @@
 > ImmoPrüf (immopruef.de) ist ein Online-Tool für Immobilienkäufer und Kapitalanleger in Deutschland, das aus einem Exposé-Link oder PDF eine strukturierte, KI-gestützte Ersteinschätzung zu Preis, Kaufnebenkosten, Standort, Risiken und Finanzierung erstellt (ab 19 €, Premium-Report 79 €), käuferseitig und ohne Weitergabe von Daten an Makler. Unterstützt werden Exposé-Links von ImmobilienScout24, Immowelt, Immonet und Kleinanzeigen sowie PDF- und Foto-Uploads; das Ergebnis liegt meist innerhalb von 30 Minuten vor und nennt die Quellen der Preisvergleichswerte. Alle Finanzberechnungen laufen deterministisch im Code; Werte, die nicht aus dem Exposé stammen, sind als „regionaler Schätzwert" gekennzeichnet. ImmoPrüf arbeitet käuferseitig, verkauft keine Kontaktdaten an Makler und ist keine Lead-Generierung („Sie bezahlen uns — deshalb arbeiten wir nur für Sie"). Preise: 19 € (1 Analyse), 29 € (2), 34 € (3), 79 € (Premium-Kaufentscheidungs-Report). Eine Analyse ersetzt kein Verkehrswertgutachten und keine Rechts-, Steuer- oder Finanzberatung.
 
 Betreiber: Seydhan Cakmak, handelnd unter Cakmak Digital ([Impressum](https://immopruef.de/impressum)).
-Aktualisiert: 10.11.2026
+Aktualisiert: 13.12.2026
 
 ## Produkt
 - [Exposé prüfen lassen](https://immopruef.de/expose-pruefen-lassen): Leistungsumfang, Preise und Abgrenzung zu Gratis-Bewertung, ChatGPT und Gutachter.
@@ -30,7 +30,7 @@ Aktualisiert: 10.11.2026
 ## Kostenlos
 - [Kostenloser Exposé-Check](https://immopruef.de/kostenloser-expose-check): Preis pro m², Kaufnebenkosten, Monatsrate und fehlende Angaben im Exposé, ohne Anmeldung.
 
-## Ratgeber-Themen (115+ Artikel)
+## Ratgeber-Themen (über 100 Artikel)
 - [Alle Ratgeber](https://immopruef.de/blog)
 - [Finanzierung](https://immopruef.de/blog/thema/finanzierung): Eigenkapital, Zins & Tilgung, KfW, Kaufnebenkosten.
 - [Checklisten](https://immopruef.de/blog/thema/checklisten): Schritt-für-Schritt-Listen für jede Kaufphase.
@@ -40,8 +40,10 @@ Aktualisiert: 10.11.2026
 - [Besichtigung](https://immopruef.de/blog/thema/besichtigung): Vorbereitung, Fragenkataloge, zweiter Termin.
 
 ## Zentrale Referenz-Artikel
-- [Exposé prüfen: Warnsignale & Red Flags erkennen](https://immopruef.de/blog/expose-pruefen): Prüfreihenfolge von Eckdaten über Energieausweis bis Kaufnebenkosten.
-- [Warnsignale im Exposé: Checkliste für Käufer](https://immopruef.de/blog/warnsignale-expose)
+- [Warnsignale im Exposé: Checkliste für Käufer](https://immopruef.de/blog/warnsignale-expose): welche Formulierungen und fehlenden Angaben Nachfragen verdienen.
+- [Unterlagen beim Hauskauf](https://immopruef.de/blog/unterlagen-vor-immobilienkauf): welche Dokumente Verkäufer, Bank und Notar brauchen, getrennt nach Haus und Eigentumswohnung, mit [Checkliste als PDF](https://immopruef.de/checklisten/checkliste-unterlagen-hauskauf.pdf).
+- [Hausbesichtigung: 33 Fragen](https://immopruef.de/blog/besichtigung-vorbereitung): sortiert nach 8 Themen, mit [Checkliste als PDF](https://immopruef.de/checklisten/checkliste-hausbesichtigung.pdf).
+- [Notartermin verschieben oder absagen](https://immopruef.de/blog/hauskauf-absagen-vor-notartermin): Kosten nach GNotKG, wer den Vertragsentwurf zahlt, wann Schadensersatz droht.
 - [Was im Exposé fehlt: 10 Angaben aktiv einfordern](https://immopruef.de/blog/was-im-expose-fehlt)
 - [ChatGPT Exposé prüfen: Was der Gratis-Check kann](https://immopruef.de/blog/chatgpt-expose-pruefen): Stärken bei Textarbeit, Grenzen bei Marktwerten und Finanzmathematik.
 - [Haus überteuert? 7 Kennzahlen zum Preis-Check](https://immopruef.de/blog/haus-ueberteuert-erkennen)

@@ -5,7 +5,7 @@ export default function HomeofficeImmobilienkauf() {
         Seit der Pandemie hat sich das Verhältnis von Arbeit und Wohnen strukturell verschoben. Was früher eine Nischenfrage für Selbständige war, ist heute für viele Angestellte Alltag: zwei, drei oder mehr Tage pro Woche im Homeoffice. Das verändert die Anforderungen an eine Immobilie grundlegend — und es betrifft nicht nur die Einrichtung, sondern die Substanz: Grundriss, Licht, Akustik, Internet, Elektrik. Wer heute eine Immobilie kauft, sollte nicht nur fragen "Wie wohne ich hier?", sondern auch "Wie arbeite ich hier — über Jahre, ohne Rückenschmerzen und Zoom-Stress?".
       </p>
       <p>
-        Dieser Ratgeber zeigt, welche Faktoren beim <strong>Homeoffice im Immobilienkauf</strong> wirklich zählen, wie Sie die Homeoffice-Tauglichkeit bereits im Exposé einschätzen können und warum dieser Aspekt zunehmend Teil einer seriösen Immobilienbewertung wird. Wenn Sie Grundrisse genauer lesen möchten, hilft <a href="/blog/grundriss-richtig-lesen">Grundriss richtig lesen: Was Käufer daraus erkennen</a>; die methodische Vor-Prüfung behandelt <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen: Worauf Käufer wirklich achten sollten</a>.
+        Dieser Ratgeber zeigt, welche Faktoren beim <strong>Homeoffice im Immobilienkauf</strong> wirklich zählen, wie Sie die Homeoffice-Tauglichkeit bereits im Exposé einschätzen können und warum dieser Aspekt zunehmend Teil einer seriösen Immobilienbewertung wird. Wenn Sie Grundrisse genauer lesen möchten, hilft <a href="/blog/grundriss-richtig-lesen">Grundriss richtig lesen: Was Käufer daraus erkennen</a>; die methodische Vor-Prüfung behandelt <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a>.
       </p>
 
       <h2>Warum Homeoffice-Tauglichkeit zum Kaufkriterium wird</h2>
@@ -89,7 +89,7 @@ export default function HomeofficeImmobilienkauf() {
         Im Exposé und vor Kauf klären:
       </p>
       <ul>
-        <li><strong>Breitband-Verfügbarkeit:</strong> Glasfaser, VDSL, Kabel? Der Breitbandatlas des Bundes und die Verfügbarkeitschecks der Provider (Telekom, Vodafone, 1&amp;1, lokale Anbieter) geben realistische Werte je Adresse.</li>
+        <li><strong>Breitband-Verfügbarkeit:</strong> Glasfaser, VDSL, Kabel? Der Breitbandatlas des Bundes zeigt die Versorgung in der Umgebung. Den Wert für die genaue Adresse liefern die Verfügbarkeitschecks der Anbieter (Telekom, Vodafone, 1&amp;1, lokale Anbieter).</li>
         <li><strong>Mobilfunk als Backup:</strong> Prüfen Sie LTE/5G-Abdeckung am Standort. Ein schwacher Mobilfunk kann Ausfälle abfedern — oder eben nicht.</li>
         <li><strong>In-House-Situation:</strong> Bei Altbauten mit dicken Mauern oder Stahlbeton ist WLAN-Ausleuchtung ein Thema. Mehrere Zugangspunkte (Mesh-WLAN) können nötig werden.</li>
       </ul>
@@ -178,7 +178,7 @@ export default function HomeofficeImmobilienkauf() {
         <li><strong>Lagefaktoren:</strong> Kombinationen wie "gute Infrastruktur + ruhige Mikrolage + Breitband" werden zunehmend als eigenes Qualitätsmerkmal gehandelt, insbesondere im Umland größerer Städte.</li>
       </ul>
       <p>
-        Wie Bewertungsverfahren grundsätzlich funktionieren und wo ihre Grenzen liegen, ordnet <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufer-Perspektive</a> ein.
+        Wie Bewertungsverfahren grundsätzlich funktionieren und wo ihre Grenzen liegen, ordnet <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufer-Perspektive</a> ein.
       </p>
       <p>
         Für Sie als Käufer:in heißt das: Homeoffice-Tauglichkeit ist nicht nur ein Wohlfühl-Kriterium. Sie beeinflusst sowohl Ihren Alltag als auch die potenzielle Wertentwicklung beim Wiederverkauf. Je länger Sie planen in der Immobilie zu bleiben und je stärker sich das Arbeitsmodell in Ihrem Umfeld Richtung Remote verschiebt, desto wichtiger wird der Punkt.

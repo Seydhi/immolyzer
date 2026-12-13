@@ -18,7 +18,10 @@ export default function BlogKategorie({ slug }: { slug: string }) {
       </div>
     )
   }
+  return <KategorieSeite kat={kat} />
+}
 
+function KategorieSeite({ kat }: { kat: (typeof KATEGORIEN)[number] }) {
   const posts = BLOG_POSTS.filter((p) => p.tags.includes(kat.tag))
   const url = `https://immopruef.de/blog/thema/${kat.slug}`
   const andere = KATEGORIEN.filter((k) => k.slug !== kat.slug)

@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react'
 import { BLOG_POSTS } from './posts'
+import verwandte from './verwandte.json'
 import { kategorieForTags } from './kategorien'
 import AiImage from './AiImage'
 import { useSEO, articleSchema, breadcrumbSchema, faqSchema, FOUNDER_ID } from '../../lib/useSEO'
+import { track } from '../../lib/track'
 
 // Benannter Autor (E-E-A-T): Seydhan Cakmak ist laut /ueber-uns redaktionell
 // verantwortlich für die Inhalte; Energie-Artikel prüft zusätzlich Ahmad El Chouli.
@@ -88,13 +90,57 @@ const RECHNER_SUGGEST: { href: string; label: string; desc: string; match: strin
   { href: '/mietrendite-rechner', label: 'Mietrendite-Rechner', desc: 'Brutto-/Nettomietrendite und Kaufpreisfaktor eines Angebots einordnen.', match: ['mietrendite', 'kapitalanlage', 'vermietung', 'kaufpreisfaktor', 'rendite', 'vermieten'] },
   { href: '/instandhaltungsruecklage-rechner', label: 'Instandhaltungsrücklagen-Rechner', desc: 'Angemessene Rücklage nach Baujahr, Fläche und Zustand kalkulieren.', match: ['ruecklage', 'instandhaltung', 'hausgeld', 'sanierungsstau', 'sanierung', 'modernisierung', 'sonderumlage'] },
   { href: '/wohnflaechen-rechner', label: 'Wohnflächen-Rechner', desc: 'Wohnfläche nach WoFlV korrekt anrechnen — Balkon, Dachschräge, Keller.', match: ['wohnflaeche', 'quadratmeterpreis', 'grundriss', 'flaeche'] },
+  { href: '/bodenrichtwerte', label: 'Bodenrichtwerte abrufen und einordnen', desc: 'Direkt zum amtlichen Portal Ihres Bundeslands, mit Rechner für den Bodenwert.', match: ['bodenrichtwert'] },
+  { href: '/kaufnebenkosten-index', label: 'Kaufnebenkosten aller Bundesländer', desc: 'Was der Kauf in jedem der 16 Länder zusätzlich kostet, für Ihren Kaufpreis gerechnet.', match: ['bundesland', 'bundeslaender'] },
 ]
+
+// Artikel, deren Titel den passenden Rechner nicht verrät. Nur eintragen, wenn er beim Thema wirklich hilft.
+const RECHNER_FEST: Record<string, string[]> = {
+  'keine-rueckmeldung-makler': ['/budgetrechner'],
+  'immobilienanfragen-bearbeiten': ['/budgetrechner'],
+  'bieterverfahren-immobilie': ['/budgetrechner', '/grunderwerbsteuer-rechner'],
+  'hauskauf-ablauf-leitfaden': ['/budgetrechner', '/grunderwerbsteuer-rechner'],
+  'hauskauf-checkliste-2026': ['/budgetrechner', '/grunderwerbsteuer-rechner'],
+  'fehler-immobilienkauf': ['/grunderwerbsteuer-rechner', '/budgetrechner'],
+  'immobilienkauf-mit-familie': ['/budgetrechner', '/mieten-oder-kaufen-rechner'],
+  'unterlagen-vor-immobilienkauf': ['/budgetrechner', '/notarkosten-rechner'],
+  'fristen-immobilienkauf': ['/notarkosten-rechner', '/grunderwerbsteuer-rechner'],
+  'neubau-bautraeger-vertrag-mabv': ['/grunderwerbsteuer-rechner', '/notarkosten-rechner'],
+  'immobilien-check-vor-kauf': ['/grunderwerbsteuer-rechner', '/bodenrichtwerte'],
+  'expose-analyse-vor-besichtigung': ['/grunderwerbsteuer-rechner', '/tilgungsrechner'],
+  'chatgpt-expose-pruefen': ['/grunderwerbsteuer-rechner', '/tilgungsrechner'],
+  'immobilien-vergleichen': ['/tilgungsrechner', '/mietrendite-rechner'],
+  'haus-ueberteuert-erkennen': ['/mietrendite-rechner', '/bodenrichtwerte'],
+  'angebotspreis-fair': ['/mietrendite-rechner', '/bodenrichtwerte'],
+  'preissenkung-portal-deuten': ['/mietrendite-rechner', '/bodenrichtwerte'],
+  'immobilie-bewerten-leitfaden': ['/mietrendite-rechner', '/bodenrichtwerte'],
+  'immobilienbewertung-vergleich': ['/mietrendite-rechner', '/bodenrichtwerte'],
+  'kostenlose-immobilienbewertung-serioes': ['/bodenrichtwerte', '/mietrendite-rechner'],
+  'lagebewertung-hauskauf': ['/bodenrichtwerte'],
+  'grundstueck-kaufen-worauf-achten': ['/bodenrichtwerte', '/grunderwerbsteuer-rechner'],
+  'einfamilienhaus-kaufen-expose': ['/bodenrichtwerte', '/grunderwerbsteuer-rechner'],
+  'eigentumswohnung-kaufen-expose': ['/instandhaltungsruecklage-rechner', '/wohnflaechen-rechner'],
+  'teilungserklaerung-pruefen': ['/instandhaltungsruecklage-rechner', '/wohnflaechen-rechner'],
+  'besichtigung-vorbereitung': ['/instandhaltungsruecklage-rechner', '/wohnflaechen-rechner'],
+  'warnsignale-expose': ['/wohnflaechen-rechner', '/instandhaltungsruecklage-rechner'],
+  'was-im-expose-fehlt': ['/wohnflaechen-rechner', '/instandhaltungsruecklage-rechner'],
+  'exposes-richtig-lesen': ['/wohnflaechen-rechner', '/grunderwerbsteuer-rechner'],
+  'maklersprache-glossar': ['/wohnflaechen-rechner'],
+  'kaufpreis-verhandeln-immobilie': ['/wohnflaechen-rechner', '/mietrendite-rechner'],
+}
+
+// Wie der Vite-Schritt für die Artikeltexte: „200 €“ bleibt auch in Kurzantwort und FAQ zusammen.
+function zahlMitEinheit(text: string): string {
+  return text.replace(/(\d) (?=(?:€|%|m²)(?!\w))/g, '$1\u00a0')
+}
 
 function normalize(s: string): string {
   return s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
 }
 
 function findMatchingRechner(meta: BlogMeta, limit = 2) {
+  const fest = RECHNER_FEST[meta.slug]
+  if (fest) return fest.flatMap((href) => RECHNER_SUGGEST.find((r) => r.href === href) ?? [])
   const haystack = normalize(`${meta.slug} ${meta.title} ${meta.tags.join(' ')}`)
   return RECHNER_SUGGEST
     .map((r) => ({ r, score: r.match.filter((kw) => haystack.includes(kw)).length }))
@@ -104,22 +150,34 @@ function findMatchingRechner(meta: BlogMeta, limit = 2) {
     .map((x) => x.r)
 }
 
-// Findet 3 verwandte Posts mit größter Tag-Überlappung
-function findRelatedPosts(currentSlug: string, currentTags: string[], limit = 3): BlogMeta[] {
-  return BLOG_POSTS
-    .filter((p) => p.slug !== currentSlug)
-    .map((p) => ({
-      post: p,
-      score: p.tags.filter((t) => currentTags.includes(t)).length,
-    }))
-    .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map((x) => x.post)
+// Weiterlesen-Links kommen aus verwandte.json (scripts/verwandte.mjs): nach inhaltlicher
+// Nähe gewählt und so verteilt, dass jeder Artikel eingehende Links bekommt.
+const NACH_SLUG = new Map(BLOG_POSTS.map((p) => [p.slug, p]))
+function findRelatedPosts(slug: string): BlogMeta[] {
+  return ((verwandte as Record<string, string[]>)[slug] ?? []).flatMap((s) => NACH_SLUG.get(s) ?? [])
+}
+
+// Hinweis auf den kostenlosen Sofort-Check, passend zur Lage, in der der Artikel gelesen wird.
+function checkHinweis(meta: BlogMeta): { titel: string; text: string } {
+  const s = meta.slug
+  if (s === 'keine-rueckmeldung-makler' || s === 'immobilienanfragen-bearbeiten') {
+    return { titel: 'Exposé da, aber der Makler antwortet nicht?', text: 'Der kostenlose Check zeigt in einer Minute, welche Angaben fehlen, und formuliert die passenden Fragen für Ihre nächste Nachricht.' }
+  }
+  if (s.includes('besichtigung')) {
+    return { titel: 'Besichtigung geplant?', text: 'Der kostenlose Check zeigt vorab Quadratmeterpreis, Gesamtkosten und fehlende Angaben, mit fertigen Fragen für den Termin.' }
+  }
+  if (/absagen|reservierung|notartermin|kaufvertrag|fristen/.test(s)) {
+    return { titel: 'Noch unsicher, ob Sie kaufen sollen?', text: 'Der kostenlose Check zeigt in einer Minute Quadratmeterpreis, Gesamtkosten und Monatsrate, bevor Sie sich festlegen.' }
+  }
+  if (meta.tags.includes('Finanzierung')) {
+    return { titel: 'Was kostet Ihr Wunschobjekt wirklich?', text: 'Der kostenlose Check rechnet Kaufnebenkosten, Gesamtkosten und Monatsrate in einer Minute aus. Ohne Anmeldung.' }
+  }
+  return { titel: 'Schon ein konkretes Angebot im Blick?', text: 'Der kostenlose Check zeigt in einer Minute Quadratmeterpreis, Gesamtkosten, Monatsrate und welche Angaben im Exposé fehlen. Ohne Anmeldung.' }
 }
 
 export default function BlogLayout({ meta, children }: BlogLayoutProps) {
-  const related = findRelatedPosts(meta.slug, meta.tags)
+  const related = findRelatedPosts(meta.slug)
+  const hinweis = checkHinweis(meta)
   const url = `https://immopruef.de/blog/${meta.slug}`
   const isoDate = germanDateToIso(meta.date)
   const isoUpdated = meta.updated ? germanDateToIso(meta.updated) : undefined
@@ -244,9 +302,23 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
       {meta.kurzantwort && (
         <section aria-label="Kurzantwort" className="mb-8 bg-green/4 border-l-4 border-green rounded-r-lg px-5 py-4">
           <h2 className="text-[11px] font-semibold tracking-wider uppercase text-green mb-1.5">Kurzantwort</h2>
-          <p className="text-ink text-[15px] leading-relaxed">{meta.kurzantwort}</p>
+          <p className="text-ink text-[15px] leading-relaxed">{zahlMitEinheit(meta.kurzantwort)}</p>
         </section>
       )}
+
+      <aside aria-label="Kostenloser Exposé-Check" className="mb-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 bg-white border border-ink/12 rounded-lg px-5 py-4">
+        <div className="flex-1">
+          <p className="font-medium text-ink text-[15px] mb-0.5">{hinweis.titel}</p>
+          <p className="text-ink-mid text-sm leading-relaxed">{hinweis.text}</p>
+        </div>
+        <a
+          href="/kostenloser-expose-check"
+          onClick={() => track('artikel_zum_check')}
+          className="shrink-0 inline-block text-center bg-green text-cream font-medium text-sm px-5 py-2.5 rounded-lg hover:bg-green-mid transition-colors"
+        >
+          Kostenlos prüfen
+        </a>
+      </aside>
 
       <div className="prose-immo">
         {children}
@@ -293,19 +365,19 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
           <div className="space-y-4">
             {meta.faq.map((item, i) => (
               <div key={i}>
-                <h3 className="font-medium text-ink text-[15px] mb-1">{item.question}</h3>
-                <p className="text-ink-mid text-sm leading-relaxed">{item.answer}</p>
+                <h3 className="font-medium text-ink text-[15px] mb-1">{zahlMitEinheit(item.question)}</h3>
+                <p className="text-ink-mid text-sm leading-relaxed">{zahlMitEinheit(item.answer)}</p>
               </div>
             ))}
           </div>
         </section>
       )}
 
-      {/* Verwandte Artikel — automatisch via Tag-Überlappung */}
+      {/* Verwandte Artikel aus verwandte.json */}
       {related.length > 0 && (
         <section className="mt-14 pt-8 border-t border-ink/10">
           <h2 className="font-display text-xl font-medium text-green mb-1">Weiterlesen</h2>
-          <p className="text-xs text-ink-light mb-5">Verwandte Artikel zu {meta.tags.join(' & ')}</p>
+          <p className="text-xs text-ink-light mb-5">Passende Artikel zu diesem Thema</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {related.map((p) => (
               <a
@@ -343,25 +415,31 @@ export default function BlogLayout({ meta, children }: BlogLayoutProps) {
         </section>
       )}
 
-      {/* CTA — Exposé-Themen führen auf die Service-LP (Ziel-Keyword), Rest auf die Startseite */}
+      {/* CTA: erst der kostenlose Einstieg, daneben die ausführliche Analyse */}
       <div className="mt-12 bg-green text-cream rounded-xl p-6 text-center">
-        <h3 className="font-display text-xl font-medium mb-2">Immobilie gefunden?</h3>
-        <p className="text-cream/70 text-sm mb-4">
-          {normalize(meta.slug + meta.title).includes('expose')
-            ? 'Lassen Sie das Exposé unabhängig prüfen. Link oder PDF genügt, das Ergebnis kommt per E-Mail.'
-            : 'Preis, Nebenkosten und Risiken Ihres Wunschobjekts auf einen Blick, ab 19 €.'}
+        <h2 className="font-display text-xl font-medium mb-2">Immobilie gefunden?</h2>
+        <p className="text-cream/80 text-sm mb-5 max-w-[460px] mx-auto">
+          Prüfen Sie Ihr Wunschobjekt kostenlos im Sofort-Check. Oder lassen Sie das Exposé ausführlich prüfen:
+          Preis, Nebenkosten, Standort und Risiken, Ergebnis per E-Mail.
         </p>
-        <a
-          href={normalize(meta.slug + meta.title).includes('expose') ? '/expose-pruefen-lassen' : '/'}
-          className="inline-block bg-cream text-green font-medium text-sm px-6 py-2.5 rounded-lg hover:bg-cream/90 transition-colors"
-        >
-          {normalize(meta.slug + meta.title).includes('expose') ? 'Exposé prüfen lassen' : 'Jetzt Analyse starten'}
-        </a>
-        <p className="mt-4 text-sm">
-          <a href="/kostenloser-expose-check" className="text-cream/90 underline underline-offset-4 hover:text-cream">
-            Erst einmal kostenlos: Sofort-Check ohne Anmeldung
+        <div className="flex flex-col sm:flex-row justify-center gap-3">
+          <a
+            href="/kostenloser-expose-check"
+            onClick={() => track('artikel_zum_check')}
+            className="inline-block bg-cream text-green font-medium text-sm px-6 py-2.5 rounded-lg hover:bg-cream/90 transition-colors"
+          >
+            Kostenlos prüfen
           </a>
-        </p>
+          <a
+            href="/expose-pruefen-lassen"
+            className="inline-block border border-cream/50 text-cream font-medium text-sm px-6 py-2.5 rounded-lg hover:bg-cream/10 transition-colors"
+          >
+            Exposé prüfen lassen ab 19 €
+          </a>
+        </div>
+        <a href="/beispiel-analyse" className="inline-block mt-4 text-cream/80 text-[13px] underline hover:text-cream transition-colors">
+          Erst einen Beispielbericht ansehen
+        </a>
       </div>
     </article>
   )

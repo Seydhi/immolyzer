@@ -4,11 +4,66 @@ export default function ImmobilieZustandPruefenLeitfaden() {
       <p>Der Kaufpreis steht im Exposé, die Lage gefällt, die Fotos wirken einladend – und trotzdem ist die wichtigste Frage vor dem Hauskauf noch offen: In welchem baulichen Zustand ist die Immobilie wirklich? Genau hier entscheidet sich, ob aus einem vermeintlichen Schnäppchen ein jahrelanges Sanierungsprojekt wird. Mängel an Dach, Mauerwerk oder Haustechnik fallen bei einer kurzen Besichtigung selten auf, kosten nach dem Kauf aber schnell fünfstellige Beträge. Wer den Zustand systematisch prüft, kauft nicht nur sicherer, sondern verhandelt auch besser.</p>
       <p>Dieser Leitfaden gibt Ihnen einen strukturierten Überblick darüber, wie Sie den baulichen Zustand einer Immobilie vor dem Kauf einschätzen – vom ersten Gesamteindruck über die einzelnen Gewerke bis zu Energieausweis und Baujahr. Jeder Abschnitt fasst zusammen, worauf Sie achten sollten, welche Warnsignale es gibt und in welche grobe Kostenrichtung typische Mängel gehen. Für die Detailtiefe verweisen wir jeweils auf den passenden Schwerpunktartikel. Wichtig vorab: Alle genannten Beträge sind grobe Orientierungswerte, keine verbindlichen Preise – die tatsächlichen Kosten hängen stark von Objekt, Region und Ausführung ab.</p>
       
+      <h2>Zustandsbeschreibungen im Exposé entschlüsseln</h2>
+      <p>Die Prüfung beginnt beim Text des Exposés. Begriffe wie „gepflegt“ verraten nicht, welche Bauteile erneuert wurden. Die Tabelle ordnet solche Begriffe grob vom geringsten zum höchsten erwartbaren Aufwand.</p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>Formulierung</th>
+      <th>Was es meist bedeutet</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>„Neuwertig“</td>
+      <td>Neubau oder Kernsanierung der letzten drei bis fünf Jahre</td>
+      </tr>
+      <tr>
+      <td>„Modernisiert“</td>
+      <td>Einzelne Maßnahmen, Umfang unbekannt</td>
+      </tr>
+      <tr>
+      <td>„Guter Zustand“</td>
+      <td>Bewohnbar, ohne grobe Mängel, aber nicht modernisiert</td>
+      </tr>
+      <tr>
+      <td>„Gepflegt“</td>
+      <td>Optisch sauber, Technik möglicherweise veraltet</td>
+      </tr>
+      <tr>
+      <td>„Gut erhalten“</td>
+      <td>Nicht verfallen, aber seit Jahren nichts investiert</td>
+      </tr>
+      <tr>
+      <td>„Sanierungsbedürftig“</td>
+      <td>Heizung, Elektrik, Dach, Fenster oder Leitungen sind fällig</td>
+      </tr>
+      <tr>
+      <td>„Liebhaberobjekt“</td>
+      <td>Hoher Investitionsbedarf, wirtschaftlich oft fragwürdig</td>
+      </tr>
+      </tbody>
+      </table>
+
+      <p>Stellen Sie zu jedem Begriff dieselbe Rückfrage: <strong>Was genau wurde wann gemacht?</strong> „Modernisiert 2019“ kann ein neues Bad bedeuten oder eine Komplettsanierung. Fragen Sie auch nach, wenn Fotos vom Keller oder vom Heizungsraum fehlen. Weitere Begriffe übersetzt das Glossar zur <a href="/blog/maklersprache-glossar">Maklersprache</a>.</p>
+
       <h2>Den Gesamteindruck und Zustand richtig einschätzen</h2>
       <p>Bevor Sie sich in einzelne Mängel vertiefen, lohnt der bewusste erste Blick auf das große Ganze. Wirkt das Haus gepflegt und kontinuierlich instand gehalten, oder spüren Sie an vielen kleinen Stellen aufgeschobene Reparaturen? Ein einheitlich gewartetes Objekt verzeiht kleine Schwächen, während ein über Jahre vernachlässigtes Haus oft an mehreren Gewerken gleichzeitig Nachholbedarf hat.</p>
-      <p>Achten Sie auf den Gesamtzustand von Fassade, Fenstern, Böden und gemeinschaftlich genutzten Bereichen. <strong>Warnsignale</strong> sind frisch überstrichene Einzelstellen, ein auffälliger Geruch nach Frische oder Lüftung bei der Besichtigung sowie Verkäufer, die zu bestimmten Räumen ausweichen. Eine grobe Kosteneinordnung ist beim Gesamteindruck schwierig, weil er die Summe vieler Einzelthemen ist – als Faustregel gilt aber: Je mehr Gewerke gleichzeitig betroffen scheinen, desto höher das finanzielle Risiko. Wie Sie diesen ersten Eindruck strukturiert in eine Checkliste übersetzen, lesen Sie im Detailartikel zum <a href="/blog/zustand-richtig-einschaetzen">Zustand richtig einschätzen</a>.</p>
+      <p>Achten Sie auf den Gesamtzustand von Fassade, Fenstern, Böden und gemeinschaftlich genutzten Bereichen. <strong>Warnsignale</strong> sind frisch überstrichene Einzelstellen, ein auffälliger Geruch nach Frische oder Lüftung bei der Besichtigung sowie Verkäufer, die zu bestimmten Räumen ausweichen. Eine grobe Kosteneinordnung ist beim Gesamteindruck schwierig, weil er die Summe vieler Einzelthemen ist – als Faustregel gilt aber: Je mehr Gewerke gleichzeitig betroffen scheinen, desto höher das finanzielle Risiko.</p>
       <p>Praktisch hilft es, die Besichtigung in zwei Durchgänge zu teilen: einen ersten für den Eindruck und eine bewusste Stimmung – wirkt das Haus bewohnt und gepflegt? – und einen zweiten, in dem Sie gezielt prüfen, fotografieren und Fragen notieren. Bringen Sie zu jeder Besichtigung eine Taschenlampe, ein Maßband und festes Schuhwerk für Keller und Dachboden mit. Wer ungestört und in Ruhe schauen darf, sieht mehr als bei einer hektischen Sammelbesichtigung mit zehn Interessenten gleichzeitig.</p>
       
+      <h2>Der Rundgang bei der Besichtigung: Station für Station</h2>
+      <p>Für den zweiten Durchgang hilft eine feste Route: von außen nach innen und vom Keller nach oben. Mit einem Bad dauert sie rund 45 Minuten, das Dachgeschoss kommt hinzu. Die einzelnen Gewerke erklären die Abschnitte danach.</p>
+      <ol>
+      <li><strong>Außen (10 Minuten):</strong> Gehen Sie ganz um das Haus herum, auch zu den Seiten, die auf den Fotos fehlen. Rostige oder durchhängende Regenrinnen können Wasser in die Fassade leiten. Blätternde Farbe, gequollenes Holz und poröse Dichtungen sprechen für alte Fenster. Achten Sie auch auf Verschattung durch Nachbargebäude.</li>
+      <li><strong>Keller (10 Minuten):</strong> Suchen Sie am Boden nach Wasserrändern, vor allem in den Ecken und an den Wandanschlüssen. Lesen Sie das Baujahr der Heizung am Typenschild ab und achten Sie auf Rost, Öl oder Wasser unter dem Kessel. Fragen Sie nach dem Material der Wasserrohre: Bleirohre müssen in der Regel entfernt oder stillgelegt werden (§ 17 Trinkwasserverordnung), verzinkte Rohre können korrodieren.</li>
+      <li><strong>Wohnräume (20 Minuten):</strong> Öffnen und schließen Sie die Fenster. Kondenswasser zwischen den Scheiben heißt: Die Verglasung ist defekt. Hohl klingende Fliesen haften nicht mehr richtig. Knarzende Dielen sind im Altbau normal, eine durchhängende Decke kann auf ein statisches Problem hinweisen. Kalte Stellen am Heizkörper sprechen für Luft im System oder ein defektes Ventil.</li>
+      <li><strong>Bäder (5 Minuten je Bad):</strong> Schwarze oder rissige Silikonfugen deuten auf Schimmel oder Undichtigkeit hin, neue Fugen allein reichen dann oft nicht. Liegt das Bad innen, fragen Sie nach der Lüftung. Abflussgeruch kann von defekten Dichtungen oder alten Rohren kommen.</li>
+      <li><strong>Dachgeschoss (wenn zugänglich):</strong> Fragen Sie, womit das Dach gedämmt ist. Mineralwolle aus der Zeit vor 2000 kann gesundheitsschädliche Fasern freisetzen. Weiche Stellen oder kleine Löcher im Holz können auf Hausbock oder Hausschwamm hinweisen. Lassen Sie das sofort prüfen. Fragen Sie auch, wie warm es dort im Juli und August wird.</li>
+      </ol>
+      <p>Notieren Sie je Station eine Note von 1 bis 5, Auffälligkeiten und geschätzte Kosten. Manche Mängel bleiben trotzdem unsichtbar: Undichte Abwasserrohre im Erdreich zeigt erst eine Kamerainspektion, Wärmebrücken eine Thermografie im Winter, Asbest eine Laboranalyse.</p>
+
       <h2>Sanierungsbedarf und Folgekosten realistisch abschätzen</h2>
       <p>Der bauliche Zustand zeigt sich erst in Geld, wenn Sie den Sanierungsbedarf in Folgekosten übersetzen. Genau das unterscheidet einen erfahrenen Käufer vom Optimisten: Er rechnet nicht nur den Kaufpreis, sondern die Summe aus Kaufpreis und absehbaren Investitionen der nächsten fünf bis zehn Jahre.</p>
       <p>Besonders relevant sind die großen Posten: Dacherneuerung, Heizungstausch, Fenster, Elektrik und Fassadendämmung. <strong>Warnsignale</strong> für hohen Bedarf sind ein lange unsanierter Zustand bei gleichzeitig niedrigem Preis, fehlende Modernisierungsnachweise und eine schlechte Energieeffizienz. Als grobe Orientierung können sich bei einem unsanierten Bestandshaus die nötigen Investitionen schnell auf einen erheblichen Anteil des Kaufpreises summieren – konkrete Zahlen lassen sich aber nur objektbezogen ermitteln. Wie Sie typische Maßnahmen erkennen und priorisieren, behandelt der Artikel zum <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>. Eine systematische Methode, um aus Mängeln eine belastbare Gesamtrechnung zu machen, finden Sie zudem im Beitrag zu <a href="/blog/zustand-folgekosten">Zustand und Folgekosten</a>.</p>
@@ -48,7 +103,7 @@ export default function ImmobilieZustandPruefenLeitfaden() {
       
       <h2>Vom Einzelmangel zum Gesamtbild</h2>
       <p>Die einzelnen Prüfpunkte ergeben erst zusammen ein verlässliches Bild. Es geht nicht darum, ein perfektes Haus zu finden – das gibt es im Bestand kaum –, sondern darum, alle relevanten Themen zu kennen, bevor Sie sich binden. Ein realistisch eingeschätzter Sanierungsbedarf ist kein Grund gegen den Kauf, sondern ein Argument für eine faire Verhandlung und eine solide Finanzierung.</p>
-      <p>Gehen Sie deshalb in dieser Reihenfolge vor: erst den Gesamteindruck, dann die teuren Gewerke wie Dach, Feuchtigkeit, Statik und Elektrik, anschließend Schadstoffe und Energieeffizienz – und ziehen Sie im Zweifel einen Sachverständigen hinzu. Die folgende Übersicht fasst die Schwerpunkte und ihre grobe Kostenrelevanz zusammen.</p>
+      <p>Gehen Sie bei der Bewertung deshalb in dieser Reihenfolge vor: erst den Gesamteindruck, dann die teuren Gewerke wie Dach, Feuchtigkeit, Statik und Elektrik, anschließend Schadstoffe und Energieeffizienz – und ziehen Sie im Zweifel einen Sachverständigen hinzu. Die folgende Übersicht fasst die Schwerpunkte und ihre grobe Kostenrelevanz zusammen.</p>
       
       <table>
       <thead>

@@ -5,7 +5,7 @@ export default function AngebotspreisFair() {
         389.000 € für eine 3-Zimmer-Wohnung in Berlin-Friedrichshain. Ist das fair? Zu viel? Ein Schnäppchen? Die meisten Käufer können den Angebotspreis einer Immobilie nicht einschätzen — sie vergleichen bestenfalls mit zwei, drei anderen Inseraten und entscheiden nach Gefühl. Doch der Angebotspreis ist verhandelbar, und wer ihn fundiert einordnen kann, verhandelt aus einer stärkeren Position.
       </p>
       <p>
-        Dieser Ratgeber zeigt, welche Faktoren den fairen Preis einer Immobilie bestimmen, mit welchen Methoden Sie den Angebotspreis prüfen und wann Sie genauer hinschauen sollten. Eine reine €/m²-Einordnung liefert <a href="/blog/quadratmeterpreis-bewerten">Quadratmeterpreis bewerten</a>; den professionellen Bewertungsrahmen erklärt <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung für Käufer</a>. Wie Sie den ermittelten Spielraum anschließend durchsetzen, zeigt <a href="/blog/kaufpreis-verhandeln-immobilie">Kaufpreis verhandeln: Strategie und übliche Nachlässe</a>. Den größeren Zusammenhang zeigt <a href="/blog/immobilie-bewerten-leitfaden">wie Sie ein Immobilienangebot richtig bewerten</a>.
+        Dieser Ratgeber zeigt, welche Faktoren den fairen Preis einer Immobilie bestimmen, mit welchen Methoden Sie den Angebotspreis prüfen und wann Sie genauer hinschauen sollten. Eine reine €/m²-Einordnung liefert <a href="/blog/quadratmeterpreis-bewerten">Quadratmeterpreis bewerten</a>. Wie Sie den ermittelten Spielraum anschließend durchsetzen, zeigt <a href="/blog/kaufpreis-verhandeln-immobilie">Kaufpreis verhandeln: Strategie und übliche Nachlässe</a>. Den größeren Zusammenhang zeigt <a href="/blog/immobilie-bewerten-leitfaden">wie Sie ein Immobilienangebot richtig bewerten</a>.
       </p>
 
       <h2>Warum der Angebotspreis selten der faire Preis ist</h2>
@@ -79,7 +79,7 @@ export default function AngebotspreisFair() {
 
       <h3>1. Lage</h3>
       <p>
-        Der stärkste Preisfaktor — bestimmt bis zu 60 % des Immobilienwerts. Zwei identische Wohnungen können je nach Stadtteil um den Faktor 3 im Preis variieren. Prüfen Sie: ÖPNV-Anbindung, Infrastruktur, Lärmbelastung, Schulen, Entwicklungsperspektive.
+        Der stärkste Preisfaktor. Zwei gleiche Wohnungen können je nach Stadtteil im Preis weit auseinanderliegen. Prüfen Sie: ÖPNV-Anbindung, Infrastruktur, Lärmbelastung, Schulen, Entwicklungsperspektive.
       </p>
 
       <h3>2. Baujahr und Bausubstanz</h3>

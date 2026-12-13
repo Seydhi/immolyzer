@@ -2,205 +2,172 @@ export default function UnterlagenVorImmobilienkauf() {
   return (
     <>
       <p>
-        Das Exposé ist der Anfang, nicht die Entscheidungsgrundlage. Wer ein Haus oder eine Wohnung kauft, ohne die relevanten Unterlagen geprüft zu haben, kauft blind. Dabei sind die meisten Dokumente vor dem Kauf verfügbar — Sie müssen sie nur anfordern. Und genau daran scheitern viele Käufer: Sie wissen nicht welche Unterlagen es gibt, wo sie liegen und warum sie wichtig sind.
+        Beim Hauskauf brauchen Sie Unterlagen für drei Zwecke: Sie selbst prüfen damit das Objekt, die Bank prüft die Finanzierung, und der Notar braucht Angaben für den Kaufvertrag. Viele Dokumente dienen gleich mehreren Zwecken. Wer sie früh anfordert, spart später Wochen.
       </p>
       <p>
-        Dieser Ratgeber zeigt die wichtigsten Dokumente beim Immobilienkauf, sortiert nach dem Zeitpunkt wann Sie sie brauchen und unterschieden nach Eigentumswohnung und Einfamilienhaus. Welche Angaben in Exposés besonders oft fehlen, behandelt <a href="/blog/was-im-expose-fehlt">Was im Exposé oft fehlt</a>; den vollständigen Kaufprozess strukturiert <a href="/blog/hauskauf-mit-system">Hauskauf mit System</a>.
+        Diese Checkliste zeigt, welche Unterlagen es gibt, wer sie hat und worauf Sie darin achten. Für die Eigentumswohnung kommen einige hinzu, die es beim Haus nicht gibt. Zum Abhaken gibt es die Liste auch als <a href="/checklisten/checkliste-unterlagen-hauskauf.pdf" target="_blank" rel="noopener">PDF zum Ausdrucken</a> (2 Seiten, kostenlos, ohne Anmeldung).
       </p>
 
-      <h2>Phase 1: Vor der Besichtigung anfordern</h2>
-      <p>
-        Diese Unterlagen sollten Sie bereits vor dem Ortstermin anfordern. Ein seriöser Verkäufer oder Makler hat sie parat.
-      </p>
-
-      <h3>1. Vollständiger Energieausweis</h3>
-      <p>
-        <strong>Was darin steht:</strong> Energieeffizienzklasse, Endenergiebedarf/-verbrauch, Heizungstyp, Baujahr, Modernisierungsempfehlungen.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Im Exposé stehen nur die Pflichtangaben (Klasse, Kennwert). Der vollständige Ausweis enthält zusätzlich Empfehlungen für energetische Verbesserungen — das sind konkrete Hinweise auf Sanierungsbedarf. Außerdem zeigt er ob es ein Verbrauchs- oder Bedarfsausweis ist — ein wesentlicher Unterschied in der Aussagekraft.
-      </p>
-      <p>
-        <strong>Warnsignal wenn fehlend:</strong> Der Energieausweis ist gesetzliche Pflicht. Fehlt er, ist das eine Ordnungswidrigkeit und ein klares Warnsignal — entweder der Verkäufer ist unseriös oder die Werte sind so schlecht dass er sie verstecken möchte.
-      </p>
-
-      <h3>2. Grundriss</h3>
-      <p>
-        <strong>Was darin steht:</strong> Raumaufteilung, Maße, tragende Wände, Fenster, Türen.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Fotos täuschen durch Weitwinkel. Der Grundriss zeigt die Wahrheit: echte Raumgrößen, Verkehrsflächen, Durchgangszimmer. Ohne Grundriss können Sie nicht beurteilen ob Ihre Möbel passen und ob der Grundriss familientauglich ist.
-      </p>
-      <p>
-        <strong>Warnsignal wenn fehlend:</strong> Ein fehlender Grundriss bedeutet fast immer dass die Raumaufteilung problematisch ist. Kein Makler unterschlägt einen guten Grundriss.
-      </p>
-
-      <h3>3. Wohnflächenberechnung</h3>
-      <p>
-        <strong>Was darin steht:</strong> Berechnungsgrundlage (WoFlV oder DIN 277), Fläche pro Raum, Anrechnung von Balkonen und Dachschrägen.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Die Wohnfläche bestimmt den Quadratmeterpreis — und der ist Ihre wichtigste Vergleichszahl. Eine Berechnung nach DIN 277 kann 10–15 % mehr Fläche ausweisen als nach WoFlV. Bei 4.000 €/m² und 10 % Abweichung geht es um 32.000 € bei einer 80-m²-Wohnung.
-      </p>
-      <p>
-        <strong>Warnsignal wenn fehlend:</strong> Ohne Berechnung wissen Sie nicht ob die angegebene Fläche stimmt. Bei Abweichungen über 10 % haben Sie rechtliche Ansprüche — aber nur wenn Sie die wahre Fläche kennen.
-      </p>
-
-      <h2>Phase 2: Vor der Kaufentscheidung prüfen</h2>
-      <p>
-        Nach der Erstbesichtigung und vor einem Kaufangebot brauchen Sie tiefere Einblicke.
-      </p>
-
-      <h3>Nur bei Eigentumswohnung</h3>
-
-      <h4>4. Teilungserklärung mit Aufteilungsplan</h4>
-      <p>
-        <strong>Was darin steht:</strong> Was ist Sondereigentum (Ihres), was Gemeinschaftseigentum (aller), welche Sondernutzungsrechte gibt es (Garten, Stellplatz, Keller). Kostenverteilungsschlüssel.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Sie müssen wissen was Ihnen gehört und wofür Sie mitzahlen. Der Balkon kann Gemeinschaftseigentum sein. Die Fenster gehören zur Fassade und damit allen. Der Kellerraum ist möglicherweise nicht Ihr Sondereigentum. Überraschungen nach dem Kauf sind teuer und ärgerlich.
-      </p>
-
-      <h4>5. WEG-Protokolle (letzte 3 Jahre)</h4>
-      <p>
-        <strong>Was darin steht:</strong> Beschlüsse der Eigentümerversammlungen — geplante Sanierungen, beschlossene Sonderumlagen, Streitigkeiten, Zahlungsrückstände, Verwalterwechsel.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Das aufschlussreichste Dokument beim Wohnungskauf. Eine beschlossene Sonderumlage von 15.000 € geht auf den neuen Eigentümer über. Geplante Dachsanierungen stehen hier bevor sie offiziell sind. Streitigkeiten zeigen die Qualität der Gemeinschaft.
-      </p>
-      <p>
-        <strong>Warnsignal wenn fehlend:</strong> Eines der stärksten Warnsignale überhaupt. Wenn der Verkäufer die Protokolle nicht bereitstellt, gibt es einen Grund — und der ist selten positiv.
-      </p>
-
-      <h4>6. Hausgeldabrechnung + Wirtschaftsplan</h4>
-      <p>
-        <strong>Was darin steht:</strong> Aufschlüsselung des Hausgeldes (Betriebskosten, Rücklage, Verwaltung, Heizung), geplante Ausgaben des laufenden Jahres.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Im Exposé steht nur die Gesamtsumme. Entscheidend ist: Wie hoch ist die Instandhaltungsrücklage? Ist sie angemessen (mindestens 1,00–2,00 €/m²)? Steigt das Hausgeld jährlich stark? Enthält es bereits Heizkosten oder kommen die noch dazu?
-      </p>
-
-      <h4>7. Kontostand der Instandhaltungsrücklage</h4>
-      <p>
-        <strong>Was darin steht:</strong> Wie viel Geld auf dem Rücklagenkonto liegt.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Die wichtigste einzelne Zahl beim Wohnungskauf. Gut gefüllt (über 50 € pro m² Gesamtfläche) = Sanierungen sind finanzierbar. Fast leer = die nächste größere Maßnahme kommt als Sonderumlage — und die zahlen Sie mit. Typisch: 8.000–20.000 € pro Einheit bei Dach- oder Heizungssanierung.
-      </p>
-
-      <h3>Nur bei Einfamilienhaus</h3>
-
-      <h4>8. Grundbuchauszug</h4>
-      <p>
-        <strong>Was darin steht:</strong> Eigentümer (Abteilung I), Lasten und Beschränkungen wie Wegerechte, Wohnrechte, Nießbrauch (Abteilung II), Hypotheken und Grundschulden (Abteilung III).
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Ein Wegerecht kann bedeuten dass der Nachbar über Ihr Grundstück fahren darf. Ein Nießbrauch kann bedeuten dass eine Person lebenslang Wohnrecht hat. Grundschulden müssen vor dem Kauf gelöscht werden. All das steht nicht im Exposé.
-      </p>
-      <p>
-        <strong>So anfordern:</strong> Beim Amtsgericht (Grundbuchamt). Kosten: ca. 10–20 €. Berechtigtes Interesse muss nachgewiesen werden (Kaufabsicht). Alternativ kann der Verkäufer oder Notar einen aktuellen Auszug bereitstellen.
-      </p>
-
-      <h4>9. Baulastenverzeichnis</h4>
-      <p>
-        <strong>Was darin steht:</strong> Öffentlich-rechtliche Verpflichtungen auf dem Grundstück — Abstandsflächenbaulasten, Zufahrtsrechte, Stellplatzbaulasten, Vereinigungsbaulasten.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Baulasten stehen NICHT im Grundbuch — sie werden separat beim Bauamt geführt. Sie können Umbaupläne verhindern, Grundstücksteile unnutzbar machen oder Zufahrtsrechte für Dritte begründen. Viele Käufer erfahren erst nach dem Kauf davon.
-      </p>
-      <p>
-        <strong>So anfordern:</strong> Beim Bauordnungsamt der Gemeinde. Kosten: 15–50 €. Bearbeitungszeit: 1–3 Wochen.
-      </p>
-
-      <h4>10. Bebauungsplan</h4>
-      <p>
-        <strong>Was darin steht:</strong> Was auf dem Grundstück und den Nachbargrundstücken gebaut werden darf — Art der Nutzung (Wohngebiet, Mischgebiet), GFZ, GRZ, Baulinien, Dachform.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Der Nachbar darf laut Bebauungsplan ein dreigeschossiges Mehrfamilienhaus bauen? Dann ist Ihr freier Blick nach Süden in 3 Jahren weg. Oder: Sie möchten einen Anbau — aber die GRZ ist bereits ausgeschöpft. Der Bebauungsplan schützt und begrenzt gleichzeitig.
-      </p>
-      <p>
-        <strong>So einsehen:</strong> Auf der Website der Gemeinde (oft digital verfügbar) oder im Rathaus (Planungsamt). Kostenlos.
-      </p>
-
-      <h3>Für beide Objekttypen</h3>
-
-      <h4>11. Sanierungsnachweise und Handwerkerrechnungen</h4>
-      <p>
-        <strong>Was darin steht:</strong> Welche Sanierungsmaßnahmen wann von welchem Betrieb durchgeführt wurden.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> "Modernisiert 2019" im Exposé kann alles bedeuten — von einem neuen Bad bis zur Komplettsanierung. Nur Rechnungen belegen den tatsächlichen Umfang. Außerdem zeigen sie ob Fachbetriebe oder Eigenleistung — relevant für Gewährleistung und Qualität.
-      </p>
-      <p>
-        <strong>Warnsignal wenn fehlend:</strong> Wenn keine Belege vorliegen, wurde entweder nichts gemacht (trotz "modernisiert" im Exposé) oder in Eigenleistung — beides mindert den Wert der Sanierung erheblich.
-      </p>
-
-      <h4>12. Nebenkostenabrechnungen (2–3 Jahre)</h4>
-      <p>
-        <strong>Was darin steht:</strong> Tatsächliche Verbrauchskosten der Vorbesitzer — Heizung, Wasser, Müll, Versicherung.
-      </p>
-      <p>
-        <strong>Warum wichtig:</strong> Die Abrechnungen zeigen die realen Kosten — nicht geschätzte. Besonders die Heizkosten sind aufschlussreich: Stimmen sie mit dem Energieausweis überein? Deutlich höher = entweder Energieausweis geschönt oder Gebäude hat Wärmeverluste die nicht erfasst sind.
-      </p>
-
-      <h2>Wann welches Dokument: Die Timeline</h2>
+      <h2>Alle Unterlagen auf einen Blick</h2>
       <table>
         <thead>
-          <tr><th>Phase</th><th>Dokument</th><th>ETW</th><th>EFH</th></tr>
+          <tr><th>Unterlage</th><th>Woher</th><th>Haus</th><th>Wohnung</th><th>Verlangt oft auch die Bank</th></tr>
         </thead>
         <tbody>
-          <tr><td rowSpan={3}><strong>Vor Besichtigung</strong></td><td>Energieausweis (vollständig)</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Grundriss</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Wohnflächenberechnung</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td rowSpan={6}><strong>Vor Kaufentscheidung</strong></td><td>Teilungserklärung</td><td>Ja</td><td>—</td></tr>
-          <tr><td>WEG-Protokolle (3 Jahre)</td><td>Ja</td><td>—</td></tr>
-          <tr><td>Hausgeldabrechnung + Wirtschaftsplan</td><td>Ja</td><td>—</td></tr>
-          <tr><td>Rücklage-Kontostand</td><td>Ja</td><td>—</td></tr>
-          <tr><td>Grundbuchauszug</td><td>Optional</td><td>Ja</td></tr>
-          <tr><td>Baulastenverzeichnis</td><td>—</td><td>Ja</td></tr>
-          <tr><td rowSpan={3}><strong>Vor Notartermin</strong></td><td>Sanierungsnachweise</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Nebenkostenabrechnungen</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Bebauungsplan</td><td>—</td><td>Ja</td></tr>
+          <tr><td>Energieausweis (vollständig)</td><td>Verkäufer</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><td>Grundriss mit Maßen</td><td>Verkäufer, Bauakte</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><td>Wohnflächenberechnung</td><td>Verkäufer, Bauakte</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><td>Grundbuchauszug</td><td>Verkäufer, Grundbuchamt</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><td>Flurkarte</td><td>Verkäufer, Katasteramt</td><td>Ja</td><td>Seltener</td><td>Ja</td></tr>
+          <tr><td>Auskunft aus dem Baulastenverzeichnis</td><td>Bauaufsicht</td><td>Ja</td><td>Seltener</td><td>Teilweise</td></tr>
+          <tr><td>Baugenehmigung und Bauakte</td><td>Verkäufer, Bauamt</td><td>Ja</td><td>Bei Umbauten</td><td>Teilweise</td></tr>
+          <tr><td>Bebauungsplan</td><td>Gemeinde</td><td>Ja</td><td>Seltener</td><td>Teilweise</td></tr>
+          <tr><td>Nachweise über Modernisierungen</td><td>Verkäufer</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+          <tr><td>Abrechnungen für Heizung und Wasser, Grundsteuerbescheid</td><td>Verkäufer</td><td>Ja</td><td>Ja</td><td>Nein</td></tr>
+          <tr><td>Teilungserklärung mit Aufteilungsplan</td><td>Verkäufer, Verwaltung</td><td>Nein</td><td>Ja</td><td>Ja</td></tr>
+          <tr><td>Protokolle der letzten drei Eigentümerversammlungen</td><td>Verkäufer, Verwaltung</td><td>Nein</td><td>Ja</td><td>Teilweise</td></tr>
+          <tr><td>Hausgeldabrechnung, Wirtschaftsplan, Stand der Erhaltungsrücklage</td><td>Verkäufer, Verwaltung</td><td>Nein</td><td>Ja</td><td>Teilweise</td></tr>
+          <tr><td>Mietvertrag</td><td>Verkäufer</td><td>Wenn vermietet</td><td>Wenn vermietet</td><td>Wenn vermietet</td></tr>
         </tbody>
       </table>
-
-      <h2>Fehlende Dokumente als Warnsignal</h2>
       <p>
-        Nicht jedes fehlende Dokument ist ein Dealbreaker. Aber manche sind es:
+        Gesetzlich vorgeschrieben ist davon nur der Energieausweis. Alle anderen Unterlagen müssen Sie selbst verlangen.
+      </p>
+
+      <h2>Unterlagen vom Verkäufer: Darauf achten Sie beim Haus</h2>
+
+      <h3>Energieausweis</h3>
+      <p>
+        Der Verkäufer oder Makler muss ihn spätestens bei der Besichtigung vorlegen. Gibt es keine Besichtigung, muss er ihn auf Ihre Nachfrage sofort vorlegen (<a href="https://www.gesetze-im-internet.de/geg/__80.html" target="_blank" rel="noopener noreferrer">§ 80 Absatz 4 GModG</a>). Das Inserat nennt nur Kennwert und Effizienzklasse. Im vollständigen Ausweis stehen zusätzlich Empfehlungen zur Modernisierung und die Angabe, ob es ein Bedarfs- oder ein Verbrauchsausweis ist. Ein Verbrauchsausweis spiegelt das Heizverhalten der bisherigen Bewohner. Was sich ab Januar ändert, steht unter <a href="/blog/energieausweis-2027-was-sich-aendert">Energieausweis 2027</a>.
+      </p>
+
+      <h3>Grundriss mit Maßen</h3>
+      <p>
+        Fotos mit Weitwinkel lassen Räume größer wirken. Im Grundriss sehen Sie echte Raumgrößen, Durchgangszimmer und tragende Wände. Fehlt er im Inserat, fragen Sie nach. Oft liegt er in der Bauakte.
+      </p>
+
+      <h3>Wohnflächenberechnung</h3>
+      <p>
+        Die Wohnfläche bestimmt den Preis pro Quadratmeter. Entscheidend ist, wie gerechnet wurde: Eine Angabe nach DIN 277 kann 10 bis 15 Prozent höher liegen als nach der Wohnflächenverordnung. Bei 80 m² und 4.000 €/m² sind 10 Prozent schon 32.000 €.
+      </p>
+      <p>
+        Klären Sie das vor dem Kauf. Eine Flächenangabe aus dem Exposé gilt in aller Regel nicht als vereinbart, wenn sie nicht im notariellen Kaufvertrag steht. So hat es der Bundesgerichtshof entschieden (<a href="https://rewis.io/urteile/urteil/2ym-06-11-2015-v-zr-7814/" target="_blank" rel="noopener noreferrer">Urteil vom 6. November 2015, V ZR 78/14</a>). Im damaligen Fall standen rund 200 m² im Exposé, nachgemessen waren es 171,74 m². Die Käufer gingen leer aus. Ist Ihnen die Fläche wichtig, lassen Sie sie deshalb in den Vertrag aufnehmen.
+      </p>
+
+      <h3>Grundbuchauszug</h3>
+      <p>
+        Er zeigt den Eigentümer (Abteilung I), Lasten wie Wegerechte, Wohnrechte oder Nießbrauch (Abteilung II) und Grundschulden (Abteilung III). Das gilt für Haus und Wohnung gleichermaßen. Wie Sie die Einträge verstehen, erklärt <a href="/blog/grundbuch-lesen">Grundbuch richtig lesen</a>.
+      </p>
+      <p>
+        Einen einfachen Ausdruck stellt das Grundbuchamt für 10 € aus, einen beglaubigten für 20 €. Sie müssen dafür ein berechtigtes Interesse darlegen. Bloßes Interesse am Objekt genügt in der Regel nicht. Am schnellsten geht es über den Verkäufer oder mit seiner Vollmacht.
+      </p>
+
+      <h3>Baulasten, Baugenehmigung und Bebauungsplan</h3>
+      <p>
+        Baulasten stehen nicht im Grundbuch, sondern im Baulastenverzeichnis. Sie können zum Beispiel verhindern, dass Sie anbauen dürfen. Ein Sonderfall ist Bayern: Dort gibt es kein solches Verzeichnis. Mehr dazu unter <a href="/blog/baulasten-grunddienstbarkeiten">Baulasten und Grunddienstbarkeiten</a>.
+      </p>
+      <p>
+        Prüfen Sie auch, ob Anbauten, Wintergarten und ausgebautes Dachgeschoss genehmigt sind. Die Bundesnotarkammer zählt das ausdrücklich zu den Aufgaben der Käufer. Der Bebauungsplan verrät außerdem, was auf den Nachbargrundstücken noch gebaut werden darf. Viele Gemeinden stellen ihn kostenlos ins Internet.
+      </p>
+
+      <h3>Nachweise über Modernisierungen und laufende Kosten</h3>
+      <p>
+        „Modernisiert 2019“ kann ein neues Bad bedeuten oder eine Komplettsanierung. Lassen Sie sich Rechnungen zeigen: Dach, Heizung, Fenster, Elektrik. Mit den Abrechnungen der letzten zwei bis drei Jahre sehen Sie, was Heizung und Wasser tatsächlich gekostet haben. Liegen die Heizkosten deutlich über dem, was der Energieausweis erwarten lässt, fragen Sie nach dem Grund.
+      </p>
+
+      <h2>Zusätzliche Unterlagen beim Wohnungskauf</h2>
+      <p>
+        Mit einer Eigentumswohnung kaufen Sie auch einen Anteil an einer Gemeinschaft. Deren Unterlagen sagen oft mehr über spätere Kosten aus als die Wohnung selbst.
+      </p>
+      <ul>
+        <li><strong>Teilungserklärung mit Aufteilungsplan:</strong> Sie regelt, was Ihnen allein gehört, was allen gehört und wie Kosten verteilt werden. Fenster und tragende Teile gehören in der Regel zum Gemeinschaftseigentum. Details: <a href="/blog/teilungserklaerung-pruefen">Teilungserklärung prüfen</a>.</li>
+        <li><strong>Protokolle der Eigentümerversammlungen:</strong> Verlangen Sie die letzten drei Jahre. Dort stehen geplante Sanierungen, beschlossene Sonderumlagen, Streit und Zahlungsrückstände. Wird eine beschlossene Sonderumlage erst nach dem Eigentumswechsel fällig, zahlen Sie sie als neuer Eigentümer.</li>
+        <li><strong>Hausgeldabrechnung und Wirtschaftsplan:</strong> Das Exposé nennt nur eine Summe. Die Abrechnung zeigt, wie viel davon in die Rücklage fließt und ob Heizkosten enthalten sind. Vergleichswerte: <a href="/blog/hausgeld-pro-qm">Hausgeld pro Quadratmeter</a>.</li>
+        <li><strong>Stand der Erhaltungsrücklage:</strong> Als Faustregel gelten 50 bis 100 € je Quadratmeter Wohnfläche des Gebäudes. Liegt deutlich weniger auf dem Konto und steht eine größere Sanierung an, ist eine Sonderumlage wahrscheinlich.</li>
+      </ul>
+
+      <h2>Unterlagen für die Bank</h2>
+      <p>
+        Die Bank prüft zwei Dinge: ob Sie die Rate tragen können und ob das Objekt den Preis wert ist. Jede Bank hat eine eigene Liste. Üblich sind diese Nachweise:
       </p>
       <table>
         <thead>
-          <tr><th>Dokument fehlt</th><th>Risiko</th><th>Bewertung</th></tr>
+          <tr><th>Persönliche Unterlagen</th><th>Was die Banken meist sehen wollen</th></tr>
         </thead>
         <tbody>
-          <tr><td>Energieausweis</td><td>Gesetzesverstoß. Schlechte Werte wahrscheinlich.</td><td>Hohes Warnsignal</td></tr>
-          <tr><td>WEG-Protokolle</td><td>Sonderumlagen, Streitigkeiten werden versteckt.</td><td>Sehr hohes Warnsignal</td></tr>
-          <tr><td>Rücklage-Kontostand</td><td>Leere Rücklage = Sonderumlage wahrscheinlich.</td><td>Hohes Warnsignal</td></tr>
-          <tr><td>Grundriss</td><td>Problematische Raumaufteilung wird versteckt.</td><td>Mittleres Warnsignal</td></tr>
-          <tr><td>Sanierungsnachweise</td><td>"Modernisiert" kann alles oder nichts bedeuten.</td><td>Mittleres Warnsignal</td></tr>
-          <tr><td>Wohnflächenberechnung</td><td>Fläche möglicherweise falsch berechnet.</td><td>Mittleres Warnsignal</td></tr>
-          <tr><td>Nebenkostenabrechnungen</td><td>Reale Kosten unbekannt.</td><td>Leichtes Warnsignal</td></tr>
+          <tr><td>Ausweis</td><td>Personalausweis oder Reisepass</td></tr>
+          <tr><td>Einkommen als Angestellte</td><td>Gehaltsabrechnungen der letzten drei Monate, häufig auch die Abrechnung vom Dezember und der letzte Steuerbescheid</td></tr>
+          <tr><td>Einkommen als Selbstständige</td><td>Jahresabschlüsse oder Einnahmenüberschussrechnungen der letzten zwei Jahre, Steuerbescheid und eine aktuelle BWA</td></tr>
+          <tr><td>Eigenkapital</td><td>Kontoauszug, Depotauszug oder Stand des Bausparvertrags, möglichst nicht älter als drei Monate</td></tr>
+          <tr><td>Verpflichtungen</td><td>Selbstauskunft mit laufenden Krediten, Unterhalt und Leasing, dazu die Einwilligung zur Schufa-Abfrage</td></tr>
         </tbody>
       </table>
-
-      <h2>So fordern Sie Unterlagen effektiv an</h2>
       <p>
-        Schreiben Sie eine konkrete E-Mail mit Ihrer Dokumentenliste:
+        Zum Objekt verlangt die Bank in der Regel Exposé mit Fotos, Grundbuchauszug, Flurkarte, bemaßten Grundriss, Wohnflächenberechnung, Baubeschreibung und den Entwurf des Kaufvertrags. Bei Wohnungen kommt die Teilungserklärung mit allen Nachträgen dazu. Der Grundbuchauszug darf je nach Bank nur drei oder sechs Monate alt sein. Fragen Sie deshalb erst nach der Liste und fordern Sie ihn dann an.
       </p>
+
+      <h3>Was tun, wenn Objektunterlagen fehlen?</h3>
+      <p>
+        Viele Banken prüfen zuerst Ihre persönlichen Unterlagen und lassen Objektunterlagen nachreichen. Klären Sie, welche vor der Zusage vorliegen müssen. Fehlende Papiere bekommen Sie oft hier:
+      </p>
+      <ul>
+        <li><strong>Grundriss, Wohnflächenberechnung, Baubeschreibung:</strong> aus der Bauakte beim Bauamt. Dafür brauchen Sie meist eine Vollmacht des Eigentümers.</li>
+        <li><strong>Flurkarte:</strong> beim Katasteramt, in vielen Ländern auch online.</li>
+        <li><strong>Teilungserklärung:</strong> bei der Hausverwaltung oder aus der Grundakte beim Grundbuchamt.</li>
+        <li><strong>Energieausweis:</strong> Ihn muss der Verkäufer neu ausstellen lassen, wenn keiner vorliegt.</li>
+      </ul>
+
+      <h2>Unterlagen für den Notar</h2>
+      <p>
+        Das Notariat besorgt vieles selbst, etwa den aktuellen Stand des Grundbuchs und die Löschungsunterlagen für alte Grundschulden. Von Ihnen als Käufer braucht es vor allem:
+      </p>
+      <ul>
+        <li><strong>Gültigen Ausweis:</strong> Personalausweis oder Reisepass, beim Termin im Original.</li>
+        <li><strong>Steuerliche Identifikationsnummer:</strong> Der Notar muss sie dem Finanzamt melden, für Käufer und Verkäufer (<a href="https://www.gesetze-im-internet.de/grestg_1983/__20.html" target="_blank" rel="noopener noreferrer">§ 20 GrEStG</a>). Sie steht auf Ihrem Steuerbescheid.</li>
+        <li><strong>Grundschuldformular der Bank:</strong> Die Bundesnotarkammer rät, es schon vor der Beurkundung des Kaufvertrags einzureichen. Dann lässt sich die Grundschuld im selben Termin bestellen, und die Auszahlung verzögert sich nicht.</li>
+        <li><strong>Angaben zum Erwerb:</strong> Kaufen Sie zu zweit, legen Sie vorher fest, wer welchen Anteil bekommt. Lässt sich jemand vertreten, fragen Sie früh nach der nötigen Vollmacht.</li>
+      </ul>
+      <p>
+        Absprachen außerhalb der Urkunde sind grundsätzlich unwirksam. Was mündlich zugesagt wurde, etwa die Einbauküche oder eine Reparatur, gehört deshalb in den Vertrag. Worauf Sie im Entwurf achten: <a href="/blog/kaufvertrag-immobilie-pruefen">Kaufvertrag prüfen</a>.
+      </p>
+
+      <h2>Diese Papiere kommen nach dem Notartermin</h2>
+      <ol>
+        <li><strong>Fälligkeitsmitteilung des Notars:</strong> Erst wenn sie da ist, zahlen Sie den Kaufpreis.</li>
+        <li><strong>Grunderwerbsteuerbescheid:</strong> Er kommt vom Finanzamt. Nach der Zahlung stellt es die Unbedenklichkeitsbescheinigung aus. Ohne sie trägt das Grundbuchamt Sie nicht als Eigentümer ein.</li>
+        <li><strong>Zahlungsnachweis:</strong> Immobilien dürfen in Deutschland nicht bar bezahlt werden. Sie müssen dem Notar nachweisen, dass das Geld überwiesen wurde, zum Beispiel mit einer Bestätigung der Bank (<a href="https://www.gesetze-im-internet.de/gwg_2017/__16a.html" target="_blank" rel="noopener noreferrer">§ 16a GwG</a>).</li>
+        <li><strong>Übergabeprotokoll:</strong> Halten Sie Zählerstände, Schlüssel und sichtbare Mängel fest. Vorlage: <a href="/blog/uebergabeprotokoll-hauskauf">Übergabeprotokoll</a>.</li>
+      </ol>
+
+      <h2>Wenn Unterlagen fehlen: Was das bedeuten kann</h2>
+      <table>
+        <thead>
+          <tr><th>Es fehlt</th><th>Mögliche Gründe</th><th>So reagieren Sie</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Energieausweis</td><td>Noch nicht beantragt oder schlechte Werte</td><td>Vorlage verlangen, sie ist Pflicht</td></tr>
+          <tr><td>Protokolle der Eigentümerversammlung</td><td>Verkäufer hat sie verlegt oder will eine geplante Sanierung nicht ansprechen</td><td>Ohne Einsicht nicht zusagen</td></tr>
+          <tr><td>Stand der Rücklage</td><td>Rücklage ist klein</td><td>Bei der Verwaltung erfragen lassen</td></tr>
+          <tr><td>Wohnflächenberechnung</td><td>Nie erstellt oder nach anderer Methode gerechnet</td><td>Nachmessen lassen, Fläche in den Vertrag aufnehmen</td></tr>
+          <tr><td>Rechnungen zu Modernisierungen</td><td>Eigenleistung oder kleinerer Umfang als beschrieben</td><td>Maßnahme beim Preis nicht mitbezahlen</td></tr>
+          <tr><td>Genehmigung für Anbau oder Ausbau</td><td>Ohne Genehmigung gebaut</td><td>Vor dem Kauf beim Bauamt klären</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Ein fehlendes Papier ist noch kein Beweis für ein Problem. Kommt nach zweimaligem Nachfragen nichts, rechnen Sie mit dem ungünstigeren Fall oder lassen Sie das Objekt.
+      </p>
+
+      <h2>Vorlage: So fordern Sie die Unterlagen an</h2>
       <blockquote>
-        Sehr geehrte/r [Name], vielen Dank für das Exposé zu [Adresse/Exposé-Nr.]. Für meine Vorprüfung benötige ich folgende Unterlagen: (1) Vollständiger Energieausweis, (2) Grundriss mit Maßen, (3) Wohnflächenberechnung (WoFlV), (4) [bei ETW: Teilungserklärung, WEG-Protokolle der letzten 3 Jahre, Hausgeldabrechnung, Kontostand der Rücklage], (5) [bei EFH: Grundbuchauszug], (6) Nachweise über durchgeführte Sanierungen. Könnten Sie mir diese vor dem nächsten Besichtigungstermin zukommen lassen? Vielen Dank.
+        Guten Tag [Name], vielen Dank für das Exposé zu [Adresse oder Objektnummer]. Für meine Prüfung und die Finanzierungsanfrage bitte ich um folgende Unterlagen: vollständiger Energieausweis, Grundriss mit Maßen, Wohnflächenberechnung, aktueller Grundbuchauszug, Flurkarte, Nachweise über Modernisierungen und die Abrechnungen der letzten drei Jahre. [Bei einer Wohnung zusätzlich: Teilungserklärung, Protokolle der letzten drei Eigentümerversammlungen, letzte Hausgeldabrechnung, Wirtschaftsplan und Stand der Erhaltungsrücklage.] Können Sie mir diese bis zum [Datum] schicken? Mit freundlichen Grüßen
       </blockquote>
-      <p>
-        <strong>Wenn Unterlagen verzögert werden:</strong> Einmal nachfassen ist normal. Zweimal deutet auf ein Problem hin. Wenn nach 2 Wochen immer noch nichts kommt, hat der Verkäufer entweder die Unterlagen nicht (schlecht) oder möchte sie nicht zeigen (noch schlechter).
-      </p>
 
-      <h2>Fazit: Dokumente prüfen bevor Sie unterschreiben</h2>
+      <h2>Reihenfolge: Was Sie wann brauchen</h2>
       <p>
-        Das Exposé zeigt was der Verkäufer zeigen möchte. Die Dokumente zeigen was tatsächlich ist. Energieausweis, Grundriss, WEG-Protokolle, Grundbuch, Sanierungsnachweise — jedes einzelne kann Informationen enthalten die den Kaufpreis, die Folgekosten oder sogar die Kaufentscheidung verändern. Fordern Sie sie frühzeitig an, prüfen Sie sie gründlich und lassen Sie sich nicht mit "kommt noch" vertrösten. Den größeren Zusammenhang zeigt <a href="/blog/hauskauf-ablauf-leitfaden">der komplette Hauskauf-Ablauf von der Suche bis zur Übergabe</a>.
+        Vor der Besichtigung reichen Energieausweis, Grundriss und Wohnflächenberechnung. Vor einer Zusage sollten alle übrigen Objektunterlagen vorliegen. Für die Bank sammeln Sie Ihre persönlichen Nachweise am besten schon, bevor Sie das erste Haus besichtigen. Wie die Schritte zusammenhängen, zeigt <a href="/blog/hauskauf-ablauf-leitfaden">der komplette Hauskauf-Ablauf von der Suche bis zur Übergabe</a>. Welche Angaben schon im Inserat oft fehlen, lesen Sie unter <a href="/blog/was-im-expose-fehlt">Was im Exposé fehlt</a>.
       </p>
       <p>
-        <strong>ImmoPrüf</strong> beginnt die Dokumentenprüfung bereits beim Exposé: Die Analyse identifiziert fehlende Angaben, generiert einen personalisierten Fragenkatalog und erstellt ein fertiges Makleranschreiben mit genau den Dokumenten die Sie für Ihr Objekt anfordern sollten. So starten Sie vorbereitet in den Kaufprozess.
+        <strong>ImmoPrüf</strong> wertet das Exposé aus, bevor Sie Unterlagen anfordern: Der Report zeigt, welche Angaben fehlen, und enthält ein fertiges Anschreiben an den Makler mit den Fragen zu Ihrem Objekt.
       </p>
     </>
   )

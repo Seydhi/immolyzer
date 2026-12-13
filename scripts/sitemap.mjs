@@ -1,32 +1,17 @@
 #!/usr/bin/env node
-// Erzeugt public/sitemap.xml. lastmod ist immer das echte Änderungsdatum:
+// Erzeugt public/sitemap.xml und public/feed.xml. lastmod ist immer das echte Änderungsdatum:
 //   Artikel  → `updated`, sonst `date` aus posts/index.ts
 //   Seiten   → scripts/lastmod.json (npm run lastmod, siehe dort)
 //   Blog-Übersichten → neuester Artikel
 // changefreq und priority fehlen bewusst, Google ignoriert beide.
+// Der Feed (Atom) nennt die zuletzt geänderten Artikel. Google und Bing lesen ihn als
+// zweite Sitemap und entdecken darüber Änderungen schneller.
 import { readFileSync, writeFileSync } from 'node:fs'
-import { resolve, dirname } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { resolve } from 'node:path'
+import { ARTIKEL, ROOT, BASE, germanToIso } from './artikel.mjs'
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const BASE = 'https://immopruef.de'
-const MONATE = {
-  januar: '01', februar: '02', märz: '03', april: '04', mai: '05', juni: '06',
-  juli: '07', august: '08', september: '09', oktober: '10', november: '11', dezember: '12',
-}
-
-function germanToIso(d) {
-  const m = d.match(/(\d{1,2})\.\s*([A-Za-zäöüÄÖÜß]+)\s*(\d{4})/)
-  const mon = m && MONATE[m[2].toLowerCase()]
-  if (!mon) throw new Error(`Datum nicht lesbar: ${d}`)
-  return `${m[3]}-${mon}-${m[1].padStart(2, '0')}`
-}
-
-// Slug + date + optionales updated. `updated` muss unmittelbar auf `date` folgen.
-const src = readFileSync(resolve(ROOT, 'src/components/blog/posts/index.ts'), 'utf8')
-const artikel = [...src.matchAll(/slug:\s*'([^']+)',[\s\S]*?date:\s*'([^']+)',(?:\s*updated:\s*'([^']+)',)?/g)]
-  .map((m) => ({ loc: `${BASE}/blog/${m[1]}`, lastmod: germanToIso(m[3] || m[2]) }))
-const neuester = artikel.map((a) => a.lastmod).sort().at(-1)
+const artikel = ARTIKEL.map((a) => ({ loc: `${BASE}/blog/${a.slug}`, lastmod: germanToIso(a.updated ?? a.date), a }))
+const neuester = artikel.map((x) => x.lastmod).sort().at(-1)
 
 const feste = Object.entries(JSON.parse(readFileSync(resolve(ROOT, 'scripts/lastmod.json'), 'utf8')))
   .map(([pfad, lastmod]) => ({ loc: `${BASE}${pfad}`, lastmod }))
@@ -44,4 +29,32 @@ writeFileSync(
     .map((u) => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n  </url>`)
     .join('\n')}\n</urlset>\n`,
 )
-console.log(`Sitemap: ${urls.length} URLs (${feste.length} Seiten, ${themen.length} Themen, ${artikel.length} Artikel), neuester Stand ${neuester}`)
+
+const xml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+const zeit = (iso) => `${iso}T08:00:00+01:00`
+const eintraege = artikel.slice().sort((x, y) => y.lastmod.localeCompare(x.lastmod)).slice(0, 50)
+writeFileSync(
+  resolve(ROOT, 'public/feed.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <title>ImmoPrüf Ratgeber</title>
+  <subtitle>Ratgeber für Immobilienkäufer in Deutschland</subtitle>
+  <id>${BASE}/blog</id>
+  <link rel="alternate" type="text/html" href="${BASE}/blog"/>
+  <link rel="self" type="application/atom+xml" href="${BASE}/feed.xml"/>
+  <updated>${zeit(neuester)}</updated>
+  <author><name>ImmoPrüf-Redaktion</name><uri>${BASE}/ueber-uns</uri></author>
+${eintraege
+  .map(({ loc, lastmod, a }) => `  <entry>
+    <title>${xml(a.title)}</title>
+    <id>${loc}</id>
+    <link rel="alternate" type="text/html" href="${loc}"/>
+    <published>${zeit(germanToIso(a.date))}</published>
+    <updated>${zeit(lastmod)}</updated>
+    <summary>${xml(a.description)}</summary>
+  </entry>`)
+  .join('\n')}
+</feed>
+`,
+)
+console.log(`Sitemap: ${urls.length} URLs (${feste.length} Seiten, ${themen.length} Themen, ${artikel.length} Artikel), neuester Stand ${neuester}; Feed: ${eintraege.length} Artikel`)

@@ -5,7 +5,7 @@ export default function FehlerImmobilienkauf() {
         Beim Immobilienkauf sind die teuersten Fehler diejenigen, die man erst nach dem Notartermin bemerkt. Eine übersehene Sonderumlage von 18.000 €, ein Heizungstausch für 25.000 €, eine Lärmbelastung die den Alltag ruiniert — all das hätte sich vorher erkennen lassen. Aber in der Aufregung des Kaufprozesses passieren genau diese Fehler immer wieder.
       </p>
       <p>
-        Dieser Ratgeber zeigt die häufigsten und teuersten Irrtümer beim Immobilienkauf — und wie Sie sie vermeiden. Spezifisch auf private Käufer zugeschnitten ist <a href="/blog/fehler-private-kaeufer">Private Käufer beim Hauskauf: häufige Fehler</a>; den strukturierten Gegenentwurf bietet <a href="/blog/hauskauf-mit-system">Hauskauf mit System</a>.
+        Dieser Ratgeber zeigt die häufigsten und teuersten Irrtümer beim Immobilienkauf — und wie Sie sie vermeiden. Am Ende lesen Sie, welche Denkfallen gerade private Käufer dazu verleiten. Den strukturierten Gegenentwurf bietet der <a href="/blog/hauskauf-ablauf-leitfaden">Hauskauf-Ablauf in 6 Phasen</a>.
       </p>
 
       <h2>Fehler 1: Nur den Kaufpreis sehen</h2>
@@ -23,9 +23,9 @@ export default function FehlerImmobilienkauf() {
           <tr><th>Kaufpreis</th><th>Nebenkosten (min.)</th><th>Nebenkosten (max.)</th><th>Gesamtinvestition</th></tr>
         </thead>
         <tbody>
-          <tr><td>250.000 €</td><td>13.750 €</td><td>31.250 €</td><td>263.750–281.250 €</td></tr>
-          <tr><td>350.000 €</td><td>19.250 €</td><td>43.750 €</td><td>369.250–393.750 €</td></tr>
-          <tr><td>500.000 €</td><td>27.500 €</td><td>62.500 €</td><td>527.500–562.500 €</td></tr>
+          <tr><td>250.000 €</td><td>13.750 €</td><td>30.175 €</td><td>263.750–280.175 €</td></tr>
+          <tr><td>350.000 €</td><td>19.250 €</td><td>42.245 €</td><td>369.250–392.245 €</td></tr>
+          <tr><td>500.000 €</td><td>27.500 €</td><td>60.350 €</td><td>527.500–560.350 €</td></tr>
         </tbody>
       </table>
 
@@ -70,7 +70,11 @@ export default function FehlerImmobilienkauf() {
         <li>Hochwasserkarte: Risikozone ausschließen</li>
         <li>Bodenrichtwert über BORIS: Passt der Preis zur Lage?</li>
         <li>Street View: Wie sieht die Straße wirklich aus?</li>
+        <li>wegweiser-kommune.de: Wächst oder schrumpft die Bevölkerung?</li>
       </ul>
+      <p>
+        Fahren Sie außerdem zu einer anderen Zeit noch einmal hin. Eine Besichtigung am Sonntagnachmittag zeigt weder den Berufsverkehr am Montagmorgen noch die Kneipe am Freitagabend oder Güterzüge in der Nacht.
+      </p>
 
       <h2>Fehler 5: Sanierungsbedarf unterschätzen</h2>
       <p>
@@ -178,6 +182,20 @@ export default function FehlerImmobilienkauf() {
           <tr><td>Kein Gutachter</td><td>5.000–50.000 € verdeckte Mängel</td></tr>
         </tbody>
       </table>
+
+      <h2>Drei Denkfallen hinter den Fehlern privater Käufer</h2>
+      <p>
+        Private Käufer kaufen ein- oder zweimal im Leben eine Immobilie, Makler erleben den Markt täglich. Wo die Routine fehlt, entscheiden Gefühle mit. Drei Muster führen dann besonders leicht zu den Fehlern oben:
+      </p>
+      <p>
+        <strong>Zu früh verliebt:</strong> Der Garten ist schön, das Licht stimmt, und nach dem ersten Rundgang steht fest: "Das ist es." Ab diesem Moment suchen Sie unbewusst nach Bestätigung und reden Warnsignale klein ("Die Heizung ist zwar alt, aber das regeln wir schon"). Psychologen nennen das Bestätigungsfehler. Die Folge: Sie übersehen Mängel und verhandeln schwächer. Treffen Sie deshalb keine Entscheidung am Tag der Erstbesichtigung.
+      </p>
+      <p>
+        <strong>Nur ein Objekt im Blick:</strong> Ohne Vergleich wissen Sie nicht, ob Preis, Zustand und Lage gut sind oder nur so wirken. Besichtigen Sie mindestens 3 Objekte in Ihrer Preisklasse, bevor Sie ein Angebot abgeben. Bewerten Sie jedes nach demselben Schema: Lage, Preis, Zustand, Energie und Finanzierung mit jeweils 1 bis 10 Punkten. Das stärkt auch Ihre Position in der Verhandlung. Geeignete Kennzahlen nennt <a href="/blog/immobilien-vergleichen">Immobilien vergleichen</a>.
+      </p>
+      <p>
+        <strong>Erst das Haus, dann die Bank:</strong> Wer die Finanzierung zuletzt klärt, sucht womöglich in der falschen Preisklasse oder verliert das Objekt an Käufer mit fertiger Zusage. Ermitteln Sie vor der ersten Besichtigung Ihr Eigenkapital und Ihre maximale Monatsrate. Als Faustregel gelten höchstens 35–40 % des Nettohaushaltseinkommens (<a href="/blog/wie-viel-haus-kann-ich-mir-leisten">Tabelle nach Nettoeinkommen</a>). Rechnen Sie auch durch, was ein um 2 Prozentpunkte höherer Zins nach der Zinsbindung bedeutet. Die Bestätigung für das konkrete Objekt holen Sie dann parallel zur Prüfung der Unterlagen ein (siehe Fehler 8).
+      </p>
 
       <h2>Fazit: Die teuersten Fehler sind die vermeidbaren</h2>
       <p>

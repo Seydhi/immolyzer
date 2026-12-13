@@ -27,7 +27,7 @@ export default function KostenloseImmobilienbewertungSerioes() {
       
       <p>Ein automatisch errechneter Wert ist eine grobe Orientierung, kein belastbares Gutachten. Der Algorithmus kennt nur die Daten, die eingegeben wurden, plus Durchschnittswerte der Lage. Er sieht nicht den konkreten Sanierungsstau, die hellhörige Wand zum Nachbarn, die Ausrichtung der Terrasse oder einen frisch erneuerten Dachstuhl. Zwei objektiv sehr unterschiedliche Wohnungen können dieselbe Schätzung bekommen.</p>
       
-      <p>Als Käufer sollten Sie eine solche Zahl daher nie isoliert nehmen. Sie ersetzt weder die Prüfung von Unterlagen noch eine fundierte Einschätzung des Angebotspreises. Wie Sie systematisch beurteilen, ob ein Preis angemessen ist, lesen Sie in unserem Leitfaden <a href="/blog/angebotspreis-fair">So prüfen Sie, ob der Angebotspreis fair ist</a>. Eine ausführliche Einordnung speziell aus Käufersicht finden Sie unter <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufersicht</a>.</p>
+      <p>Als Käufer sollten Sie eine solche Zahl daher nie isoliert nehmen. Sie ersetzt weder die Prüfung von Unterlagen noch eine fundierte Einschätzung des Angebotspreises. Wie Sie systematisch beurteilen, ob ein Preis angemessen ist, lesen Sie in unserem Leitfaden <a href="/blog/angebotspreis-fair">So prüfen Sie, ob der Angebotspreis fair ist</a>. Eine ausführliche Einordnung speziell aus Käufersicht finden Sie unter <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufersicht</a>.</p>
       
       <h2>Verkäuferseitige Gratis-Tools und käuferseitige Einschätzung im Vergleich</h2>
       

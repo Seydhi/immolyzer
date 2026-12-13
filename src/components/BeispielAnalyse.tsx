@@ -16,6 +16,7 @@ export default function BeispielAnalyse({ variant }: { variant: 'standard' | 'pr
 
   const url = isPremium ? 'https://immopruef.de/beispiel-premium-report' : 'https://immopruef.de/beispiel-analyse'
   const name = isPremium ? 'Premium-Report' : 'Standard-Analyse'
+  const formular = isPremium ? '/#analyse-premium' : '/#analyse-form'
 
   useSEO({
     title: isPremium
@@ -46,7 +47,7 @@ export default function BeispielAnalyse({ variant }: { variant: 'standard' | 'pr
           </span>
         </div>
         <a
-          href="/"
+          href={formular}
           className="bg-green text-cream text-[13px] font-medium px-4 py-2 rounded-lg hover:bg-green-mid transition-colors whitespace-nowrap"
         >
           {isPremium ? 'Eigenen Report starten — 79 €' : 'Eigene Analyse starten — ab 19 €'}
@@ -57,9 +58,10 @@ export default function BeispielAnalyse({ variant }: { variant: 'standard' | 'pr
         So sieht das Ergebnis einer ImmoPrüf-{name} aus — hier mit fiktiven Beispieldaten für ein
         Einfamilienhaus. Jede echte Analyse entsteht aus Ihrem Exposé-Link oder PDF-Upload; recherchierte
         Marktwerte sind mit Quellen verlinkt, Schätzungen ausdrücklich als solche gekennzeichnet.
-        {isPremium
-          ? ' Der Premium-Report enthält zusätzlich Wertermittlung nach drei Verfahren, Marktband mit Preistrend, Mietrendite-Detail und Maklerprofil.'
-          : ' Den größeren Premium-Report zeigt das Beispiel unter /beispiel-premium-report.'}
+        {isPremium && ' Der Premium-Report enthält zusätzlich Wertermittlung nach drei Verfahren, Marktband mit Preistrend, Mietrendite-Detail und Maklerprofil.'}{' '}
+        <a href={isPremium ? '/beispiel-analyse' : '/beispiel-premium-report'} className="text-green underline decoration-green/30 hover:decoration-green transition-colors">
+          {isPremium ? 'Zum Vergleich: Beispiel der Standard-Analyse ab 19 €' : 'Zum Vergleich: Beispiel des Premium-Reports für 79 €'}
+        </a>
       </p>
 
       <AnalysisResult
@@ -72,11 +74,11 @@ export default function BeispielAnalyse({ variant }: { variant: 'standard' | 'pr
       <div className="mt-10 bg-green text-cream rounded-xl p-6 text-center">
         <h2 className="font-display text-xl font-medium mb-2">Überzeugt? Prüfen Sie Ihr eigenes Objekt.</h2>
         <p className="text-cream/70 text-sm mb-4">
-          Exposé-Link oder PDF einfügen — die vollständige Analyse kommt in wenigen Minuten per E-Mail.
+          Exposé-Link einfügen oder PDF hochladen. Der Bericht ist meist innerhalb von 30 Minuten fertig, im Browser und per E-Mail.
           {isPremium ? ' Premium-Report: 79 €.' : ' Ab 19 € pro Analyse.'}
         </p>
         <a
-          href="/"
+          href={formular}
           className="inline-block bg-cream text-green font-medium text-sm px-6 py-2.5 rounded-lg hover:bg-cream/90 transition-colors"
         >
           Jetzt Analyse starten

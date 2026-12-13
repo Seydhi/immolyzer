@@ -2,50 +2,9 @@ import { STAND_ISO, QUELLEN } from '../lib/quellen'
 import { useState, useMemo } from 'react'
 import { useSEO, faqSchema, breadcrumbSchema } from '../lib/useSEO'
 import { eur } from '../lib/kaufnebenkosten'
-import { FaqSection, type FaqItem } from './calcUi'
+import { Field, Row, FaqSection, type FaqItem } from './calcUi'
 
 // ─── Modul-Level-Helfer (kein Remount/Fokusverlust beim Tippen) ───
-function Field({
-  label, value, onChange, suffix, min = 0, max, step = 1, sub,
-}: {
-  label: string; value: number; onChange: (n: number) => void; suffix: string
-  min?: number; max?: number; step?: number; sub?: string
-}) {
-  return (
-    <div>
-      <label className="block text-[13px] font-medium text-ink-mid mb-1.5">{label}</label>
-      <div className="relative">
-        <input
-          type="number"
-          inputMode="decimal"
-          min={min}
-          max={max}
-          step={step}
-          value={Number.isFinite(value) ? value : ''}
-          onChange={(e) => onChange(Math.max(min, Number(e.target.value)))}
-          className="w-full border border-ink/20 rounded-lg pl-3.5 pr-9 py-2.5 text-sm bg-cream focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors tabular-nums"
-        />
-        <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-ink-light text-sm">{suffix}</span>
-      </div>
-      {sub && <p className="text-[11px] text-ink-light mt-1">{sub}</p>}
-    </div>
-  )
-}
-
-function Row({ label, sub, value, strong = false }: { label: string; sub?: string; value: string; strong?: boolean }) {
-  return (
-    <div className={`flex items-baseline justify-between gap-4 py-2.5 ${strong ? '' : 'border-b border-ink/8'}`}>
-      <div>
-        <div className={`text-sm ${strong ? 'font-semibold text-ink' : 'text-ink-mid'}`}>{label}</div>
-        {sub && <div className="text-[11px] text-ink-light">{sub}</div>}
-      </div>
-      <div className={`text-right tabular-nums ${strong ? 'font-display text-lg font-semibold text-green' : 'text-sm font-medium text-ink'}`}>
-        {value}
-      </div>
-    </div>
-  )
-}
-
 function laufzeitText(monate: number): string {
   const j = Math.floor(monate / 12)
   const m = monate % 12
@@ -57,7 +16,7 @@ interface JahrZeile { jahr: number; rest: number; zins: number; tilgung: number 
 
 export default function Tilgungsrechner() {
   const [darlehen, setDarlehen] = useState(350000)
-  const [zins, setZins] = useState(3.8)
+  const [zins, setZins] = useState(4)
   const [tilgung, setTilgung] = useState(2.0)
   const [zinsbindung, setZinsbindung] = useState(10)
   const [sondertilgung, setSondertilgung] = useState(0)
@@ -125,7 +84,7 @@ export default function Tilgungsrechner() {
     {
       question: 'Wie wird die monatliche Rate beim Annuitätendarlehen berechnet?',
       answer:
-        'Die Monatsrate ergibt sich aus Darlehenssumme mal Summe aus Sollzins und anfänglicher Tilgung, geteilt durch zwölf. Beispiel: 350.000 € bei 3,8 % Zins und 2 % Tilgung ergeben rund 1.692 € im Monat. Die Rate bleibt während der Zinsbindung gleich; im Zeitverlauf sinkt der Zinsanteil und der Tilgungsanteil steigt.',
+        'Die Monatsrate ergibt sich aus Darlehenssumme mal Summe aus Sollzins und anfänglicher Tilgung, geteilt durch zwölf. Beispiel: 350.000 € bei 4,0 % Zins und 2 % Tilgung ergeben 1.750 € im Monat. Die Rate bleibt während der Zinsbindung gleich; im Zeitverlauf sinkt der Zinsanteil und der Tilgungsanteil steigt.',
     },
     {
       question: 'Was ist die Restschuld nach der Zinsbindung?',
@@ -184,7 +143,7 @@ export default function Tilgungsrechner() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <Field label="Darlehenssumme" value={darlehen} onChange={setDarlehen} suffix="€" step={5000} />
           <Field label="Sollzins (p. a.)" value={zins} onChange={setZins} suffix="%" step={0.1} max={15}
-            sub="Stand Nov. 2026: effektiv rund 4,0–4,4 % (10 J. Bindung)" />
+            sub="Stand Dez. 2026: effektiv rund 4,0–4,4 % (10 J. Bindung)" />
           <Field label="Anfängliche Tilgung (p. a.)" value={tilgung} onChange={setTilgung} suffix="%" step={0.5} max={15}
             sub="empfohlen mind. 2 %" />
           <Field label="Zinsbindung" value={zinsbindung} onChange={setZinsbindung} suffix="Jahre" step={1} min={1} max={40} />

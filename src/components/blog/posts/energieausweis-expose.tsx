@@ -10,7 +10,7 @@ export default function EnergieausweisExpose() {
 
       <h2>Pflichtangaben: Was im Exposé stehen muss</h2>
       <p>
-        Das Gebäudemodernisierungsgesetz (GModG, früher GEG) schreibt vor, dass bei jedem Immobilieninserat folgende Energiedaten angegeben werden müssen:
+        Gibt es zum Zeitpunkt der Anzeige schon einen Energieausweis, müssen diese fünf Angaben im Inserat stehen (<a href="https://www.gesetze-im-internet.de/geg/__87.html" target="_blank" rel="noopener noreferrer">§ 87 GModG</a>, früher GEG):
       </p>
       <ul>
         <li><strong>Art des Energieausweises</strong> (Verbrauchsausweis oder Bedarfsausweis)</li>
@@ -20,7 +20,7 @@ export default function EnergieausweisExpose() {
         <li><strong>Baujahr des Gebäudes</strong></li>
       </ul>
       <p>
-        Fehlt eine dieser Angaben im Exposé, ist das eine Ordnungswidrigkeit — und gleichzeitig ein Warnsignal. Entweder liegt kein gültiger Energieausweis vor, oder der Verkäufer möchte schlechte Werte verbergen.
+        Fehlen die Angaben, gibt es zwei mögliche Gründe. Entweder liegt noch kein Energieausweis vor, dann darf die Anzeige ohne diese Werte erscheinen. Oder es gibt einen Ausweis und der Anbieter nennt die Werte trotzdem nicht, dann ist das eine Ordnungswidrigkeit. Fragen Sie in beiden Fällen nach: Spätestens bei der Besichtigung muss Ihnen der Ausweis vorgelegt werden (<a href="https://www.gesetze-im-internet.de/geg/__80.html" target="_blank" rel="noopener noreferrer">§ 80 Absatz 4 GModG</a>).
       </p>
 
       <h2>Verbrauchsausweis vs. Bedarfsausweis</h2>
@@ -137,8 +137,8 @@ export default function EnergieausweisExpose() {
       </p>
       <ul>
         <li><strong>Klasse E oder schlechter bei hohem Kaufpreis:</strong> Der Preis sollte den Sanierungsbedarf widerspiegeln. Wenn nicht, ist die Immobilie überteuert.</li>
-        <li><strong>Konstanttemperatur-/Standard-Ölheizung älter als 30 Jahre:</strong> Eine gesetzliche Austauschpflicht besteht hier seit dem 29. Juli 2026 nicht mehr — das frühere Betriebsverbot nach § 72 GEG wurde aufgehoben. Wirtschaftlich ist ein solcher Kessel aber ein klarer Austauschkandidat. Ein Ersatz durch eine Wärmepumpe kostet grob 27.000–45.000 € vor Förderung; über den KfW-Zuschuss 458 sind bis zu 70 % förderfähig. Welche weiteren Pflichten beim Erwerb eines Bestandsgebäudes auf Sie zukommen, fasst unser Ratgeber zu <a href="/blog/geg-sanierungspflichten-altbau-kauf">den GEG-Sanierungspflichten beim Altbau-Kauf</a> zusammen.</li>
-        <li><strong>Kein Energieausweis trotz Pflicht:</strong> Was wird versteckt? Fordern Sie ihn ein — es ist Ihr gesetzliches Recht als Kaufinteressent.</li>
+        <li><strong>Konstanttemperatur-/Standard-Ölheizung älter als 30 Jahre:</strong> Eine gesetzliche Austauschpflicht besteht hier seit dem 29. Juli 2026 nicht mehr — das frühere Betriebsverbot nach § 72 GEG wurde aufgehoben. Wirtschaftlich ist ein solcher Kessel aber ein klarer Austauschkandidat. Ein Ersatz durch eine Wärmepumpe kostet grob 27.000–45.000 € vor Förderung; die KfW übernimmt davon 30 bis 70 %, bei niedrigem Einkommen bis zu 80 %, gerechnet auf höchstens 28.000 € (Zuschuss 458). Welche weiteren Pflichten beim Erwerb eines Bestandsgebäudes auf Sie zukommen, fasst unser Ratgeber zu <a href="/blog/geg-sanierungspflichten-altbau-kauf">den GEG-Sanierungspflichten beim Altbau-Kauf</a> zusammen.</li>
+        <li><strong>Kein Energieausweis bei der Besichtigung:</strong> Spätestens dann muss er Ihnen vorgelegt werden. Fehlt er auch jetzt, haken Sie nach und planen Sie vorsichtig mit einer schlechten Klasse.</li>
         <li><strong>Großer Unterschied zwischen Verbrauchs- und Bedarfswert:</strong> Wenn vorhanden, deutet das auf ungewöhnliches Heizverhalten oder Messfehler hin.</li>
         <li><strong>Hoher Energiebedarf + keine Angabe zu vergangenen Sanierungen:</strong> Wahrscheinlich wurde seit Jahrzehnten nichts investiert — Dach, Fenster, Leitungen könnten alle am Ende sein.</li>
       </ul>

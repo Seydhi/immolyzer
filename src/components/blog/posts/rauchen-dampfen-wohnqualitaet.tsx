@@ -103,7 +103,7 @@ export default function RauchenDampfenWohnqualitaet() {
         <li><strong>„Gerne zeigen wir Ihnen":</strong> Keine Aussage zum tatsächlichen Zustand, aber auch kein Ausschluss von Mängeln.</li>
       </ul>
       <p>
-        Wichtig ist die Einordnung: Keiner dieser Punkte ist für sich genommen ein Problem. Erst in der Kombination mit Eindrücken vor Ort ergibt sich ein belastbares Bild. Eine strukturierte Vor-Ort-Wahrnehmung verbindet beides — und genau darauf zielt die <a href="/blog/zustand-richtig-einschaetzen">realistische Zustandseinschätzung</a> ab.
+        Wichtig ist die Einordnung: Keiner dieser Punkte ist für sich genommen ein Problem. Erst in der Kombination mit Eindrücken vor Ort ergibt sich ein belastbares Bild. Eine strukturierte Vor-Ort-Wahrnehmung verbindet beides — und genau darauf zielt die <a href="/blog/immobilie-zustand-pruefen-leitfaden">realistische Zustandseinschätzung</a> ab.
       </p>
 
       <h2>Was Käufer bei Verdacht auf intensive Innenraumnutzung klären sollten</h2>

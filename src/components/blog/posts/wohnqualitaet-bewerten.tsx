@@ -5,7 +5,7 @@ export default function WohnqualitaetBewerten() {
         Ein Exposé liefert Zahlen: Quadratmeter, Zimmeranzahl, Baujahr, Kaufpreis, Energieklasse. Diese Kennzahlen helfen bei der ersten Einordnung — sie beantworten aber nicht die Frage, die am Ende wirklich zählt: Wie gut lebt es sich in dieser Immobilie? Zwei Wohnungen mit identischen Kennwerten können sich im Alltag völlig unterschiedlich anfühlen. Die eine fühlt sich großzügig und hell an, die andere eng und unruhig — bei gleicher Fläche, gleichem Preis und gleichem Baujahr.
       </p>
       <p>
-        Dieser Ratgeber zeigt, welche Faktoren die <strong>Wohnqualität einer Immobilie</strong> im Alltag tatsächlich prägen, warum viele davon im Exposé nur indirekt sichtbar sind und wie Sie diese Faktoren trotzdem vor dem Kauf einschätzen können. Wer die Grundlagen der Einzelbewertung stärken möchte, findet in <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufer-Perspektive</a> den methodischen Rahmen; wie ein Exposé systematisch zu lesen ist, zeigt <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen: Worauf Käufer wirklich achten sollten</a>.
+        Dieser Ratgeber zeigt, welche Faktoren die <strong>Wohnqualität einer Immobilie</strong> im Alltag tatsächlich prägen, warum viele davon im Exposé nur indirekt sichtbar sind und wie Sie diese Faktoren trotzdem vor dem Kauf einschätzen können. Wer die Grundlagen der Einzelbewertung stärken möchte, findet in <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufer-Perspektive</a> den methodischen Rahmen; wie ein Exposé systematisch zu lesen ist, zeigt <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a>.
       </p>
 
       <h2>Was Wohnqualität eigentlich bedeutet</h2>
@@ -156,7 +156,7 @@ export default function WohnqualitaetBewerten() {
         </tbody>
       </table>
       <p>
-        Der Zustand eines Objekts lässt sich methodisch prüfen — dazu bietet <a href="/blog/zustand-richtig-einschaetzen">Zustand einer Immobilie richtig einschätzen</a> einen strukturierten Rahmen.
+        Der Zustand eines Objekts lässt sich methodisch prüfen — dazu bietet <a href="/blog/immobilie-zustand-pruefen-leitfaden">Zustand einer Immobilie richtig einschätzen</a> einen strukturierten Rahmen.
       </p>
 
       <h2>Wohnqualität in der Immobilienbewertung</h2>

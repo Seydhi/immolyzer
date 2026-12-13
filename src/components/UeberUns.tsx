@@ -217,10 +217,10 @@ export default function UeberUns() {
       <div className="mt-10 bg-green text-cream rounded-xl p-6 text-center">
         <h2 className="font-display text-xl font-medium mb-2">Bereit für die nächste Immobilie?</h2>
         <p className="text-cream/70 text-sm mb-4">
-          Fügen Sie den Exposé-Link ein und erhalten Sie in wenigen Minuten eine strukturierte Ersteinschätzung.
+          Fügen Sie den Exposé-Link ein. Ihre Ersteinschätzung ist meist innerhalb von 30 Minuten fertig.
         </p>
         <a
-          href="/"
+          href="/#analyse-form"
           className="inline-block bg-cream text-green font-medium text-sm px-6 py-2.5 rounded-lg hover:bg-cream/90 transition-colors"
         >
           Analyse starten

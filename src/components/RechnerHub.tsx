@@ -109,20 +109,20 @@ export default function RechnerHub() {
       <section className="mt-10">
         <h2 className="font-display text-xl font-semibold text-ink mb-3">Welcher Rechner beantwortet welche Frage?</h2>
         <div className="overflow-x-auto bg-white border border-ink/10 rounded-xl">
-          <table className="w-full text-[13px] text-left">
-            <thead>
-              <tr className="border-b border-ink/10 text-ink">
-                <th scope="col" className="px-4 py-2.5 font-medium">Ihre Frage</th>
-                <th scope="col" className="px-4 py-2.5 font-medium">Rechner</th>
-                <th scope="col" className="px-4 py-2.5 font-medium">Ergebnis</th>
+          <table role="table" className="karten-handy w-full text-[13px] text-left">
+            <thead role="rowgroup">
+              <tr role="row" className="border-b border-ink/10 text-ink">
+                <th role="columnheader" scope="col" className="px-4 py-2.5 font-medium">Ihre Frage</th>
+                <th role="columnheader" scope="col" className="px-4 py-2.5 font-medium">Rechner</th>
+                <th role="columnheader" scope="col" className="px-4 py-2.5 font-medium">Ergebnis</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup">
               {FRAGEN.map((r) => (
-                <tr key={r.href} className="border-b border-ink/5 last:border-0 align-top">
-                  <td className="px-4 py-2.5 text-ink">{r.frage}</td>
-                  <td className="px-4 py-2.5"><a href={r.href} className="text-green hover:text-green-mid underline">{r.tool}</a></td>
-                  <td className="px-4 py-2.5 text-ink-mid">{r.ergebnis}</td>
+                <tr role="row" key={r.href} className="border-b border-ink/5 last:border-0 align-top">
+                  <td role="cell" className="px-4 py-2.5 text-ink">{r.frage}</td>
+                  <td role="cell" data-label="Rechner" className="px-4 py-2.5"><a href={r.href} className="text-green hover:text-green-mid underline">{r.tool}</a></td>
+                  <td role="cell" data-label="Ergebnis" className="px-4 py-2.5 text-ink-mid">{r.ergebnis}</td>
                 </tr>
               ))}
             </tbody>

@@ -5,7 +5,7 @@ export default function WarnsignaleExpose() {
         Nicht jedes Immobilien-Exposé erzählt die ganze Wahrheit. Manche Warnsignale sind offensichtlich, andere zeigen sich erst beim genauen Hinsehen — in dem, was geschrieben steht, aber auch in dem, was fehlt. Wer ein Exposé kritisch lesen kann, spart sich teure Überraschungen nach dem Kauf.
       </p>
       <p>
-        In diesem Ratgeber zeigen wir Ihnen die wichtigsten Warnsignale — von sofortigen Ausschlusskriterien bis zu subtilen Hinweisen, die erst im Zusammenspiel kritisch werden. Eng verwandt: <a href="/blog/was-im-expose-fehlt">Was im Exposé oft fehlt</a> (Lücken sind selbst ein Warnsignal) und <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen</a> (systematische Vorgehensweise).
+        In diesem Ratgeber zeigen wir Ihnen die wichtigsten Warnsignale — von sofortigen Ausschlusskriterien bis zu subtilen Hinweisen, die erst im Zusammenspiel kritisch werden. Eng verwandt: <a href="/blog/was-im-expose-fehlt">Was im Exposé oft fehlt</a> (Lücken sind selbst ein Warnsignal). Die systematische Vorgehensweise steht weiter unten als Checkliste, dazu Zusatzpunkte für Wohnung und Haus und Fragen an den Verkäufer.
       </p>
 
       <h2>Sofortige Warnsignale: Hier ist Vorsicht geboten</h2>
@@ -30,7 +30,7 @@ export default function WarnsignaleExpose() {
 
       <h3>4. Fehlender Energieausweis</h3>
       <p>
-        Seit dem Gebäudeenergiegesetz ist der Energieausweis bei jedem Immobilieninserat Pflicht. Fehlt er komplett — keine Effizienzklasse, kein Energiekennwert, kein Heizungstyp —, ist das eine Ordnungswidrigkeit. Es kann auch bedeuten, dass der Verkäufer die schlechten Energiewerte bewusst verbergen möchte. Eine Immobilie der Klasse G oder H hat erheblichen Sanierungsbedarf, der schnell 50.000 € und mehr kosten kann.
+        Liegt ein Energieausweis vor, müssen Effizienzklasse, Kennwert, Energieträger und Baujahr im Inserat stehen (<a href="https://www.gesetze-im-internet.de/geg/__87.html" target="_blank" rel="noopener noreferrer">§ 87 GModG</a>). Fehlt alles, gibt es entweder noch keinen Ausweis, oder der Anbieter lässt die Werte weg. Das zweite ist eine Ordnungswidrigkeit. Fragen Sie nach dem Ausweis, denn spätestens bei der Besichtigung muss er Ihnen vorgelegt werden. Eine Immobilie der Klasse G oder H hat erheblichen Sanierungsbedarf, der schnell 50.000 € und mehr kosten kann.
       </p>
 
       <h3>5. Nur wenige oder keine Innenfotos</h3>
@@ -141,6 +141,47 @@ export default function WarnsignaleExpose() {
         <li><strong>Formulierungen:</strong> Mehr Fakten oder mehr Adjektive?</li>
         <li><strong>Gesamtbild:</strong> Passen Preis, Zustand, Lage und Energie zusammen?</li>
       </ol>
+
+      <h2>Was bei Eigentumswohnung und Einfamilienhaus dazukommt</h2>
+      <p>
+        Die Checkliste gilt für jedes Objekt. Je nach Objektart kommen Unterlagen dazu, die Sie vor der Kaufentscheidung anfordern sollten. Den <a href="/blog/grundbuch-lesen">Grundbuchauszug</a> brauchen Sie immer: Er zeigt Belastungen wie Wegerechte und Grundschulden.
+      </p>
+
+      <h3>Eigentumswohnung</h3>
+      <p>
+        Mit der Wohnung treten Sie einer Eigentümergemeinschaft bei. Hausgeld, Rücklage und Protokolle behandelt Warnsignal 8. Achten Sie in den Protokollen auch auf Streit unter den Eigentümern. Zwei weitere Punkte klärt die <a href="/blog/teilungserklaerung-pruefen">Teilungserklärung</a>:
+      </p>
+      <ul>
+        <li><strong>Eigentum:</strong> Was gehört Ihnen allein, was der Gemeinschaft? Beim Balkon zählen Konstruktion, Abdichtung und Brüstung meist zum Gemeinschaftseigentum.</li>
+        <li><strong>Sondernutzungsrechte:</strong> Sind Garten, Stellplatz oder Kellerraum genau dieser Wohnung zugeordnet?</li>
+      </ul>
+
+      <h3>Einfamilienhaus</h3>
+      <p>
+        Beim Haus tragen Sie Instandhaltung und rechtliche Prüfung allein. Klären Sie vor dem Kauf:
+      </p>
+      <ul>
+        <li><strong>Baulasten:</strong> Sie stehen nicht im Grundbuch, können einen Umbau aber verhindern. Auskunft gibt das <a href="/blog/baulasten-grunddienstbarkeiten">Baulastenverzeichnis</a> beim Bauamt. In Bayern gibt es keines, dort helfen Grundbuch und Bebauungsplan.</li>
+        <li><strong>Bebauungsplan:</strong> Was dürfen Sie auf dem Grundstück bauen oder verändern?</li>
+        <li><strong>Erschließung:</strong> Ist die Straße fertiggestellt und der <a href="/blog/erschliessungskosten-erschliessungsbeitrag">Erschließungsbeitrag</a> bezahlt? Nachforderungen der Gemeinde können fünfstellig werden.</li>
+        <li><strong>Altlasten:</strong> Gab es auf dem Grundstück früher eine Tankstelle oder Werkstatt? Auskunft gibt das Altlastenkataster.</li>
+      </ul>
+
+      <h2>Fragen an den Verkäufer vor der Besichtigung</h2>
+      <p>
+        Klären Sie offene Punkte vor dem Termin, am besten per E-Mail. Dann haben Sie die Antworten schriftlich. Nach Modernisierungen fragen Sie wie bei Warnsignal 10. Dazu kommen:
+      </p>
+      <ol>
+        <li>Warum wird die Immobilie verkauft?</li>
+        <li>Wie alt ist die Heizung und wann wurde sie zuletzt gewartet?</li>
+        <li>Sind Mängel bekannt, etwa Feuchtigkeit, Schimmel oder Asbest?</li>
+        <li>Bei Wohnungen: Sind Sonderumlagen beschlossen oder geplant?</li>
+        <li>Bei Häusern: Gibt es Baulasten oder Altlasten?</li>
+        <li>Wie ist das Verhältnis zu den Nachbarn?</li>
+      </ol>
+      <p>
+        Lassen Sie sich nicht drängen. Der Satz "morgen schon vergeben" ist oft nur Taktik. Welche Fragen in den Termin selbst gehören, steht unter <a href="/blog/besichtigung-vorbereitung">Besichtigung vorbereiten</a>.
+      </p>
 
       <h2>Fazit: Kritisch prüfen heißt besser kaufen</h2>
       <p>

@@ -4,7 +4,62 @@
   "redirects": [
     {
       "source": "/blog/expose-verstehen",
-      "destination": "/blog/expose-pruefen",
+      "destination": "/blog/warnsignale-expose",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fehler-private-kaeufer",
+      "destination": "/blog/fehler-immobilienkauf",
+      "permanent": true
+    },
+    {
+      "source": "/blog/zustand-richtig-einschaetzen",
+      "destination": "/blog/immobilie-zustand-pruefen-leitfaden",
+      "permanent": true
+    },
+    {
+      "source": "/blog/baujahr-einordnen",
+      "destination": "/blog/baujahr-und-modernisierung",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hauskauf-vorbereiten",
+      "destination": "/blog/immobilien-check-vor-kauf",
+      "permanent": true
+    },
+    {
+      "source": "/blog/daten-statt-bauchgefuehl",
+      "destination": "/blog/immobilien-check-vor-kauf",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hauskauf-mit-system",
+      "destination": "/blog/hauskauf-ablauf-leitfaden",
+      "permanent": true
+    },
+    {
+      "source": "/blog/immobilien-realistischer-einordnen",
+      "destination": "/blog/immobilien-vergleichen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/immobilienbewertung-kaeufer",
+      "destination": "/blog/immobilie-bewerten-leitfaden",
+      "permanent": true
+    },
+    {
+      "source": "/blog/expose-pruefen",
+      "destination": "/blog/warnsignale-expose",
+      "permanent": true
+    },
+    {
+      "source": "/blog/infrastruktur-pruefen",
+      "destination": "/blog/lagebewertung-hauskauf",
+      "permanent": true
+    },
+    {
+      "source": "/blog/raeume-richtig-nutzen",
+      "destination": "/blog/grundriss-richtig-lesen",
       "permanent": true
     },
     {
@@ -46,6 +101,18 @@
       "source": "/blog-img/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=2592000" }
+      ]
+    },
+    {
+      "source": "/checklisten/checkliste-hausbesichtigung.pdf",
+      "headers": [
+        { "key": "Link", "value": "<https://immopruef.de/blog/besichtigung-vorbereitung>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/checklisten/checkliste-unterlagen-hauskauf.pdf",
+      "headers": [
+        { "key": "Link", "value": "<https://immopruef.de/blog/unterlagen-vor-immobilienkauf>; rel=\"canonical\"" }
       ]
     },
     {

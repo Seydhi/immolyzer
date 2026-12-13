@@ -5,7 +5,7 @@ export default function ImmobilienCheckVorKauf() {
         Jeder Immobilienkauf ist ein Risiko — die Frage ist nur, ob Sie die Risiken kennen bevor Sie unterschreiben oder erst danach. Die häufigsten Probleme nach dem Kauf sind nicht plötzliche Überraschungen, sondern Dinge die man hätte sehen können: die überfällige Heizung, die geplante Sonderumlage, die Lärmbelastung die man beim Sonntagsbesuch nicht bemerkt hat.
       </p>
       <p>
-        Dieser Ratgeber zeigt, wie Sie mit einem systematischen Immobilien-Check vor dem Kauf die wichtigsten Risiken erkennen — ohne Gutachter und ohne Expertenwissen. Alles was Sie brauchen ist das Exposé, einen Internetzugang und 30–45 Minuten Zeit. Den vollständigen 5-Phasen-Kaufprozess beschreibt <a href="/blog/hauskauf-mit-system">Hauskauf mit System</a>; die teuersten Fehler die dieser Check verhindert, listet <a href="/blog/fehler-immobilienkauf">Fehler beim Immobilienkauf</a>.
+        Dieser Ratgeber zeigt, wie Sie mit einem systematischen Immobilien-Check vor dem Kauf die wichtigsten Risiken erkennen — ohne Gutachter und ohne Expertenwissen. Alles was Sie brauchen ist das Exposé, einen Internetzugang und 30–45 Minuten Zeit. Außerdem finden Sie hier amtliche Karten zur Lage sowie die wichtigsten Unterlagen und Fragen für die Besichtigung. Alle sechs Phasen bis zur Schlüsselübergabe erklärt der <a href="/blog/hauskauf-ablauf-leitfaden">Leitfaden zum Hauskauf-Ablauf</a>; die teuersten Fehler die dieser Check verhindert, listet <a href="/blog/fehler-immobilienkauf">Fehler beim Immobilienkauf</a>.
       </p>
 
       <h2>Die 7 Prüfbereiche eines Immobilien-Checks</h2>
@@ -95,7 +95,7 @@ export default function ImmobilienCheckVorKauf() {
       </p>
       <ul>
         <li>Energieklasse E oder schlechter bei hohem Kaufpreis</li>
-        <li>Fehlender Energieausweis (gesetzliche Pflicht seit GEG)</li>
+        <li>Energieausweis fehlt auch bei der Besichtigung (spätestens dann muss er vorgelegt werden)</li>
         <li>Ölheizung über 25 Jahre — Austausch steht absehbar an</li>
         <li>Nur Verbrauchsausweis vorhanden — Werte können geschönt sein durch sparsame Vorbewohner</li>
       </ul>
@@ -157,6 +157,20 @@ export default function ImmobilienCheckVorKauf() {
         <strong>Warnsignal:</strong> Im Exposé steht "Erbbaurecht" — das reduziert den Wert erheblich und verursacht laufende Kosten. Prüfen Sie den Erbbauzins und die Restlaufzeit.
       </p>
 
+      <h2>Kostenlose Quellen zur Lage: Lärm, Hochwasser, Bodenrichtwert, Internet</h2>
+      <p>
+        Zu diesen vier Punkten gibt es amtliche Karten. Sie brauchen dafür nur die Adresse. Steht sie nicht im Exposé, fragen Sie den Anbieter danach.
+      </p>
+      <ul>
+        <li><strong>Lärm:</strong> Die <a href="https://gis.uba.de/maps/resources/apps/laermkartierung/index.html?lang=de" target="_blank" rel="noopener noreferrer">Lärmkarte des Umweltbundesamts</a> zeigt den Lärm von Straßen, Bahnstrecken und Flughäfen. Schalten Sie auch den Nachtwert ein. Zum Schutz der Gesundheit sollten es nachts höchstens 55 dB(A) sein, so das <a href="https://www.umweltbundesamt.de/themen/laerm/verkehrslaerm/strassenverkehrslaerm" target="_blank" rel="noopener noreferrer">Umweltbundesamt</a>. Erfasst sind nur Ballungsräume mit mehr als 100.000 Einwohnern, stark befahrene Straßen und Bahnstrecken sowie große Flughäfen. Zeigt die Karte an Ihrer Adresse nichts an, kann es dort trotzdem laut sein.</li>
+        <li><strong>Hochwasser:</strong> Die <a href="https://geoportal.bafg.de/karten/HWRM_Aktuell/" target="_blank" rel="noopener noreferrer">Hochwasserkarte der Bundesanstalt für Gewässerkunde</a> zeigt, welche Flächen überflutet werden können und wie hoch das Wasser dort steht. Erfasst sind nur Gebiete mit erheblichem Risiko an Flüssen und Küsten. Starkregen ist nicht enthalten. Die Folgen für Versicherung und Kaufpreis erklärt <a href="/blog/hochwasser-risiko-immobilie-pruefen">Hochwasserrisiko einer Immobilie prüfen</a>.</li>
+        <li><strong>Bodenrichtwert:</strong> Unsere <a href="/bodenrichtwerte">Übersicht der Bodenrichtwerte</a> führt zu den Portalen aller 16 Bundesländer. Bei einem Haus multiplizieren Sie den Wert mit der Grundstücksfläche. Das ergibt ungefähr den Bodenwert, der Rest des Kaufpreises entfällt auf das Gebäude.</li>
+        <li><strong>Internet:</strong> Der <a href="https://www.breitbandatlas.de" target="_blank" rel="noopener noreferrer">Breitbandatlas der Bundesnetzagentur</a> zeigt, welche Geschwindigkeiten in der Umgebung verfügbar sind. Für das einzelne Haus ist er nicht genau genug, fragen Sie deshalb zusätzlich bei einem Anbieter nach. Für das Homeoffice sollten es mindestens 50 Mbit/s sein, besser 100 Mbit/s oder Glasfaser.</li>
+      </ul>
+      <p>
+        Die acht wichtigsten Lagefaktoren erklärt <a href="/blog/lagebewertung-hauskauf">Lagebewertung beim Hauskauf</a>.
+      </p>
+
       <h2>Der 30-Minuten Schnell-Check</h2>
       <p>
         Sie haben nicht immer eine Stunde für einen vollständigen Check. Hier der komprimierte Ablauf für 30 Minuten:
@@ -187,6 +201,40 @@ export default function ImmobilienCheckVorKauf() {
           <tr><td>🔴</td><td>Preis unrealistisch, rechtliche Probleme, Betrugsanzeichen</td><td>Finger weg, nächstes Objekt</td></tr>
         </tbody>
       </table>
+
+      <p>
+        Das Ergebnis gilt auch, wenn Ihnen das Objekt gefällt. Sprechen die Daten dagegen und das Gefühl dafür, zählen die Daten. Fällt der Check gut aus, fragen Sie sich zum Schluss: Gibt es etwas, das mich stört und das ich nicht ändern kann?
+      </p>
+
+      <h2>Vor der Besichtigung: Unterlagen und Fragen</h2>
+
+      <h3>Unterlagen anfordern</h3>
+      <p>
+        Fordern Sie diese Unterlagen früh an:
+      </p>
+      <ul>
+        <li><strong>Vor der Besichtigung:</strong> vollständiger Energieausweis, Grundriss, Wohnflächenberechnung</li>
+        <li><strong>Vor einer Zusage:</strong> Grundbuchauszug, Rechnungen über Sanierungen</li>
+        <li><strong>Bei einer Wohnung zusätzlich:</strong> Teilungserklärung, WEG-Protokolle der letzten 3 Jahre, Hausgeldabrechnung, Stand der Rücklage</li>
+        <li><strong>Bei einem Haus zusätzlich:</strong> Baupläne und Baugenehmigungen, auch für An- und Umbauten</li>
+      </ul>
+      <p>
+        Die vollständige Liste und eine Vorlage für die E-Mail finden Sie unter <a href="/blog/unterlagen-vor-immobilienkauf">Unterlagen vor dem Immobilienkauf</a>.
+      </p>
+
+      <h3>Die wichtigsten Fragen für den Termin</h3>
+      <ul>
+        <li>Warum wird verkauft, und wie lange ist das Objekt schon im Angebot?</li>
+        <li>Wie alt ist die Heizung, und wann wurde sie zuletzt gewartet?</li>
+        <li>Gab es Feuchtigkeit, Schimmel oder Wasserschäden?</li>
+        <li>Welche bekannten Mängel stehen nicht im Exposé?</li>
+        <li>Wie hoch waren die Heizkosten im letzten Jahr?</li>
+        <li>Bei einer Wohnung: Sind Sonderumlagen geplant oder schon beschlossen?</li>
+        <li>Bei einem Haus: Sind noch Erschließungsbeiträge offen?</li>
+      </ul>
+      <p>
+        Alle 33 Fragen mit Erklärung und als PDF zum Ausdrucken finden Sie in der <a href="/blog/besichtigung-vorbereitung">Checkliste für die Hausbesichtigung</a>.
+      </p>
 
       <h2>Was der Check nicht ersetzt</h2>
       <p>

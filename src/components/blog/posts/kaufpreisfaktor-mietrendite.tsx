@@ -116,7 +116,7 @@ export default function KaufpreisfaktorMietrendite() {
       <li>bei Eigentumswohnungen den Stand der Rücklagen der WEG.</li>
       </ul>
       
-      <p>Zwei Wohnungen mit identischem Faktor können deshalb völlig unterschiedlich attraktiv sein. Der Kaufpreisfaktor ist ein Startpunkt, keine Kaufentscheidung. Wie Sie von der ersten Kennzahl zu einer fundierten Gesamteinschätzung kommen, beschreibt der Leitfaden zur <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufersicht</a>. Und ob Kaufen für Sie persönlich überhaupt die bessere Option ist als weiter zu mieten, beleuchtet der Vergleich <a href="/blog/kaufen-oder-mieten-2026">Kaufen oder Mieten 2026</a>.</p>
+      <p>Zwei Wohnungen mit identischem Faktor können deshalb völlig unterschiedlich attraktiv sein. Der Kaufpreisfaktor ist ein Startpunkt, keine Kaufentscheidung. Für eine fundierte Gesamteinschätzung gehören Lage, Zustand und echte Kaufpreise aus der Umgebung dazu. Und ob Kaufen für Sie persönlich überhaupt die bessere Option ist als weiter zu mieten, beleuchtet der Vergleich <a href="/blog/kaufen-oder-mieten-2026">Kaufen oder Mieten 2026</a>.</p>
       
       <h2>Fazit: in drei Schritten zur ersten Preiseinschätzung</h2>
       

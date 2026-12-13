@@ -26,3 +26,4 @@ Disallow: /*?session_id=
 Disallow: /*?result=
 
 Sitemap: https://immopruef.de/sitemap.xml
+Sitemap: https://immopruef.de/feed.xml

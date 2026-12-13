@@ -267,28 +267,28 @@ function FinanzierungSlot({ data }: { data: NonNullable<PremiumReportType['finan
   return (
     <PremiumSection icon="🏦" title="Finanzierungs-Cashflow im Detail">
       <div className="bg-white border border-ink/10 rounded-lg overflow-x-auto mb-3">
-        <table className="w-full text-[12px] min-w-[600px]">
-          <thead>
-            <tr className="bg-cream text-ink-light">
-              <th className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">EK-Quote</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">EK</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Darlehen</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Zins/Tilg.</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Rate/M.</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Restschuld 10J</th>
-              <th className="px-3 py-2 text-center font-medium tracking-wider uppercase text-[10px]">Bewertung</th>
+        <table role="table" className="karten-handy w-full text-[12px] min-w-[600px]">
+          <thead role="rowgroup">
+            <tr role="row" className="bg-cream text-ink-light">
+              <th role="columnheader" className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">EK-Quote</th>
+              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">EK</th>
+              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Darlehen</th>
+              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Zins/Tilg.</th>
+              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Rate/M.</th>
+              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Restschuld 10J</th>
+              <th role="columnheader" className="px-3 py-2 text-center font-medium tracking-wider uppercase text-[10px]">Bewertung</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {data.cashflow.map((c, i) => (
-              <tr key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-                <td className="px-3 py-2 font-medium">{c.eigenkapitalQuote}</td>
-                <td className="px-3 py-2 text-right text-ink-mid">{c.eigenkapitalBetrag}</td>
-                <td className="px-3 py-2 text-right text-ink-mid">{c.darlehen}</td>
-                <td className="px-3 py-2 text-right text-ink-mid text-[11px]">{c.zinssatz}/{c.tilgung}</td>
-                <td className="px-3 py-2 text-right font-medium text-green">{c.monatlicheRate}</td>
-                <td className="px-3 py-2 text-right text-ink-mid">{c.restschuld10Jahre}</td>
-                <td className="px-3 py-2 text-center">
+              <tr role="row" key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
+                <td role="cell" data-label="Eigenkapital-Quote" className="px-3 py-2 font-medium">{c.eigenkapitalQuote}</td>
+                <td role="cell" data-label="Eigenkapital" className="px-3 py-2 text-right text-ink-mid">{c.eigenkapitalBetrag}</td>
+                <td role="cell" data-label="Darlehen" className="px-3 py-2 text-right text-ink-mid">{c.darlehen}</td>
+                <td role="cell" data-label="Zins/Tilgung" className="px-3 py-2 text-right text-ink-mid text-[11px]">{c.zinssatz}/{c.tilgung}</td>
+                <td role="cell" data-label="Rate/Monat" className="px-3 py-2 text-right font-medium text-green">{c.monatlicheRate}</td>
+                <td role="cell" data-label="Restschuld 10 J." className="px-3 py-2 text-right text-ink-mid">{c.restschuld10Jahre}</td>
+                <td role="cell" data-label="Bewertung" className="px-3 py-2 text-center">
                   <span className={`text-[10px] font-medium px-1.5 py-0.5 rounded-full ${
                     c.bewertung === 'tragbar' ? 'bg-emerald-50 text-emerald-700' :
                     c.bewertung === 'kritisch' ? 'bg-red-50 text-red-700' :
@@ -306,22 +306,22 @@ function FinanzierungSlot({ data }: { data: NonNullable<PremiumReportType['finan
       </div>
       <SubHeading>Tilgungsplan (Standardszenario)</SubHeading>
       <div className="bg-white border border-ink/10 rounded-lg overflow-x-auto text-[12px]">
-        <table className="w-full min-w-[480px]">
+        <table className="w-full sm:min-w-[480px]">
           <thead>
             <tr className="bg-cream text-ink-light">
-              <th className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Jahr</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Restschuld</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Bisher Zinsen</th>
-              <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Bisher Tilgung</th>
+              <th className="px-2 sm:px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Jahr</th>
+              <th className="px-2 sm:px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Restschuld</th>
+              <th className="px-2 sm:px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Bisher Zinsen</th>
+              <th className="px-2 sm:px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Bisher Tilgung</th>
             </tr>
           </thead>
           <tbody>
             {data.beispielTilgungsplan.map((t, i) => (
               <tr key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-                <td className="px-3 py-2 font-medium">Jahr {t.jahr}</td>
-                <td className="px-3 py-2 text-right">{t.restschuld}</td>
-                <td className="px-3 py-2 text-right text-ink-mid">{t.bisherZinsen}</td>
-                <td className="px-3 py-2 text-right text-emerald-600">{t.bisherTilgung}</td>
+                <td className="px-2 sm:px-3 py-2 font-medium">Jahr {t.jahr}</td>
+                <td className="px-2 sm:px-3 py-2 text-right">{t.restschuld}</td>
+                <td className="px-2 sm:px-3 py-2 text-right text-ink-mid">{t.bisherZinsen}</td>
+                <td className="px-2 sm:px-3 py-2 text-right text-emerald-600">{t.bisherTilgung}</td>
               </tr>
             ))}
           </tbody>
@@ -345,20 +345,20 @@ function VermoegenSlot({ data }: { data: NonNullable<PremiumReportType['vermoege
       {hasValues ? (
         <>
           <div className="bg-white border border-ink/10 rounded-lg overflow-x-auto mb-3">
-            <table className="w-full text-[12px] min-w-[450px]">
+            <table className="w-full text-[12px] sm:min-w-[450px]">
               <thead>
                 <tr className="bg-cream text-ink-light">
-                  <th className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Jahr</th>
-                  <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Vermögen (Kauf)</th>
-                  <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Vermögen (Miete + ETF)</th>
+                  <th className="px-2 sm:px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Jahr</th>
+                  <th className="px-2 sm:px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Vermögen (Kauf)</th>
+                  <th className="px-2 sm:px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Vermögen (Miete + ETF)</th>
                 </tr>
               </thead>
               <tbody>
                 {data.jahre.map((jahr, i) => (
                   <tr key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-                    <td className="px-3 py-2 font-medium">Jahr {jahr}</td>
-                    <td className="px-3 py-2 text-right text-green font-medium">{data.vermoegenKauf[i]}</td>
-                    <td className="px-3 py-2 text-right text-amber-600 font-medium">{data.vermoegenMieteEtf[i]}</td>
+                    <td className="px-2 sm:px-3 py-2 font-medium">Jahr {jahr}</td>
+                    <td className="px-2 sm:px-3 py-2 text-right text-green font-medium">{data.vermoegenKauf[i]}</td>
+                    <td className="px-2 sm:px-3 py-2 text-right text-amber-600 font-medium">{data.vermoegenMieteEtf[i]}</td>
                   </tr>
                 ))}
               </tbody>
@@ -396,22 +396,22 @@ function WertermittlungSlot({ data }: { data: NonNullable<PremiumReportType['wer
         <SubHeading>Vergleichswertverfahren (§15 ImmoWertV)</SubHeading>
         <p className="text-xs text-ink-mid mb-3">{data.vergleichswert.methode}</p>
         <div className="bg-white border border-ink/10 rounded-lg overflow-x-auto">
-          <table className="w-full text-[12px] min-w-[500px]">
-            <thead>
-              <tr className="bg-cream text-ink-light">
-                <th className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Vergleichsobjekt</th>
-                <th className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Vergleichspreis</th>
-                <th className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Fläche (€/m²)</th>
-                <th className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Abweichung</th>
+          <table role="table" className="karten-handy w-full text-[12px] min-w-[500px]">
+            <thead role="rowgroup">
+              <tr role="row" className="bg-cream text-ink-light">
+                <th role="columnheader" className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Vergleichsobjekt</th>
+                <th role="columnheader" className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Vergleichspreis</th>
+                <th role="columnheader" className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Fläche (€/m²)</th>
+                <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Abweichung</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup">
               {data.vergleichswert.vergleichsobjekte.map((obj, i) => (
-                <tr key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-                  <td className="px-3 py-2 text-ink-mid">{obj.adresse}</td>
-                  <td className="px-3 py-2 font-medium">{obj.preis}</td>
-                  <td className="px-3 py-2 text-ink-mid">{obj.qm}</td>
-                  <td className="px-3 py-2 text-right">
+                <tr role="row" key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
+                  <td role="cell" className="px-3 py-2 text-ink-mid">{obj.adresse}</td>
+                  <td role="cell" data-label="Vergleichspreis" className="px-3 py-2 font-medium">{obj.preis}</td>
+                  <td role="cell" data-label="Fläche (€/m²)" className="px-3 py-2 text-ink-mid">{obj.qm}</td>
+                  <td role="cell" data-label="Abweichung" className="px-3 py-2 text-right">
                     <span className={`text-xs font-medium ${obj.abweichung.startsWith('-') ? 'text-emerald-600' : 'text-amber-600'}`}>{obj.abweichung}</span>
                   </td>
                 </tr>

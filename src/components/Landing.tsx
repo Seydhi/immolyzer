@@ -13,6 +13,7 @@ import FeatureGrid from './landing/FeatureGrid'
 import AnalysisPreview from './landing/AnalysisPreview'
 import FAQ, { FAQS } from './landing/FAQ'
 import BlogPreview from './landing/BlogPreview'
+import Themen from './landing/Themen'
 
 export default function Landing() {
   useSEO({
@@ -20,7 +21,7 @@ export default function Landing() {
     description: 'Immobilie vor dem Kauf prüfen lassen: Preisvergleich, Nebenkosten, Risiken und Verhandlungsschreiben aus Link oder PDF. Ab 19 €, Sofort-Check kostenlos.',
     canonical: 'https://immopruef.de/',
     type: 'website',
-    modifiedTime: '2026-11-10',
+    modifiedTime: '2026-12-13',
     jsonLd: [
       organizationSchema(),
       webSiteSchema(),
@@ -31,14 +32,14 @@ export default function Landing() {
   const formRef = useRef<HTMLDivElement>(null)
   const scrollToForm = () => formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
 
-  // Links wie /#analyse-form (z. B. aus dem Sofort-Check) direkt zum Formular führen
+  // Links wie /#analyse-form direkt zum Formular führen, /#analyse-premium wählt dort gleich den Premium-Report
   useEffect(() => {
-    if (window.location.hash === '#analyse-form') {
+    if (['#analyse-form', '#analyse-premium'].includes(window.location.hash)) {
       const t = setTimeout(() => formRef.current?.scrollIntoView({ block: 'start' }), 150)
       return () => clearTimeout(t)
     }
   }, [])
-  const [pkg, setPkg] = useState<Package>('single')
+  const [pkg, setPkg] = useState<Package>(() => (window.location.hash === '#analyse-premium' ? 'premium' : 'single'))
   const [urls, setUrls] = useState<string[]>([''])
   const [errors, setErrors] = useState<string[]>([])
   // Eingabeweg: Portal-Link oder hochgeladenes Exposé (PDF/Fotos) — Upload nur bei 1-Objekt-Paketen
@@ -433,6 +434,8 @@ export default function Landing() {
       <AnalysisPreview />
 
       <FAQ />
+
+      <Themen />
 
       <BlogPreview />
     </>

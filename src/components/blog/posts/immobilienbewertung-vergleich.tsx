@@ -5,18 +5,18 @@ export default function ImmobilienbewertungVergleich() {
       <p>Dieser Vergleich zeigt nüchtern, was jede Option leistet, wo ihre Grenzen liegen und wie Sie die Werkzeuge sinnvoll kombinieren, statt sich für eines zu entscheiden.</p>
 
       <h2>Der Vergleich auf einen Blick</h2>
-      <table>
-      <thead>
-      <tr><th>Kriterium</th><th>Gratis-Portal</th><th>ChatGPT (DIY)</th><th>Käuferseitige KI-Analyse</th><th>Bausachverständiger</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Kriterium</th><th role="columnheader">Gratis-Portal</th><th role="columnheader">ChatGPT (DIY)</th><th role="columnheader">Käuferseitige KI-Analyse</th><th role="columnheader">Bausachverständiger</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Kosten</td><td>0 € (Sie zahlen mit Kontaktdaten)</td><td>0–25 €/Monat</td><td>ab 19 € je Objekt</td><td>300–2.000 €</td></tr>
-      <tr><td>Ergebnis in</td><td>Minuten</td><td>Minuten</td><td>Minuten</td><td>Tagen bis Wochen</td></tr>
-      <tr><td>Sie bekommen</td><td>grobe Wertspanne</td><td>Text-Zusammenfassung</td><td>strukturierter Report: Preis, Kosten, Risiken, Standort, Finanzierung</td><td>Zustandsurteil vom Fachmann vor Ort</td></tr>
-      <tr><td>Datenbasis</td><td>Lage- und Metadaten, ohne Objektzustand</td><td>keine verlässlichen Marktdaten</td><td>Exposé + Web-Recherche mit Quellenangaben</td><td>eigene Begehung</td></tr>
-      <tr><td>Rechnet nach?</td><td>Modellspanne</td><td>fehleranfällig</td><td>deterministisch im Code</td><td>fachlich, manuell</td></tr>
-      <tr><td>Interessenlage</td><td>Lead-Gewinnung (Makler/Vermittlung)</td><td>neutral, aber unzuverlässig</td><td>vom Käufer bezahlt</td><td>vom Auftraggeber bezahlt</td></tr>
-      <tr><td>Geeignet für</td><td>ersten Marktüberblick</td><td>Textarbeit am Exposé</td><td>jedes ernsthafte Angebot vor Besichtigung/Verhandlung</td><td>den Favoriten mit Substanzfragen</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Kosten</td><td role="cell" data-label="Gratis-Portal">0 € (Sie zahlen mit Kontaktdaten)</td><td role="cell" data-label="ChatGPT (DIY)">0–25 €/Monat</td><td role="cell" data-label="KI-Analyse">ab 19 € je Objekt</td><td role="cell" data-label="Sachverständiger">300–2.000 €</td></tr>
+      <tr role="row"><td role="cell">Ergebnis in</td><td role="cell" data-label="Gratis-Portal">Minuten</td><td role="cell" data-label="ChatGPT (DIY)">Minuten</td><td role="cell" data-label="KI-Analyse">rund 30 Minuten</td><td role="cell" data-label="Sachverständiger">Tagen bis Wochen</td></tr>
+      <tr role="row"><td role="cell">Sie bekommen</td><td role="cell" data-label="Gratis-Portal">grobe Wertspanne</td><td role="cell" data-label="ChatGPT (DIY)">Text-Zusammenfassung</td><td role="cell" data-label="KI-Analyse">strukturierter Report: Preis, Kosten, Risiken, Standort, Finanzierung</td><td role="cell" data-label="Sachverständiger">Zustandsurteil vom Fachmann vor Ort</td></tr>
+      <tr role="row"><td role="cell">Datenbasis</td><td role="cell" data-label="Gratis-Portal">Lage- und Metadaten, ohne Objektzustand</td><td role="cell" data-label="ChatGPT (DIY)">keine verlässlichen Marktdaten</td><td role="cell" data-label="KI-Analyse">Exposé + Web-Recherche mit Quellenangaben</td><td role="cell" data-label="Sachverständiger">eigene Begehung</td></tr>
+      <tr role="row"><td role="cell">Rechnet nach?</td><td role="cell" data-label="Gratis-Portal">Modellspanne</td><td role="cell" data-label="ChatGPT (DIY)">fehleranfällig</td><td role="cell" data-label="KI-Analyse">deterministisch im Code</td><td role="cell" data-label="Sachverständiger">fachlich, manuell</td></tr>
+      <tr role="row"><td role="cell">Interessenlage</td><td role="cell" data-label="Gratis-Portal">Lead-Gewinnung (Makler/Vermittlung)</td><td role="cell" data-label="ChatGPT (DIY)">neutral, aber unzuverlässig</td><td role="cell" data-label="KI-Analyse">vom Käufer bezahlt</td><td role="cell" data-label="Sachverständiger">vom Auftraggeber bezahlt</td></tr>
+      <tr role="row"><td role="cell">Geeignet für</td><td role="cell" data-label="Gratis-Portal">ersten Marktüberblick</td><td role="cell" data-label="ChatGPT (DIY)">Textarbeit am Exposé</td><td role="cell" data-label="KI-Analyse">jedes ernsthafte Angebot vor Besichtigung/Verhandlung</td><td role="cell" data-label="Sachverständiger">den Favoriten mit Substanzfragen</td></tr>
       </tbody>
       </table>
 
@@ -62,7 +62,7 @@ export default function ImmobilienbewertungVergleich() {
       <li><strong>Ernsthafte Kandidaten prüfen (19–34 €):</strong> Jedes Angebot, das in die engere Wahl kommt, strukturiert analysieren lassen — Preis, Risiken, Folgekosten, Verhandlungsansätze.</li>
       <li><strong>Den Favoriten absichern (300–2.000 €):</strong> Sachverständigen gezielt auf die Punkte ansetzen, die die Analyse markiert hat.</li>
       </ol>
-      <p>Gesamtkosten dieser Kette: typischerweise 350 bis 2.050 € — rund ein halbes Prozent einer 400.000-€-Entscheidung. Zum Vergleich: Eine übersehene fällige Heizung kostet 18.000–35.000 €, eine beschlossene Sonderumlage schnell fünfstellig. Warum strukturierte Daten das Bauchgefühl schlagen, zeigt <a href="/blog/daten-statt-bauchgefuehl">Daten statt Bauchgefühl</a>; die Bewertungslogik dahinter erklärt <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufersicht</a>.</p>
+      <p>Gesamtkosten dieser Kette: typischerweise 350 bis 2.050 € — rund ein halbes Prozent einer 400.000-€-Entscheidung. Zum Vergleich: Eine übersehene fällige Heizung kostet 18.000–35.000 €, eine beschlossene Sonderumlage schnell fünfstellig. Welche Punkte Sie selbst prüfen können, zeigt der <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a>; die Bewertungslogik dahinter erklärt der Leitfaden <a href="/blog/immobilie-bewerten-leitfaden">Immobilie bewerten</a>.</p>
 
       <h2>Fazit</h2>
       <p>Es gibt keine „beste" Bewertung — es gibt das richtige Werkzeug je Phase: Gratis-Tools für den Überblick (im Wissen um ihr Lead-Modell), ChatGPT für Textarbeit (nie für Zahlen), die käuferseitige KI-Analyse als bezahlbare Tiefenprüfung jedes ernsthaften Angebots und den Sachverständigen als Vor-Ort-Instanz für den Favoriten. Wer die Kette so aufbaut, trifft die größte Finanzentscheidung des Lebens mit Belegen statt Bauchgefühl — für einen Bruchteil dessen, was ein einziger übersehener Mangel kostet.</p>

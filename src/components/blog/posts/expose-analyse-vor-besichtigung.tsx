@@ -5,7 +5,7 @@ export default function ExposeAnalyseVorBesichtigung() {
         Wer aktiv nach einer Immobilie sucht, kennt das Problem: Dutzende Exposés pro Woche, jedes klingt vielversprechend, aber die Besichtigung zeigt dann ein völlig anderes Bild. Jede unnötige Besichtigung kostet Zeit, Nerven und manchmal sogar Urlaubstage. Die Lösung ist nicht mehr Besichtigungen, sondern bessere Vorauswahl.
       </p>
       <p>
-        In diesem Ratgeber zeigen wir, wie Sie Exposés systematisch analysieren, unpassende Angebote vor der Besichtigung aussortieren und mit konkreten Fragen in den Ortstermin gehen. Die ergänzende Vorprüfung am Schreibtisch behandelt <a href="/blog/hauskauf-vorbereiten">Hauskauf vorbereiten: 60-Minuten-Vorprüfung</a>, die systematische Exposé-Auswertung <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen</a>.
+        In diesem Ratgeber zeigen wir, wie Sie Exposés systematisch analysieren, unpassende Angebote vor der Besichtigung aussortieren und mit konkreten Fragen in den Ortstermin gehen. Die ergänzende Vorprüfung am Schreibtisch behandelt <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a>, die systematische Exposé-Auswertung <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a>.
       </p>
 
       <h2>Warum die meisten Käufer zu viel besichtigen</h2>
@@ -111,7 +111,7 @@ export default function ExposeAnalyseVorBesichtigung() {
         <li><strong>Preis auf Neubauniveau + Baujahr vor 1980 + keine Sanierung dokumentiert.</strong> Das Objekt ist überteuert oder hat versteckten Investitionsbedarf.</li>
         <li><strong>Energieklasse F, G oder H + kein Preisabschlag.</strong> Die Sanierungskosten (30.000–80.000 €) sind nicht eingepreist.</li>
         <li><strong>Nur Außenfotos, keine Innenaufnahmen.</strong> Was nicht gezeigt wird, ist meist nicht vorzeigbar.</li>
-        <li><strong>Kein Energieausweis trotz Pflicht.</strong> Entweder unseriös oder die Werte sind schlecht.</li>
+        <li><strong>Keine Energiewerte, und auf Nachfrage kommt keine Antwort.</strong> Spätestens bei der Besichtigung muss der Energieausweis vorliegen. Wer vorher ausweicht, hat oft schlechte Werte.</li>
         <li><strong>Exposé seit über 6 Monaten online ohne Preisanpassung.</strong> Verkäufer ist nicht verkaufsbereit oder das Objekt hat Probleme.</li>
         <li><strong>Lage-Check ergibt: Hauptstraße, Bahnlinie, Industriegebiet nebenan.</strong> Wenn Lärm ein Ausschlusskriterium ist, sparen Sie sich die Fahrt.</li>
       </ul>

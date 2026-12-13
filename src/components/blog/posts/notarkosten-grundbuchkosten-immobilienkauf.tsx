@@ -39,7 +39,7 @@ export default function NotarkostenGrundbuchkostenImmobilienkauf() {
       <li><strong>Grundschuldbestellung:</strong> Damit Ihre Bank das Darlehen auszahlt, beurkundet der Notar die Grundschuld als Sicherheit für die Finanzierung.</li>
       <li><strong>Eigentumsumschreibung:</strong> Nach Kaufpreiszahlung veranlasst der Notar die Umschreibung des Eigentums im Grundbuch.</li>
       </ul>
-      <p>Ein zentrales Schutzinstrument für private Käufer: Der Notar muss Ihnen den Kaufvertragsentwurf mindestens 14 Tage vor der Beurkundung zur Verfügung stellen (§ 17 Abs. 2a BeurkG). Diese Prüffrist sollten Sie konsequent nutzen, um den Vertrag und die <a href="/blog/unterlagen-vor-immobilienkauf">wichtigen Unterlagen vor dem Immobilienkauf</a> in Ruhe zu prüfen. Welche weiteren Termine und Fristen im Kaufprozess relevant sind, zeigt unser Überblick zu den <a href="/blog/fristen-immobilienkauf">Fristen beim Immobilienkauf</a>.</p>
+      <p>Planen Sie vor der Beurkundung rund zwei Wochen ein, um den Vertrag und die <a href="/blog/unterlagen-vor-immobilienkauf">wichtigen Unterlagen vor dem Immobilienkauf</a> in Ruhe zu prüfen. Kaufen Sie von einem Unternehmer, etwa einem Bauträger, soll der Entwurf im Regelfall so lange vorher vorliegen (<a href="https://www.gesetze-im-internet.de/beurkg/__17.html" target="_blank" rel="noopener noreferrer">§ 17 Absatz 2a BeurkG</a>). Beim Kauf von privat gibt es keine feste Frist. Welche weiteren Termine und Fristen im Kaufprozess relevant sind, zeigt unser Überblick zu den <a href="/blog/fristen-immobilienkauf">Fristen beim Immobilienkauf</a>.</p>
       
       <h2>Wofür das Grundbuchamt Gebühren erhebt</h2>
       <p>Das Grundbuchamt beim Amtsgericht stellt eigene Gebühren in Rechnung, ebenfalls nach GNotKG. Beim typischen finanzierten Kauf fallen drei Posten an:</p>
@@ -86,12 +86,12 @@ export default function NotarkostenGrundbuchkostenImmobilienkauf() {
       
       <h2>Wer zahlt was? Die übliche Aufteilung</h2>
       <p>Üblicherweise trägt der Käufer die Notar- und Grundbuchkosten des Erwerbs. Das ist zwar grundsätzlich Verhandlungssache, in der Praxis aber der Standard, der auch so im Kaufvertrag festgehalten wird.</p>
-      <p>Eine wichtige Ausnahme gibt es: Sind im Grundbuch noch alte Grundschulden des Verkäufers eingetragen, etwa aus dessen früherer Finanzierung, zahlt der Verkäufer die Kosten für deren Löschung. Achten Sie darauf, dass diese Aufteilung im Vertragsentwurf korrekt geregelt ist. Sie ist einer der Punkte, die Sie in der 14-tägigen Prüffrist kontrollieren sollten.</p>
+      <p>Eine wichtige Ausnahme gibt es: Sind im Grundbuch noch alte Grundschulden des Verkäufers eingetragen, etwa aus dessen früherer Finanzierung, zahlt der Verkäufer die Kosten für deren Löschung. Achten Sie darauf, dass diese Aufteilung im Vertragsentwurf korrekt geregelt ist. Sie ist einer der Punkte, die Sie im Entwurf kontrollieren sollten. Platzt der Kauf schon vor der Beurkundung, gelten eigene Regeln. Wer dann was zahlt, steht im Ratgeber <a href="/blog/hauskauf-absagen-vor-notartermin">Notartermin verschieben oder absagen</a>.</p>
       
       <h2>Ablauf: Wann welche Kosten anfallen</h2>
       <p>Der typische Ablauf eines finanzierten Immobilienkaufs sieht so aus:</p>
       <ol>
-      <li>Der Notar erstellt den Kaufvertragsentwurf und stellt ihn beiden Parteien zu. Für Sie als Verbraucher gilt die Prüffrist von mindestens 14 Tagen.</li>
+      <li>Der Notar erstellt den Kaufvertragsentwurf und stellt ihn beiden Parteien zu. Nehmen Sie sich rund zwei Wochen, um ihn zu prüfen.</li>
       <li>Im Beurkundungstermin wird der Kaufvertrag verlesen, erläutert und von beiden Seiten unterschrieben. Meist wird im selben oder einem zeitnahen Termin die Grundschuld für Ihre Bank bestellt.</li>
       <li>Der Notar veranlasst die Auflassungsvormerkung im Grundbuch und holt Genehmigungen sowie den Vorkaufsrechtsverzicht der Gemeinde ein.</li>
       <li>Sind alle Voraussetzungen erfüllt, erhalten Sie die Fälligkeitsmitteilung und überweisen den Kaufpreis direkt an den Verkäufer.</li>
@@ -109,7 +109,7 @@ export default function NotarkostenGrundbuchkostenImmobilienkauf() {
       <p>Was Sie nicht tun sollten: einen niedrigeren Kaufpreis beurkunden lassen als tatsächlich vereinbart. Solche Absprachen sind illegal und können den gesamten Vertrag unwirksam machen.</p>
       
       <h2>Fazit: Fester Kostenblock, der von Anfang an ins Budget gehört</h2>
-      <p>Notar- und Grundbuchkosten sind kein verhandelbarer Posten, sondern eine gesetzlich geregelte Konstante von etwa 1,5 bis 2,0 Prozent des Kaufpreises. Wer sie von Beginn an einkalkuliert, die 14-tägige Prüffrist nutzt und bei Grundschuldhöhe, Inventar und Anderkonto auf die Details achtet, behält die Kontrolle über die Gesamtkosten seines Immobilienkaufs.</p>
+      <p>Notar- und Grundbuchkosten sind kein verhandelbarer Posten, sondern eine gesetzlich geregelte Konstante von etwa 1,5 bis 2,0 Prozent des Kaufpreises. Wer sie von Beginn an einkalkuliert, den Vertragsentwurf in Ruhe prüft und bei Grundschuldhöhe, Inventar und Anderkonto auf die Details achtet, behält die Kontrolle über die Gesamtkosten seines Immobilienkaufs.</p>
       <p>Am sichersten kalkulieren Sie, wenn alle Nebenkosten schon vor der Besichtigung auf dem Tisch liegen: <strong>ImmoPrüf</strong> erstellt aus dem Exposé-Link eine strukturierte Ersteinschätzung des Angebots inklusive vollständiger Kaufnebenkosten-Rechnung mit Notar, Grundbuch, Grunderwerbsteuer und Maklerprovision. So wissen Sie vor dem ersten Termin, was die Immobilie wirklich kostet.</p>
     </>
   )

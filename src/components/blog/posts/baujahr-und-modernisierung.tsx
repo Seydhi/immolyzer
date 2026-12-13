@@ -5,7 +5,7 @@ export default function BaujahrUndModernisierung() {
         Baujahr 1978 — ein Warnsignal? Oder ein Haus das nach drei Sanierungsrunden technisch auf Neubauniveau ist? Baujahr 2008 — sorgenlos? Oder ein Gebäude dessen Heizung in zwei Jahren getauscht werden muss? Die Antwort hängt davon ab, was seit dem Bau passiert ist. Und genau diese Information fehlt in den meisten Exposés.
       </p>
       <p>
-        Dieser Ratgeber zeigt, wie Sie Baujahr und Modernisierung als Einheit bewerten, welche Kombinationen günstig sind und welche teuer werden — und wie Sie die fehlenden Informationen einfordern. Eine reine Bauepochen-Einordnung liefert <a href="/blog/baujahr-einordnen">Baujahr richtig einordnen</a>; was bei schlechter Sanierungslage absehbar wird, behandelt <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.
+        Dieser Ratgeber zeigt, wie Sie Baujahr und Modernisierung als Einheit bewerten, welche Kombinationen günstig sind und welche teuer werden — und wie Sie die fehlenden Informationen einfordern. Eine Übersicht der Bauepochen zeigt, welche Schwachstellen zu welchem Baujahr gehören. Was bei schlechter Sanierungslage absehbar wird, behandelt <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.
       </p>
 
       <h2>Warum Baujahr allein nicht reicht</h2>
@@ -28,6 +28,32 @@ export default function BaujahrUndModernisierung() {
       </table>
       <p>
         Gleiches Baujahr, völlig verschiedene Immobilien. Deshalb ist die erste Frage bei jedem Altbau nicht "Wie alt?" sondern <strong>"Was wurde wann erneuert?"</strong>
+      </p>
+
+      <h2>Bauepochen im Überblick: Merkmale und Schwachstellen nach Baujahr</h2>
+      <p>
+        Solange nichts erneuert wurde, verrät das Baujahr viel über Bauweise und typische Schwachstellen. Die Grenzen zwischen den Epochen sind fließend.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Baujahr</th><th>Typische Merkmale</th><th>Typische Schwachstellen</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Vor 1920</td><td>Massive Ziegelwände (38–51 cm), Decken aus Holzbalken, hohe Räume (3,00–3,50 m)</td><td>Aufsteigende Feuchtigkeit ohne Horizontalsperre, Schwamm in den Decken, häufig Denkmalschutz</td></tr>
+          <tr><td>1920–1945</td><td>Siedlungsbau, dünnere Wände (25–38 cm), schwankende Qualität</td><td>Schwacher Schall- und Wärmeschutz, reparierte Kriegsschäden</td></tr>
+          <tr><td>1950–1965</td><td>Dünne Wände (24 cm), niedrige Decken (2,40–2,50 m), kleine Räume und Bäder</td><td>Feuchte Keller ohne Abdichtung, schlechter Schall- und Wärmeschutz</td></tr>
+          <tr><td>1965–1980</td><td>Betonbauweise, größere Räume und Bäder, Fertighäuser kommen auf</td><td>Ungedämmte Fassaden, alte Flachdächer, Schadstoffe (Asbest, PAK in Parkettklebern, alte Mineralwolle)</td></tr>
+          <tr><td>1980–1995</td><td>Bessere Dämmung durch erste Vorschriften (ab 1977), Fenster doppelt verglast</td><td>Heizung und Fenster am Ende ihrer Lebensdauer, Schallschutz unter heutigem Standard</td></tr>
+          <tr><td>1995–2010</td><td>Strengere Vorschriften (EnEV ab 2002), Gas-Brennwert, erste Wärmepumpen</td><td>Heizung fällig oder bald fällig, Solarthermie oft schlecht gewartet</td></tr>
+          <tr><td>Ab 2010</td><td>Fenster dreifach verglast, Wärmepumpe, Lüftungsanlage, oft Photovoltaik</td><td>Teils Baumängel vom Bauträger, Haustechnik braucht mehr Wartung</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Haus Baujahr 1975:</strong> Es entstand vor der ersten Wärmeschutzverordnung von 1977. Ohne Sanierung ist die Fassade also meist ungedämmt, dazu kommen mögliche Schadstoffe. Die Kosten dafür stehen unten bei Kombination 3.</li>
+        <li><strong>40 Jahre altes Haus:</strong> Stand 2026 ist das Baujahr 1986. Ohne Erneuerung stehen meist Heizung, Fenster und Bäder an. Ein Ziegeldach erreicht nach 40 Jahren die untere Grenze seiner Lebensdauer.</li>
+      </ul>
+      <p>
+        <strong>Wichtig bei Asbest:</strong> Er betrifft nicht nur die Baujahre 1965 bis 1980. Verbaut wurde er vor allem zwischen 1950 und 1990, verboten ist er seit 1993. Typische Fundorte nennt <a href="/blog/asbest-im-haus-erkennen">Asbest im Haus erkennen</a>.
       </p>
 
       <h2>Die 6 Bauteile die Sie einzeln bewerten müssen</h2>
@@ -194,7 +220,7 @@ export default function BaujahrUndModernisierung() {
         </tbody>
       </table>
       <p>
-        Ist die Energieklasse besser als für das Baujahr erwartet, wurde energetisch saniert. Fragen Sie: Was genau? Ist sie schlechter als erwartet, gibt es möglicherweise einen Baumangel oder der Energieausweis ist fehlerhaft.
+        Ist die Energieklasse besser als für das Baujahr erwartet, wurde energetisch saniert. Fragen Sie: Was genau? Ist sie schlechter als erwartet, gibt es möglicherweise einen Baumangel oder der Energieausweis ist fehlerhaft. Bei einem Verbrauchsausweis kann auch ein ungewöhnlich hoher Verbrauch der Bewohner dahinterstecken.
       </p>
 
       <h2>So fordern Sie die richtigen Informationen an</h2>

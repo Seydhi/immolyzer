@@ -2,7 +2,7 @@ export default function VerkehrswertKaufpreisUnterschied() {
   return (
     <>
       <p>Verkehrswert, Angebotspreis, Kaufpreis, Beleihungswert — beim Immobilienkauf kursieren vier Begriffe, die alle „den Wert" meinen und doch vier verschiedene Zahlen bezeichnen. Wer sie verwechselt, zieht falsche Schlüsse: Ein Angebotspreis ist kein Marktwert, ein Verkehrswert ist keine Preisgarantie, und die Bank rechnet intern mit einer fünften Zahl, die niedriger liegt als alles andere.</p>
-      <p>Dieser Artikel erklärt die vier Begriffe, ihr typisches Verhältnis zueinander und was das praktisch für Ihre Kaufentscheidung und Finanzierung bedeutet. Wie Profis den Wert methodisch ermitteln, vertieft <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufersicht</a>; die Preiseinordnung in der Praxis zeigt <a href="/blog/angebotspreis-fair">Ist der Angebotspreis fair?</a>.</p>
+      <p>Dieser Artikel erklärt die vier Begriffe, ihr typisches Verhältnis zueinander und was das praktisch für Ihre Kaufentscheidung und Finanzierung bedeutet. Wie Profis den Wert methodisch ermitteln, vertieft <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufersicht</a>; die Preiseinordnung in der Praxis zeigt <a href="/blog/angebotspreis-fair">Ist der Angebotspreis fair?</a>.</p>
 
       <h2>Verkehrswert: der objektive Marktwert</h2>
       <p>Der <strong>Verkehrswert</strong> (auch Marktwert) ist der Preis, der zum Bewertungsstichtag im gewöhnlichen Geschäftsverkehr zu erzielen wäre — ohne Rücksicht auf ungewöhnliche oder persönliche Verhältnisse. So definiert ihn § 194 BauGB. Vereinfacht: Was würde ein sachverständiger, nicht unter Druck stehender Käufer heute für dieses Objekt zahlen?</p>

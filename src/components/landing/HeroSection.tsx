@@ -5,7 +5,7 @@ interface HeroSectionProps {
 export default function HeroSection({ onCta }: HeroSectionProps) {
   return (
     <section className="text-center py-12 sm:py-16 px-4">
-      <h1 lang="de" className="font-display text-[1.625rem] sm:text-4xl md:text-5xl font-semibold text-green leading-tight mb-4 max-w-3xl mx-auto hyphens-auto break-words [word-break:break-word]">
+      <h1 lang="de" className="font-display text-[1.625rem] sm:text-4xl md:text-5xl font-semibold text-green leading-tight mb-4 max-w-3xl mx-auto hyphens-auto sm:hyphens-none text-balance break-words [word-break:break-word]">
         Immobilie vor dem Kauf prüfen lassen{' '}
         <span className="block text-xl sm:text-3xl md:text-4xl mt-1 font-medium">
           Preis, Nebenkosten und Risiken kennen, bevor Sie unterschreiben

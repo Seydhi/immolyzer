@@ -19,8 +19,8 @@ export default function AltbauOderNeubauKaufen() {
       <tr><td>Kaufpreis pro m²</td><td>Basisniveau, je nach Energieklasse</td><td>ca. 20–40 % höher</td></tr>
       <tr><td>Energiekosten</td><td>je nach Klasse deutlich höher</td><td>niedrig</td></tr>
       <tr><td>Sanierungsbedarf</td><td>oft kurzfristig, teils gesetzlich verpflichtend</td><td>in der Regel keiner für 15–20 Jahre</td></tr>
-      <tr><td>Gewährleistung</td><td>praktisch keine (gekauft wie gesehen)</td><td>5 Jahre beim Bauträger</td></tr>
-      <tr><td>Förderung</td><td>BEG-Zuschüsse, bis 70 % beim Heizungstausch</td><td>zinsgünstige KfW-Kredite (z. B. 297/298)</td></tr>
+      <tr><td>Gewährleistung</td><td>im Vertrag meist ausgeschlossen</td><td>5 Jahre beim Bauträger</td></tr>
+      <tr><td>Förderung</td><td>BEG-Zuschüsse, 30 bis 80 % beim Heizungstausch</td><td>zinsgünstige KfW-Kredite (z. B. 297/298)</td></tr>
       <tr><td>Maklerprovision</td><td>häufig fällig</td><td>vom Bauträger oft provisionsfrei</td></tr>
       <tr><td>Verfügbarkeit</td><td>sofort nach Übergabe</td><td>Wartezeit, Fertigstellungsrisiko</td></tr>
       <tr><td>AfA bei Vermietung</td><td>2 % linear</td><td>3 % linear (Fertigstellung ab 2023)</td></tr>

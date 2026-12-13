@@ -188,7 +188,7 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
           <div className="bg-white border border-ink/10 rounded-xl overflow-hidden">
             <div className="bg-green/5 px-4 py-2.5 text-xs font-medium text-green tracking-wider uppercase border-b border-ink/8">Laufende monatliche Kosten</div>
             <div className="overflow-x-auto">
-            <table className="w-full text-[13.5px] min-w-[360px]">
+            <table className="w-full text-[13.5px]">
               <tbody>
                 {(result.gesamtkosten?.laufendeKosten || []).map((lk, i) => (
                   <tr key={i} className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
@@ -346,22 +346,22 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
           <div className="bg-white border border-ink/10 rounded-xl overflow-hidden">
             <div className="bg-green/5 px-4 py-2.5 text-xs font-medium text-green tracking-wider uppercase border-b border-ink/8">Sanierungsoptionen & Förderung</div>
             <div className="overflow-x-auto">
-            <table className="w-full text-[13px] min-w-[500px]">
-              <thead>
-                <tr className="border-b border-ink/10 text-ink-light">
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Maßnahme</th>
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Kosten</th>
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Ersparnis</th>
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Förderung</th>
+            <table role="table" className="karten-handy w-full text-[13px] min-w-[500px]">
+              <thead role="rowgroup">
+                <tr role="row" className="border-b border-ink/10 text-ink-light">
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Maßnahme</th>
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Kosten</th>
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Ersparnis</th>
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Förderung</th>
                 </tr>
               </thead>
-              <tbody>
+              <tbody role="rowgroup">
                 {(result.energieanalyse?.sanierungsoptionen || []).map((opt, i) => (
-                  <tr key={i} className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
-                    <td className="px-3 py-2 font-medium text-ink">{opt.massnahme}</td>
-                    <td className="px-3 py-2 text-ink-mid">{opt.kosten}</td>
-                    <td className="px-3 py-2 text-emerald-600">{opt.ersparnis}</td>
-                    <td className="px-3 py-2 text-ink-mid text-xs">{opt.foerderung}</td>
+                  <tr role="row" key={i} className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
+                    <td role="cell" className="px-3 py-2 font-medium text-ink">{opt.massnahme}</td>
+                    <td role="cell" data-label="Kosten" className="px-3 py-2 text-ink-mid">{opt.kosten}</td>
+                    <td role="cell" data-label="Ersparnis" className="px-3 py-2 text-emerald-600">{opt.ersparnis}</td>
+                    <td role="cell" data-label="Förderung" className="px-3 py-2 text-ink-mid text-xs">{opt.foerderung}</td>
                   </tr>
                 ))}
               </tbody>
@@ -382,24 +382,24 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
           </div>
 
           <div className="bg-white border border-ink/10 rounded-xl overflow-x-auto">
-            <table className="w-full text-[13px] min-w-[520px]">
-              <thead>
-                <tr className="border-b border-ink/10 text-ink-light">
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Bauteil</th>
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Alter</th>
-                  <th className="px-3 py-2 text-center text-[10px] font-medium tracking-wider uppercase">Zustand</th>
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Kosten</th>
-                  <th className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Fällig in</th>
+            <table role="table" className="karten-handy w-full text-[13px] min-w-[520px]">
+              <thead role="rowgroup">
+                <tr role="row" className="border-b border-ink/10 text-ink-light">
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Bauteil</th>
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Alter</th>
+                  <th role="columnheader" className="px-3 py-2 text-center text-[10px] font-medium tracking-wider uppercase">Zustand</th>
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Kosten</th>
+                  <th role="columnheader" className="px-3 py-2 text-left text-[10px] font-medium tracking-wider uppercase">Fällig in</th>
                 </tr>
               </thead>
-              <tbody>
+              <tbody role="rowgroup">
                 {(result.modernisierung?.items || []).map((item, i) => (
-                  <tr key={i} className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
-                    <td className="px-3 py-2 font-medium">{item.bauteil}</td>
-                    <td className="px-3 py-2 text-ink-mid">{item.geschaetztesAlter}</td>
-                    <td className="px-3 py-2 text-center"><ZustandBadge zustand={item.zustand} /></td>
-                    <td className="px-3 py-2 text-ink-mid">{item.geschaetzteKosten}</td>
-                    <td className="px-3 py-2 text-ink-mid">{item.faelligIn}</td>
+                  <tr role="row" key={i} className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
+                    <td role="cell" className="px-3 py-2 font-medium">{item.bauteil}</td>
+                    <td role="cell" data-label="Alter" className="px-3 py-2 text-ink-mid">{item.geschaetztesAlter}</td>
+                    <td role="cell" data-label="Zustand" className="px-3 py-2 text-center"><ZustandBadge zustand={item.zustand} /></td>
+                    <td role="cell" data-label="Kosten" className="px-3 py-2 text-ink-mid">{item.geschaetzteKosten}</td>
+                    <td role="cell" data-label="Fällig in" className="px-3 py-2 text-ink-mid">{item.faelligIn}</td>
                   </tr>
                 ))}
               </tbody>

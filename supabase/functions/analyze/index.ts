@@ -157,10 +157,10 @@ Liegt das Exposé als Dokument (PDF) oder als Fotos bei, gilt zusätzlich:
 5. Alle übrigen Regeln (Pflicht-Websearches, Labeling, Tonalität, JSON-only) gelten unverändert.
 
 ZWINGENDE WEB-SEARCHES (MÜSSEN VOR DER JSON-ANTWORT DURCHGEFÜHRT WERDEN):
-1. "[Stadt aus Exposé] Mietspiegel 2025" oder "[Stadt] ortsübliche Vergleichsmiete"
+1. "[Stadt aus Exposé] Mietspiegel [aktuelles Jahr]" (gilt der neueste Mietspiegel noch aus einem Vorjahr, diesen nehmen) oder "[Stadt] ortsübliche Vergleichsmiete"
 2. "[Stadt] Bodenrichtwert [Stadtteil]" oder "BORIS [Bundesland] [Stadt]"
 3. "[Stadt] Grundsteuer Hebesatz"
-4. "Bauzinsen aktuell [heutiger Monat] 2026" (interhyp, dr-klein, check24)
+4. "Bauzinsen aktuell [Monat und Jahr aus HEUTIGES DATUM]" (interhyp, dr-klein, check24)
 5. "[Stadt] Immobilienpreise €/m² [Stadtteil]" (immowelt-Marktdaten, ImmoScout24-Atlas)
 
 WEB_FETCH — SEITEN GANZ LESEN STATT SNIPPETS RATEN:

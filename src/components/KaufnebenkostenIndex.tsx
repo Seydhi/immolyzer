@@ -79,28 +79,28 @@ export default function KaufnebenkostenIndex() {
         <div className="max-w-[260px] mb-4">
           <Field label="Ihr Kaufpreis" value={preis} onChange={setPreis} suffix="€" step={10000} sub="Die Tabelle rechnet sofort mit." />
         </div>
-        <table className="w-full text-sm tabular-nums">
+        <table className="w-full text-[13px] sm:text-sm tabular-nums">
           <thead>
             <tr className="text-[11px] text-ink-light text-left border-b border-ink/10">
-              <th className="font-medium py-1.5 pr-2">#</th>
-              <th className="font-medium py-1.5 px-2">Bundesland</th>
-              <th className="font-medium py-1.5 px-2 text-right">Steuersatz</th>
-              <th className="font-medium py-1.5 px-2 text-right">Steuer</th>
-              <th className="font-medium py-1.5 px-2 text-right">Nebenkosten ohne Makler</th>
-              <th className="font-medium py-1.5 pl-2 text-right">mit Makler</th>
+              <th className="hidden sm:table-cell font-medium py-1.5 pr-2">#</th>
+              <th className="font-medium py-1.5 pr-1 sm:px-2">Bundesland</th>
+              <th className="font-medium py-1.5 px-1 sm:px-2 text-right">Steuersatz</th>
+              <th className="hidden sm:table-cell font-medium py-1.5 px-2 text-right">Steuer</th>
+              <th className="font-medium py-1.5 px-1 sm:px-2 text-right">Neben&shy;kosten ohne Makler</th>
+              <th className="font-medium py-1.5 pl-1 sm:pl-2 text-right">mit Makler</th>
             </tr>
           </thead>
           <tbody>
             {ranked.map((r) => (
               <tr key={r.slug} id={r.slug} className="border-b border-ink/5 scroll-mt-24">
-                <td className="py-1.5 pr-2 text-ink-light">{r.rang}</td>
-                <td className="py-1.5 px-2">
+                <td className="hidden sm:table-cell py-1.5 pr-2 text-ink-light">{r.rang}</td>
+                <td className="py-1.5 pr-1 sm:px-2">
                   {r.land}
                 </td>
-                <td className="py-1.5 px-2 text-right text-ink-mid">{pct(r.satz)}</td>
-                <td className="py-1.5 px-2 text-right text-ink-mid">{eur(r.grest)}</td>
-                <td className="py-1.5 px-2 text-right text-ink-mid">{eur(r.totalOhne)}</td>
-                <td className="py-1.5 pl-2 text-right font-medium text-ink">{eur(r.totalMit)}</td>
+                <td className="py-1.5 px-1 sm:px-2 text-right text-ink-mid whitespace-nowrap">{pct(r.satz)}</td>
+                <td className="hidden sm:table-cell py-1.5 px-2 text-right text-ink-mid">{eur(r.grest)}</td>
+                <td className="py-1.5 px-1 sm:px-2 text-right text-ink-mid whitespace-nowrap">{eur(r.totalOhne)}</td>
+                <td className="py-1.5 pl-1 sm:pl-2 text-right font-medium text-ink whitespace-nowrap">{eur(r.totalMit)}</td>
               </tr>
             ))}
           </tbody>

@@ -5,7 +5,7 @@ export default function InnenausbauBewerten() {
         Kaufpreis, Wohnfläche, Baujahr und Energieausweis stehen im Exposé. Der Innenausbau — also das, was nach dem Einzug tatsächlich jeden Tag genutzt wird — steht meist zwischen den Zeilen. Böden, Wände, Türen, Heizkörper, Sanitärobjekte, Einbauten: All das summiert sich zu einer Kostenposition, die über Kauf- oder Nicht-Kauf-Entscheidungen mitentscheidet. Wer den Innenausbau vor dem Kauf systematisch bewertet, vermeidet böse Überraschungen in den ersten zwei bis fünf Jahren nach Einzug — also genau in der Phase, in der viele Kaufentscheidungen nachträglich bereut werden.
       </p>
       <p>
-        Dieser Ratgeber zeigt, warum <strong>der Innenausbau einer Immobilie bewertet werden sollte</strong>, welche Materialien und Bauteile besonders ins Gewicht fallen und wie Käufer vor dem Kauf realistische Kostenannahmen für spätere Renovierungen ableiten können. Eine strukturierte Zustandsprüfung setzt den Rahmen in <a href="/blog/zustand-richtig-einschaetzen">Zustand einer Immobilie richtig einschätzen</a>; wie sich davon Folgekosten ableiten, behandelt <a href="/blog/zustand-folgekosten">Zustand und Folgekosten</a>.
+        Dieser Ratgeber zeigt, warum <strong>der Innenausbau einer Immobilie bewertet werden sollte</strong>, welche Materialien und Bauteile besonders ins Gewicht fallen und wie Käufer vor dem Kauf realistische Kostenannahmen für spätere Renovierungen ableiten können. Eine strukturierte Zustandsprüfung setzt den Rahmen in <a href="/blog/immobilie-zustand-pruefen-leitfaden">Zustand einer Immobilie richtig einschätzen</a>; wie sich davon Folgekosten ableiten, behandelt <a href="/blog/zustand-folgekosten">Zustand und Folgekosten</a>.
       </p>
 
       <h2>Warum Innenausbau in der Kaufentscheidung mehr wiegt als gedacht</h2>
@@ -82,16 +82,16 @@ export default function InnenausbauBewerten() {
       </p>
 
       <h3>Bewertungs-Entscheidungsmatrix</h3>
-      <table>
-        <thead>
-          <tr><th>Material</th><th>Kosten pro m² (Material+Einbau)</th><th>Lebensdauer</th><th>Reparaturfreundlich</th><th>Typisch für</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Material</th><th role="columnheader">Kosten pro m² (Material+Einbau)</th><th role="columnheader">Lebensdauer</th><th role="columnheader">Reparaturfreundlich</th><th role="columnheader">Typisch für</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Feinsteinzeug</td><td>60–150 €</td><td>30–50 J.</td><td>Schwierig</td><td>Bad, Küche, Flur</td></tr>
-          <tr><td>Parkett (Massiv)</td><td>70–130 €</td><td>40–80 J.</td><td>Gut (schleifbar)</td><td>Wohnräume, Schlafen</td></tr>
-          <tr><td>Laminat</td><td>30–55 €</td><td>10–20 J.</td><td>Nein</td><td>Mietwohnung, Nebenraum</td></tr>
-          <tr><td>Vinyl/LVT</td><td>40–80 €</td><td>15–25 J.</td><td>Einzeldielen austauschbar</td><td>Küche, Flur, Bad</td></tr>
-          <tr><td>Teppich</td><td>25–55 €</td><td>10–15 J.</td><td>Begrenzt</td><td>Schlafen, Kind</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Feinsteinzeug</td><td role="cell" data-label="Kosten pro m²">60–150 €</td><td role="cell" data-label="Lebensdauer">30–50 J.</td><td role="cell" data-label="Reparatur">Schwierig</td><td role="cell" data-label="Typisch für">Bad, Küche, Flur</td></tr>
+          <tr role="row"><td role="cell">Parkett (Massiv)</td><td role="cell" data-label="Kosten pro m²">70–130 €</td><td role="cell" data-label="Lebensdauer">40–80 J.</td><td role="cell" data-label="Reparatur">Gut (schleifbar)</td><td role="cell" data-label="Typisch für">Wohnräume, Schlafen</td></tr>
+          <tr role="row"><td role="cell">Laminat</td><td role="cell" data-label="Kosten pro m²">30–55 €</td><td role="cell" data-label="Lebensdauer">10–20 J.</td><td role="cell" data-label="Reparatur">Nein</td><td role="cell" data-label="Typisch für">Mietwohnung, Nebenraum</td></tr>
+          <tr role="row"><td role="cell">Vinyl/LVT</td><td role="cell" data-label="Kosten pro m²">40–80 €</td><td role="cell" data-label="Lebensdauer">15–25 J.</td><td role="cell" data-label="Reparatur">Einzeldielen austauschbar</td><td role="cell" data-label="Typisch für">Küche, Flur, Bad</td></tr>
+          <tr role="row"><td role="cell">Teppich</td><td role="cell" data-label="Kosten pro m²">25–55 €</td><td role="cell" data-label="Lebensdauer">10–15 J.</td><td role="cell" data-label="Reparatur">Begrenzt</td><td role="cell" data-label="Typisch für">Schlafen, Kind</td></tr>
         </tbody>
       </table>
       <p>
@@ -183,7 +183,7 @@ export default function InnenausbauBewerten() {
         Klassische Bewertungs­verfahren arbeiten mit Ausstattungs­stufen (einfach/mittel/gehoben/luxuriös) — die Innenausbau-Qualität fließt darüber pauschal ein. Zwei Wohnungen mit gleichem Baujahr und gleicher Fläche können dabei identisch bewertet werden, obwohl die eine hochwertig ausgestattet ist (Parkett, Fliesen-Feinsteinzeug, Massiv­holztüren) und die andere kompromiss­materialiell ausgeführt wurde.
       </p>
       <p>
-        Für Käufer heißt das: Die Differenz zwischen formaler Bewertung und realem Modernisierungs­bedarf ist ein Verhandlungs­hebel — vorausgesetzt, die Kompromisse sind konkret benennbar. Wer bei der Besichtigung "Laminat in Wohnbereich, Plastik­duschkabine im Bad, Aufputz-Heizkörper" notiert, hat später drei konkrete Diskussions­punkte gegenüber dem Verkäufer. Wie Käufer-orientierte Bewertung jenseits der Schablone funktioniert, behandelt <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufer-Perspektive</a>; wie Sanierungs­bedarf systematisch erkannt wird, zeigt <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.
+        Für Käufer heißt das: Die Differenz zwischen formaler Bewertung und realem Modernisierungs­bedarf ist ein Verhandlungs­hebel — vorausgesetzt, die Kompromisse sind konkret benennbar. Wer bei der Besichtigung "Laminat in Wohnbereich, Plastik­duschkabine im Bad, Aufputz-Heizkörper" notiert, hat später drei konkrete Diskussions­punkte gegenüber dem Verkäufer. Wie Käufer-orientierte Bewertung jenseits der Schablone funktioniert, behandelt <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufer-Perspektive</a>; wie Sanierungs­bedarf systematisch erkannt wird, zeigt <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.
       </p>
 
       <h2>Prüf-Checkliste: Innenausbau vor dem Kauf</h2>
@@ -200,7 +200,7 @@ export default function InnenausbauBewerten() {
         <li>Welche Gewerke stehen in den nächsten 5–10 Jahren nach Kauf realistisch zur Erneuerung an — und ist das im Budget eingeplant?</li>
       </ol>
       <p>
-        Für einen breiteren 30-Minuten-Prüfpfad inklusive Energie, Finanzierung, Lage bietet <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a> eine umfassende Struktur; welche Fragen im Exposé typischer­weise unbeantwortet bleiben, zeigt <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen</a>.
+        Für einen breiteren 30-Minuten-Prüfpfad inklusive Energie, Finanzierung, Lage bietet <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a> eine umfassende Struktur; welche Fragen im Exposé typischer­weise unbeantwortet bleiben, zeigt <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a>.
       </p>
 
       <h2>Fazit: Innenausbau ist die Realitäts­prüfung</h2>

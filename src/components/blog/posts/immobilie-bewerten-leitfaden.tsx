@@ -9,7 +9,7 @@ export default function ImmobilieBewertenLeitfaden() {
       
       <p>Das Exposé ist Ihre erste und oft wichtigste Informationsquelle – aber es ist auch ein Verkaufsdokument. Es soll das Objekt im besten Licht zeigen. Beim ersten Durchgang geht es darum, die harten Fakten von der Werbesprache zu trennen: Welche Flächen, welches Baujahr, welche Heizung, welche Nebenkosten werden konkret genannt? Achten Sie darauf, welche Angaben fehlen. Ein Exposé ohne Baujahr, ohne Energieausweis-Werte oder ohne klare Flächenangabe ist kein Versehen, sondern ein Hinweis.</p>
       
-      <p>Lesen Sie das Dokument systematisch: Objektdaten, Lage, Ausstattung, Energie, Kosten und Rechtliches. Notieren Sie sich offene Fragen für die Besichtigung, statt Lücken stillschweigend mit Annahmen zu füllen. Wie Sie ein Exposé Abschnitt für Abschnitt entschlüsseln und welche Begriffe was bedeuten, zeigt der Detailartikel <a href="/blog/expose-pruefen">Exposé prüfen</a> Schritt für Schritt.</p>
+      <p>Lesen Sie das Dokument systematisch: Objektdaten, Lage, Ausstattung, Energie, Kosten und Rechtliches. Notieren Sie sich offene Fragen für die Besichtigung, statt Lücken stillschweigend mit Annahmen zu füllen. Eine Checkliste, Zusatzpunkte für Wohnung und Haus sowie Fragen an den Verkäufer finden Sie unter <a href="/blog/warnsignale-expose">Exposé systematisch prüfen</a>.</p>
       
       <h2>Warnsignale im Exposé erkennen</h2>
       
@@ -45,8 +45,87 @@ export default function ImmobilieBewertenLeitfaden() {
       
       <p>Die meisten frei verfügbaren Bewertungstools sind verkäuferseitig gedacht – sie sollen einen Eigentümer zum Verkauf bewegen und seinen Wunschpreis stützen. Als Käufer haben Sie das gegenteilige Interesse: Sie wollen wissen, ob ein geforderter Preis gerechtfertigt ist und wo Risiken liegen. Eine käuferseitige Bewertung fasst die Einzelprüfungen – Fläche, Zustand, Lage, Preisniveau, Grundriss – zu einem Gesamtbild zusammen und ordnet das Angebot ein, statt es zu bewerben.</p>
       
-      <p>Dabei gilt: Eine automatisierte Schätzung ist nie ein Gutachten. Sie kennt nur die eingegebenen Daten und Durchschnittswerte der Umgebung, nicht den konkreten Sanierungsstau oder die hellhörige Wand. Für rechtssichere Werte – etwa bei Finanzierung oder Streit – braucht es ein Sachverständigengutachten. Wie eine seriöse käuferseitige Einschätzung aufgebaut ist und wo ihre Grenzen liegen, beschreibt der Artikel <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufersicht</a>.</p>
-      
+      <p>Dabei gilt: Eine automatisierte Schätzung ist nie ein Gutachten. Sie kennt nur die eingegebenen Daten und Durchschnittswerte der Umgebung, nicht den konkreten Sanierungsstau oder die hellhörige Wand. Für rechtssichere Werte – etwa bei Finanzierung oder Streit – braucht es ein Sachverständigengutachten.</p>
+
+      <p>Vier weitere Wertfaktoren gehören in Ihr Gesamtbild:</p>
+
+      <ul>
+      <li><strong>Baujahr und Modernisierungen:</strong> Das Baujahr verrät typische Schwachstellen. Arbeiten an Dach, Fassade, Fenstern und Heizung sichern oder steigern den Wert. Ein neues Bad bringt meist weniger, als es gekostet hat. Wie Sie den Zustand prüfen, zeigt der <a href="/blog/immobilie-zustand-pruefen-leitfaden">Leitfaden zu Bausubstanz und Zustand</a>.</li>
+      <li><strong>Energieklasse:</strong> Eine schlechte Klasse drückt den Wert, weil die Betriebskosten höher sind und eher eine Sanierung ansteht.</li>
+      <li><strong>Etage, Blick und Stellplatz:</strong> Das Erdgeschoss ist meist günstiger als die mittleren Etagen. Ein Stellplatz hat einen eigenen Wert. Fragen Sie, ob er im Kaufpreis enthalten ist.</li>
+      <li><strong>Klimarisiken:</strong> Bei Hochwasser- oder Starkregengefahr kann die Versicherung teuer oder schwer zu bekommen sein. Das drückt den Wert.</li>
+      </ul>
+
+      <h2>Wie Gutachter den Wert ermitteln: drei Verfahren</h2>
+
+      <p>Sachverständige arbeiten nach der Immobilienwertermittlungsverordnung (ImmoWertV). Die Verordnung kennt drei Verfahren. Der Gutachter wählt je nach Objektart und Datenlage eines oder mehrere davon und begründet die Wahl. Am Ende steht der <a href="/blog/verkehrswert-kaufpreis-unterschied">Verkehrswert</a>, also der Marktwert zum Stichtag.</p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>Verfahren</th>
+      <th>So wird gerechnet</th>
+      <th>Passt vor allem für</th>
+      <th>Schwachstelle</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Vergleichswertverfahren</td>
+      <td>Kaufpreise ähnlicher Immobilien aus der Umgebung</td>
+      <td>Objekte mit genug Vergleichsfällen</td>
+      <td>Versagt bei Einzelstücken, etwa Denkmälern</td>
+      </tr>
+      <tr>
+      <td>Sachwertverfahren</td>
+      <td>Heutige Baukosten abzüglich Altersabschlag, plus Bodenwert</td>
+      <td>Einfamilienhäuser und Objekte ohne Vergleichsdaten</td>
+      <td>Baukosten sind kein Marktpreis, das Ergebnis muss an den Markt angepasst werden</td>
+      </tr>
+      <tr>
+      <td>Ertragswertverfahren</td>
+      <td>Jährlicher Reinertrag aus der Miete, mit dem Liegenschaftszins auf einen Wert umgerechnet</td>
+      <td>Mehrfamilienhäuser und vermietete Wohnungen</td>
+      <td>Für Selbstnutzer nur bedingt aussagekräftig</td>
+      </tr>
+      </tbody>
+      </table>
+
+      <p>Für Käufer ist der Vergleichswert am aussagekräftigsten, sofern es genug passende Verkäufe gibt. Auswertungen echter Kaufpreise stehen in den Grundstücksmarktberichten der Gutachterausschüsse. Der Ertragswert hilft auch bei einer Eigentumswohnung als Gegenprobe: Er zeigt, ob der Preis zur erzielbaren Miete passt.</p>
+
+      <h2>Was eine professionelle Bewertung kostet</h2>
+
+      <p>Der Preis hängt vom Umfang und vom Objekt ab. Als grobe Orientierung:</p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>Art der Bewertung</th>
+      <th>Kosten</th>
+      <th>Wofür geeignet</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Online-Schätzung per Algorithmus</td>
+      <td>0 bis 50 €</td>
+      <td>Erste grobe Einordnung, nicht belastbar</td>
+      </tr>
+      <tr>
+      <td>Kaufberatung durch Sachverständige vor Ort</td>
+      <td>400 bis 1.500 €</td>
+      <td>Vor dem Kauf: Mängel erkennen, Argumente für die Preisverhandlung sammeln</td>
+      </tr>
+      <tr>
+      <td>Verkehrswertgutachten</td>
+      <td>2.000 bis 5.000 €</td>
+      <td>Rechtlich belastbar, zum Beispiel vor Gericht</td>
+      </tr>
+      </tbody>
+      </table>
+
+      <p>Für die meisten privaten Käufe reicht die Kaufberatung. Wann sich welcher Umfang lohnt, zeigt der Beitrag <a href="/blog/bausachverstaendiger-hauskauf-kosten">Bausachverständiger beim Hauskauf</a>.</p>
+
       <h2>Kaufpreisfaktor &amp; Mietrendite</h2>
       
       <p>Wenn Sie eine Immobilie als Kapitalanlage betrachten oder einfach das Preisniveau einordnen wollen, sind Kaufpreisfaktor und Mietrendite zentrale Kennzahlen. Der Kaufpreisfaktor – auch Vervielfältiger genannt – setzt den Kaufpreis ins Verhältnis zur Jahresnettokaltmiete. Ein Faktor von beispielsweise 25 bedeutet, dass der Kaufpreis dem 25-Fachen der Jahresmiete entspricht. Die Mietrendite ist im Grunde der Kehrwert und drückt aus, wie viel Prozent des eingesetzten Kapitals die Mieteinnahmen pro Jahr ergeben.</p>

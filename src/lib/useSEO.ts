@@ -3,7 +3,7 @@ import { useEffect } from 'react'
 export interface SEOMeta {
   title: string
   description: string
-  canonical?: string                  // z.B. "https://immopruef.de/blog/expose-pruefen"
+  canonical?: string                  // z.B. "https://immopruef.de/blog/warnsignale-expose"
   image?: string                      // absolute URL für OG/Twitter
   type?: 'website' | 'article'        // OG type
   publishedTime?: string              // ISO 8601 für Article

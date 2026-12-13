@@ -1,11 +1,10 @@
 import { BLOG_POSTS } from '../blog/posts'
 
-// Zeigt die 6 neuesten Blog-Posts als Vorschau-Karten am Ende der Landing.
-// Wichtig für SEO: Crawler entdecken über prominente Links auf der Startseite
-// die wichtigsten Blog-URLs schneller als nur über die Sitemap.
+// Zeigt die 3 neuesten Artikel am Ende der Startseite, damit neue Seiten sofort
+// gefunden werden. Die dauerhaft wichtigen Artikel verlinkt Themen.tsx direkt darüber.
 
 export default function BlogPreview() {
-  const posts = BLOG_POSTS.slice(0, 6)
+  const posts = BLOG_POSTS.slice(0, 3)
 
   return (
     <section className="max-w-[820px] mx-auto px-6 py-10">
@@ -14,7 +13,7 @@ export default function BlogPreview() {
         <div>
           <div className="text-[10px] text-ink-light tracking-[0.2em] uppercase mb-1.5">Blog</div>
           <h2 className="font-display text-2xl sm:text-3xl font-medium text-ink leading-tight">
-            Aktuelle Ratgeber zum Immobilienkauf
+            Neu im Ratgeber
           </h2>
         </div>
         <a

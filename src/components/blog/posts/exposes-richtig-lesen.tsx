@@ -5,7 +5,7 @@ export default function ExposesRichtigLesen() {
         Sie suchen Ihre erste Immobilie und klicken sich durch dutzende Exposés auf ImmoScout24 oder Immowelt. Aber je mehr Sie lesen, desto unsicherer werden Sie: Was ist ein guter Quadratmeterpreis? Was bedeutet "Energieeffizienzklasse E"? Und warum steht im Exposé nichts über den Zustand der Heizung?
       </p>
       <p>
-        Dieser Ratgeber ist für alle, die zum ersten Mal eine Immobilie kaufen möchten. Wir erklären Schritt für Schritt, wie Sie ein Exposé lesen, welche Zahlen wichtig sind und welche Informationen Sie aktiv einfordern müssen. Wenn Sie schon erste Exposés gesehen haben, hilft Ihnen <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen: Worauf Käufer wirklich achten sollten</a> beim systematischen Vorgehen — dort finden Sie auch die Übersetzungstabelle für typische Maklersprache.
+        Dieser Ratgeber ist für alle, die zum ersten Mal eine Immobilie kaufen möchten. Wir erklären Schritt für Schritt, wie Sie ein Exposé lesen, welche Zahlen wichtig sind und welche Informationen Sie aktiv einfordern müssen. Wenn Sie schon erste Exposés gesehen haben, hilft Ihnen <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a> beim systematischen Vorgehen — dort finden Sie auch die Übersetzungstabelle für typische Maklersprache.
       </p>
 
       <h2>Der Aufbau eines Exposés: Was steht wo?</h2>
@@ -25,7 +25,7 @@ export default function ExposesRichtigLesen() {
 
       <h3>Energieangaben</h3>
       <p>
-        Gesetzlich vorgeschrieben: Energieausweis-Typ, Effizienzklasse, Kennwert in kWh/m²a, Heizungstyp und Energieträger. Diese Daten geben Ihnen einen direkten Hinweis auf die zukünftigen Heizkosten.
+        Liegt ein Energieausweis vor, sind diese Angaben im Inserat Pflicht: Art des Ausweises, Kennwert in kWh/m²a, Effizienzklasse, Energieträger und Baujahr (<a href="https://www.gesetze-im-internet.de/geg/__87.html" target="_blank" rel="noopener noreferrer">§ 87 GModG</a>). Diese Daten geben Ihnen einen direkten Hinweis auf die zukünftigen Heizkosten.
       </p>
 
       <h3>Kosten</h3>

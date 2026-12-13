@@ -38,7 +38,7 @@ export default function AsbestImHausErkennen() {
       <h2>Schadstoffgutachten beim Kauf: Wann es sich lohnt</h2>
       <p>Beim Kauf eines Hauses aus den Baujahren 1950 bis 1990 lohnt sich ein Schadstoffgutachten. Ein Sachverständiger sichtet die kritischen Bauteile, nimmt bei Bedarf Proben und schätzt ein, welche Materialien asbestverdächtig sind und welcher Sanierungsbedarf daraus folgt.</p>
       <p>Die Kosten für ein solches Gutachten fallen im Verhältnis zum Kaufpreis gering aus. Ein Beispiel: Bei einem Kaufpreis von 400.000 € macht ein Gutachten im niedrigen vierstelligen Bereich nur einen kleinen Bruchteil aus, kann Ihnen aber im Ernstfall fünfstellige Sanierungskosten oder eine Fehlentscheidung ersparen.</p>
-      <p>Ein Schadstoffgutachten ist außerdem ein gutes Verhandlungsargument. Wird ein Asbestbefund festgestellt, können Sie die zu erwartenden Sanierungskosten in die Preisverhandlung einbringen. Wie Sie den Gesamtzustand systematisch bewerten, lesen Sie im Beitrag <a href="/blog/zustand-richtig-einschaetzen">Zustand richtig einschätzen</a>.</p>
+      <p>Ein Schadstoffgutachten ist außerdem ein gutes Verhandlungsargument. Wird ein Asbestbefund festgestellt, können Sie die zu erwartenden Sanierungskosten in die Preisverhandlung einbringen.</p>
       
       <h2>Kostenüberblick: Womit Sie rechnen sollten</h2>
       <p>Die folgende Übersicht ordnet die einzelnen Schritte grob ein. Die konkreten Beträge hängen stark vom Einzelfall ab, etwa von Umfang, Lage und Zugänglichkeit der betroffenen Bauteile. Sehen Sie die Angaben daher als Orientierung, nicht als verbindliche Preise (Stand 2026).</p>

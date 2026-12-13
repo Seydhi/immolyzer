@@ -289,7 +289,10 @@ export default function App() {
 
       const params = new URLSearchParams(window.location.search)
       if (initial && params.has('payment')) {
-        if (params.get('payment') === 'cancelled') setToast({ message: 'Zahlung abgebrochen.', variant: 'neutral' })
+        if (params.get('payment') === 'cancelled') {
+          track('zahlung_zurueck')
+          setToast({ message: 'Zahlung abgebrochen. Es wurde nichts berechnet.', variant: 'neutral' })
+        }
         // Nur diesen Parameter entfernen. session_id / result bleiben in der URL, damit
         // Neuladen, Lesezeichen und der Link aus der Ergebnis-Mail funktionieren.
         params.delete('payment')

@@ -56,7 +56,7 @@ export default function MaklerprovisionZweifamilienhausBgh() {
 
       <h2>Einfamilienhaus mit Einliegerwohnung: die heikle Grauzone</h2>
       <p>Genau hier lag der Streit. Ein Einfamilienhaus mit Einliegerwohnung ist nicht automatisch aus dem Schutzbereich heraus — solange der Erwerb erkennbar vorrangig den Wohnzwecken eines einzelnen Haushalts dient, bleibt es der Sache nach ein Einfamilienhaus. Kippen kann das Bild aber, wenn beide Einheiten getrennt vermietet sind und das Objekt als Zweifamilienhaus am Markt angeboten wird.</p>
-      <p>Für die Praxis heißt das: Die Formulierungen im Exposé sind nicht nur Marketing, sie sind Beweismaterial. Bezeichnungen wie „Zweifamilienhaus", „zwei abgeschlossene Wohneinheiten", „vermietet" oder „ideal für Kapitalanleger" prägen das Bild, auf das sich der Makler später berufen kann. Wie Sie solche Signale systematisch auswerten, zeigt der Leitfaden <a href="/blog/expose-pruefen">Exposé prüfen</a>; typische Formulierungsfallen sammelt der Beitrag zu <a href="/blog/warnsignale-expose">Warnsignalen im Exposé</a>.</p>
+      <p>Für die Praxis heißt das: Die Formulierungen im Exposé sind nicht nur Marketing, sie sind Beweismaterial. Bezeichnungen wie „Zweifamilienhaus", „zwei abgeschlossene Wohneinheiten", „vermietet" oder „ideal für Kapitalanleger" prägen das Bild, auf das sich der Makler später berufen kann. Wie Sie solche Signale systematisch auswerten und welche Formulierungen typische Fallen sind, zeigt der Beitrag zu <a href="/blog/warnsignale-expose">Warnsignalen im Exposé</a>.</p>
 
       <h2>Was Käufer jetzt konkret tun sollten</h2>
       <ol>

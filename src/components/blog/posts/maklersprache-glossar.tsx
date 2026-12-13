@@ -24,7 +24,7 @@ export default function MaklerspracheGlossar() {
       <tr><td>„Erstbezug nach Sanierung"</td><td>Klingt nach Neubau — entscheidend ist, was saniert wurde und was nicht (Leitungen? Dach?).</td></tr>
       </tbody>
       </table>
-      <p>Was die einzelnen Stufen kosten, steht gewerkgenau in der <a href="/blog/sanierungskosten-tabelle-2026">Sanierungskosten-Tabelle 2026</a>; wie Sie Zustand vor Ort prüfen, in <a href="/blog/zustand-richtig-einschaetzen">Zustand richtig einschätzen</a>.</p>
+      <p>Was die einzelnen Stufen kosten, steht gewerkgenau in der <a href="/blog/sanierungskosten-tabelle-2026">Sanierungskosten-Tabelle 2026</a>; wie Sie Zustand vor Ort prüfen, in <a href="/blog/immobilie-zustand-pruefen-leitfaden">Zustand richtig einschätzen</a>.</p>
 
       <h2>Lage</h2>
       <table>

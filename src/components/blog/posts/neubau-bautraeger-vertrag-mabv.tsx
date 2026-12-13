@@ -9,6 +9,7 @@ export default function NeubauBautraegerVertragMabv() {
       <p>Beim Kauf vom Bauträger erwerben Sie das Grundstück zusammen mit einem noch zu errichtenden oder bereits im Bau befindlichen Gebäude. Sie kaufen also nicht nur ein Stück Land oder ein fertiges Haus, sondern eine Kombination aus beidem: Boden plus Bauleistung. Der Bauträger ist Eigentümer des Grundstücks und verpflichtet sich, darauf nach den vereinbarten Plänen zu bauen.</p>
       <p>Daraus ergibt sich eine wichtige rechtliche Besonderheit. Weil eine Bauleistung erbracht wird, gilt für den Bau das Werkvertragsrecht. Für den Grundstücksteil greift das Kaufrecht. Diese Mischung prägt den gesamten Vertrag, vor allem bei der Gewährleistung und bei der Frage, wann Sie zahlen müssen.</p>
       <p>Wie beim normalen Immobilienkauf muss auch der Bauträgervertrag notariell beurkundet werden. Erst mit der Beurkundung beim Notar wird der Vertrag wirksam. Wenn Sie noch grundsätzlich zwischen Bestand und Neubau schwanken, hilft der Vergleich zwischen <a href="/blog/altbau-oder-neubau-kaufen">Altbau oder Neubau kaufen</a> bei der Einordnung.</p>
+      <p>Als Verbraucher haben Sie beim Bauträger einen Schutz, den es beim Kauf von privat nicht gibt: Der Notar soll Ihnen den Vertragsentwurf im Regelfall zwei Wochen vor dem Termin geben (<a href="https://www.gesetze-im-internet.de/beurkg/__17.html" target="_blank" rel="noopener noreferrer">§ 17 Absatz 2a BeurkG</a>). Nutzen Sie diese Zeit und lassen Sie Vertrag und Baubeschreibung prüfen. Auf einen früheren Termin müssen Sie sich nicht drängen lassen.</p>
       
       <h2>Abschlagszahlungen nach MaBV: zahlen nach Baufortschritt</h2>
       <p>Das Kernstück des Bauträgerkaufs sind die Abschlagszahlungen. Sie zahlen den Kaufpreis nicht auf einen Schlag, sondern in mehreren Raten, jeweils nachdem ein bestimmter Bauabschnitt erreicht ist. So fließt Ihr Geld immer erst dann, wenn die entsprechende Leistung tatsächlich erbracht wurde.</p>
@@ -117,6 +118,10 @@ export default function NeubauBautraegerVertragMabv() {
       <tr>
       <td>Notarielle Beurkundung</td>
       <td>Vertrag wird erst beim Notar wirksam</td>
+      </tr>
+      <tr>
+      <td>Vertragsentwurf</td>
+      <td>Im Regelfall zwei Wochen vor dem Notartermin in Ihrer Hand</td>
       </tr>
       <tr>
       <td>Abschlagszahlungen</td>

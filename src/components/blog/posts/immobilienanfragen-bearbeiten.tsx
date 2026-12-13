@@ -146,7 +146,7 @@ export default function ImmobilienanfragenBearbeiten() {
         <li>Sachlichen, respektvollen Ton halten — keine Preisforderungen im Erstkontakt.</li>
       </ul>
       <p>
-        Parallel dazu lohnt es sich, vor dem Schreiben einer Anfrage das Exposé systematisch zu prüfen. Wer erkennbar vorbereitet ist, hebt sich automatisch von der Mehrheit ab. Die <a href="/blog/expose-pruefen">Exposé-Prüfung</a> und die <a href="/blog/immobilien-check-vor-kauf">Risiko-Vorprüfung vor dem Kauf</a> liefern dafür eine konkrete Struktur.
+        Parallel dazu lohnt es sich, vor dem Schreiben einer Anfrage das Exposé systematisch zu prüfen. Wer erkennbar vorbereitet ist, hebt sich automatisch von der Mehrheit ab. Die <a href="/blog/warnsignale-expose">Exposé-Prüfung</a> und die <a href="/blog/immobilien-check-vor-kauf">Risiko-Vorprüfung vor dem Kauf</a> liefern dafür eine konkrete Struktur.
       </p>
 
       <h2>Datenschutz und rechtliche Stolperfallen</h2>

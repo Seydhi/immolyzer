@@ -1,5 +1,24 @@
 # ImmoPrüf — SEO/AEO/GEO-Plan: Ziel 2.000 Klicks/Monat
 
+## Nachtrag 13. Dezember 2026 (gilt vor allem, was weiter unten steht)
+
+**Gemessen in der Search Console:** 30 von 150 Seiten im Index, 44 gelesen und abgelehnt, 84 Google unbekannt.
+Letzte 3 Monate: 236 Klicks bei 18.700 Impressionen, Position im Schnitt 12,8. Google hat in 90 Tagen nur
+538 Abrufe gemacht, davon unter 1 % zum Entdecken neuer Seiten. Externe Links: 5, alle von luna-goods.de.
+
+**Folgerung:** Nicht mehr Artikel, sondern weniger und bessere. 11 doppelte Artikel und 32 fast gleiche Länderseiten
+sind zusammengelegt. Der Engpass sind unabhängige Links. Fertige Texte dafür: `LINKS-AUFBAUEN.md` im Ordner `immopruef`.
+
+**Veraltet weiter unten:**
+- Betreiber ist Cakmak Digital (Seydhan Cakmak), nicht mehr die Neuralpfad UG.
+- ImmoPrüf ist für alle Immobilienkäufer da, auch für Anleger.
+- Search Console, Bing, Sitemap und www-Adresse sind eingerichtet.
+- **Die Anschreiben in Abschnitt 2 nicht ungefragt per E-Mail verschicken.** Werbung per E-Mail braucht eine vorherige
+  ausdrückliche Einwilligung, auch gegenüber Firmen (§ 7 Abs. 2 Nr. 2 UWG).
+- Keine Links kaufen oder tauschen. Google hat 2026 fünf Spam-Updates ausgerollt, zuletzt am 8. Dezember.
+
+---
+
 Stand: 10. Juli 2026 · Basis: 102 Blogartikel, 7 kostenlose Rechner, Kaufnebenkosten-Index,
 Regionalseiten, PDF-Upload-Feature live · Domain indexiert, aber jung · GSC noch nicht verifiziert
 

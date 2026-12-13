@@ -51,7 +51,7 @@ export default function KiImmobilienbewertung2026Grenzen() {
       </tr>
       </tbody>
       </table>
-      <p>Die genannten Spannen sind Orientierungsgrößen für eine erste Überschlagsrechnung. Maßgeblich ist immer der konkrete Satz Ihres Bundeslandes und Ihr individueller Fall. Wie Sie eine Marktpreis-Einschätzung als Käufer methodisch sauber angehen, vertieft unser Beitrag zur <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufersicht</a>.</p>
+      <p>Die genannten Spannen sind Orientierungsgrößen für eine erste Überschlagsrechnung. Maßgeblich ist immer der konkrete Satz Ihres Bundeslandes und Ihr individueller Fall. Wie Sie eine Marktpreis-Einschätzung als Käufer methodisch sauber angehen, vertieft unser Beitrag zur <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufersicht</a>.</p>
       
       <h2>Was eine KI-Bewertung nicht ersetzen kann</h2>
       <p>So nützlich der erste Filter ist – an einer klaren Grenze endet, was Algorithmen und Sprachmodelle leisten können. Diese Grenze verläuft überall dort, wo es auf den physischen, rechtlichen oder individuellen Einzelfall ankommt. Hier braucht es Menschen mit Fachverantwortung.</p>

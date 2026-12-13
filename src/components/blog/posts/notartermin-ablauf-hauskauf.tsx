@@ -7,9 +7,9 @@ export default function NotarterminAblaufHauskauf() {
       <p>In Deutschland muss der Kauf einer Immobilie notariell beurkundet werden. Das schreibt § 311b BGB vor: Ohne die Mitwirkung eines Notars ist der Kaufvertrag schlicht unwirksam. Es genügt also nicht, dass sich Käufer und Verkäufer einig sind und einen Vertrag unterschreiben. Erst die Beurkundung durch den Notar macht aus der Einigung einen rechtlich bindenden Vertrag.</p>
       <p>Der Notar ist dabei ein neutraler Amtsträger. Er vertritt weder die Interessen des Käufers noch die des Verkäufers, sondern berät beide Seiten gleichermaßen. Seine Aufgabe ist es, einen rechtssicheren Vertrag zu erstellen, beide Parteien über die Tragweite ihrer Erklärungen aufzuklären und den ordnungsgemäßen Ablauf der Eigentumsübertragung zu überwachen. Diese Neutralität schützt vor allem Sie als Käufer, weil der Notar Sie auf Risiken und unklare Klauseln hinweisen muss.</p>
       <p>Wichtig zu wissen: Der Notar prüft nicht, ob der vereinbarte Kaufpreis angemessen ist oder ob die Immobilie ihr Geld wert ist. Diese wirtschaftliche Bewertung müssen Sie selbst vornehmen, bevor Sie den Termin überhaupt vereinbaren.</p>
-      <h2>Vor dem Termin: 14 Tage Prüffrist nutzen</h2>
-      <p>Bevor es zur Beurkundung kommt, erstellt der Notar einen Vertragsentwurf. Als Verbraucher haben Sie das Recht, diesen Entwurf in Ruhe zu prüfen. § 17 Abs. 2a BeurkG sieht vor, dass Ihnen der Entwurf typischerweise mindestens 14 Tage vor der Beurkundung vorliegen muss. Diese Frist soll verhindern, dass Sie unter Zeitdruck einen Vertrag unterschreiben, dessen Inhalt Sie nicht vollständig durchdrungen haben.</p>
-      <p>Nutzen Sie diese zwei Wochen aktiv. Lesen Sie den Entwurf gründlich und notieren Sie jede Frage, die Ihnen unklar erscheint. Achten Sie besonders auf:</p>
+      <h2>Vor dem Termin: zwei Wochen zum Prüfen einplanen</h2>
+      <p>Bevor es zur Beurkundung kommt, erstellt der Notar einen Vertragsentwurf. Kaufen Sie als Verbraucher von einem Unternehmer, etwa einem Bauträger, soll er Ihnen im Regelfall zwei Wochen vorher vorliegen (<a href="https://www.gesetze-im-internet.de/beurkg/__17.html" target="_blank" rel="noopener noreferrer">§ 17 Absatz 2a BeurkG</a>). Beim Kauf von privat gibt es keine feste Frist. Vereinbaren Sie auch dann rund zwei Wochen, damit Sie nicht unter Zeitdruck unterschreiben.</p>
+      <p>Lesen Sie den Entwurf gründlich und notieren Sie jede Frage, die Ihnen unklar erscheint. Achten Sie besonders auf:</p>
       <ul>
       <li>die genaue Bezeichnung des Grundstücks und der Immobilie im Grundbuch</li>
       <li>den Kaufpreis und die vereinbarte Zahlungsweise</li>
@@ -17,7 +17,7 @@ export default function NotarterminAblaufHauskauf() {
       <li>eventuelle Belastungen im Grundbuch wie Wegerechte oder Grundschulden</li>
       <li>Regelungen zu Mängeln und zum Gewährleistungsausschluss</li>
       </ul>
-      <p>Wenn Sie unsicher sind, ob alle wichtigen Punkte sauber geregelt sind, hilft Ihnen unsere Anleitung zum <a href="/blog/kaufvertrag-immobilie-pruefen">Kaufvertrag prüfen</a> weiter. Scheuen Sie sich nicht, den Notar vorab anzurufen und Änderungen oder Ergänzungen zu besprechen. Der Entwurf ist kein endgültiges Dokument.</p>
+      <p>Wenn Sie unsicher sind, ob alle wichtigen Punkte sauber geregelt sind, hilft Ihnen unsere Anleitung zum <a href="/blog/kaufvertrag-immobilie-pruefen">Kaufvertrag prüfen</a> weiter. Scheuen Sie sich nicht, den Notar vorab anzurufen und Änderungen oder Ergänzungen zu besprechen. Der Entwurf ist kein endgültiges Dokument. Reicht die Zeit nicht, können Sie den <a href="/blog/hauskauf-absagen-vor-notartermin">Notartermin verschieben oder absagen</a>.</p>
       <h2>Der Beurkundungstermin: Ablauf im Detail</h2>
       <p>Am Tag der Beurkundung treffen sich Käufer, Verkäufer und Notar gemeinsam in der Kanzlei. Bringen Sie unbedingt einen gültigen Ausweis oder Reisepass mit, denn der Notar muss Ihre Identität feststellen. Der Termin dauert typischerweise 30 bis 60 Minuten, abhängig von der Länge und Komplexität des Vertrags.</p>
       <p>Der Kern des Termins ist das Verlesen. Der Notar liest den gesamten Kaufvertrag Wort für Wort vollständig vor. Das mag langwierig wirken, ist aber gesetzlich vorgeschrieben und dient Ihrem Schutz: So ist sichergestellt, dass beide Seiten den vollständigen Inhalt kennen. Während des Verlesens erläutert der Notar die einzelnen Klauseln und beantwortet Ihre Fragen.</p>
@@ -48,7 +48,7 @@ export default function NotarterminAblaufHauskauf() {
       <tr>
       <td>Vertragsentwurf erhalten und prüfen</td>
       <td>Notar erstellt, Käufer prüft</td>
-      <td>mindestens 14 Tage vor Termin</td>
+      <td>möglichst 2 Wochen vor dem Termin</td>
       </tr>
       <tr>
       <td>Beurkundung und Unterschrift</td>
@@ -84,7 +84,7 @@ export default function NotarterminAblaufHauskauf() {
       <h2>Häufige Fehler beim Notartermin vermeiden</h2>
       <p>Der Notartermin selbst ist meist Routine. Probleme entstehen fast immer davor, weil Käufer wichtige Punkte nicht geklärt haben. Vermeiden Sie diese typischen Fehler:</p>
       <ul>
-      <li>den Vertragsentwurf erst kurz vor dem Termin lesen statt die volle Frist zu nutzen</li>
+      <li>den Vertragsentwurf erst kurz vor dem Termin lesen</li>
       <li>Fragen aus Höflichkeit oder Eile zurückhalten statt sie offen anzusprechen</li>
       <li>den Kaufpreis vor Erhalt der Fälligkeitsmitteilung überweisen</li>
       <li>die wirtschaftliche Bewertung der Immobilie auf den Notar verlagern, der sie nicht leistet</li>

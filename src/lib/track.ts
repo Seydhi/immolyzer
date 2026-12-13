@@ -6,6 +6,7 @@ import { supabase } from './supabase'
 
 export type TrackEvent =
   | 'seite'
+  | 'artikel_zum_check'
   | 'check_ergebnis'
   | 'check_zur_analyse'
   | 'formular_gestartet'

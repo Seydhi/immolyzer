@@ -132,7 +132,7 @@ export default function WasImExposeFehlt() {
         <li>Nutzfläche (DIN 277) statt Wohnfläche (WoFlV) angegeben — Unterschied bis 15 %</li>
       </ul>
       <p>
-        Bei einer Abweichung über 10 % haben Sie rechtliche Handhabe für eine Kaufpreisminderung. Fordern Sie die Wohnflächenberechnung an und vergleichen Sie sie mit dem Grundriss.
+        Verlassen Sie sich nicht darauf, den Preis später mindern zu können. Eine Fläche, die nur im Exposé steht, gilt <a href="/blog/wohnflaeche-richtig-einordnen">in aller Regel nicht als vereinbart</a>. Fordern Sie die Wohnflächenberechnung vor dem Kauf an und vergleichen Sie sie mit dem Grundriss.
       </p>
 
       <h2>7. Laufende Kosten und Betriebskosten</h2>

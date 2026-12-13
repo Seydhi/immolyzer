@@ -75,11 +75,11 @@ export default function SchimmelFeuchtigkeitHauskauf() {
       
       <p>Das Baujahr gibt einen ersten Hinweis darauf, wie wahrscheinlich bestimmte Feuchteprobleme sind. Ältere Häuser wurden oft ohne wirksame Horizontalsperre und mit geringem oder ohne Wärmeschutz errichtet, sodass aufsteigende Feuchtigkeit und Wärmebrücken hier häufiger auftreten. Das heißt nicht, dass jeder Altbau betroffen ist, aber Sie sollten bei älteren Objekten genauer hinsehen.</p>
       
-      <p>Genauso wichtig ist, ob und wann modernisiert wurde. Eine nachträglich eingebaute Horizontalsperre, eine erneuerte Kellerabdichtung oder neue Fenster verändern das Bild deutlich. Lassen Sie sich solche Maßnahmen mit Rechnungen oder Nachweisen belegen, statt sich auf mündliche Angaben zu verlassen. Wie Sie Baujahr und durchgeführte Modernisierungen richtig bewerten, erklärt unser Beitrag zu <a href="/blog/baujahr-und-modernisierung">Baujahr und Modernisierung</a>. Den baulichen Gesamtzustand ordnen Sie mit unserem Beitrag dazu ein, wie Sie den <a href="/blog/zustand-richtig-einschaetzen">Zustand richtig einschätzen</a>.</p>
+      <p>Genauso wichtig ist, ob und wann modernisiert wurde. Eine nachträglich eingebaute Horizontalsperre, eine erneuerte Kellerabdichtung oder neue Fenster verändern das Bild deutlich. Lassen Sie sich solche Maßnahmen mit Rechnungen oder Nachweisen belegen, statt sich auf mündliche Angaben zu verlassen. Wie Sie Baujahr und durchgeführte Modernisierungen richtig bewerten, erklärt unser Beitrag zu <a href="/blog/baujahr-und-modernisierung">Baujahr und Modernisierung</a>.</p>
       
       <h2>Rechtlich wichtig: arglistig verschwiegene Schäden</h2>
       
-      <p>In den meisten privaten Kaufverträgen über gebrauchte Immobilien wird die Gewährleistung ausgeschlossen, üblicherweise mit der Formel "gekauft wie gesehen". Das bedeutet grundsätzlich, dass Sie das Objekt mit allen Mängeln übernehmen, die Sie hätten erkennen können.</p>
+      <p>In den meisten Kaufverträgen über gebrauchte Immobilien ist die Haftung für Mängel ausgeschlossen. Dann übernehmen Sie das Haus grundsätzlich so, wie es ist, auch mit Schäden, die Sie erst nach dem Einzug entdecken.</p>
       
       <p>Es gibt jedoch eine wichtige Grenze: Verschweigt der Verkäufer einen ihm bekannten Schimmel- oder Feuchteschaden <strong>arglistig</strong>, kann er sich trotz vereinbartem Gewährleistungsausschluss nicht darauf berufen. Das ergibt sich aus Paragraf 444 BGB. Wer also nachweislich von einem feuchten Keller wusste und ihn bewusst überstrichen hat, um den Mangel zu verbergen, haftet weiterhin.</p>
       

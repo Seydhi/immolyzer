@@ -39,7 +39,7 @@ export default function SofortCheck() {
   const [land, setLand] = useState('Nordrhein-Westfalen')
   const [makler, setMakler] = useState(true)
   const [ekProzent, setEkProzent] = useState(20)
-  const [zins, setZins] = useState(4.2)
+  const [zins, setZins] = useState(4)
   const [baujahr, setBaujahr] = useState('')
   const [da, setDa] = useState<Record<string, boolean>>({})
   const [fertig, setFertig] = useState(false)

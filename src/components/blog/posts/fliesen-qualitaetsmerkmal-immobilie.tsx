@@ -5,7 +5,7 @@ export default function FliesenQualitaetsmerkmalImmobilie() {
         Fliesen gehören zu den unscheinbarsten Bauteilen einer Immobilie — und gleichzeitig zu den aussagekräftigsten. Ein genauer Blick auf Material, Verlegung, Zustand und Einsatzbereich verrät Käufern und Investoren oft mehr über Bausubstanz, Pflegezustand und Sanierungshistorie als ein schöner Prospekttext. Während viele Bauteile kaschierbar sind, lassen sich bei Fliesen Pfusch, Altlasten und fehlender Investitionswillen schwer überdecken.
       </p>
       <p>
-        Dieser Ratgeber erklärt, warum <strong>Fliesen ein Qualitätsmerkmal der Immobilie</strong> sind, welche Material- und Verarbeitungsaspekte bewertungsrelevant sind und wie Käufer vor dem Kauf erkennen können, ob der Zustand langfristig trägt oder mittelfristig zum Kostenposten wird. Wer den Gesamtzustand eines Objekts systematisch prüfen will, findet in <a href="/blog/zustand-richtig-einschaetzen">Zustand einer Immobilie richtig einschätzen</a> den methodischen Rahmen; zu typischen Sanierungsposten liefert <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a> einen Überblick.
+        Dieser Ratgeber erklärt, warum <strong>Fliesen ein Qualitätsmerkmal der Immobilie</strong> sind, welche Material- und Verarbeitungsaspekte bewertungsrelevant sind und wie Käufer vor dem Kauf erkennen können, ob der Zustand langfristig trägt oder mittelfristig zum Kostenposten wird. Wer den Gesamtzustand eines Objekts systematisch prüfen will, findet in <a href="/blog/immobilie-zustand-pruefen-leitfaden">Zustand einer Immobilie richtig einschätzen</a> den methodischen Rahmen; zu typischen Sanierungsposten liefert <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a> einen Überblick.
       </p>
 
       <h2>Warum Fliesen ein hartes Qualitätssignal sind</h2>
@@ -176,7 +176,7 @@ export default function FliesenQualitaetsmerkmalImmobilie() {
         Praktisch heißt das für Käufer: Zwei Wohnungen mit identischer Formalbewertung können sich in tatsächlichem Modernisierungsbedarf um 10.000–30.000 € unterscheiden — allein wegen Fliesen, Untergrund und Abdichtung. Diese Lücke zwischen Formalbewertung und realem Sanierungsbedarf ist für Käufer ein Verhandlungshebel, wenn sie die Problempunkte konkret benennen können.
       </p>
       <p>
-        Wie Käufer-orientierte Bewertung jenseits der Formalverfahren funktioniert, erklärt <a href="/blog/immobilienbewertung-kaeufer">Immobilienbewertung aus Käufer-Perspektive</a>. Wer systematisch Folgekosten kalkulieren möchte, findet in <a href="/blog/zustand-folgekosten">Zustand und Folgekosten</a> eine Rechenstruktur.
+        Wie Käufer-orientierte Bewertung jenseits der Formalverfahren funktioniert, erklärt <a href="/blog/immobilie-bewerten-leitfaden">Immobilienbewertung aus Käufer-Perspektive</a>. Wer systematisch Folgekosten kalkulieren möchte, findet in <a href="/blog/zustand-folgekosten">Zustand und Folgekosten</a> eine Rechenstruktur.
       </p>
 
       <h2>Prüf-Checkliste: Fliesen vor dem Immobilienkauf</h2>
@@ -193,7 +193,7 @@ export default function FliesenQualitaetsmerkmalImmobilie() {
         <li>Würde die gewünschte Nutzung der Räume (Badausbau, Küchen-Umplanung) mit den aktuellen Fliesen möglich sein — oder ist Rückbau zwingend?</li>
       </ol>
       <p>
-        Eine umfassendere Zustandsprüfung mit weiteren Gewerken ergänzt <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a>; wie das Exposé oft wichtige Hinweise unterschlägt, zeigt <a href="/blog/expose-pruefen">Immobilien-Exposé prüfen</a>.
+        Eine umfassendere Zustandsprüfung mit weiteren Gewerken ergänzt <a href="/blog/immobilien-check-vor-kauf">Immobilien-Check vor dem Kauf</a>; wie das Exposé oft wichtige Hinweise unterschlägt, zeigt <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a>.
       </p>
 
       <h2>Fazit: Fliesen sind Kleinteil und Bewertungssignal zugleich</h2>

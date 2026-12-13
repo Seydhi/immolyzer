@@ -2,43 +2,16 @@ import { STAND_ISO, QUELLEN } from '../lib/quellen'
 import { useState, useMemo } from 'react'
 import { useSEO, faqSchema, breadcrumbSchema } from '../lib/useSEO'
 import { eur } from '../lib/kaufnebenkosten'
-import { FaqSection, type FaqItem } from './calcUi'
+import { Field, FaqSection, type FaqItem } from './calcUi'
 
 // ─── Modul-Level-Helfer (kein Remount/Fokusverlust beim Tippen) ───
-function Field({
-  label, value, onChange, suffix, min = 0, max, step = 1, sub,
-}: {
-  label: string; value: number; onChange: (n: number) => void; suffix: string
-  min?: number; max?: number; step?: number; sub?: string
-}) {
-  return (
-    <div>
-      <label className="block text-[13px] font-medium text-ink-mid mb-1.5">{label}</label>
-      <div className="relative">
-        <input
-          type="number"
-          inputMode="decimal"
-          min={min}
-          max={max}
-          step={step}
-          value={Number.isFinite(value) ? value : ''}
-          onChange={(e) => onChange(Math.max(min, Number(e.target.value)))}
-          className="w-full border border-ink/20 rounded-lg pl-3.5 pr-9 py-2.5 text-sm bg-cream focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors tabular-nums"
-        />
-        <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-ink-light text-sm">{suffix}</span>
-      </div>
-      {sub && <p className="text-[11px] text-ink-light mt-1">{sub}</p>}
-    </div>
-  )
-}
-
 interface JahrZeile { jahr: number; kaufen: number; mieten: number }
 
 export default function MietenOderKaufen() {
   const [kaufpreis, setKaufpreis] = useState(400000)
   const [eigenkapital, setEigenkapital] = useState(80000)
   const [nkProzent, setNkProzent] = useState(11)
-  const [zins, setZins] = useState(3.8)
+  const [zins, setZins] = useState(4)
   const [tilgung, setTilgung] = useState(2.0)
   const [kaltmiete, setKaltmiete] = useState(1300)
   const [jahre, setJahre] = useState(15)
@@ -164,7 +137,8 @@ export default function MietenOderKaufen() {
           <Field label="Eigenkapital" value={eigenkapital} onChange={setEigenkapital} suffix="€" step={1000} />
           <Field label="Kaufnebenkosten" value={nkProzent} onChange={setNkProzent} suffix="%" step={0.5} max={20}
             sub="GrESt + Notar + Grundbuch (+ Makler)" />
-          <Field label="Sollzins (p. a.)" value={zins} onChange={setZins} suffix="%" step={0.1} max={15} />
+          <Field label="Sollzins (p. a.)" value={zins} onChange={setZins} suffix="%" step={0.1} max={15}
+            sub="Stand Dez. 2026: effektiv rund 4,0–4,4 % (10 J. Bindung)" />
           <Field label="Anfängliche Tilgung (p. a.)" value={tilgung} onChange={setTilgung} suffix="%" step={0.5} max={15} />
           <Field label="Betrachtungszeitraum" value={jahre} onChange={setJahre} suffix="Jahre" step={1} min={1} max={50} />
           <Field label="Instandhaltung / Jahr" value={instandProzent} onChange={setInstandProzent} suffix="%" step={0.1} max={5}

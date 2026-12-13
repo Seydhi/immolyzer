@@ -26,7 +26,7 @@ export default function MaklerprovisionImmobilienkauf() {
       <tr><td>600.000 €</td><td>17.880 €</td><td>21.420 €</td></tr>
       </tbody>
       </table>
-      <p>Der genaue Satz steht im Exposé — meist als „Käuferprovision" oder „Courtage" ausgewiesen. Fehlt die Angabe oder ist sie unklar formuliert, fragen Sie vor der Besichtigung schriftlich nach. Worauf Sie im Exposé sonst noch achten sollten, fasst unser Beitrag <a href="/blog/expose-pruefen">Exposé prüfen</a> zusammen.</p>
+      <p>Der genaue Satz steht im Exposé — meist als „Käuferprovision" oder „Courtage" ausgewiesen. Fehlt die Angabe oder ist sie unklar formuliert, fragen Sie vor der Besichtigung schriftlich nach. Worauf Sie im Exposé sonst noch achten sollten, fasst unser Beitrag <a href="/blog/warnsignale-expose">Exposé prüfen</a> zusammen.</p>
       
       <h2>Wann die Provision fällig wird — und wann gar keine anfällt</h2>
       <p>Die Maklerprovision ist eine reine Erfolgsvergütung. Sie entsteht erst, wenn durch die Vermittlung des Maklers tatsächlich ein notarieller Kaufvertrag zustande kommt, und wird in der Regel mit dessen Wirksamkeit fällig. Platzt der Kauf vor dem Notartermin, schulden Sie nichts — egal, wie viele Besichtigungen stattgefunden haben.</p>

@@ -1,23 +1,43 @@
-// Gemeinsame UI-Bausteine für die Rechner-Seiten (Modulebene → kein Remount/Fokusverlust).
+// Gemeinsame UI-Bausteine für die Rechner-Seiten. Immer von hier importieren: Wird ein
+// Feld innerhalb einer Komponente definiert, verliert es nach jeder Ziffer den Fokus.
+import { useId, useState } from 'react'
+import { STAND_ISO, STAND_TEXT, type Quelle } from '../lib/quellen'
 
+/**
+ * Zahlenfeld. Solange getippt wird, bleibt der eingegebene Text stehen; auf min/max
+ * begrenzt wird erst beim Verlassen. Sonst ließe sich kein Baujahr eintippen, weil
+ * schon die erste Ziffer auf den Mindestwert angehoben würde.
+ */
 export function Field({
   label, value, onChange, suffix, min = 0, max, step = 1, sub,
 }: {
   label: string; value: number; onChange: (n: number) => void; suffix: string
   min?: number; max?: number; step?: number; sub?: string
 }) {
+  const id = useId()
+  const [text, setText] = useState<string | null>(null)
+  const begrenzt = (n: number) => Math.min(max ?? Infinity, Math.max(min, n))
   return (
     <div>
-      <label className="block text-[13px] font-medium text-ink-mid mb-1.5">{label}</label>
+      <label htmlFor={id} className="block text-[13px] font-medium text-ink-mid mb-1.5">{label}</label>
       <div className="relative">
         <input
+          id={id}
           type="number"
           inputMode="decimal"
           min={min}
           max={max}
           step={step}
-          value={Number.isFinite(value) ? value : ''}
-          onChange={(e) => onChange(Math.max(min, Number(e.target.value)))}
+          value={text ?? (Number.isFinite(value) ? value : '')}
+          onChange={(e) => {
+            setText(e.target.value)
+            const n = Number(e.target.value)
+            if (n === begrenzt(n)) onChange(n)
+          }}
+          onBlur={() => {
+            if (text) onChange(begrenzt(Number(text)))
+            setText(null)
+          }}
           className="w-full border border-ink/20 rounded-lg pl-3.5 pr-9 py-2.5 text-sm bg-cream focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors tabular-nums"
         />
         <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-ink-light text-sm">{suffix}</span>
@@ -40,8 +60,6 @@ export function Row({ label, sub, value, strong = false }: { label: string; sub?
     </div>
   )
 }
-
-import { STAND_ISO, STAND_TEXT, type Quelle } from '../lib/quellen'
 
 export interface FaqItem { question: string; answer: string }
 

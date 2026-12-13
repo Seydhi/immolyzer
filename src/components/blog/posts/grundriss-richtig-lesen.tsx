@@ -142,6 +142,38 @@ export default function GrundrissRichtigLesen() {
         Fehlender Stauraum ist einer der häufigsten Gründe für Unzufriedenheit nach dem Einzug — und einer der am leichtesten im Grundriss erkennbaren Mängel.
       </p>
 
+      <h2>Räume richtig nutzen: Passt der Grundriss zu Ihrem Alltag?</h2>
+      <p>
+        Die acht Prüfpunkte zeigen, wie gut ein Grundriss geschnitten ist. Ob er zu Ihrem Leben passt, hängt an vier weiteren Fragen.
+      </p>
+
+      <h3>Wegeführung: Wie laufen Sie durch die Wohnung?</h3>
+      <p>
+        Gehen Sie im Plan einen normalen Morgen durch: vom Schlafzimmer ins Bad, in die Küche, zur Haustür. Achten Sie auch auf die Strecke zwischen Herd und Esstisch. Bei zwei Bädern ist eines nahe den Schlafräumen und eines nahe dem Wohnbereich praktischer als zwei nebeneinander.
+      </p>
+
+      <h3>Privatsphäre: Wo haben Sie Ruhe?</h3>
+      <ul>
+        <li><strong>Abstand:</strong> Ein Schlafzimmer direkt am offenen Wohnzimmer ist oft laut. Ein Flur oder Bad dazwischen wirkt als Puffer.</li>
+        <li><strong>Fensterseite:</strong> Liegt das Schlafzimmer zur Straße oder zum ruhigen Hof? Das können Sie später nicht ändern.</li>
+        <li><strong>Rückzug für alle:</strong> Wie viele Räume lassen sich gleichzeitig ungestört nutzen? Zwei abgetrennte Zimmer bieten mehr Privatsphäre als drei, die alle zum Wohnraum hin offen sind.</li>
+      </ul>
+
+      <h3>Homeoffice: Gibt es einen ruhigen Arbeitsplatz?</h3>
+      <p>
+        Am besten ist ein eigenes Zimmer mit Tür. Fehlt es, suchen Sie nach einer Nische oder einem Erker, den Sie mit Regalen abtrennen können. Arbeiten zwei Personen zu Hause, brauchen Sie zwei getrennte Plätze. Für tägliche Arbeit ist der Schreibtisch aus der Möbeltabelle knapp. Planen Sie 160 × 80 cm ein und rund 120 × 120 cm freie Fläche für den Bürostuhl. Weitere Kriterien wie Internet und Elektrik stehen unter <a href="/blog/homeoffice-immobilienkauf">Homeoffice beim Hauskauf</a>.
+      </p>
+
+      <h3>Flexibilität: Passt der Grundriss auch in zehn Jahren?</h3>
+      <p>
+        Ihr Bedarf ändert sich mit den Jahren. Prüfen Sie drei Punkte:
+      </p>
+      <ul>
+        <li><strong>Umnutzbares Zimmer:</strong> Ein Raum kann erst Arbeitszimmer, dann Kinderzimmer und später Gästezimmer sein. Dafür braucht er mindestens 10 m² und eine Tür- und Fensterlage, die verschiedene Möblierungen zulässt.</li>
+        <li><strong>Kinderzimmer:</strong> In den ersten Jahren ist die Nähe zum Elternschlafzimmer praktisch, im Teenageralter eher der Abstand.</li>
+        <li><strong>Barrierefreiheit:</strong> Breite Türen, genug Bewegungsfläche und Platz für eine bodengleiche Dusche werden oft erst im Alter wichtig. Achten Sie trotzdem schon beim Kauf darauf.</li>
+      </ul>
+
       <h2>Grundriss und Fotos zusammen lesen</h2>
       <p>
         Die Kombination aus Grundriss und Fotos ist aufschlussreicher als beides einzeln:
@@ -230,6 +262,10 @@ export default function GrundrissRichtigLesen() {
           <tr><td>Stauraum vorhanden (Abstellkammer, Keller)?</td><td></td></tr>
           <tr><td>Raumproportionen max. 1:1,5?</td><td></td></tr>
           <tr><td>Umbau nötig? Wände tragend?</td><td></td></tr>
+          <tr><td>Kurze Wege zwischen Schlafzimmer, Bad und Küche?</td><td></td></tr>
+          <tr><td>Schlafzimmer vom Wohnbereich getrennt?</td><td></td></tr>
+          <tr><td>Ruhiger Arbeitsplatz möglich?</td><td></td></tr>
+          <tr><td>Ein Zimmer ab 10 m² flexibel nutzbar?</td><td></td></tr>
         </tbody>
       </table>
 

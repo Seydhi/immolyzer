@@ -173,6 +173,24 @@ export default function ExposePruefenLassen() {
         </ol>
       </section>
 
+      {/* Beispiele: zeigen, was man für sein Geld bekommt */}
+      <section className="mb-10">
+        <h2 className="font-display text-2xl font-medium text-green mb-2">So sieht das Ergebnis aus</h2>
+        <p className="text-[13px] text-ink-mid leading-relaxed mb-4">
+          Zwei vollständige Berichte mit Musterdaten, ohne Anmeldung. Ihr eigener Bericht ist genauso aufgebaut.
+        </p>
+        <div className="grid sm:grid-cols-2 gap-3">
+          <a href="/beispiel-analyse" className="bg-white border border-ink/10 hover:border-green/40 rounded-xl p-5 transition-colors">
+            <span className="block font-display text-lg font-medium text-green mb-1">Beispiel Quick-Check →</span>
+            <span className="block text-[12.5px] text-ink-mid leading-relaxed">Preisbewertung, Kaufnebenkosten, Standort, Risiken, drei Finanzierungs-Szenarien und Makleranschreiben. Ab 19 €.</span>
+          </a>
+          <a href="/beispiel-premium-report" className="bg-white border-2 border-green/30 hover:border-green/60 rounded-xl p-5 transition-colors">
+            <span className="block font-display text-lg font-medium text-green mb-1">Beispiel Premium-Report →</span>
+            <span className="block text-[12.5px] text-ink-mid leading-relaxed">Zusätzlich Wertermittlung nach drei Verfahren, Marktband mit Preistrend, Mietrendite und Maklerprofil. 79 €.</span>
+          </a>
+        </div>
+      </section>
+
       {/* Vergleichstabelle — zitierfähig für AI Overviews */}
       <section className="mb-10">
         <h2 className="font-display text-2xl font-medium text-green mb-4">
@@ -180,24 +198,24 @@ export default function ExposePruefenLassen() {
         </h2>
         <div className="bg-white border border-ink/10 rounded-xl overflow-hidden">
           <div className="overflow-x-auto">
-            <table className="w-full text-[12.5px] min-w-[560px]">
-              <thead>
-                <tr className="bg-green/5 text-green">
-                  <th className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Methode</th>
-                  <th className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Kosten</th>
-                  <th className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Dauer</th>
-                  <th className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Stärke</th>
-                  <th className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Grenze</th>
+            <table role="table" className="karten-handy w-full text-[12.5px] min-w-[560px]">
+              <thead role="rowgroup">
+                <tr role="row" className="bg-green/5 text-green">
+                  <th role="columnheader" className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Methode</th>
+                  <th role="columnheader" className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Kosten</th>
+                  <th role="columnheader" className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Dauer</th>
+                  <th role="columnheader" className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Stärke</th>
+                  <th role="columnheader" className="px-3 py-2.5 text-left font-medium tracking-wider uppercase text-[10px]">Grenze</th>
                 </tr>
               </thead>
-              <tbody>
+              <tbody role="rowgroup">
                 {VERGLEICH.map((v, i) => (
-                  <tr key={v.methode} className={`border-t border-ink/8 align-top ${v.methode === 'ImmoPrüf' ? 'bg-green/4' : i % 2 === 1 ? 'bg-cream/40' : ''}`}>
-                    <td className={`px-3 py-2.5 whitespace-nowrap ${v.methode === 'ImmoPrüf' ? 'font-semibold text-green' : 'font-medium'}`}>{v.methode}</td>
-                    <td className="px-3 py-2.5 whitespace-nowrap">{v.kosten}</td>
-                    <td className="px-3 py-2.5 whitespace-nowrap">{v.dauer}</td>
-                    <td className="px-3 py-2.5 [overflow-wrap:anywhere]">{v.staerke}</td>
-                    <td className="px-3 py-2.5 text-ink-mid [overflow-wrap:anywhere]">{v.grenze}</td>
+                  <tr role="row" key={v.methode} className={`border-t border-ink/8 align-top ${v.methode === 'ImmoPrüf' ? 'bg-green/4' : i % 2 === 1 ? 'bg-cream/40' : ''}`}>
+                    <td role="cell" className={`px-3 py-2.5 whitespace-nowrap ${v.methode === 'ImmoPrüf' ? 'font-semibold text-green' : 'font-medium'}`}>{v.methode}</td>
+                    <td role="cell" data-label="Kosten" className="px-3 py-2.5 whitespace-nowrap">{v.kosten}</td>
+                    <td role="cell" data-label="Dauer" className="px-3 py-2.5 whitespace-nowrap">{v.dauer}</td>
+                    <td role="cell" data-label="Stärke" className="px-3 py-2.5 [overflow-wrap:anywhere]">{v.staerke}</td>
+                    <td role="cell" data-label="Grenze" className="px-3 py-2.5 text-ink-mid [overflow-wrap:anywhere]">{v.grenze}</td>
                   </tr>
                 ))}
               </tbody>
@@ -246,7 +264,7 @@ export default function ExposePruefenLassen() {
               Zusätzlich: indikative Wertermittlung nach drei Verfahren, Standort-Dossier (Hochwasser, Lärm,
               B-Plan), 30-Jahres-Vermögensvergleich, Vor-Kauf-Checkliste, PDF-Export.
             </p>
-            <a href="/#analyse-form" className="text-green text-sm font-medium hover:text-green-mid transition-colors">Jetzt starten →</a>
+            <a href="/#analyse-premium" className="text-green text-sm font-medium hover:text-green-mid transition-colors">Jetzt starten →</a>
           </div>
         </div>
       </section>
@@ -272,7 +290,7 @@ export default function ExposePruefenLassen() {
           Rechnern überschlagen Sie Nebenkosten und Finanzierung selbst:
         </p>
         <ul className="text-sm space-y-1.5">
-          <li><a href="/blog/expose-pruefen" className="text-green underline decoration-green/30 hover:decoration-green transition-colors">Exposé prüfen: Warnsignale & Red Flags erkennen</a></li>
+          <li><a href="/kostenloser-expose-check" className="text-green underline decoration-green/30 hover:decoration-green transition-colors">Kostenloser Exposé-Check: Preis pro m², Nebenkosten, fehlende Angaben</a></li>
           <li><a href="/blog/was-im-expose-fehlt" className="text-green underline decoration-green/30 hover:decoration-green transition-colors">Was im Exposé fehlt: 10 Angaben, die Sie einfordern sollten</a></li>
           <li><a href="/blog/warnsignale-expose" className="text-green underline decoration-green/30 hover:decoration-green transition-colors">Warnsignale im Exposé richtig deuten</a></li>
           <li><a href="/rechner" className="text-green underline decoration-green/30 hover:decoration-green transition-colors">Alle kostenlosen Immobilien-Rechner</a></li>
