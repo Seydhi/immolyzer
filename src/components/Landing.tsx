@@ -21,7 +21,7 @@ export default function Landing() {
     description: 'Immobilie vor dem Kauf prüfen lassen: Preisvergleich, Nebenkosten, Risiken und Verhandlungsschreiben aus Link oder PDF. Ab 19 €, Sofort-Check kostenlos.',
     canonical: 'https://immopruef.de/',
     type: 'website',
-    modifiedTime: '2026-12-13',
+    modifiedTime: '2026-12-14',
     jsonLd: [
       organizationSchema(),
       webSiteSchema(),
@@ -71,6 +71,14 @@ export default function Landing() {
   const [consentError, setConsentError] = useState('')
   const [loading, setLoading] = useState(false)
   const [globalError, setGlobalError] = useState('')
+  // Zählt Klicks auf „Bestellen" mit unvollständigem Formular: springt dann zum ersten offenen Feld.
+  const [versuche, setVersuche] = useState(0)
+  useEffect(() => {
+    if (!versuche) return
+    const feld = formRef.current?.querySelector<HTMLElement>('[data-offen="true"]')
+    feld?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+    feld?.focus({ preventScroll: true })
+  }, [versuche])
 
   const config = PACKAGE_CONFIG[pkg]
   const urlCount = config.urls
@@ -149,7 +157,11 @@ export default function Landing() {
 
   const handleSubmit = async () => {
     setGlobalError('')
-    if (!validate()) return
+    if (!validate()) {
+      setVersuche((v) => v + 1)
+      track('bestellung_unvollstaendig')
+      return
+    }
     track('bestellung_geklickt')
 
     setLoading(true)
@@ -187,11 +199,12 @@ export default function Landing() {
     ? files.length > 0
     : urls.slice(0, urlCount).every((u) => u.trim().length > 0)
 
-  const allFilled =
-    inputFilled &&
-    email.trim().length > 0 &&
-    agbAccepted &&
-    widerrufAccepted
+  const offeneZustimmungen = [agbAccepted, widerrufAccepted].filter((z) => !z).length
+  const fehlt = [
+    inputFilled ? '' : inputMode === 'upload' ? 'Exposé als PDF oder Fotos' : urlCount > 1 ? `${urlCount} Links zu Inseraten` : 'Link zum Inserat',
+    email.trim() ? '' : 'E-Mail-Adresse',
+    offeneZustimmungen === 2 ? 'beide Zustimmungen' : offeneZustimmungen === 1 ? 'zweite Zustimmung' : '',
+  ].filter(Boolean)
 
   const ctaLabel =
     pkg === 'premium'
@@ -259,9 +272,10 @@ export default function Landing() {
         ) : (
           <UrlInputGroup
             urls={urls}
-            onChange={setUrls}
+            onChange={(u) => { setUrls(u); setErrors([]) }}
             errors={errors}
             count={urlCount}
+            onUpload={() => { setInputMode('upload'); setErrors([]) }}
           />
         )}
 
@@ -269,20 +283,25 @@ export default function Landing() {
         <PricingToggle selected={pkg} onChange={handlePackageChange} />
 
         <div className="mb-4">
-          <label className="block text-[13px] font-medium text-ink-mid mb-1.5">
+          <label htmlFor="bestell-email" className="block text-[13px] font-medium text-ink-mid mb-1.5">
             E-Mail-Adresse <span className="text-ink-light font-normal">— Ihre Analyse wird an diese Adresse gesendet</span>
           </label>
           <input
+            id="bestell-email"
             type="email"
+            autoComplete="email"
+            aria-invalid={emailError ? true : undefined}
+            aria-describedby={emailError ? 'bestell-email-fehler' : undefined}
+            data-offen={Boolean(emailError)}
             value={email}
             onChange={(e) => { setEmail(e.target.value); setEmailError('') }}
             placeholder="ihre@email.de"
-            className={`w-full border rounded-lg px-3.5 py-2.5 text-sm bg-cream placeholder:text-ink-light/50 focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors ${
+            className={`w-full border rounded-lg px-3.5 py-2.5 text-sm bg-cream placeholder:text-ink-light focus:outline-none focus:ring-2 focus:ring-green/30 focus:border-green transition-colors ${
               emailError ? 'border-red-400 bg-red-50/50' : 'border-ink/20'
             }`}
           />
           {emailError && (
-            <p className="text-red-600 text-[11px] mt-1">{emailError}</p>
+            <p id="bestell-email-fehler" className="text-red-700 text-xs mt-1">{emailError}</p>
           )}
         </div>
 
@@ -299,7 +318,7 @@ export default function Landing() {
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="text-green" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
             Risikohinweise
           </span>
-          <span className="text-ink-light/70">— immer enthalten</span>
+          <span className="text-ink-light">— immer enthalten</span>
         </div>
 
         {hasIs24 && (
@@ -317,7 +336,7 @@ export default function Landing() {
             type="button"
             onClick={() => setShowKaeufer((v) => !v)}
             aria-expanded={showKaeufer}
-            className="w-full flex items-center justify-between px-4 py-2.5 text-[13px] text-ink-mid hover:text-ink transition-colors"
+            className="w-full flex items-center justify-between gap-3 px-4 py-2.5 text-left text-[13px] text-ink-mid hover:text-ink transition-colors"
           >
             <span><span className="font-medium text-ink">Optional:</span> Ihre Angaben für ein persönliches Finanzierungsszenario</span>
             <span aria-hidden="true" className="text-ink-light">{showKaeufer ? '−' : '+'}</span>
@@ -369,6 +388,7 @@ export default function Landing() {
           <label className="flex items-start gap-2 cursor-pointer select-none">
             <input
               type="checkbox"
+              data-offen={Boolean(consentError) && !agbAccepted}
               checked={agbAccepted}
               onChange={(e) => { setAgbAccepted(e.target.checked); setConsentError('') }}
               className="w-4 h-4 accent-green cursor-pointer mt-0.5 shrink-0"
@@ -385,6 +405,7 @@ export default function Landing() {
           <label className="flex items-start gap-2 cursor-pointer select-none">
             <input
               type="checkbox"
+              data-offen={Boolean(consentError) && !widerrufAccepted}
               checked={widerrufAccepted}
               onChange={(e) => { setWiderrufAccepted(e.target.checked); setConsentError('') }}
               className="w-4 h-4 accent-green cursor-pointer mt-0.5 shrink-0"
@@ -397,13 +418,21 @@ export default function Landing() {
             </span>
           </label>
           {consentError && (
-            <p className="text-red-600 text-[11px] pl-6">{consentError}</p>
+            <p className="text-red-700 text-xs pl-6">{consentError}</p>
           )}
         </div>
 
+        {/* Der Knopf bleibt klickbar: ein grauer Knopf sagt niemandem, was noch fehlt. */}
+        {versuche > 0 && fehlt.length > 0 && (
+          <p role="alert" className="mt-4 bg-amber-50 border border-amber-200 rounded-lg px-4 py-2.5 text-[13px] text-amber-900">
+            <span className="font-medium">Bitte noch ergänzen:</span> {fehlt.join(', ')}
+          </p>
+        )}
+
         <button
+          type="button"
           onClick={handleSubmit}
-          disabled={!allFilled || loading}
+          disabled={loading}
           className="mt-4 w-full bg-green text-cream py-3 rounded-lg font-medium text-sm flex items-center justify-center gap-2 transition-colors hover:bg-green-mid active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {loading ? (
@@ -413,7 +442,7 @@ export default function Landing() {
             </>
           ) : (
             <>
-              <svg width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              <svg width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" className="shrink-0" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
               {ctaLabel}
             </>
           )}

@@ -61,7 +61,7 @@ export default function ResultsView({ analyses, sessionId, onBack, onRetryStarte
       <div className="bg-red-50 border border-red-200 rounded-lg px-5 py-4 text-red-800 text-sm inline-block max-w-md">
         <p className="font-medium mb-2">{info.title}</p>
         {info.detail && <p className="text-xs text-red-700 mb-2">{info.detail}</p>}
-        <p className="text-xs text-red-600 mb-3">
+        <p className="text-xs text-red-700 mb-3">
           {info.unavailable
             ? 'Ihre Zahlung ist erfasst. Ist das Inserat wieder online, können Sie die Analyse kostenlos neu starten — oder schreiben Sie uns an info@immopruef.de, dann finden wir eine Lösung.'
             : 'Keine Sorge — Ihre Zahlung ist erfasst. Sie können die Analyse kostenlos erneut starten.'}

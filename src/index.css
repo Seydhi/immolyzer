@@ -157,7 +157,7 @@
   --color-cream-dark: #ede9df;
   --color-ink: #1a1a18;
   --color-ink-mid: #4a4a45;
-  --color-ink-light: #8a8a82;
+  --color-ink-light: #686861;
   --font-display: 'Playfair Display', serif;
   --font-body: 'DM Sans', sans-serif;
 }
@@ -168,6 +168,12 @@
 @page {
   size: A4;
   margin: 16mm 14mm 18mm 14mm;
+}
+
+/* Lange deutsche Wörter in schmalen Spalten des Berichts an der Silbe trennen, nicht irgendwo */
+.bericht td, .bericht dd {
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 @media print {
@@ -225,8 +231,17 @@
     break-after: avoid;
   }
   .bericht [class*="rounded-xl"]:not(.druck-umbruch),
-  .bericht [class*="rounded-lg"]:not(.druck-umbruch) {
+  .bericht [class*="rounded-lg"]:not(.druck-umbruch),
+  .bericht .druck-zeile,
+  .bericht .druck-umbruch tr,
+  .bericht p {
     break-inside: avoid;
+  }
+  /* Lange Tabellen laufen zwischen zwei Zeilen weiter, sonst bleiben halbe Seiten leer.
+     Die Kopfzeile wiederholt der Browser auf der nächsten Seite. */
+  .bericht .druck-umbruch > table,
+  .bericht .druck-umbruch > div > table {
+    break-inside: auto;
   }
 
   /* Neue Sektion = neue Seite ab Premium-Trennlinie */
@@ -257,6 +272,23 @@
     font-size: 8pt;
     color: #666;
     word-break: break-all;
+  }
+
+  /* Links auf eigene Seiten: auf Papier braucht es die ganze Adresse */
+  a[href^="/"]:after {
+    content: " (immopruef.de" attr(href) ")";
+  }
+
+  /* Quellenliste: Titel in voller Breite, die Adresse in der Zeile darunter */
+  .bericht a.quelle {
+    flex-wrap: wrap;
+    row-gap: 0;
+    text-decoration: none;
+  }
+  .bericht a.quelle:after {
+    content: attr(href);
+    flex: 0 0 100%;
+    line-height: 1.3;
   }
 
   /* Kein After auf internen / kurzen Links */

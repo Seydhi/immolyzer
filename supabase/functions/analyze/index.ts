@@ -107,7 +107,8 @@ PFLICHT-FORMULIERUNGEN in JEDEM Freitext-Feld (zusammenfassung, einschätzung, e
 
 🚫 VERBOTEN (absolute Kaufempfehlungen, Rendite-Versprechen, Urteile über Personen):
 - "Der Kauf lohnt sich" / "Das Objekt ist ein Schnäppchen" / "Sehr gute Investition"
-- "Break-Even: Ab Jahr X LOHNT SICH der Kauf" → stattdessen: "rechnerisch würde das Immobilienvermögen nach X Jahren über dem ETF-Portfolio liegen"
+- "Ab Jahr X lohnt sich der Kauf" / "Mieten plus ETF liegt vorn" → gar nicht schreiben, auch nicht abgeschwächt. Den Vergleich Kaufen/Mieten rechnet das System NACH deiner Antwort (siehe KONSISTENZ)
+- Aussagen zu Herkunft, Nationalität, Staatsangehörigkeit, Migrationshintergrund, ethnischer Zugehörigkeit oder Religion der Bewohner (siehe BEWOHNER)
 - "Seriöser Makler" / "Unseriöser Makler" / "Das Team ist vertrauenswürdig" (Persönlichkeitsrecht)
 - "Sie werden zufrieden sein" / Garantie-artige Aussagen
 - "Greifen Sie zu" / "Verpassen Sie nicht"
@@ -305,7 +306,8 @@ PFLICHT-HINWEISE:
 - finanzierung.szenarien: IMMER 3 Szenarien berechnen (Konservativ 30% EK, Standard 20% EK, Minimal 10% EK). Recherchiere aktuelle Bauzinsen per Web-Suche. IMMER konkrete Euro-Beträge korrekt durchrechnen.
   VERBINDLICHE RECHENREGEL (das System rechnet danach nach): Eigenkapital = Prozentsatz vom KAUFPREIS. Darlehenssumme = Kaufpreis + Kaufnebenkosten − Eigenkapital. monatlicheRate = Darlehenssumme × (Zins + Tilgung) / 12. Verwende in ALLEN Freitexten (empfehlung, stresstest, finanzierungsDetail.empfehlung, zusammenfassung) exakt die Raten aus DIESER Formel — niemals eine Rate auf Basis von "Kaufpreis − Eigenkapital".
 - stresstest: IMMER GENAU diese 3 Szenarien in dieser Reihenfolge, Basis ist das Standard-Szenario (20% EK): (1) "Zinserhöhung auf 5,5% bei Anschlussfinanzierung nach 10 Jahren", (2) "Sonderumlage der WEG/Instandsetzung in Höhe von 15.000 €" (objektbezogenen Anlass nennen), (3) "Einkommensverlust von 30% im Haushalt". Das Feld monatlicheRate rechnet das System nach (Szenario 1: Anschlussrate auf die Restschuld nach 10 Jahren zu 5,5% bei unveränderter Restlaufzeit; Szenario 2 und 3: Rate des Standard-Szenarios). Schreibe deshalb in das Feld szenario KEINE Euro-Raten, nur die Beschreibung.
-- KONSISTENZ ZWISCHEN DEN MODULEN (wird geprüft): Dieselbe Tatsache hat überall denselben Wert. Hochwasser-, Lärm- und Radon-Einstufung sind in standortanalyse, risikobewertung und (Premium) standortDossier identisch. Raten, Summen und Preise in Freitexten stimmen mit den Tabellenfeldern überein. Einordnungen müssen rechnerisch stimmen (ein Kaufpreisfaktor von 24 liegt INNERHALB der Spanne 20–25, nicht darüber). Der Vermögensvergleich Kaufen/Mieten wird vom System mit FESTEN Annahmen gerechnet (Wertsteigerung 2 % p.a., Mietsteigerung 2 % p.a., Wertpapier-Sparplan 6 % p.a.) — nenne in Freitexten keine anderen Annahmen.
+- KONSISTENZ ZWISCHEN DEN MODULEN (wird geprüft): Dieselbe Tatsache hat überall denselben Wert. Hochwasser-, Lärm- und Radon-Einstufung sind in standortanalyse, risikobewertung und (Premium) standortDossier identisch. Raten, Summen und Preise in Freitexten stimmen mit den Tabellenfeldern überein. Einordnungen müssen rechnerisch stimmen (ein Kaufpreisfaktor von 24 liegt INNERHALB der Spanne 20–25, nicht darüber). Der Vermögensvergleich Kaufen/Mieten wird vom System mit FESTEN Annahmen gerechnet (Wertsteigerung 2 % p.a., Mietsteigerung 2 % p.a., Wertpapier-Sparplan 6 % p.a.), und zwar NACH deiner Antwort. Erwähne Vermögensvergleich, ETF-Sparplan, Break-Even und das Ergebnis Kaufen/Mieten deshalb in KEINEM anderen Feld als kaufenVsMieten und vermoegensvergleich, weder als Zahl noch als Tendenz — auch nicht in zusammenfassung, empfehlung, fazit oder benchmark.
+- BEWOHNER (gilt für ALLE Felder und für die Quellenliste): Keine Aussage zu Herkunft, Nationalität, Staatsangehörigkeit, Migrationshintergrund, ethnischer Zugehörigkeit oder Religion der Menschen im Umfeld — auch nicht als amtliche Statistik. Für die Kaufprüfung ist das ohne Belang. Die Kategorie Sicherheit stützt sich ausschließlich auf Kriminalstatistik (PKS), Verkehr, Beleuchtung und Hinweise für die eigene Besichtigung. Sozialstruktur meint Haushaltsgrößen, Altersstruktur, Eigentumsquote und Kaufkraft.
 - kaufenVsMieten: IMMER berechnen. Vergleichsmiete per Web-Suche aus dem Mietpreisspiegel der Stadt recherchieren.
 - energieanalyse.gegPflicht: RECHTSSTAND seit 29.07.2026 (Gebäudemodernisierungsgesetz, GModG — hat das GEG abgelöst): Es gibt KEINE Austauschpflicht für alte Öl-/Gaskessel mehr (früher § 72 GEG) und KEINE 65-%-Erneuerbaren-Regel beim Heizungstausch mehr. besteht=true NUR für die Nachrüstpflichten nach Eigentümerwechsel bei Ein-/Zweifamilienhäusern (Dämmung oberste Geschossdecke bzw. Dach, Dämmung von Heizungs- und Warmwasserleitungen in unbeheizten Räumen, Frist 2 Jahre) und nur, wenn sie zum Objekt passen. Schreibe 'GModG (früher GEG)'. Behaupte NIE eine gesetzliche Pflicht zum Heizungstausch — auch nicht in risiken, verhandlungstipps oder premiumReport; ein alter Kessel ist ein Kostenrisiko, keine Rechtspflicht.
 - VORKAUFSRECHT (Rechtsstand, gilt für alle Felder und Freitexte): Beim Kauf einer EIGENTUMSWOHNUNG hat die Gemeinde KEIN Vorkaufsrecht (§ 24 Abs. 2 BauGB), auch nicht im Milieuschutzgebiet. Nur beim Kauf eines Hauses oder Grundstücks kann sie eines haben und es binnen drei Monaten nach Mitteilung des Kaufvertrags ausüben (§ 28 Abs. 2 BauGB). Davon zu trennen ist das Vorkaufsrecht des MIETERS bei einer vermieteten Wohnung, die nach seinem Einzug in Wohnungseigentum umgewandelt wurde (§ 577 BGB).
@@ -368,7 +370,7 @@ PREMIUM-REPORT — PFLICHT! Das JSON MUSS ein "premiumReport"-Objekt enthalten. 
       "laermbelastung": { "tags": "string (z.B. 58 dB(A))", "nachts": "string (z.B. 45 dB(A))", "quelle": "string (z.B. Hauptstraße B42, Bahnlinie 200m)", "bewertung": "string (2-3 Sätze)" },
       "radon": { "wert": "string (z.B. 40-60 kBq/m³)", "risiko": "niedrig|mittel|hoch" },
       "bebauungsplan": { "nutzung": "string (z.B. Allgemeines Wohngebiet WA)", "gfz": "string", "grz": "string", "besonderheiten": "string (z.B. Denkmalschutzzone, Milieuschutz etc.)" },
-      "sozialstruktur": { "beschreibung": "string (3-4 Sätze über die Nachbarschaft)", "milieuschutz": "boolean", "vorkaufsrecht": "boolean (Vorkaufsrecht der Gemeinde; bei Eigentumswohnungen IMMER false, § 24 Abs. 2 BauGB)" }
+      "sozialstruktur": { "beschreibung": "string (3-4 Sätze: Haushaltsgrößen, Altersstruktur, Eigentumsquote, Kaufkraft; siehe Regel BEWOHNER)", "milieuschutz": "boolean", "vorkaufsrecht": "boolean (Vorkaufsrecht der Gemeinde; bei Eigentumswohnungen IMMER false, § 24 Abs. 2 BauGB)" }
     },
 
     "vermoegensvergleich": {
@@ -398,7 +400,7 @@ PREMIUM-REPORT — PFLICHT! Das JSON MUSS ein "premiumReport"-Objekt enthalten. 
       "bewertungen": [{ "plattform": "string (ImmoScout24/JACASA/Google/ProvenExpert/Trustpilot)", "score": "string (X,X/5 ODER '—')", "anzahl": "string (z.B. '142 Bewertungen' ODER 'Keine')" }],
       "ranking": "string (NUR wenn ein real existierendes, benanntes Ranking per Web-Suche gefunden wurde — mit Namensnennung der Quelle. Sonst '—'. NIEMALS ein Ranking erfinden)",
       "fazit": "string (3-4 Sätze BERATER-TONALITÄT — Einordnung der öffentlich auffindbaren Informationslage. KEIN Seriositäts-Urteil über die Firma oder Personen — beschreibe nur, was auffindbar ist und was der Käufer selbst anfragen sollte)",
-      "redFlags": ["string (entweder konkrete Auffälligkeiten ODER ['Keine Auffälligkeiten — solider Anbieter'])"]
+      "redFlags": ["string (entweder konkrete Auffälligkeiten ODER ['Keine Auffälligkeiten in öffentlich auffindbaren Quellen'])"]
     },
 
     "mietrendite": {
@@ -1138,6 +1140,93 @@ const FREITEXT_SKIP = new Set([
   'monatlicheRate', 'erlaeuterung', 'belastungsquote', 'rechenweg', 'makleranschreiben',
   'marktband', 'preistrendHistorisch',
 ])
+
+// Zwei Arten von Sätzen dürfen in keinem Report stehen. Der Prompt verbietet sie; taucht
+// trotzdem einer auf, wird er hier entfernt.
+// (1) Herkunft, Nationalität oder Religion der Bewohner: diskriminierend und für die Kaufprüfung ohne Belang.
+// (2) Ergebnis des Vergleichs Kaufen/Mieten: Das System rechnet ihn erst nach dem Modelltext,
+//     ein Satz dazu im Freitext kann der eigenen Tabelle widersprechen.
+const SATZ_HERKUNFT = /migrationshintergrund|migrationsanteil|migrant(?:en|innen)|ausländer(?!behörde)|ausländische[rnms]?\s+(?:bevölkerung|einwohner|bewohner|mitbürger|staatsangehörig|haushalt)|staatsangehörigkeit|nicht-?deutsche|zuwandereranteil|zugewanderte|geflüchtete|flüchtling|asylbewerb|asylunterk|muslim|ethnisch|ethnie|religionszugehörig/i
+const SATZ_KAUF_MIETE = /\betfs?\b|vermögensvergleich|break-?\s?even|wertpapier-?sparplan|\bkaufen (?:vs\.?|versus) mieten|\bmieten (?:vs\.?|versus) kaufen/i
+const ABKUERZUNG_AM_ENDE = /(?:^|[\s(„"])(?:(?:[a-zA-Z]\.)+|(?:ca|bzw|inkl|exkl|zzgl|ggf|evtl|usw|etc|vgl|Nr|Str|Abs|Art|Mio|Mrd|Tsd|St|Dr|Prof|max|min|mind)\.)$/
+const ORDNUNGSZAHL = /^(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Stock|Etage|Obergeschoss|OG|Quartal|Halbjahr|Jahrhundert)\b/
+// "Kaufen Sie es also wegen …" hängt ohne den entfernten Satz davor in der Luft.
+const FOLGESATZ = /^(?:[^\s\d]\S*\s+){0,5}(?:also|daher|deshalb|somit|folglich|deswegen|demnach|dennoch|trotzdem)\b|^(?:das (?:heißt|bedeutet|zeigt|spricht)|dies|dieses? ergebnis|diese rechnung)\b/i
+const OHNE_ANGABE = 'Dazu liegt keine belastbare Angabe vor.'
+const TITELFELDER = ['frage', 'punkt', 'text', 'kategorie', 'thema', 'aspekt', 'kennzahl', 'merkmal', 'titel', 'ziel', 'massnahme']
+
+// Zerlegt Text in Sätze; Leerzeichen und Umbrüche bleiben am jeweiligen Satz.
+function splitSentences(text: string): string[] {
+  const out: string[] = []
+  let start = 0
+  for (const m of text.matchAll(/(?<=[.!?][“”")]?)\s+(?=(?:\d{1,2}\)\s)?[A-ZÄÖÜ„"(→])|\n+/g)) {
+    const ende = m.index + m[0].length
+    if (!m[0].includes('\n')) {
+      const davor = text.slice(start, m.index)
+      if (ABKUERZUNG_AM_ENDE.test(davor) || (/\d\.$/.test(davor) && ORDNUNGSZAHL.test(text.slice(ende)))) continue
+    }
+    out.push(text.slice(start, ende))
+    start = ende
+  }
+  if (start < text.length) out.push(text.slice(start))
+  return out
+}
+
+function dropSentences(text: string, muster: RegExp): string {
+  if (!muster.test(text)) return text
+  const bleibt: string[] = []
+  let entfernt = false
+  for (const satz of splitSentences(text)) {
+    if (muster.test(satz)) { entfernt = true; continue }
+    if (entfernt && FOLGESATZ.test(satz)) continue
+    entfernt = false
+    bleibt.push(satz)
+  }
+  let neu = bleibt.join('').trim()
+  // Nummerierte Schritte "1) … 2) …" ohne Lücke weiterzählen
+  if (/^1\)\s/.test(text.trim())) {
+    let nr = 0
+    neu = neu.replace(/(^|[.!?]\s+)\d{1,2}\)\s/g, (_, vor: string) => `${vor}${++nr}) `)
+  }
+  return neu
+}
+
+function removeStatements(result: Record<string, unknown>): number {
+  let n = 0
+  const walk = (v: unknown, vergleichErlaubt: boolean): unknown => {
+    const verboten = (s: string) => SATZ_HERKUNFT.test(s) || (!vergleichErlaubt && SATZ_KAUF_MIETE.test(s))
+    if (typeof v === 'string') {
+      if (!verboten(v)) return v
+      n++
+      const ohneHerkunft = dropSentences(v, SATZ_HERKUNFT)
+      return (vergleichErlaubt ? ohneHerkunft : dropSentences(ohneHerkunft, SATZ_KAUF_MIETE)) || OHNE_ANGABE
+    }
+    if (Array.isArray(v)) {
+      // Listeneinträge, deren Überschrift selbst betroffen ist, entfallen ganz.
+      return v
+        .filter((e) => {
+          if (!e || typeof e !== 'object') return true
+          const weg = TITELFELDER.some((k) => {
+            const t = (e as Record<string, unknown>)[k]
+            return typeof t === 'string' && verboten(t) && !dropSentences(dropSentences(t, SATZ_HERKUNFT), vergleichErlaubt ? SATZ_HERKUNFT : SATZ_KAUF_MIETE)
+          })
+          if (weg) n++
+          return !weg
+        })
+        .map((e) => walk(e, vergleichErlaubt))
+        .filter((e) => e !== OHNE_ANGABE)
+    }
+    if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>
+      for (const k of Object.keys(o)) {
+        o[k] = walk(o[k], vergleichErlaubt || k === 'vermoegensvergleich' || k === 'kaufenVsMieten' || k === 'quellen')
+      }
+    }
+    return v
+  }
+  walk(result, false)
+  return n
+}
 
 // Das System rechnet Raten, Summen und Darlehen nach. Nennt das Modell in Freitexten noch
 // seinen eigenen (überholten) Wert, wird er hier nachgezogen — nur bei passendem Kontext,
@@ -2360,6 +2449,12 @@ ${kaeuferBlock(opts)}`,
               await validateSources(parsed)
             } catch (e) {
               console.warn('validateSources failed — keeping sources:', e)
+            }
+            try {
+              const n = removeStatements(parsed)
+              if (n) console.log(`Analyse ${a.id}: ${n} unzulässige Aussage(n) entfernt`)
+            } catch (e) {
+              console.warn('removeStatements failed — keeping text:', e)
             }
             try {
               recomputeFinances(parsed, a.options)

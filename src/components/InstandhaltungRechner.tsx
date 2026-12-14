@@ -30,7 +30,7 @@ export default function InstandhaltungRechner() {
   const ampelText = {
     gut: { t: 'Die Rücklage wirkt ausreichend.', c: 'text-green' },
     knapp: { t: 'Die Rücklage ist eher knapp bemessen.', c: 'text-amber-700' },
-    niedrig: { t: 'Die Rücklage erscheint zu niedrig — Risiko einer Sonderumlage.', c: 'text-red-600' },
+    niedrig: { t: 'Die Rücklage erscheint zu niedrig — Risiko einer Sonderumlage.', c: 'text-red-700' },
   }
 
   // Eine Quelle für sichtbaren FAQ-Abschnitt und FAQPage-JSON-LD (Text = Schema).

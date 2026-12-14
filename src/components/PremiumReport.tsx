@@ -1,5 +1,6 @@
 import type { PremiumReport as PremiumReportType } from '../lib/types'
-import { wertUndZusatz } from '../lib/text'
+import { nurEntwarnung, wertUndNotiz, wertUndZusatz } from '../lib/text'
+import { GrosserWert, KVListe, KVZeile, MitAbzeichen, WertMitNotiz } from './BerichtTeile'
 
 // ═══════════════════════════════════════════════════════════════
 // PREMIUM-REPORT — Slot-basierte Architektur
@@ -96,7 +97,7 @@ function HeaderSlot({ report }: { report: PremiumReportType }) {
           <div className="flex items-center gap-2 mb-1 flex-wrap">
             <span className="text-lg">📋</span>
             <span className="font-display text-base sm:text-lg font-medium text-amber-900">Premium-Kaufentscheidungs-Report</span>
-            <span className="shrink-0 whitespace-nowrap bg-gold text-white text-[9px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">Premium</span>
+            <span className="shrink-0 whitespace-nowrap bg-gold text-ink text-[9px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">Premium</span>
           </div>
           <div className="text-[11px] sm:text-xs text-amber-700">Report-Nr. {report.reportNummer || '—'} · Erstellt am {report.reportDatum || '—'}</div>
         </div>
@@ -117,30 +118,30 @@ function StaerkenSlot({ data }: { data: NonNullable<PremiumReportType['staerkenS
   return (
     <PremiumSection icon="⚖️" title="Stärken & Schwächen — meine Einschätzung">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4">
-        <div className="bg-emerald-50/60 border border-emerald-200 rounded-lg p-3.5">
-          <div className="text-emerald-800 text-xs font-bold tracking-wider uppercase mb-2">✓ Stärken</div>
+        <div className="druck-umbruch bg-emerald-50/60 border border-emerald-200 rounded-lg p-3.5">
+          <div className="druck-kopf text-emerald-800 text-xs font-bold tracking-wider uppercase mb-2">✓ Stärken</div>
           <div className="space-y-3">
             {data.staerken.map((s, i) => (
-              <div key={i} className="border-b border-emerald-200/50 last:border-b-0 pb-2.5 last:pb-0">
-                <div className="text-[13px] font-medium text-ink mb-1 flex items-start gap-2">
-                  <span className="text-emerald-600 shrink-0">▸</span>
-                  <span className="flex-1">{s.punkt}</span>
-                  <EinflussBadge einfluss={s.einfluss} />
+              <div key={i} className="druck-zeile border-b border-emerald-200/50 last:border-b-0 pb-2.5 last:pb-0">
+                <div className="text-[13px] font-medium text-ink mb-1 flex max-sm:flex-wrap items-start gap-x-2 gap-y-1">
+                  <span className="text-emerald-700 shrink-0">▸</span>
+                  <span className="min-w-0 flex-1">{s.punkt}</span>
+                  <span className="shrink-0 leading-none max-sm:w-full max-sm:pl-4"><EinflussBadge einfluss={s.einfluss} /></span>
                 </div>
                 <div className="text-xs text-ink-mid leading-relaxed pl-4">{s.begruendung}</div>
               </div>
             ))}
           </div>
         </div>
-        <div className="bg-red-50/60 border border-red-200 rounded-lg p-3.5">
-          <div className="text-red-800 text-xs font-bold tracking-wider uppercase mb-2">⚠ Schwächen / Risiken</div>
+        <div className="druck-umbruch bg-red-50/60 border border-red-200 rounded-lg p-3.5">
+          <div className="druck-kopf text-red-800 text-xs font-bold tracking-wider uppercase mb-2">⚠ Schwächen / Risiken</div>
           <div className="space-y-3">
             {data.schwaechen.map((s, i) => (
-              <div key={i} className="border-b border-red-200/50 last:border-b-0 pb-2.5 last:pb-0">
-                <div className="text-[13px] font-medium text-ink mb-1 flex items-start gap-2">
-                  <span className="text-red-600 shrink-0">▸</span>
-                  <span className="flex-1">{s.punkt}</span>
-                  <EinflussBadge einfluss={s.einfluss} />
+              <div key={i} className="druck-zeile border-b border-red-200/50 last:border-b-0 pb-2.5 last:pb-0">
+                <div className="text-[13px] font-medium text-ink mb-1 flex max-sm:flex-wrap items-start gap-x-2 gap-y-1">
+                  <span className="text-red-700 shrink-0">▸</span>
+                  <span className="min-w-0 flex-1">{s.punkt}</span>
+                  <span className="shrink-0 leading-none max-sm:w-full max-sm:pl-4"><EinflussBadge einfluss={s.einfluss} /></span>
                 </div>
                 <div className="text-xs text-ink-mid leading-relaxed pl-4">{s.begruendung}</div>
               </div>
@@ -175,15 +176,18 @@ function MarktbandSlot({ data }: { data: NonNullable<PremiumReportType['marktban
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-4 gap-1 text-[10px] text-ink-light text-center mt-8">
-          <div className="min-w-0"><div className="font-medium text-ink [overflow-wrap:anywhere]">{data.guenstig.wert}</div><div className="leading-tight mt-0.5 [overflow-wrap:anywhere]">{data.guenstig.label?.replaceAll('/', '/\u200b')}</div></div>
-          <div className="min-w-0"><div className="font-medium text-ink [overflow-wrap:anywhere]">{data.durchschnittLow.wert}</div><div className="leading-tight mt-0.5 [overflow-wrap:anywhere]">{data.durchschnittLow.label?.replaceAll('/', '/\u200b')}</div></div>
-          <div className="min-w-0"><div className="font-medium text-ink [overflow-wrap:anywhere]">{data.durchschnittHigh.wert}</div><div className="leading-tight mt-0.5 [overflow-wrap:anywhere]">{data.durchschnittHigh.label?.replaceAll('/', '/\u200b')}</div></div>
-          <div className="min-w-0"><div className="font-medium text-ink [overflow-wrap:anywhere]">{data.top.wert}</div><div className="leading-tight mt-0.5 [overflow-wrap:anywhere]">{data.top.label?.replaceAll('/', '/\u200b')}</div></div>
+        {/* Ab Tabletbreite steht jede Stufe unter ihrem Farbfeld, am Handy ordnet der Farbpunkt zu. */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-3 sm:gap-x-1 gap-y-3 text-[11px] text-ink-light sm:text-center mt-9">
+          {([['bg-emerald-300', data.guenstig], ['bg-yellow-300', data.durchschnittLow], ['bg-orange-300', data.durchschnittHigh], ['bg-red-300', data.top]] as const).map(([farbe, stufe]) => (
+            <div key={farbe} className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">
+              <div className="font-medium text-ink"><span aria-hidden="true" className={`sm:hidden inline-block w-2 h-2 rounded-full mr-1.5 ${farbe}`} />{stufe.wert}</div>
+              <div className="leading-tight mt-0.5">{stufe.label?.replaceAll('/', '/\u200b')}</div>
+            </div>
+          ))}
         </div>
       </div>
       <div className="bg-amber-50/50 border border-amber-200 rounded-lg p-3.5">
-        <div className="text-xs text-amber-900 font-medium mb-1">{data.diesesObjekt.einordnung}</div>
+        <div className="text-xs text-amber-900 font-medium mb-1"><MitAbzeichen text={data.diesesObjekt.einordnung} /></div>
         <div className="text-[12px] text-ink-mid leading-relaxed">{data.einschaetzung}</div>
       </div>
     </PremiumSection>
@@ -191,20 +195,19 @@ function MarktbandSlot({ data }: { data: NonNullable<PremiumReportType['marktban
 }
 
 function PreistrendSlot({ data }: { data: NonNullable<PremiumReportType['preistrendHistorisch']> }) {
-  const max = Math.max(...data.zeitreihe.map(p => p.wertNum))
-  const min = Math.min(...data.zeitreihe.map(p => p.wertNum))
-  const range = max - min || 1
-  const MIN_BAR_PX = 24
+  // Die Balken beginnen bei null. Mit abgeschnittener Achse sähen 2 % Unterschied wie eine Verdopplung aus.
+  const max = Math.max(...data.zeitreihe.map(p => p.wertNum), 1)
   const MAX_BAR_PX = 110
   return (
     <PremiumSection icon="📈" title="Preisentwicklung Stadtteil — historisch">
       <div className="bg-white border border-ink/10 rounded-lg p-4 mb-3">
+        <div className="text-[11px] text-ink-light mb-1">Durchschnittspreise in €/m²</div>
         <div className="flex items-end gap-2 mb-2" style={{ minHeight: '160px' }}>
           {data.zeitreihe.map((p, i) => {
-            const heightPx = MIN_BAR_PX + ((p.wertNum - min) / range) * (MAX_BAR_PX - MIN_BAR_PX)
+            const heightPx = Math.max(4, (p.wertNum / max) * MAX_BAR_PX)
             return (
               <div key={i} className="flex-1 flex flex-col items-center gap-1">
-                <div className="text-[10px] font-medium text-ink-mid">{p.wert.split(/\s/)[0]}</div>
+                <div className="text-[10px] font-medium text-ink-mid">{p.wert.match(/\d[\d.]*/)?.[0] ?? p.wert}</div>
                 <div className="w-full bg-green/80 rounded-t-sm hover:bg-green transition-colors" style={{ height: `${heightPx}px` }} />
                 <div className="text-[10px] text-ink-light">{p.jahr}</div>
               </div>
@@ -243,11 +246,13 @@ function MietrenditeSlot({ data }: { data: NonNullable<PremiumReportType['mietre
               <RenditeWert text={data.nettorendite} fuss="nach Bewirtschaftungskosten" />
             </div>
           </div>
-          <div className="bg-white border border-ink/10 rounded-lg overflow-hidden mb-3 text-[13px]">
-            <PremiumRow label="Ortsübliche Kaltmiete" value={data.ortsuebliche_kaltmiete} i={0} />
-            <PremiumRow label="Jahresrohertrag" value={data.jahresrohertrag} i={1} />
-            <PremiumRow label="Bewirtschaftungskosten" value={data.bewirtschaftungskosten} i={2} />
-            <PremiumRow label="Nettomietertrag" value={data.nettomietertrag} i={3} />
+          <div className="bg-white border border-ink/10 rounded-lg overflow-hidden mb-3">
+            <KVListe>
+              <KVZeile label="Ortsübliche Kaltmiete" value={data.ortsuebliche_kaltmiete} i={0} />
+              <KVZeile label="Jahresrohertrag" value={data.jahresrohertrag} i={1} />
+              <KVZeile label="Bewirtschaftungskosten" value={data.bewirtschaftungskosten} i={2} />
+              <KVZeile label="Nettomietertrag" value={data.nettomietertrag} i={3} />
+            </KVListe>
           </div>
           <div className="bg-amber-50/50 border border-amber-200 rounded-lg p-3.5 mb-2">
             <div className="text-xs font-medium text-amber-900 mb-1">Marktvergleich:</div>
@@ -282,17 +287,17 @@ function FinanzierungSlot({ data }: { data: NonNullable<PremiumReportType['finan
             {data.cashflow.map((c, i) => (
               <tr role="row" key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
                 <td role="cell" data-label="Eigenkapital-Quote" className="px-3 py-2 font-medium">{c.eigenkapitalQuote}</td>
-                <td role="cell" data-label="Eigenkapital" className="px-3 py-2 text-right text-ink-mid">{c.eigenkapitalBetrag}</td>
+                <td role="cell" data-label="Eigenkapital" className="px-3 py-2 text-right text-ink-mid"><div className="min-w-0 flex-1"><WertMitNotiz text={c.eigenkapitalBetrag} /></div></td>
                 <td role="cell" data-label="Darlehen" className="px-3 py-2 text-right text-ink-mid">{c.darlehen}</td>
-                <td role="cell" data-label="Zins/Tilgung" className="px-3 py-2 text-right text-ink-mid text-[11px]">{c.zinssatz}/{c.tilgung}</td>
+                <td role="cell" data-label="Zins/Tilgung" className="px-3 py-2 text-right text-ink-mid text-[11px]">{wertUndNotiz(c.zinssatz).wert}/{c.tilgung}</td>
                 <td role="cell" data-label="Rate/Monat" className="px-3 py-2 text-right font-medium text-green">{c.monatlicheRate}</td>
                 <td role="cell" data-label="Restschuld 10 J." className="px-3 py-2 text-right text-ink-mid">{c.restschuld10Jahre}</td>
                 <td role="cell" data-label="Bewertung" className="px-3 py-2 text-center">
-                  <span className={`text-[10px] font-medium px-1.5 py-0.5 rounded-full ${
+                  <span className={`whitespace-nowrap text-[11px] font-medium px-2 py-0.5 rounded-full ${
                     c.bewertung === 'tragbar' ? 'bg-emerald-50 text-emerald-700' :
                     c.bewertung === 'kritisch' ? 'bg-red-50 text-red-700' :
                     'bg-amber-50 text-amber-700'
-                  }`}>{c.bewertung === 'tragbar' ? '✓' : c.bewertung === 'kritisch' ? '✗' : '~'}</span>
+                  }`}>{c.bewertung === 'tragbar' ? '✓ tragbar' : c.bewertung === 'kritisch' ? '✗ kritisch' : '~ grenzwertig'}</span>
                 </td>
               </tr>
             ))}
@@ -320,7 +325,7 @@ function FinanzierungSlot({ data }: { data: NonNullable<PremiumReportType['finan
                 <td className="px-2 sm:px-3 py-2 font-medium whitespace-nowrap">Jahr {t.jahr}</td>
                 <td className="px-2 sm:px-3 py-2 text-right">{t.restschuld}</td>
                 <td className="px-2 sm:px-3 py-2 text-right text-ink-mid">{t.bisherZinsen}</td>
-                <td className="px-2 sm:px-3 py-2 text-right text-emerald-600">{t.bisherTilgung}</td>
+                <td className="px-2 sm:px-3 py-2 text-right text-emerald-700">{t.bisherTilgung}</td>
               </tr>
             ))}
           </tbody>
@@ -357,7 +362,7 @@ function VermoegenSlot({ data }: { data: NonNullable<PremiumReportType['vermoege
                   <tr key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
                     <td className="px-2 sm:px-3 py-2 font-medium whitespace-nowrap">Jahr {jahr}</td>
                     <td className="px-2 sm:px-3 py-2 text-right text-green font-medium">{data.vermoegenKauf[i]}</td>
-                    <td className="px-2 sm:px-3 py-2 text-right text-amber-600 font-medium">{data.vermoegenMieteEtf[i]}</td>
+                    <td className="px-2 sm:px-3 py-2 text-right text-amber-700 font-medium">{data.vermoegenMieteEtf[i]}</td>
                   </tr>
                 ))}
               </tbody>
@@ -407,20 +412,20 @@ function WertermittlungSlot({ data }: { data: NonNullable<PremiumReportType['wer
             <tbody role="rowgroup">
               {data.vergleichswert.vergleichsobjekte.map((obj, i) => (
                 <tr role="row" key={i} className={`border-t border-ink/8 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-                  <td role="cell" className="px-3 py-2 text-ink-mid">{obj.adresse}</td>
-                  <td role="cell" data-label="Vergleichspreis" className="px-3 py-2 font-medium">{obj.preis}</td>
-                  <td role="cell" data-label="Fläche (€/m²)" className="px-3 py-2 text-ink-mid">{obj.qm}</td>
+                  <td role="cell" className="px-3 py-2 text-ink-mid"><MitAbzeichen text={obj.adresse} /></td>
+                  <td role="cell" data-label="Vergleichspreis" className="px-3 py-2 font-medium"><div className="min-w-0 flex-1"><WertMitNotiz text={obj.preis} klein="text-[11.5px] font-normal text-ink-light" /></div></td>
+                  <td role="cell" data-label="Fläche (€/m²)" className="px-3 py-2 text-ink-mid"><div className="min-w-0 flex-1"><WertMitNotiz text={obj.qm} /></div></td>
                   <td role="cell" data-label="Abweichung" className="px-3 py-2 text-right">
-                    <span className={`text-xs font-medium ${obj.abweichung.startsWith('-') ? 'text-emerald-600' : 'text-amber-600'}`}>{obj.abweichung}</span>
+                    <span className={`text-xs font-medium ${obj.abweichung.startsWith('-') ? 'text-emerald-700' : 'text-amber-700'}`}>{obj.abweichung}</span>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <div className="mt-2 sm:text-right text-sm font-medium text-green">Vergleichswert: {data.vergleichswert.wert}</div>
+        <Verfahrensergebnis name="Vergleichswert" text={data.vergleichswert.wert} className="mt-2 rounded-lg" />
         {data.vergleichswert.rechenweg && (
-          <p className="mt-1 sm:text-right text-[11px] text-ink-light leading-snug">{data.vergleichswert.rechenweg}</p>
+          <p className="mt-1.5 text-[11px] text-ink-light leading-snug">{data.vergleichswert.rechenweg}</p>
         )}
         <p className="mt-2 text-[11px] text-ink-light leading-snug">Hinweis: Vergleichswerte sind Schätzungen auf Basis öffentlich zugänglicher Angebotsdaten. Tatsächliche Kaufpreise vergleichbarer Objekte sind in Deutschland ausschließlich über den Gutachterausschuss (Kaufpreissammlung) erhältlich und nicht Teil dieser Ersteinschätzung.</p>
       </div>
@@ -429,34 +434,32 @@ function WertermittlungSlot({ data }: { data: NonNullable<PremiumReportType['wer
         <p className="druck-kopf text-[11px] text-ink-light mb-2 leading-snug">
           Überschlägige Herleitung aus Bodenrichtwert und Normalherstellungskosten mit Alterswertminderung. Ohne Vor-Ort-Aufnahme und ohne die Kaufpreissammlung des Gutachterausschusses ist das eine Größenordnung, keine Wertermittlung.
         </p>
-        <div className="bg-white border border-ink/10 rounded-lg overflow-hidden text-[13px]">
-          <PremiumRow label="Bodenwert" value={data.sachwert.bodenwert} i={0} />
-          <PremiumRow label="Gebäudewert (NHK)" value={data.sachwert.gebaeudewert} i={1} />
-          <PremiumRow label="Alterswertminderung" value={data.sachwert.alterswertminderung} i={2} />
-          <div className="px-3.5 py-2.5 bg-green/5 font-medium text-green flex justify-between gap-3">
-            <span className="text-xs tracking-wide shrink-0">Sachwert</span>
-            <span className="font-display text-right">{data.sachwert.sachwert}</span>
-          </div>
+        <div className="bg-white border border-ink/10 rounded-lg overflow-hidden">
+          <KVListe>
+            <KVZeile label="Bodenwert" value={data.sachwert.bodenwert} i={0} />
+            <KVZeile label="Gebäudewert (NHK)" value={data.sachwert.gebaeudewert} i={1} />
+            <KVZeile label="Alterswertminderung" value={data.sachwert.alterswertminderung} i={2} />
+          </KVListe>
+          <Verfahrensergebnis name="Sachwert" text={data.sachwert.sachwert} />
         </div>
       </div>
       <div className="mb-4">
         <SubHeading>Ertragswertverfahren (§&nbsp;27 ImmoWertV)</SubHeading>
-        <div className="bg-white border border-ink/10 rounded-lg overflow-hidden text-[13px]">
-          <PremiumRow label="Jahresrohertrag" value={data.ertragswert.jahresrohertrag} i={0} />
-          <PremiumRow label="Bewirtschaftungskosten" value={data.ertragswert.bewirtschaftungskosten} i={1} />
-          <PremiumRow label="Reinertrag" value={data.ertragswert.reinertrag} i={2} />
-          <PremiumRow label="Liegenschaftszins" value={data.ertragswert.liegenschaftszins} i={3} />
-          <div className="px-3.5 py-2.5 bg-green/5 font-medium text-green flex justify-between gap-3">
-            <span className="text-xs tracking-wide shrink-0">Ertragswert</span>
-            <span className="font-display text-right">{data.ertragswert.ertragswert}</span>
-          </div>
+        <div className="bg-white border border-ink/10 rounded-lg overflow-hidden">
+          <KVListe>
+            <KVZeile label="Jahresrohertrag" value={data.ertragswert.jahresrohertrag} i={0} />
+            <KVZeile label="Bewirtschaftungskosten" value={data.ertragswert.bewirtschaftungskosten} i={1} />
+            <KVZeile label="Reinertrag" value={data.ertragswert.reinertrag} i={2} />
+            <KVZeile label="Liegenschaftszins" value={data.ertragswert.liegenschaftszins} i={3} />
+          </KVListe>
+          <Verfahrensergebnis name="Ertragswert" text={data.ertragswert.ertragswert} />
         </div>
       </div>
       {hasEmpfehlung ? (
         <div className="bg-green text-cream rounded-xl p-4">
-          <div className="text-cream/70 text-[10px] tracking-wider uppercase mb-1">Indikativer Preisrahmen</div>
-          <div className="font-display text-2xl font-medium mb-2">{data.fazit.empfohlenerKaufpreis}</div>
-          <div className="text-xs text-cream/70 mb-2">Marktwertspanne (modellhaft): {data.fazit.marktwertSpanne}</div>
+          <div className="text-cream/80 text-[10px] tracking-wider uppercase mb-1">Indikativer Preisrahmen</div>
+          <div className="mb-2"><GrosserWert text={data.fazit.empfohlenerKaufpreis} gross="text-2xl" klein="text-cream/80" /></div>
+          <div className="text-xs text-cream/80 mb-2">Marktwertspanne (modellhaft): {data.fazit.marktwertSpanne}</div>
           <div className="text-sm text-cream/90 leading-relaxed">{data.fazit.einschaetzung}</div>
         </div>
       ) : (
@@ -478,17 +481,17 @@ function StandortDossierSlot({ data }: { data: NonNullable<PremiumReportType['st
         <table role="table" className="w-full text-[12px] max-sm:block">
           <thead role="rowgroup" className="max-sm:sr-only">
             <tr role="row" className="bg-cream text-ink-light">
-              <th role="columnheader" className="px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Ziel</th>
-              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Entfernung</th>
-              <th role="columnheader" className="px-3 py-2 text-right font-medium tracking-wider uppercase text-[10px]">Fahrzeit</th>
+              <th role="columnheader" className="w-[42%] px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Ziel</th>
+              <th role="columnheader" className="w-[29%] px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Entfernung</th>
+              <th role="columnheader" className="w-[29%] px-3 py-2 text-left font-medium tracking-wider uppercase text-[10px]">Fahrzeit</th>
             </tr>
           </thead>
           <tbody role="rowgroup" className="max-sm:block">
             {data.entfernungen.map((ent, i) => (
               <tr key={i} role="row" className={`border-t border-ink/8 max-sm:flex max-sm:flex-wrap max-sm:justify-between max-sm:gap-x-3 max-sm:px-3 max-sm:py-2 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-                <td role="cell" className="px-3 py-1.5 [overflow-wrap:anywhere] max-sm:w-full max-sm:p-0 max-sm:text-[13px] max-sm:font-medium">{ent.ziel}</td>
-                <td role="cell" className="px-3 py-1.5 text-right text-ink-mid max-sm:p-0 sm:whitespace-nowrap">{ent.entfernung}</td>
-                <td role="cell" className="px-3 py-1.5 text-right text-ink-mid max-sm:p-0 sm:whitespace-nowrap">{ent.fahrzeit}</td>
+                <td role="cell" className="px-3 py-1.5 align-top [overflow-wrap:anywhere] max-sm:w-full max-sm:p-0 max-sm:text-[13px] max-sm:font-medium">{ent.ziel}</td>
+                <td role="cell" className="px-3 py-1.5 align-top text-ink-mid max-sm:p-0"><WertMitNotiz text={ent.entfernung} klein="text-[11px] text-ink-light" /></td>
+                <td role="cell" className="px-3 py-1.5 align-top text-ink-mid max-sm:p-0"><WertMitNotiz text={ent.fahrzeit} klein="text-[11px] text-ink-light" /></td>
               </tr>
             ))}
           </tbody>
@@ -503,18 +506,25 @@ function StandortDossierSlot({ data }: { data: NonNullable<PremiumReportType['st
         <RiskCard title="☢️ Radon" risiko={data.radon.risiko} zone={data.radon.wert} details="" />
       </div>
       <SubHeading>Lärmbelastung</SubHeading>
-      <div className="bg-amber-50 border border-amber-200 rounded-lg p-3.5 mb-4 text-xs">
-        <div className="grid grid-cols-2 gap-2 mb-2">
-          <div><span className="text-amber-700 font-medium">Tagsüber:</span> {data.laermbelastung.tags}</div>
-          <div><span className="text-amber-700 font-medium">Nachts:</span> {data.laermbelastung.nachts}</div>
+      <div className="bg-amber-50 border border-amber-200 rounded-lg p-3.5 mb-4 text-xs text-ink leading-relaxed">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 mb-2">
+          {([['Tagsüber', data.laermbelastung.tags], ['Nachts', data.laermbelastung.nachts]] as const).map(([zeit, text]) => (
+            <div key={zeit}>
+              <div className="text-amber-800 font-medium">{zeit}</div>
+              <div className="leading-snug"><WertMitNotiz text={text} klein="text-[11.5px] text-ink-mid" /></div>
+            </div>
+          ))}
         </div>
-        <div className="text-amber-700">{data.laermbelastung.bewertung}</div>
+        <div>{data.laermbelastung.bewertung}</div>
+        {data.laermbelastung.quelle && <div className="mt-2 text-[11.5px] text-ink-mid leading-snug">Grundlage: {data.laermbelastung.quelle}</div>}
       </div>
       <SubHeading>Bebauungsplan & Rechtliches</SubHeading>
-      <div className="bg-white border border-ink/10 rounded-lg overflow-hidden mb-4 text-[13px]">
-        <PremiumRow label="Nutzungsart" value={data.bebauungsplan.nutzung} i={0} />
-        <PremiumRow label="GFZ / GRZ" value={`${data.bebauungsplan.gfz} / ${data.bebauungsplan.grz}`} i={1} />
-        <PremiumRow label="Besonderheiten" value={data.bebauungsplan.besonderheiten} i={2} />
+      <div className="bg-white border border-ink/10 rounded-lg overflow-hidden mb-4">
+        <KVListe>
+          <KVZeile label="Nutzungsart" value={data.bebauungsplan.nutzung} i={0} />
+          <KVZeile label="GFZ / GRZ" value={data.bebauungsplan.gfz === data.bebauungsplan.grz ? data.bebauungsplan.gfz : `${data.bebauungsplan.gfz} / ${data.bebauungsplan.grz}`} i={1} />
+          <KVZeile label="Besonderheiten" value={data.bebauungsplan.besonderheiten} i={2} />
+        </KVListe>
       </div>
       {data.sozialstruktur.milieuschutz && (
         <div className="bg-red-50 border border-red-200 rounded-lg px-4 py-3 text-xs text-red-700">
@@ -528,6 +538,17 @@ function StandortDossierSlot({ data }: { data: NonNullable<PremiumReportType['st
 }
 
 function MaklerProfilSlot({ data }: { data: NonNullable<PremiumReportType['maklerProfil']> }) {
+  const angaben = [
+    ['Name', data.name], ['Gegründet', data.gegruendet], ['Mitarbeiter', data.mitarbeiter], ['Qualifikation', data.qualifikation],
+    ['Sitz', data.sitz], ['Ansprechpartner', data.ansprechpartner], ['Ranking', data.ranking],
+  ].filter(([, wert]) => wert && wert !== '—')
+  // „Nicht öffentlich“ fünfmal untereinander hilft niemandem: Kurze Fehlanzeigen stehen in einer Zeile.
+  const istLeer = (wert: string) => wert.length <= 45 && /^(nicht|keine)\b/i.test(wert)
+  const gefunden = angaben.filter(([, wert]) => !istLeer(wert))
+  const offen = angaben.filter(([, wert]) => istLeer(wert)).map(([name]) => name)
+  const bewertungen = (data.bewertungen || []).filter(b => /\d/.test(b.score || ''))
+  const hinweise = data.redFlags || []
+  const unauffaellig = nurEntwarnung(hinweise)
   return (
     <PremiumSection icon="👔" title="Anbieterprofil — öffentlich auffindbare Informationen">
       <p className="text-xs text-ink-mid mb-3 leading-relaxed">
@@ -540,40 +561,39 @@ function MaklerProfilSlot({ data }: { data: NonNullable<PremiumReportType['makle
         </div>
       ) : (
         <>
-          <div className="bg-white border border-ink/10 rounded-lg overflow-hidden mb-3 text-[13px]">
-            <PremiumRow label="Name" value={data.name} i={0} />
-            <PremiumRow label="Gegründet" value={data.gegruendet} i={1} />
-            <PremiumRow label="Mitarbeiter" value={data.mitarbeiter} i={2} />
-            <PremiumRow label="Qualifikation" value={data.qualifikation} i={3} />
-            <PremiumRow label="Sitz" value={data.sitz} i={4} />
-            <PremiumRow label="Ansprechpartner" value={data.ansprechpartner} i={5} />
-            {data.ranking && data.ranking !== '—' && <PremiumRow label="Ranking" value={data.ranking} i={6} />}
+          <div className="bg-white border border-ink/10 rounded-lg overflow-hidden mb-3">
+            <KVListe>
+              {gefunden.map(([name, wert], i) => <KVZeile key={name} label={name} value={wert} i={i} />)}
+              {offen.length > 0 && <KVZeile label="Nicht auffindbar" value={offen.join(', ')} i={gefunden.length} />}
+            </KVListe>
           </div>
-          {data.bewertungen.length > 0 && (
+          {bewertungen.length > 0 && (
             <>
               <SubHeading>Bewertungen auf Plattformen</SubHeading>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-3">
-                {data.bewertungen.map((b, i) => (
+                {bewertungen.map((b, i) => (
                   <div key={i} className="bg-white border border-ink/10 rounded-lg p-3 text-center">
                     <div className="text-xs text-ink-light mb-1">{b.plattform}</div>
-                    <div className="font-display text-lg font-medium text-amber-600">{b.score}</div>
+                    <div className="font-display text-lg font-medium text-amber-700">{b.score}</div>
                     <div className="text-[10px] text-ink-light">{b.anzahl}</div>
                   </div>
                 ))}
               </div>
             </>
           )}
-          {data.redFlags.length > 0 && (
+          {hinweise.length > 0 && (
             <div className={`rounded-lg p-3 mb-3 text-xs ${
-              data.redFlags[0].toLowerCase().includes('keine') || data.redFlags[0].toLowerCase().includes('solide')
+              unauffaellig
                 ? 'bg-emerald-50 border border-emerald-200 text-emerald-800'
                 : 'bg-stone-50 border border-stone-200 text-stone-800'
             }`}>
-              <div className="font-medium mb-1">{data.redFlags[0].toLowerCase().includes('keine') ? 'Keine Auffälligkeiten in öffentlichen Quellen' : 'Hinweise aus öffentlichen Quellen'}</div>
-              {data.redFlags.map((f, i) => <div key={i} className="leading-relaxed">{f}</div>)}
-              <div className="mt-2 text-[11px] opacity-80 leading-relaxed">
-                Das ist kein Negativmerkmal, aber ein Grund, Referenzen, vollständige Kontaktdaten und Unterlagen direkt anzufragen.
-              </div>
+              <div className="font-medium mb-1">{unauffaellig ? 'Keine Auffälligkeiten in öffentlichen Quellen' : 'Das sollten Sie beim Anbieter klären'}</div>
+              {hinweise.map((f, i) => <div key={i} className="leading-relaxed">{f}</div>)}
+              {!unauffaellig && (
+                <div className="mt-2 text-[11px] opacity-80 leading-relaxed">
+                  Das ist kein Negativmerkmal, aber ein Grund, Referenzen, vollständige Kontaktdaten und Unterlagen direkt anzufragen.
+                </div>
+              )}
             </div>
           )}
           <div className="bg-stone-50 border border-stone-200 rounded-lg p-3.5">
@@ -595,7 +615,7 @@ function GutachterSlot({ data }: { data: NonNullable<PremiumReportType['gutachte
           <span className="font-medium text-sm">{data.empfohlen ? 'Vor-Ort-Gutachten empfohlen' : 'Vor-Ort-Gutachten optional'}</span>
         </div>
         <p className="text-xs text-ink-mid mb-2 leading-relaxed">{data.grund}</p>
-        <div className="text-xs font-medium text-ink">💰 Geschätzte Kosten: {data.geschaetzteKosten}</div>
+        <div className="text-xs font-medium text-ink">Geschätzte Kosten: {data.geschaetzteKosten}</div>
       </div>
     </PremiumSection>
   )
@@ -614,7 +634,7 @@ function BesichtigungSlot({ data }: { data: NonNullable<PremiumReportType['besic
             <div className="space-y-2">
               {th.fragen.map((f, fi) => (
                 <div key={fi} className="bg-white border border-ink/10 rounded-lg p-3">
-                  <div className="flex items-start justify-between gap-2 mb-2">
+                  <div className="flex items-start justify-between gap-2 mb-2 max-sm:flex-col-reverse max-sm:gap-1.5">
                     <div className="text-[13px] font-medium text-ink flex-1 min-w-0 [overflow-wrap:anywhere]">{f.frage}</div>
                     <PrioritaetBadge prio={f.prioritaet} />
                   </div>
@@ -639,9 +659,9 @@ function ChecklisteSlot({ data }: { data: NonNullable<PremiumReportType['vorKauf
         {data.map((kat, ki) => (
           <div key={ki}>
             <SubHeading>{kat.kategorie}</SubHeading>
-            <div className="bg-white border border-ink/10 rounded-lg overflow-hidden">
+            <div className="druck-umbruch bg-white border border-ink/10 rounded-lg overflow-hidden">
               {kat.items.map((item, i) => (
-                <div key={i} className={`px-3.5 py-2 flex items-start gap-2.5 border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
+                <div key={i} className={`druck-zeile px-3.5 py-2 flex items-start gap-2.5 border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
                   <span className="text-ink-light mt-0.5 shrink-0">☐</span>
                   <span className="text-[13px] text-ink flex-1 min-w-0 [overflow-wrap:anywhere]">{item.text}</span>
                   <WichtigkeitBadge wichtigkeit={item.wichtigkeit} />
@@ -663,7 +683,7 @@ function SteuernSlot({ data }: { data: NonNullable<PremiumReportType['steuerlich
           <div key={i} className="bg-white border border-ink/10 rounded-lg p-3.5">
             <div className="text-sm font-medium text-ink mb-1">{asp.aspekt}</div>
             <div className="text-xs text-ink-mid mb-2">{asp.details}</div>
-            <div className="text-xs text-emerald-600 font-medium">→ {asp.vorteil}</div>
+            <div className="text-xs text-emerald-700 font-medium">→ {asp.vorteil}</div>
           </div>
         ))}
       </div>
@@ -705,11 +725,12 @@ function RenditeWert({ text, fuss }: { text: string; fuss: string }) {
   )
 }
 
-function PremiumRow({ label, value, i }: { label: string; value: string; i: number }) {
+/** Ergebnis eines Wertverfahrens: Betrag groß, Rechenweg klein darunter. */
+function Verfahrensergebnis({ name, text, className = '' }: { name: string; text: string; className?: string }) {
   return (
-    <div className={`px-3.5 py-2 flex justify-between items-start gap-2 border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/30' : ''}`}>
-      <span className="text-ink-light text-xs font-medium tracking-wide w-[40%] shrink-0 [overflow-wrap:anywhere]">{label}</span>
-      <span className="max-sm:flex-1 sm:text-right text-[13px] min-w-0 [overflow-wrap:anywhere]">{value}</span>
+    <div className={`druck-zeile px-3.5 py-2.5 bg-green/5 text-green ${className}`}>
+      <div className="text-xs font-medium tracking-wide mb-0.5">{name}</div>
+      <GrosserWert text={text} klein="text-ink-mid" />
     </div>
   )
 }
@@ -720,19 +741,19 @@ function RiskCard({ title, risiko, zone, details }: { title: string; risiko: 'ni
   return (
     <div className={`${cls} border rounded-lg p-3.5`}>
       <div className="flex items-center gap-1.5 text-sm font-medium mb-1">{title} {dot}</div>
-      <div className="text-xs font-medium mb-1">{zone}</div>
+      <div className="text-xs font-medium mb-1 [overflow-wrap:anywhere]"><WertMitNotiz text={zone} klein="text-[11.5px] font-normal text-ink-mid" /></div>
       {details && <div className="text-[11px] text-ink-mid leading-relaxed">{details}</div>}
     </div>
   )
 }
 
 function WichtigkeitBadge({ wichtigkeit }: { wichtigkeit: 'muss' | 'soll' | 'kann' }) {
-  const cls = wichtigkeit === 'muss' ? 'bg-red-50 text-red-600' : wichtigkeit === 'soll' ? 'bg-amber-50 text-amber-600' : 'bg-gray-50 text-gray-500'
+  const cls = wichtigkeit === 'muss' ? 'bg-red-50 text-red-700' : wichtigkeit === 'soll' ? 'bg-amber-50 text-amber-700' : 'bg-gray-50 text-gray-500'
   return <span className={`${cls} text-[9px] font-bold px-1.5 py-0.5 rounded tracking-wider uppercase shrink-0`}>{wichtigkeit}</span>
 }
 
 function EinflussBadge({ einfluss }: { einfluss: 'hoch' | 'mittel' | 'niedrig' }) {
-  const cls = einfluss === 'hoch' ? 'bg-ink/80 text-cream' : einfluss === 'mittel' ? 'bg-ink/40 text-cream' : 'bg-ink/15 text-ink-mid'
+  const cls = einfluss === 'hoch' ? 'bg-ink/80 text-cream' : einfluss === 'mittel' ? 'bg-stone-500 text-white' : 'bg-ink/15 text-ink-mid'
   return <span className={`${cls} text-[9px] font-bold px-1.5 py-0.5 rounded tracking-wider uppercase shrink-0`}>Einfluss: {einfluss}</span>
 }
 

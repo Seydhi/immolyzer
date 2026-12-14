@@ -10,6 +10,7 @@ export type TrackEvent =
   | 'check_ergebnis'
   | 'check_zur_analyse'
   | 'formular_gestartet'
+  | 'bestellung_unvollstaendig'
   | 'bestellung_geklickt'
   | 'zahlung_zurueck'
 

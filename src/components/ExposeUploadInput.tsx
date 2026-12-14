@@ -62,6 +62,7 @@ export default function ExposeUploadInput({ files, onChange, error }: ExposeUplo
       <div
         role="button"
         tabIndex={0}
+        data-offen={Boolean(error)}
         onClick={() => inputRef.current?.click()}
         onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inputRef.current?.click() } }}
         onDragOver={(e) => { e.preventDefault(); setDragOver(true) }}
@@ -80,7 +81,7 @@ export default function ExposeUploadInput({ files, onChange, error }: ExposeUplo
           Exposé-PDF oder Fotos hierher ziehen — oder klicken
         </p>
         <p className="text-[11px] text-ink-light mt-1">
-          1 PDF <span className="text-ink-light/60">oder</span> bis zu {UPLOAD_MAX_IMAGES} Fotos · PDF, JPG, PNG, WebP · max. 20 MB pro Datei
+          1 PDF <span className="text-ink-light">oder</span> bis zu {UPLOAD_MAX_IMAGES} Fotos · PDF, JPG, PNG, WebP · max. 20 MB pro Datei
         </p>
         <input
           ref={inputRef}
@@ -119,7 +120,7 @@ export default function ExposeUploadInput({ files, onChange, error }: ExposeUplo
         </ul>
       )}
 
-      {shownError && <p className="text-red-600 text-xs mt-1.5">{shownError}</p>}
+      {shownError && <p className="text-red-700 text-xs mt-1.5">{shownError}</p>}
 
       <p className="text-xs text-ink-mid leading-relaxed mt-2.5">
         Ideal, wenn das Objekt nicht öffentlich inseriert ist — z.&nbsp;B. ein Makler-Exposé per E-Mail.

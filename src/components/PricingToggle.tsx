@@ -16,15 +16,17 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
       {/* Quick-Check Pakete */}
       <div>
         <div className="text-[10px] text-ink-light font-medium tracking-wider uppercase mb-2">Quick-Check</div>
-        <div className="flex gap-2">
+        <div className="grid grid-cols-3 gap-2">
           {QUICK_PACKAGES.map((pkg) => {
             const config = PACKAGE_CONFIG[pkg]
             const isActive = selected === pkg
             return (
               <button
                 key={pkg}
+                type="button"
+                aria-pressed={isActive}
                 onClick={() => onChange(pkg)}
-                className={`relative flex-1 py-2.5 px-3 rounded-lg border text-sm font-medium transition-all ${
+                className={`relative min-w-0 py-2.5 px-1.5 sm:px-3 rounded-lg border text-sm font-medium transition-all ${
                   isActive
                     ? 'bg-green text-cream border-green'
                     : 'bg-white text-ink-mid border-ink/12 hover:border-ink/25'
@@ -35,7 +37,7 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
                   {config.price}
                 </div>
                 {config.saving && (
-                  <span className="absolute -top-2 -right-2 bg-gold text-white text-[10px] font-medium px-1.5 py-0.5 rounded-full">
+                  <span className="absolute -top-2 -right-1.5 bg-gold text-ink text-[10px] font-medium px-1.5 py-0.5 rounded-full">
                     -{config.saving}
                   </span>
                 )}
@@ -54,6 +56,8 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
 
       {/* Premium Report */}
       <button
+        type="button"
+        aria-pressed={isPremiumSelected}
         onClick={() => onChange('premium')}
         className={`relative w-full rounded-xl border-2 p-4 text-left transition-all ${
           isPremiumSelected
@@ -68,19 +72,19 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
               <span className={`font-display text-[15px] sm:text-base font-medium ${isPremiumSelected ? 'text-amber-900' : 'text-ink'}`}>
                 Kaufentscheidungs-Report
               </span>
-              <span className="bg-gold text-white text-[9px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">
+              <span className="bg-gold text-ink text-[9px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">
                 Premium
               </span>
             </div>
             <div className={`text-xs mt-1 ${isPremiumSelected ? 'text-amber-700' : 'text-ink-light'}`}>
-              Immobilienbewertung · Standort-Dossier · Finanzierungsplan · Checkliste · PDF-Export
+              Wert-Einschätzung · Standort-Dossier · Cashflow · Besichtigungsfragen · Checkliste
             </div>
           </div>
           <div className="text-right shrink-0">
             <div className={`font-display text-xl font-medium ${isPremiumSelected ? 'text-amber-900' : 'text-ink'}`}>
               79,00 €
             </div>
-            <div className={`text-[10px] leading-tight ${isPremiumSelected ? 'text-amber-600' : 'text-ink-light'}`}>
+            <div className={`text-[10px] leading-tight ${isPremiumSelected ? 'text-amber-700' : 'text-ink-light'}`}>
               Ersteinschätzung<br />inkl. PDF-Export
             </div>
           </div>
@@ -90,14 +94,14 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
         {isPremiumSelected && (
           <div className="grid grid-cols-2 gap-x-4 gap-y-1 mt-3 pt-3 border-t border-amber-200">
             {[
-              'Indikative Wert-Einschätzung',
-              'Vergleichs- & Sachwertverfahren',
-              'Vollständiges Standort-Dossier',
+              'Wert-Einschätzung nach 3 Verfahren',
+              'Preisband & Preistrend im Stadtteil',
+              'Standort-Dossier',
               'Hochwasser- & Lärmhinweise',
-              '5 Finanzierungsszenarien',
-              '30-Jahres-Vermögensvergleich',
-              'Sanierungsfahrplan mit Kosten',
-              'Fördermittel-Übersicht',
+              'Cashflow mit Tilgungsplan',
+              'Kaufen vs. Mieten über 30 Jahre',
+              'Mietrendite für Anleger',
+              'Fragen für Ihre Besichtigung',
               'Vor-Kauf-Checkliste',
               'PDF zum Ausdrucken',
             ].map((feat, i) => (
@@ -109,6 +113,14 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
           </div>
         )}
       </button>
+
+      {/* Wer noch unsicher ist, soll das Ergebnis sehen können, ohne das Formular zu verlieren. */}
+      <p className="text-xs text-ink-mid text-center leading-relaxed">
+        So sieht das Ergebnis aus:{' '}
+        <a href="/beispiel-analyse" target="_blank" rel="noopener" className="text-green underline font-medium whitespace-nowrap">Beispiel Quick-Check</a>
+        {' · '}
+        <a href="/beispiel-premium-report" target="_blank" rel="noopener" className="text-green underline font-medium whitespace-nowrap">Beispiel Premium-Report</a>
+      </p>
     </div>
   )
 }

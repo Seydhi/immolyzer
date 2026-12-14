@@ -50,17 +50,17 @@ export default function AnalysisPreview() {
           <div className="flex items-center gap-2 mb-3">
             <span className="text-2xl" aria-hidden="true">💎</span>
             <span className="font-display text-xl font-medium text-amber-900">Premium</span>
-            <span className="ml-auto bg-gold text-white text-[10px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">79 €</span>
+            <span className="ml-auto bg-gold text-ink text-[10px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">79 €</span>
           </div>
           <p className="text-sm text-amber-900/80 leading-relaxed mb-4 flex-1">
-            Alles aus Standard <strong>plus</strong> 7 Premium-Module: Stärken/Schwächen, Maklerprofil, Mietrendite, Wertermittlung u.v.m.
+            Alles aus Standard <strong>plus</strong> 13 Premium-Kapitel, darunter Standort-Dossier, Vor-Kauf-Checkliste und 30-Jahres-Vergleich.
           </p>
           <ul className="space-y-1.5 mb-4 text-xs text-amber-900/80">
-            <FeatureItem text="Stärken & Schwächen narrativ" gold />
-            <FeatureItem text="Marktband + Preistrend (5 J.)" gold />
-            <FeatureItem text="Maklerprofil mit Bewertungen" gold />
-            <FeatureItem text="Mietrendite + Cashflow-Detail" gold />
-            <FeatureItem text="Wertermittlung (3 Verfahren)" gold />
+            <FeatureItem text="Wert-Einschätzung nach 3 Verfahren" gold />
+            <FeatureItem text="Preisband und Preistrend im Stadtteil" gold />
+            <FeatureItem text="Mietrendite und Cashflow mit Tilgungsplan" gold />
+            <FeatureItem text="Besichtigungsfragen zu genau diesem Objekt" gold />
+            <FeatureItem text="Anbieterprofil aus öffentlichen Quellen" gold />
           </ul>
           <div className="text-amber-700 text-sm font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
             Premium-Beispiel ansehen <span aria-hidden="true">→</span>

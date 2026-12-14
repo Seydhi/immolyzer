@@ -24,7 +24,7 @@ export default function Header() {
             {l.label}
           </a>
         ))}
-        <div className="hidden lg:block bg-gold/20 border border-gold/40 text-gold-light text-[11px] font-medium px-2.5 py-1 rounded-full uppercase tracking-widest">
+        <div className="hidden lg:block bg-gold/20 border border-gold/40 text-cream text-[11px] font-medium px-2.5 py-1 rounded-full uppercase tracking-widest">
           Ersteinschätzung
         </div>
       </nav>

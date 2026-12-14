@@ -189,7 +189,7 @@ export default function BlogIndex({ onNavigate }: BlogIndexProps) {
               className="text-[12px] font-medium px-3 py-1.5 rounded-full border transition-all hover:shadow-sm"
               style={{ backgroundColor: art.pill, color: art.pillFg, borderColor: `${art.deco}` }}
             >
-              {k.name} <span className="opacity-60">({count})</span>
+              {k.name} <span className="font-normal">({count})</span>
             </a>
           )
         })}
