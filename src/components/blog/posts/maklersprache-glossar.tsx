@@ -5,23 +5,23 @@ export default function MaklerspracheGlossar() {
       <p>Wichtig zur Einordnung: Keine dieser Floskeln ist für sich ein Ausschlusskriterium. Sie sind Anlässe für die richtige Nachfrage. Wie Sie ein Exposé insgesamt systematisch auswerten, zeigt <a href="/blog/exposes-richtig-lesen">Exposés richtig lesen</a>; welche Kombinationen echte Warnsignale sind, <a href="/blog/warnsignale-expose">Warnsignale im Exposé</a>.</p>
 
       <h2>Zustand &amp; Substanz</h2>
-      <table>
-      <thead>
-      <tr><th>Formulierung</th><th>Klartext</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Formulierung</th><th role="columnheader">Klartext</th></tr>
       </thead>
-      <tbody>
-      <tr><td>„gepflegt"</td><td>Bewohnbar und sauber — aber technisch meist nichts erneuert. Heizung, Elektrik und Fenster oft auf Baujahr-Stand.</td></tr>
-      <tr><td>„gut erhalten"</td><td>Originalzustand, nicht modernisiert — häufig 70er/80er-Technik.</td></tr>
-      <tr><td>„renovierungsbedürftig"</td><td>Oberflächen fällig: Böden, Tapeten, Maler. Die günstigste Stufe — solange es dabei bleibt.</td></tr>
-      <tr><td>„modernisierungsbedürftig"</td><td>Technik veraltet: Heizung, Fenster, Bad oder Elektrik stehen an — schnell ein mittlerer fünfstelliger Betrag.</td></tr>
-      <tr><td>„sanierungsbedürftig"</td><td>Eingriff in die Substanz nötig. Kernsanierung kostet 800–1.500 €/m² — vorher rechnen.</td></tr>
-      <tr><td>„Handwerkerobjekt" / „ideal für Handwerker"</td><td>Umfangreiche Eigenleistung nötig, oft nicht direkt bewohnbar.</td></tr>
-      <tr><td>„Liebhaberobjekt"</td><td>Rechnet sich über Vergleichswerte nicht — oft stark sanierungsbedürftig oder eine Sonderimmobilie. Bank-Bewertung schwierig.</td></tr>
-      <tr><td>„mit viel Potenzial"</td><td>Im Ist-Zustand unattraktiv. Das Potenzial heben Sie — mit Ihrem Geld.</td></tr>
-      <tr><td>„teilsaniert"</td><td>Einzelne Gewerke neu, der Rest alt. Liste verlangen: Was genau, wann, mit Belegen?</td></tr>
-      <tr><td>„kernsaniert"</td><td>Stark — wenn belegt. Nach Jahr, Gewerken und Rechnungen fragen; „kernsaniert 1998" ist heute Bestand.</td></tr>
-      <tr><td>„solide Bausubstanz"</td><td>Sagt nur: Es steht. Über Technik, Dämmung und Feuchtigkeit sagt es nichts.</td></tr>
-      <tr><td>„Erstbezug nach Sanierung"</td><td>Klingt nach Neubau — entscheidend ist, was saniert wurde und was nicht (Leitungen? Dach?).</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">„gepflegt"</td><td role="cell" data-label="Klartext">Bewohnbar und sauber — aber technisch meist nichts erneuert. Heizung, Elektrik und Fenster oft auf Baujahr-Stand.</td></tr>
+      <tr role="row"><td role="cell">„gut erhalten"</td><td role="cell" data-label="Klartext">Originalzustand, nicht modernisiert — häufig 70er/80er-Technik.</td></tr>
+      <tr role="row"><td role="cell">„renovierungsbedürftig"</td><td role="cell" data-label="Klartext">Oberflächen fällig: Böden, Tapeten, Maler. Die günstigste Stufe — solange es dabei bleibt.</td></tr>
+      <tr role="row"><td role="cell">„modernisierungsbedürftig"</td><td role="cell" data-label="Klartext">Technik veraltet: Heizung, Fenster, Bad oder Elektrik stehen an — schnell ein mittlerer fünfstelliger Betrag.</td></tr>
+      <tr role="row"><td role="cell">„sanierungsbedürftig"</td><td role="cell" data-label="Klartext">Eingriff in die Substanz nötig. Kernsanierung kostet 800–1.500 €/m² — vorher rechnen.</td></tr>
+      <tr role="row"><td role="cell">„Handwerkerobjekt" / „ideal für Handwerker"</td><td role="cell" data-label="Klartext">Umfangreiche Eigenleistung nötig, oft nicht direkt bewohnbar.</td></tr>
+      <tr role="row"><td role="cell">„Liebhaberobjekt"</td><td role="cell" data-label="Klartext">Rechnet sich über Vergleichswerte nicht — oft stark sanierungsbedürftig oder eine Sonderimmobilie. Bank-Bewertung schwierig.</td></tr>
+      <tr role="row"><td role="cell">„mit viel Potenzial"</td><td role="cell" data-label="Klartext">Im Ist-Zustand unattraktiv. Das Potenzial heben Sie — mit Ihrem Geld.</td></tr>
+      <tr role="row"><td role="cell">„teilsaniert"</td><td role="cell" data-label="Klartext">Einzelne Gewerke neu, der Rest alt. Liste verlangen: Was genau, wann, mit Belegen?</td></tr>
+      <tr role="row"><td role="cell">„kernsaniert"</td><td role="cell" data-label="Klartext">Stark — wenn belegt. Nach Jahr, Gewerken und Rechnungen fragen; „kernsaniert 1998" ist heute Bestand.</td></tr>
+      <tr role="row"><td role="cell">„solide Bausubstanz"</td><td role="cell" data-label="Klartext">Sagt nur: Es steht. Über Technik, Dämmung und Feuchtigkeit sagt es nichts.</td></tr>
+      <tr role="row"><td role="cell">„Erstbezug nach Sanierung"</td><td role="cell" data-label="Klartext">Klingt nach Neubau — entscheidend ist, was saniert wurde und was nicht (Leitungen? Dach?).</td></tr>
       </tbody>
       </table>
       <p>Was die einzelnen Stufen kosten, steht gewerkgenau in der <a href="/blog/sanierungskosten-tabelle-2026">Sanierungskosten-Tabelle 2026</a>; wie Sie Zustand vor Ort prüfen, in <a href="/blog/immobilie-zustand-pruefen-leitfaden">Zustand richtig einschätzen</a>.</p>
@@ -70,7 +70,7 @@ export default function MaklerspracheGlossar() {
       <tr><th>Formulierung</th><th>Klartext</th></tr>
       </thead>
       <tbody>
-      <tr><td>„VB" / „Verhandlungsbasis"</td><td>Startpunkt, kein Endpreis. Angebotspreise liegen im Schnitt 5–15 % über den tatsächlichen Abschlüssen.</td></tr>
+      <tr><td>„VB" / „Verhandlungsbasis"</td><td>Startpunkt, kein Endpreis. Wohnungen wurden Anfang 2026 im Schnitt 5,8 % unter dem Angebotspreis verkauft.</td></tr>
       <tr><td>„Festpreis"</td><td>Verhandlung unerwünscht — verhandelbar bleiben trotzdem Inventar, Übergabetermin und Mängelbehebung.</td></tr>
       <tr><td>„für Schnellentschlossene"</td><td>Künstlicher Zeitdruck — der Klassiker der Verknappung. Tempo diktieren Sie.</td></tr>
       <tr><td>„Bieterverfahren"</td><td>Preisfindung über Konkurrenzdruck. Eigenes Limit vorher schriftlich festlegen.</td></tr>

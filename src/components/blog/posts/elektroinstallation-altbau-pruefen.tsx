@@ -30,34 +30,34 @@ export default function ElektroinstallationAltbauPruefen() {
       
       <h2>Was kostet die Erneuerung? Realistische Orientierungswerte</h2>
       <p>Pauschale Preise gibt es bei der Elektrik nicht, weil Umfang, Bauweise und Ausstattungswunsch stark variieren. Massive Altbauwände erfordern aufwendige Stemmarbeiten, eine gehobene Ausstattung mit vielen Anschlüssen oder Smart-Home-Technik treibt die Kosten zusätzlich. Die folgenden Größenordnungen sind verifizierte Orientierungswerte aus Branchen- und Handwerksquellen (Stand 2026), keine verbindlichen Angebote.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Maßnahme</th>
-      <th>Grobe Größenordnung</th>
-      <th>Anmerkung</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Maßnahme</th>
+      <th role="columnheader">Grobe Größenordnung</th>
+      <th role="columnheader">Anmerkung</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Einzelnen FI-Schalter nachrüsten</td>
-      <td>ca. 80 – 200 € pro Schalter inkl. Einbau</td>
-      <td>setzt geeignete Verteilung voraus</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Einzelnen FI-Schalter nachrüsten</td>
+      <td role="cell" data-label="Kosten grob">ca. 80 – 200 € pro Schalter inkl. Einbau</td>
+      <td role="cell" data-label="Anmerkung">setzt geeignete Verteilung voraus</td>
       </tr>
-      <tr>
-      <td>Sicherungskasten komplett erneuern</td>
-      <td>häufig ca. 1.000 – 2.000 €</td>
-      <td>je nach Größe und Aufwand</td>
+      <tr role="row">
+      <td role="cell">Sicherungskasten komplett erneuern</td>
+      <td role="cell" data-label="Kosten grob">häufig ca. 1.000 – 2.000 €</td>
+      <td role="cell" data-label="Anmerkung">je nach Größe und Aufwand</td>
       </tr>
-      <tr>
-      <td>Komplettsanierung Einfamilienhaus (Altbau)</td>
-      <td>häufig ca. 8.000 – 20.000 € und mehr</td>
-      <td>stark abhängig von Fläche und Ausstattung</td>
+      <tr role="row">
+      <td role="cell">Komplettsanierung Einfamilienhaus (Altbau)</td>
+      <td role="cell" data-label="Kosten grob">häufig ca. 8.000 – 20.000 € und mehr</td>
+      <td role="cell" data-label="Anmerkung">stark abhängig von Fläche und Ausstattung</td>
       </tr>
-      <tr>
-      <td>Pro Quadratmeter (Altbau, einfacher Standard)</td>
-      <td>grob ca. 60 – 130 € je m²</td>
-      <td>Komfortausstattung deutlich höher</td>
+      <tr role="row">
+      <td role="cell">Pro Quadratmeter (Altbau, einfacher Standard)</td>
+      <td role="cell" data-label="Kosten grob">grob ca. 60 – 130 € je m²</td>
+      <td role="cell" data-label="Anmerkung">Komfortausstattung deutlich höher</td>
       </tr>
       </tbody>
       </table>

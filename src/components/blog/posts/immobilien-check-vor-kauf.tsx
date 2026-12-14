@@ -36,18 +36,18 @@ export default function ImmobilienCheckVorKauf() {
       <p>
         <strong>Was Sie prüfen:</strong> Stimmt die Lage-Beschreibung im Exposé mit der Realität überein?
       </p>
-      <table>
-        <thead>
-          <tr><th>Prüfpunkt</th><th>Tool</th><th>Risiko wenn negativ</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Prüfpunkt</th><th role="columnheader">Tool</th><th role="columnheader">Risiko wenn negativ</th></tr>
         </thead>
-        <tbody>
-          <tr><td>ÖPNV-Anbindung</td><td>Google Maps</td><td>Wertverlust bei schlechter Anbindung</td></tr>
-          <tr><td>Lärmbelastung</td><td>Lärmkarte der Stadt</td><td>Gesundheit, Wohnqualität, Wiederverkauf</td></tr>
-          <tr><td>Hochwasserrisiko</td><td>Hochwasserkarte des Landes</td><td>Versicherbarkeit, Substanzschäden</td></tr>
-          <tr><td>Nahversorgung</td><td>Google Maps</td><td>Auto-Abhängigkeit, Wertstabilität</td></tr>
-          <tr><td>Bevölkerungstrend</td><td>wegweiser-kommune.de</td><td>Langfristige Wertentwicklung</td></tr>
-          <tr><td>Bebauungsplan</td><td>Website der Gemeinde</td><td>Nachverdichtung, Verschattung, Gewerbe</td></tr>
-          <tr><td>Breitband</td><td>breitbandatlas.de</td><td>Homeoffice-Tauglichkeit</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">ÖPNV-Anbindung</td><td role="cell" data-label="Tool">Google Maps</td><td role="cell" data-label="Risiko">Wertverlust bei schlechter Anbindung</td></tr>
+          <tr role="row"><td role="cell">Lärmbelastung</td><td role="cell" data-label="Tool">Lärmkarte der Stadt</td><td role="cell" data-label="Risiko">Gesundheit, Wohnqualität, Wiederverkauf</td></tr>
+          <tr role="row"><td role="cell">Hochwasserrisiko</td><td role="cell" data-label="Tool">Hochwasserkarte des Landes</td><td role="cell" data-label="Risiko">Versicherbarkeit, Substanzschäden</td></tr>
+          <tr role="row"><td role="cell">Nahversorgung</td><td role="cell" data-label="Tool">Google Maps</td><td role="cell" data-label="Risiko">Auto-Abhängigkeit, Wertstabilität</td></tr>
+          <tr role="row"><td role="cell">Bevölkerungstrend</td><td role="cell" data-label="Tool">wegweiser-kommune.de</td><td role="cell" data-label="Risiko">Langfristige Wertentwicklung</td></tr>
+          <tr role="row"><td role="cell">Bebauungsplan</td><td role="cell" data-label="Tool">Website der Gemeinde</td><td role="cell" data-label="Risiko">Nachverdichtung, Verschattung, Gewerbe</td></tr>
+          <tr role="row"><td role="cell">Breitband</td><td role="cell" data-label="Tool">breitbandatlas.de</td><td role="cell" data-label="Risiko">Homeoffice-Tauglichkeit</td></tr>
         </tbody>
       </table>
       <p>
@@ -88,7 +88,7 @@ export default function ImmobilienCheckVorKauf() {
         <li>Energieeffizienzklasse und Endenergiebedarf aus dem Exposé ablesen</li>
         <li>Heizkosten berechnen: Wohnfläche × kWh/m²a × Energiepreis</li>
         <li>Heizungstyp und -alter prüfen (über 30 Jahre = technisch überfällig, seit Juli 2026 ohne gesetzliche Tauschpflicht)</li>
-        <li>Sanierungskosten für Verbesserung einschätzen (ca. 700 €/m² von E auf B)</li>
+        <li>Sanierungskosten einschätzen (rund 700 €/m² für eine umfassende energetische Sanierung)</li>
       </ul>
       <p>
         <strong>Warnsignale:</strong>
@@ -149,7 +149,7 @@ export default function ImmobilienCheckVorKauf() {
         <li><strong>Grundbuch:</strong> Belastungen, Wegerechte, Nießbrauch, Vorkaufsrechte</li>
         <li><strong>Baulastenverzeichnis:</strong> Abstandsflächen, Zufahrtsrechte — nicht im Grundbuch!</li>
         <li><strong>Denkmalschutz:</strong> Massive Auflagen bei Sanierung (Fensterform, Fassadenfarbe, Materialien)</li>
-        <li><strong>Milieuschutz:</strong> Vorkaufsrecht der Gemeinde, kann Kauf um Monate verzögern</li>
+        <li><strong>Milieuschutz:</strong> Größere Umbauten brauchen eine Genehmigung. Beim Haus kann die Gemeinde ein <a href="/blog/vorkaufsrecht-gemeinde-milieuschutz">Vorkaufsrecht</a> haben, bei der Eigentumswohnung nicht.</li>
         <li><strong>Erbbaurecht:</strong> Grundstück gehört nicht Ihnen — jährlicher Erbbauzins fällig</li>
         <li><strong>Altlasten:</strong> Ehemalige Industrienutzung, Tankstelle, chemische Reinigung</li>
       </ul>

@@ -17,6 +17,14 @@ sind zusammengelegt. Der Engpass sind unabhängige Links. Fertige Texte dafür: 
   ausdrückliche Einwilligung, auch gegenüber Firmen (§ 7 Abs. 2 Nr. 2 UWG).
 - Keine Links kaufen oder tauschen. Google hat 2026 fünf Spam-Updates ausgerollt, zuletzt am 8. Dezember.
 
+**Pflegekalender:**
+- **Anfang Januar 2027:** Jahreszahlen in den Titeln (rund 15 Artikel, 4 Rechner) erst dann auf 2027 stellen, wenn der Inhalt für 2027 geprüft ist. Nur das Datum zu ändern schadet.
+- **Ende Januar, April, Juli, Oktober:** neue Quadratmeterpreise aus dem ImmoScout24 WohnBarometer eintragen (`quadratmeterpreis-bewerten`). Der Verhandlungsspielraum kommt einmal im Jahr im Februar.
+- **Monatlich:** Bauzinsen prüfen. Standard in allen Rechnern und Beispielen ist 4,0 %.
+- **Januar 2027:** Hat der Landtag NRW die Senkung der Grunderwerbsteuer beschlossen (Drucksache 18/21628)? Seit dem 1. Januar gilt das neue Recht zum Energieausweis: Texte von „ab“ auf „seit“ umstellen (`energieausweis-2027-was-sich-aendert`, `energieausweis-expose`). Am 1. Februar sinkt die Heizungsförderung.
+- **Frühjahr 2027:** Gesetzentwurf zur Elementarversicherung, Urteile des Bundesfinanzhofs zur Grundsteuer in Bayern und Niedersachsen.
+- **Indexierungsanträge:** Google nimmt elf pro Tag an, gezählt über das ganze Konto mit allen Websites.
+
 ---
 
 Stand: 10. Juli 2026 · Basis: 102 Blogartikel, 7 kostenlose Rechner, Kaufnebenkosten-Index,

@@ -13,7 +13,7 @@ export default function AngebotspreisFair() {
         Der Angebotspreis ist eine Forderung — kein Marktwert. Verkäufer und Makler setzen den Preis strategisch: Manchmal bewusst hoch, um Verhandlungsspielraum zu haben. Manchmal bewusst niedrig, um mehrere Interessenten gegeneinander zu bieten lassen (Bieterverfahren). Und manchmal ist der Preis schlicht falsch, weil der Verkäufer den Markt nicht kennt.
       </p>
       <p>
-        Nach den Preiskorrekturen 2022–2024 und der Stabilisierung 2025 liegen Angebotspreise im Schnitt 5–15 % über dem tatsächlichen Transaktionspreis. Das heißt: Verhandeln ist nicht nur möglich, sondern üblich. Vorausgesetzt, Sie haben Argumente.
+        Wie groß der Abstand ist, zeigt eine Auswertung von ImmoScout24 und Sprengnetter: Eigentumswohnungen wurden Anfang 2026 im Schnitt für <a href="https://www.scout24.com/fileadmin/user_upload/IS24_20260213_Verhandlungsspielraum.pdf" target="_blank" rel="noopener noreferrer">5,8 % weniger beurkundet, als im Inserat stand</a>. In Köln waren es 9,2 %, in Leipzig 0 %. Verhandeln ist also üblich, der Spielraum hängt aber stark vom Ort ab. Und Sie brauchen Argumente.
       </p>
 
       <h2>Die 3 Methoden zur Preiseinordnung</h2>
@@ -28,7 +28,7 @@ export default function AngebotspreisFair() {
         <li><strong>Gleiche Mikrolage:</strong> Zwei Wohnungen im selben Stadtteil können 20–30 % Preisunterschied haben, je nach Straße</li>
       </ul>
       <p>
-        Orientierungswerte Anfang 2026: Eigentumswohnungen durchschnittlich 3.520 €/m², Einfamilienhäuser im Bestand 3.009 €/m². Diese Werte sind Bundesschnitt — regional gibt es extreme Unterschiede.
+        Orientierungswerte aus dem dritten Quartal 2026: Bestandswohnungen wurden im Bundesschnitt für 2.653 €/m² angeboten, Bestandshäuser für 2.955 €/m² (<a href="https://www.immobilienscout24.de/unternehmen/news-medien/news/default-title/kaufmarkt-bleibt-preisstabil-hoehere-zinsen-daempfen-nachfrage/" target="_blank" rel="noopener noreferrer">WohnBarometer von ImmoScout24</a>). Regional liegen Welten dazwischen: Eine Bestandswohnung kostet in Leipzig im Schnitt 3.074 €/m², in Berlin 4.879 €/m² und in München 8.309 €/m². Die Werte für acht Großstädte stehen in <a href="/blog/quadratmeterpreis-bewerten">Quadratmeterpreis bewerten</a>.
       </p>
 
       <h3>Methode 2: Bodenrichtwert als Anker</h3>
@@ -44,8 +44,8 @@ export default function AngebotspreisFair() {
         </thead>
         <tbody>
           <tr><td>Grundstück 400 m² × BRW 300 €/m²</td><td>= 120.000 € Bodenwert</td></tr>
-          <tr><td>Gebäude: 130 m² × 1.800 €/m² (NHK abzgl. Alter)</td><td>= 234.000 € Gebäudewert</td></tr>
-          <tr><td>Abzgl. Alterswertminderung 30 % (Baujahr 1990)</td><td>= −70.200 €</td></tr>
+          <tr><td>Gebäude: 130 m² × 1.800 €/m² (angenommene Herstellungskosten)</td><td>= 234.000 € Gebäudewert</td></tr>
+          <tr><td>Abzgl. Alterswertminderung 30 % (Baujahr 1990, modernisiert)</td><td>= −70.200 €</td></tr>
           <tr><td><strong>Geschätzter Sachwert</strong></td><td><strong>= ca. 284.000 €</strong></td></tr>
         </tbody>
       </table>
@@ -89,7 +89,7 @@ export default function AngebotspreisFair() {
 
       <h3>3. Energieeffizienz</h3>
       <p>
-        Wohnungen der Klasse A+/A sind im Schnitt rund 650 €/m² teurer als Klasse D/E. Das ist gerechtfertigt durch niedrigere Heizkosten und geringeren Sanierungsbedarf. Umgekehrt muss ein Objekt mit Klasse F–H deutlich günstiger sein.
+        Wohnungen der Klasse A werden laut <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a> im Schnitt 15 % teurer angeboten als vergleichbare Wohnungen der Klasse D. Niedrigere Heizkosten und geringerer Sanierungsbedarf rechtfertigen das. Umgekehrt sind Häuser der Klasse H im Schnitt 17 % günstiger, Wohnungen 9 %. Fehlt dieser Abschlag, ist der Preis zu hoch.
       </p>
 
       <h3>4. Zustand und Ausstattung</h3>
@@ -131,23 +131,23 @@ export default function AngebotspreisFair() {
 
       <h2>Praxisbeispiel: Preiseinordnung in 10 Minuten</h2>
       <p>
-        Exposé: Eigentumswohnung, Berlin-Neukölln, 75 m², Baujahr 1972, Energieklasse E, Kaufpreis 295.000 €.
+        Exposé: Eigentumswohnung, Berlin-Neukölln, 75 m², Baujahr 1972, Energieklasse E, Kaufpreis 375.000 €.
       </p>
-      <table>
-        <thead>
-          <tr><th>Prüfpunkt</th><th>Ergebnis</th><th>Bewertung</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Prüfpunkt</th><th role="columnheader">Ergebnis</th><th role="columnheader">Bewertung</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Quadratmeterpreis</td><td>3.933 €/m²</td><td>Über dem Berliner Schnitt für Bestand (ca. 3.700 €)</td></tr>
-          <tr><td>Bodenrichtwert Neukölln</td><td>ca. 400–600 €/m²</td><td>Mittlere bis gute Lage</td></tr>
-          <tr><td>Energieklasse E</td><td>145 kWh/m²a</td><td>Sanierungsbedarf 30.000–50.000 €</td></tr>
-          <tr><td>Baujahr 1972, keine Sanierung genannt</td><td>54 Jahre alt</td><td>Heizung, Fenster, Elektrik wahrscheinlich am Ende</td></tr>
-          <tr><td>Vergleichsmiete</td><td>ca. 11 €/m² kalt</td><td>Vervielfältiger: 295.000 ÷ 9.900 = 29,8 → teuer</td></tr>
-          <tr><td>Kaufnebenkosten (Berlin, 6 %)</td><td>ca. 26.550 €</td><td>Gesamtinvestition: 321.550 € + Sanierung</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Quadratmeterpreis</td><td role="cell" data-label="Ergebnis">5.000 €/m²</td><td role="cell" data-label="Bewertung">Etwas über dem Berliner Schnitt für Bestandswohnungen (4.879 €)</td></tr>
+          <tr role="row"><td role="cell">Bodenrichtwert</td><td role="cell" data-label="Ergebnis">im BORIS-Portal abfragen</td><td role="cell" data-label="Bewertung">Zeigt, ob das Viertel zu den teureren gehört</td></tr>
+          <tr role="row"><td role="cell">Energieklasse E</td><td role="cell" data-label="Ergebnis">145 kWh/m²a</td><td role="cell" data-label="Bewertung">Sanierungsbedarf geschätzt 30.000–50.000 €</td></tr>
+          <tr role="row"><td role="cell">Baujahr 1972, keine Sanierung genannt</td><td role="cell" data-label="Ergebnis">54 Jahre alt</td><td role="cell" data-label="Bewertung">Heizung, Fenster, Elektrik wahrscheinlich am Ende</td></tr>
+          <tr role="row"><td role="cell">Vergleichsmiete</td><td role="cell" data-label="Ergebnis">ca. 11 €/m² kalt (Annahme)</td><td role="cell" data-label="Bewertung">Vervielfältiger: 375.000 ÷ 9.900 = 37,9 → sehr teuer</td></tr>
+          <tr role="row"><td role="cell">Kaufnebenkosten (Berlin, rund 8 % ohne Makler)</td><td role="cell" data-label="Ergebnis">ca. 30.000 €</td><td role="cell" data-label="Bewertung">Gesamtinvestition: 405.000 € + Sanierung</td></tr>
         </tbody>
       </table>
       <p>
-        <strong>Fazit:</strong> Der Angebotspreis ist für ein unsaniertes Objekt mit Energieklasse E zu hoch. Ein fairer Preis läge bei ca. 250.000–270.000 € — unter Berücksichtigung des Sanierungsbedarfs und der Energieeffizienz. Verhandlungsspielraum: 25.000–45.000 €.
+        <strong>Fazit:</strong> Der Angebotspreis ist für ein unsaniertes Objekt mit Energieklasse E zu hoch. Zum Berliner Durchschnitt wären 75 m² rund 366.000 € wert. Ziehen Sie davon 30.000 bis 50.000 € Sanierungsbedarf ab, landen Sie bei einem fairen Preis von rund 316.000 bis 336.000 €. Ihr rechnerischer Spielraum beträgt also 39.000 bis 59.000 € oder 10 bis 16 %. Das ist deutlich mehr als die 5,5 %, um die Käufer in Berlin im Schnitt herunterhandeln. Sie brauchen deshalb Belege, zum Beispiel Kostenvoranschläge. Und wenn der Verkäufer nicht mitgeht, ist es die falsche Wohnung.
       </p>
 
       <h2>Wann ein hoher Preis gerechtfertigt ist</h2>

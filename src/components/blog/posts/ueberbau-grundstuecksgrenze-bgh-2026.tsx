@@ -21,14 +21,14 @@ export default function UeberbauGrundstuecksgrenzeBgh2026() {
       <h2>Der Kern des Urteils: Sachmangel statt Rechtsmangel</h2>
       <p>Bis zu dieser Entscheidung war umstritten, ob ein Überbau den Käufer als Rechtsmangel oder als Sachmangel trifft. Ein Rechtsmangel liegt nach § 435 BGB vor, wenn Dritte in Bezug auf die Sache Rechte gegen den Käufer geltend machen können, die er nicht vertraglich übernommen hat. Ein Sachmangel knüpft dagegen an die Beschaffenheit der Kaufsache selbst an.</p>
       <p>Der BGH ordnet den entschuldigten Überbau nun der zweiten Kategorie zu: Die nachbarrechtliche Bindung samt Rentenpflicht ist eine Eigentumsbeschränkung, die an die tatsächliche Beschaffenheit des Grundstücks anknüpft — und damit ein Sachmangel, kein Rechtsmangel. Diese Zuordnung klingt technisch, hat für Käufer aber unmittelbar praktische Folgen.</p>
-      <table>
-      <thead>
-      <tr><th>Frage</th><th>Als Rechtsmangel (frühere Auffassung)</th><th>Als Sachmangel (BGH 2026)</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Frage</th><th role="columnheader">Als Rechtsmangel (frühere Auffassung)</th><th role="columnheader">Als Sachmangel (BGH 2026)</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Greift der übliche Gewährleistungsausschluss im Kaufvertrag?</td><td>Nein — ausgeschlossen wird typischerweise nur die Sachmängelhaftung</td><td>Ja, vollständig</td></tr>
-      <tr><td>Was muss der Käufer beweisen?</td><td>Nur den Mangel</td><td>Zusätzlich arglistiges Verschweigen (§ 444 BGB)</td></tr>
-      <tr><td>Verjährung der Ansprüche</td><td>Bis zu 30 Jahre (§ 438 Abs. 1 Nr. 1 BGB)</td><td>Bei Bauwerken fünf Jahre ab Übergabe (§ 438 Abs. 1 Nr. 2, Abs. 2 BGB)</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Greift der übliche Gewährleistungsausschluss im Kaufvertrag?</td><td role="cell" data-label="Rechtsmangel (früher)">Nein — ausgeschlossen wird typischerweise nur die Sachmängelhaftung</td><td role="cell" data-label="Sachmangel (BGH 2026)">Ja, vollständig</td></tr>
+      <tr role="row"><td role="cell">Was muss der Käufer beweisen?</td><td role="cell" data-label="Rechtsmangel (früher)">Nur den Mangel</td><td role="cell" data-label="Sachmangel (BGH 2026)">Zusätzlich arglistiges Verschweigen (§ 444 BGB)</td></tr>
+      <tr role="row"><td role="cell">Verjährung der Ansprüche</td><td role="cell" data-label="Rechtsmangel (früher)">Bis zu 30 Jahre (§ 438 Abs. 1 Nr. 1 BGB)</td><td role="cell" data-label="Sachmangel (BGH 2026)">Bei Bauwerken fünf Jahre ab Übergabe (§ 438 Abs. 1 Nr. 2, Abs. 2 BGB)</td></tr>
       </tbody>
       </table>
       <p>Praktisch bedeutet das: Wer nach dem Kauf feststellt, dass die mitgekaufte Garage zum Teil auf fremdem Grund steht, kommt gegen den Verkäufer regelmäßig nur noch weiter, wenn sich nachweisen lässt, dass dieser davon wusste und es bewusst verschwiegen hat. Nach <a href="https://www.gesetze-im-internet.de/bgb/__444.html" target="_blank" rel="noopener noreferrer">§ 444 BGB</a> kann sich der Verkäufer bei Arglist nicht auf den Haftungsausschluss berufen — dieser Nachweis gelingt in der Praxis aber selten. Der gleiche Mechanismus zeigt sich bei anderen verschwiegenen Mängeln, etwa bei <a href="/blog/schimmel-feuchtigkeit-hauskauf">Schimmel und Feuchtigkeit</a> oder bei <a href="/blog/asbest-im-haus-erkennen">Asbest im Haus</a>.</p>

@@ -9,25 +9,28 @@ export default function UnterlagenVorImmobilienkauf() {
       </p>
 
       <h2>Alle Unterlagen auf einen Blick</h2>
-      <table>
-        <thead>
-          <tr><th>Unterlage</th><th>Woher</th><th>Haus</th><th>Wohnung</th><th>Verlangt oft auch die Bank</th></tr>
+      <p>
+        Die Liste zeigt, woher Sie jede Unterlage bekommen, ob sie beim Haus oder bei der Wohnung wichtig ist und ob oft auch die Bank sie für den Kredit verlangt.
+      </p>
+      <table role="table" className="karten-handy karten-kompakt">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Unterlage</th><th role="columnheader">Woher</th><th role="columnheader">Haus</th><th role="columnheader">Wohnung</th><th role="columnheader">Verlangt oft auch die Bank</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Energieausweis (vollständig)</td><td>Verkäufer</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Grundriss mit Maßen</td><td>Verkäufer, Bauakte</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Wohnflächenberechnung</td><td>Verkäufer, Bauakte</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Grundbuchauszug</td><td>Verkäufer, Grundbuchamt</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Flurkarte</td><td>Verkäufer, Katasteramt</td><td>Ja</td><td>Seltener</td><td>Ja</td></tr>
-          <tr><td>Auskunft aus dem Baulastenverzeichnis</td><td>Bauaufsicht</td><td>Ja</td><td>Seltener</td><td>Teilweise</td></tr>
-          <tr><td>Baugenehmigung und Bauakte</td><td>Verkäufer, Bauamt</td><td>Ja</td><td>Bei Umbauten</td><td>Teilweise</td></tr>
-          <tr><td>Bebauungsplan</td><td>Gemeinde</td><td>Ja</td><td>Seltener</td><td>Teilweise</td></tr>
-          <tr><td>Nachweise über Modernisierungen</td><td>Verkäufer</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Abrechnungen für Heizung und Wasser, Grundsteuerbescheid</td><td>Verkäufer</td><td>Ja</td><td>Ja</td><td>Nein</td></tr>
-          <tr><td>Teilungserklärung mit Aufteilungsplan</td><td>Verkäufer, Verwaltung</td><td>Nein</td><td>Ja</td><td>Ja</td></tr>
-          <tr><td>Protokolle der letzten drei Eigentümerversammlungen</td><td>Verkäufer, Verwaltung</td><td>Nein</td><td>Ja</td><td>Teilweise</td></tr>
-          <tr><td>Hausgeldabrechnung, Wirtschaftsplan, Stand der Erhaltungsrücklage</td><td>Verkäufer, Verwaltung</td><td>Nein</td><td>Ja</td><td>Teilweise</td></tr>
-          <tr><td>Mietvertrag</td><td>Verkäufer</td><td>Wenn vermietet</td><td>Wenn vermietet</td><td>Wenn vermietet</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Energieausweis (vollständig)</td><td role="cell" data-label="Woher">Verkäufer</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Grundriss mit Maßen</td><td role="cell" data-label="Woher">Verkäufer, Bauakte</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Wohnflächenberechnung</td><td role="cell" data-label="Woher">Verkäufer, Bauakte</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Grundbuchauszug</td><td role="cell" data-label="Woher">Verkäufer, Grundbuchamt</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Flurkarte</td><td role="cell" data-label="Woher">Verkäufer, Katasteramt</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Seltener</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Auskunft aus dem Baulastenverzeichnis</td><td role="cell" data-label="Woher">Bauaufsicht</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Seltener</td><td role="cell" data-label="Bank">Teilweise</td></tr>
+          <tr role="row"><td role="cell">Baugenehmigung und Bauakte</td><td role="cell" data-label="Woher">Verkäufer, Bauamt</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Bei Umbauten</td><td role="cell" data-label="Bank">Teilweise</td></tr>
+          <tr role="row"><td role="cell">Bebauungsplan</td><td role="cell" data-label="Woher">Gemeinde</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Seltener</td><td role="cell" data-label="Bank">Teilweise</td></tr>
+          <tr role="row"><td role="cell">Nachweise über Modernisierungen</td><td role="cell" data-label="Woher">Verkäufer</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Abrechnungen für Heizung und Wasser, Grundsteuerbescheid</td><td role="cell" data-label="Woher">Verkäufer</td><td role="cell" data-label="Haus">Ja</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Nein</td></tr>
+          <tr role="row"><td role="cell">Teilungserklärung mit Aufteilungsplan</td><td role="cell" data-label="Woher">Verkäufer, Verwaltung</td><td role="cell" data-label="Haus">Nein</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Ja</td></tr>
+          <tr role="row"><td role="cell">Protokolle der letzten drei Eigentümerversammlungen</td><td role="cell" data-label="Woher">Verkäufer, Verwaltung</td><td role="cell" data-label="Haus">Nein</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Teilweise</td></tr>
+          <tr role="row"><td role="cell">Hausgeldabrechnung, Wirtschaftsplan, Stand der Erhaltungsrücklage</td><td role="cell" data-label="Woher">Verkäufer, Verwaltung</td><td role="cell" data-label="Haus">Nein</td><td role="cell" data-label="Wohnung">Ja</td><td role="cell" data-label="Bank">Teilweise</td></tr>
+          <tr role="row"><td role="cell">Mietvertrag</td><td role="cell" data-label="Woher">Verkäufer</td><td role="cell" data-label="Haus">Wenn vermietet</td><td role="cell" data-label="Wohnung">Wenn vermietet</td><td role="cell" data-label="Bank">Wenn vermietet</td></tr>
         </tbody>
       </table>
       <p>
@@ -140,17 +143,17 @@ export default function UnterlagenVorImmobilienkauf() {
       </ol>
 
       <h2>Wenn Unterlagen fehlen: Was das bedeuten kann</h2>
-      <table>
-        <thead>
-          <tr><th>Es fehlt</th><th>Mögliche Gründe</th><th>So reagieren Sie</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Es fehlt</th><th role="columnheader">Mögliche Gründe</th><th role="columnheader">So reagieren Sie</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Energieausweis</td><td>Noch nicht beantragt oder schlechte Werte</td><td>Vorlage verlangen, sie ist Pflicht</td></tr>
-          <tr><td>Protokolle der Eigentümerversammlung</td><td>Verkäufer hat sie verlegt oder will eine geplante Sanierung nicht ansprechen</td><td>Ohne Einsicht nicht zusagen</td></tr>
-          <tr><td>Stand der Rücklage</td><td>Rücklage ist klein</td><td>Bei der Verwaltung erfragen lassen</td></tr>
-          <tr><td>Wohnflächenberechnung</td><td>Nie erstellt oder nach anderer Methode gerechnet</td><td>Nachmessen lassen, Fläche in den Vertrag aufnehmen</td></tr>
-          <tr><td>Rechnungen zu Modernisierungen</td><td>Eigenleistung oder kleinerer Umfang als beschrieben</td><td>Maßnahme beim Preis nicht mitbezahlen</td></tr>
-          <tr><td>Genehmigung für Anbau oder Ausbau</td><td>Ohne Genehmigung gebaut</td><td>Vor dem Kauf beim Bauamt klären</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Energieausweis</td><td role="cell" data-label="Mögliche Gründe">Noch nicht beantragt oder schlechte Werte</td><td role="cell" data-label="So reagieren Sie">Vorlage verlangen, sie ist Pflicht</td></tr>
+          <tr role="row"><td role="cell">Protokolle der Eigentümerversammlung</td><td role="cell" data-label="Mögliche Gründe">Verkäufer hat sie verlegt oder will eine geplante Sanierung nicht ansprechen</td><td role="cell" data-label="So reagieren Sie">Ohne Einsicht nicht zusagen</td></tr>
+          <tr role="row"><td role="cell">Stand der Rücklage</td><td role="cell" data-label="Mögliche Gründe">Rücklage ist klein</td><td role="cell" data-label="So reagieren Sie">Bei der Verwaltung erfragen lassen</td></tr>
+          <tr role="row"><td role="cell">Wohnflächenberechnung</td><td role="cell" data-label="Mögliche Gründe">Nie erstellt oder nach anderer Methode gerechnet</td><td role="cell" data-label="So reagieren Sie">Nachmessen lassen, Fläche in den Vertrag aufnehmen</td></tr>
+          <tr role="row"><td role="cell">Rechnungen zu Modernisierungen</td><td role="cell" data-label="Mögliche Gründe">Eigenleistung oder kleinerer Umfang als beschrieben</td><td role="cell" data-label="So reagieren Sie">Maßnahme beim Preis nicht mitbezahlen</td></tr>
+          <tr role="row"><td role="cell">Genehmigung für Anbau oder Ausbau</td><td role="cell" data-label="Mögliche Gründe">Ohne Genehmigung gebaut</td><td role="cell" data-label="So reagieren Sie">Vor dem Kauf beim Bauamt klären</td></tr>
         </tbody>
       </table>
       <p>

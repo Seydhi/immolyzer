@@ -12,18 +12,18 @@ export default function GrundrissRichtigLesen() {
       <p>
         Bevor Sie bewerten, müssen Sie den Grundriss lesen können. Die wichtigsten Symbole:
       </p>
-      <table>
-        <thead>
-          <tr><th>Symbol</th><th>Bedeutung</th><th>Worauf achten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Symbol</th><th role="columnheader">Bedeutung</th><th role="columnheader">Worauf achten</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Durchgezogene dicke Linie</td><td>Tragende Wand</td><td>Nicht entfernbar. Begrenzt Umbaumöglichkeiten.</td></tr>
-          <tr><td>Dünne Linie</td><td>Nicht tragende Wand</td><td>Kann entfernt werden für offeneren Grundriss.</td></tr>
-          <tr><td>Bogen mit Linie</td><td>Tür (Öffnungsrichtung)</td><td>Schlägt die Tür in den Raum? Nimmt sie Stellfläche weg?</td></tr>
-          <tr><td>Gestrichelte Linie</td><td>Dachschräge oder Sturz</td><td>Reduzierte Raumhöhe. Eingeschränkte Nutzbarkeit.</td></tr>
-          <tr><td>Rechteck an der Wand</td><td>Fenster</td><td>Größe und Anzahl zeigen Belichtung und Belüftung.</td></tr>
-          <tr><td>Maßangaben</td><td>Raummaße in Metern</td><td>Breite × Länge. Sind Maße angegeben oder fehlen sie?</td></tr>
-          <tr><td>WC / Bad-Symbole</td><td>Sanitärobjekte</td><td>Wanne, Dusche, WC, Waschbecken — Platz für alles?</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Durchgezogene dicke Linie</td><td role="cell" data-label="Bedeutung">Tragende Wand</td><td role="cell" data-label="Worauf achten">Nicht entfernbar. Begrenzt Umbaumöglichkeiten.</td></tr>
+          <tr role="row"><td role="cell">Dünne Linie</td><td role="cell" data-label="Bedeutung">Nicht tragende Wand</td><td role="cell" data-label="Worauf achten">Kann entfernt werden für offeneren Grundriss.</td></tr>
+          <tr role="row"><td role="cell">Bogen mit Linie</td><td role="cell" data-label="Bedeutung">Tür (Öffnungsrichtung)</td><td role="cell" data-label="Worauf achten">Schlägt die Tür in den Raum? Nimmt sie Stellfläche weg?</td></tr>
+          <tr role="row"><td role="cell">Gestrichelte Linie</td><td role="cell" data-label="Bedeutung">Dachschräge oder Sturz</td><td role="cell" data-label="Worauf achten">Reduzierte Raumhöhe. Eingeschränkte Nutzbarkeit.</td></tr>
+          <tr role="row"><td role="cell">Rechteck an der Wand</td><td role="cell" data-label="Bedeutung">Fenster</td><td role="cell" data-label="Worauf achten">Größe und Anzahl zeigen Belichtung und Belüftung.</td></tr>
+          <tr role="row"><td role="cell">Maßangaben</td><td role="cell" data-label="Bedeutung">Raummaße in Metern</td><td role="cell" data-label="Worauf achten">Breite × Länge. Sind Maße angegeben oder fehlen sie?</td></tr>
+          <tr role="row"><td role="cell">WC / Bad-Symbole</td><td role="cell" data-label="Bedeutung">Sanitärobjekte</td><td role="cell" data-label="Worauf achten">Wanne, Dusche, WC, Waschbecken — Platz für alles?</td></tr>
         </tbody>
       </table>
       <p>

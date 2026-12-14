@@ -83,29 +83,29 @@ export default function HausGeerbtVerkaufenVermieten() {
       
       <h2>Verkaufen, vermieten oder selbst nutzen – die Entscheidung</h2>
       <p>Die steuerlich beste Option ist nicht automatisch die persönlich beste. Folgende Tabelle ordnet die typischen Vor- und Nachteile ein – als Orientierung, nicht als Pauschalurteil:</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Option</th>
-      <th>Spricht dafür</th>
-      <th>Steuerlicher Kernpunkt</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Option</th>
+      <th role="columnheader">Spricht dafür</th>
+      <th role="columnheader">Steuerlicher Kernpunkt</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Verkaufen</td>
-      <td>Liquiditätsbedarf, Sanierungsstau, große Entfernung, Erbengemeinschaft</td>
-      <td>Steuerfrei nach Ablauf der Zehnjahresfrist des Erblassers oder bei vorheriger Selbstnutzung</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Verkaufen</td>
+      <td role="cell" data-label="Spricht dafür">Liquiditätsbedarf, Sanierungsstau, große Entfernung, Erbengemeinschaft</td>
+      <td role="cell" data-label="Steuer">Steuerfrei nach Ablauf der Zehnjahresfrist des Erblassers oder bei vorheriger Selbstnutzung</td>
       </tr>
-      <tr>
-      <td>Vermieten</td>
-      <td>Laufende Einnahmen gewünscht, gute Lage, Objekt vermietbar</td>
-      <td>Mieteinnahmen einkommensteuerpflichtig; Abschreibung und Werbungskosten absetzbar</td>
+      <tr role="row">
+      <td role="cell">Vermieten</td>
+      <td role="cell" data-label="Spricht dafür">Laufende Einnahmen gewünscht, gute Lage, Objekt vermietbar</td>
+      <td role="cell" data-label="Steuer">Mieteinnahmen einkommensteuerpflichtig; Abschreibung und Werbungskosten absetzbar</td>
       </tr>
-      <tr>
-      <td>Selbst nutzen</td>
-      <td>Eigener Wohnbedarf, emotionale Bindung, langfristige Perspektive</td>
-      <td>Familienheim-Befreiung möglich – aber zehn Jahre Eigennutzung Pflicht</td>
+      <tr role="row">
+      <td role="cell">Selbst nutzen</td>
+      <td role="cell" data-label="Spricht dafür">Eigener Wohnbedarf, emotionale Bindung, langfristige Perspektive</td>
+      <td role="cell" data-label="Steuer">Familienheim-Befreiung möglich – aber zehn Jahre Eigennutzung Pflicht</td>
       </tr>
       </tbody>
       </table>

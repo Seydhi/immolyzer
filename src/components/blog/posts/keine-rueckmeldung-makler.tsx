@@ -16,16 +16,16 @@ export default function KeineRueckmeldungMakler() {
 
       <h2>So erhöhen Sie Ihre Antwortquote</h2>
       <p>Sie können nicht erzwingen, dass geantwortet wird — aber Sie können dafür sorgen, im Stapel ganz oben zu liegen. Der Schlüssel: In den ersten Sekunden als ernsthafter, finanziell vorbereiteter Käufer erkennbar sein.</p>
-      <table>
-      <thead>
-      <tr><th>Element</th><th>Schwache Anfrage</th><th>Starke Anfrage</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Element</th><th role="columnheader">Schwache Anfrage</th><th role="columnheader">Starke Anfrage</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Betreff</td><td>„Anfrage"</td><td>Objektbezeichnung + Objekt-ID</td></tr>
-      <tr><td>Ernsthaftigkeit</td><td>„Ist das noch verfügbar?"</td><td>Konkretes Kaufinteresse, Selbstnutzung/Kapitalanlage benannt</td></tr>
-      <tr><td>Finanzierung</td><td>fehlt</td><td>Finanzierung geklärt bzw. Finanzierungsbestätigung vorhanden</td></tr>
-      <tr><td>Verfügbarkeit</td><td>fehlt</td><td>Konkrete Terminvorschläge für die Besichtigung</td></tr>
-      <tr><td>Kontakt</td><td>nur E-Mail</td><td>Telefonnummer + Erreichbarkeitsfenster</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Betreff</td><td role="cell" data-label="Schwache Anfrage">„Anfrage"</td><td role="cell" data-label="Starke Anfrage">Objektbezeichnung + Objekt-ID</td></tr>
+      <tr role="row"><td role="cell">Ernsthaftigkeit</td><td role="cell" data-label="Schwache Anfrage">„Ist das noch verfügbar?"</td><td role="cell" data-label="Starke Anfrage">Konkretes Kaufinteresse, Selbstnutzung/Kapitalanlage benannt</td></tr>
+      <tr role="row"><td role="cell">Finanzierung</td><td role="cell" data-label="Schwache Anfrage">fehlt</td><td role="cell" data-label="Starke Anfrage">Finanzierung geklärt bzw. Finanzierungsbestätigung vorhanden</td></tr>
+      <tr role="row"><td role="cell">Verfügbarkeit</td><td role="cell" data-label="Schwache Anfrage">fehlt</td><td role="cell" data-label="Starke Anfrage">Konkrete Terminvorschläge für die Besichtigung</td></tr>
+      <tr role="row"><td role="cell">Kontakt</td><td role="cell" data-label="Schwache Anfrage">nur E-Mail</td><td role="cell" data-label="Starke Anfrage">Telefonnummer + Erreichbarkeitsfenster</td></tr>
       </tbody>
       </table>
       <p>Eine Finanzierungsbestätigung der Bank (oder zumindest der klare Hinweis, dass die Finanzierung steht) ist das stärkste einzelne Signal — sie hebt Sie sofort aus der Masse der unverbindlichen Anfragen. Wie Sie Ihre Finanzierung solide aufstellen und eine Bankzusage bekommen, erklärt <a href="/blog/baufinanzierung-leitfaden">Baufinanzierung: der Leitfaden für Käufer</a>.</p>

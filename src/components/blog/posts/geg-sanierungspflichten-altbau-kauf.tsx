@@ -37,27 +37,27 @@ export default function GegSanierungspflichtenAltbauKauf() {
       
       <h2>Überblick: Pflichten, Paragrafen und Fristen</h2>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Pflicht</th>
-      <th>Paragraf</th>
-      <th>Was konkret gefordert ist</th>
-      <th>Frist nach Kauf (selbst genutztes Ein-/Zweifamilienhaus)</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Pflicht</th>
+      <th role="columnheader">Paragraf</th>
+      <th role="columnheader">Was konkret gefordert ist</th>
+      <th role="columnheader">Frist nach Kauf (selbst genutztes Ein-/Zweifamilienhaus)</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Dämmung oberste Geschossdecke oder Dach</td>
-      <td>§ 35 GModG</td>
-      <td>U-Wert höchstens 0,24 W/(m²·K); Dachdämmung als Alternative zulässig</td>
-      <td>i. d. R. 2 Jahre ab Eigentumsübergang</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Dämmung oberste Geschossdecke oder Dach</td>
+      <td role="cell" data-label="Paragraf">§ 35 GModG</td>
+      <td role="cell" data-label="Gefordert">U-Wert höchstens 0,24 W/(m²·K); Dachdämmung als Alternative zulässig</td>
+      <td role="cell" data-label="Frist">i. d. R. 2 Jahre ab Eigentumsübergang</td>
       </tr>
-      <tr>
-      <td>Dämmung zugänglicher Heiz- &amp; Warmwasserleitungen</td>
-      <td>§ 69 GModG</td>
-      <td>Ungedämmte, zugängliche Leitungen in unbeheizten Räumen nachdämmen (Dicke nach Rohrdurchmesser)</td>
-      <td>i. d. R. 2 Jahre ab Eigentumsübergang</td>
+      <tr role="row">
+      <td role="cell">Dämmung zugänglicher Heiz- &amp; Warmwasserleitungen</td>
+      <td role="cell" data-label="Paragraf">§ 69 GModG</td>
+      <td role="cell" data-label="Gefordert">Ungedämmte, zugängliche Leitungen in unbeheizten Räumen nachdämmen (Dicke nach Rohrdurchmesser)</td>
+      <td role="cell" data-label="Frist">i. d. R. 2 Jahre ab Eigentumsübergang</td>
       </tr>
       </tbody>
       </table>

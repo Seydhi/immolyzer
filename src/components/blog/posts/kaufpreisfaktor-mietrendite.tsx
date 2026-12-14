@@ -21,34 +21,34 @@ export default function KaufpreisfaktorMietrendite() {
       
       <p>Eine allgemeingültige Grenze gibt es nicht. In der Praxis hat sich aber eine grobe Einordnung etabliert, an der Sie sich orientieren können:</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Kaufpreisfaktor</th>
-      <th>Bruttomietrendite</th>
-      <th>Einordnung</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Kaufpreisfaktor</th>
+      <th role="columnheader">Bruttomietrendite</th>
+      <th role="columnheader">Einordnung</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>unter 20</td>
-      <td>über 5,0 %</td>
-      <td>Günstig – häufig in strukturschwächeren Regionen, Risiko prüfen</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell" data-label="Faktor">unter 20</td>
+      <td role="cell" data-label="Bruttomietrendite">über 5,0 %</td>
+      <td role="cell" data-label="Einordnung">Günstig – häufig in strukturschwächeren Regionen, Risiko prüfen</td>
       </tr>
-      <tr>
-      <td>20 bis 25</td>
-      <td>4,0 bis 5,0 %</td>
-      <td>Solide – ausgewogenes Verhältnis von Preis und Miete</td>
+      <tr role="row">
+      <td role="cell" data-label="Faktor">20 bis 25</td>
+      <td role="cell" data-label="Bruttomietrendite">4,0 bis 5,0 %</td>
+      <td role="cell" data-label="Einordnung">Solide – ausgewogenes Verhältnis von Preis und Miete</td>
       </tr>
-      <tr>
-      <td>25 bis 30</td>
-      <td>ca. 3,3 bis 4,0 %</td>
-      <td>Teuer – typisch für gefragte Großstadtlagen</td>
+      <tr role="row">
+      <td role="cell" data-label="Faktor">25 bis 30</td>
+      <td role="cell" data-label="Bruttomietrendite">ca. 3,3 bis 4,0 %</td>
+      <td role="cell" data-label="Einordnung">Teuer – typisch für gefragte Großstadtlagen</td>
       </tr>
-      <tr>
-      <td>über 30</td>
-      <td>unter ca. 3,3 %</td>
-      <td>Sehr teuer – Kauf primär als Wette auf Wertsteigerung</td>
+      <tr role="row">
+      <td role="cell" data-label="Faktor">über 30</td>
+      <td role="cell" data-label="Bruttomietrendite">unter ca. 3,3 %</td>
+      <td role="cell" data-label="Einordnung">Sehr teuer – Kauf primär als Wette auf Wertsteigerung</td>
       </tr>
       </tbody>
       </table>

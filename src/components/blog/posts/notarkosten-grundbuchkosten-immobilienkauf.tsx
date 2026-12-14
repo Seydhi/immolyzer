@@ -52,33 +52,33 @@ export default function NotarkostenGrundbuchkostenImmobilienkauf() {
       
       <h2>Beispielrechnungen: Das kosten Notar und Grundbuch konkret</h2>
       <p>Die folgende Tabelle zeigt Orientierungswerte auf Basis der Faustregeln für einen finanzierten Kauf inklusive Grundschuldbestellung. Die exakten Beträge ergeben sich im Einzelfall aus den Gebührentabellen des GNotKG und hängen unter anderem von der Höhe der eingetragenen Grundschuld ab.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Kaufpreis</th>
-      <th>Notar (ca., inkl. Grundschuldbestellung)</th>
-      <th>Grundbuchamt (ca.)</th>
-      <th>Gesamt (ca.)</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Kaufpreis</th>
+      <th role="columnheader">Notar (ca., inkl. Grundschuldbestellung)</th>
+      <th role="columnheader">Grundbuchamt (ca.)</th>
+      <th role="columnheader">Gesamt (ca.)</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>250.000 Euro</td>
-      <td>3.100 bis 3.800 Euro</td>
-      <td>1.250 Euro</td>
-      <td>4.400 bis 5.000 Euro</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell" data-label="Kaufpreis:">250.000 Euro</td>
+      <td role="cell" data-label="Notar (ca.)">3.100 bis 3.800 Euro</td>
+      <td role="cell" data-label="Grundbuch (ca.)">1.250 Euro</td>
+      <td role="cell" data-label="Gesamt (ca.)">4.400 bis 5.000 Euro</td>
       </tr>
-      <tr>
-      <td>400.000 Euro</td>
-      <td>5.000 bis 6.000 Euro</td>
-      <td>2.000 Euro</td>
-      <td>7.000 bis 8.000 Euro</td>
+      <tr role="row">
+      <td role="cell" data-label="Kaufpreis:">400.000 Euro</td>
+      <td role="cell" data-label="Notar (ca.)">5.000 bis 6.000 Euro</td>
+      <td role="cell" data-label="Grundbuch (ca.)">2.000 Euro</td>
+      <td role="cell" data-label="Gesamt (ca.)">7.000 bis 8.000 Euro</td>
       </tr>
-      <tr>
-      <td>600.000 Euro</td>
-      <td>7.500 bis 9.000 Euro</td>
-      <td>3.000 Euro</td>
-      <td>10.500 bis 12.000 Euro</td>
+      <tr role="row">
+      <td role="cell" data-label="Kaufpreis:">600.000 Euro</td>
+      <td role="cell" data-label="Notar (ca.)">7.500 bis 9.000 Euro</td>
+      <td role="cell" data-label="Grundbuch (ca.)">3.000 Euro</td>
+      <td role="cell" data-label="Gesamt (ca.)">10.500 bis 12.000 Euro</td>
       </tr>
       </tbody>
       </table>

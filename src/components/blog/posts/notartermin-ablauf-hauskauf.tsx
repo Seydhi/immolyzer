@@ -36,44 +36,44 @@ export default function NotarterminAblaufHauskauf() {
       <p>Zahlen Sie keinesfalls vorher. Die Fälligkeitsmitteilung ist Ihr Signal, dass alle Sicherungen greifen und das Geld bedenkenlos fließen kann. Ist der Kaufpreis gezahlt und die Grunderwerbsteuer beim Finanzamt beglichen, beantragt der Notar als letzten Schritt die Eigentumsumschreibung. Damit werden Sie offiziell als Eigentümer ins Grundbuch eingetragen.</p>
       <h2>Der zeitliche Ablauf auf einen Blick</h2>
       <p>Die folgende Tabelle fasst die typischen Schritte rund um den Notartermin zusammen. Die genaue Reihenfolge und die Zeiträume können je nach Vertrag und Gemeinde variieren.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Schritt</th>
-      <th>Wer handelt</th>
-      <th>Typischer Zeitpunkt</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Schritt</th>
+      <th role="columnheader">Wer handelt</th>
+      <th role="columnheader">Typischer Zeitpunkt</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Vertragsentwurf erhalten und prüfen</td>
-      <td>Notar erstellt, Käufer prüft</td>
-      <td>möglichst 2 Wochen vor dem Termin</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Vertragsentwurf erhalten und prüfen</td>
+      <td role="cell" data-label="Wer handelt">Notar erstellt, Käufer prüft</td>
+      <td role="cell" data-label="Zeitpunkt">möglichst 2 Wochen vor dem Termin</td>
       </tr>
-      <tr>
-      <td>Beurkundung und Unterschrift</td>
-      <td>Käufer, Verkäufer, Notar</td>
-      <td>Tag des Termins, 30 bis 60 Minuten</td>
+      <tr role="row">
+      <td role="cell">Beurkundung und Unterschrift</td>
+      <td role="cell" data-label="Wer handelt">Käufer, Verkäufer, Notar</td>
+      <td role="cell" data-label="Zeitpunkt">Tag des Termins, 30 bis 60 Minuten</td>
       </tr>
-      <tr>
-      <td>Auflassungsvormerkung eintragen</td>
-      <td>Notar</td>
-      <td>kurz nach dem Termin</td>
+      <tr role="row">
+      <td role="cell">Auflassungsvormerkung eintragen</td>
+      <td role="cell" data-label="Wer handelt">Notar</td>
+      <td role="cell" data-label="Zeitpunkt">kurz nach dem Termin</td>
       </tr>
-      <tr>
-      <td>Genehmigungen einholen</td>
-      <td>Notar, Gemeinde, Behörden</td>
-      <td>einige Wochen nach dem Termin</td>
+      <tr role="row">
+      <td role="cell">Genehmigungen einholen</td>
+      <td role="cell" data-label="Wer handelt">Notar, Gemeinde, Behörden</td>
+      <td role="cell" data-label="Zeitpunkt">einige Wochen nach dem Termin</td>
       </tr>
-      <tr>
-      <td>Fälligkeitsmitteilung und Kaufpreiszahlung</td>
-      <td>Notar mitteilt, Käufer zahlt</td>
-      <td>nach Vorliegen aller Voraussetzungen</td>
+      <tr role="row">
+      <td role="cell">Fälligkeitsmitteilung und Kaufpreiszahlung</td>
+      <td role="cell" data-label="Wer handelt">Notar mitteilt, Käufer zahlt</td>
+      <td role="cell" data-label="Zeitpunkt">nach Vorliegen aller Voraussetzungen</td>
       </tr>
-      <tr>
-      <td>Eigentumsumschreibung im Grundbuch</td>
-      <td>Notar beantragt, Grundbuchamt trägt ein</td>
-      <td>letzter Schritt</td>
+      <tr role="row">
+      <td role="cell">Eigentumsumschreibung im Grundbuch</td>
+      <td role="cell" data-label="Wer handelt">Notar beantragt, Grundbuchamt trägt ein</td>
+      <td role="cell" data-label="Zeitpunkt">letzter Schritt</td>
       </tr>
       </tbody>
       </table>

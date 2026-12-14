@@ -60,29 +60,29 @@ export default function GrundbuchLesen() {
       
       <h2>Beispiel: So wirken sich Eintragungen aus</h2>
       <p>Ein kurzes Rechenbeispiel zeigt, warum die Abteilungen kein Selbstzweck sind. Angenommen, Sie interessieren sich für eine Wohnung zum Kaufpreis von 400.000 €. Im Grundbuch finden Sie folgende Eintragungen:</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Abteilung</th>
-      <th>Eintragung im Beispiel</th>
-      <th>Bedeutung für Sie</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Abteilung</th>
+      <th role="columnheader">Eintragung im Beispiel</th>
+      <th role="columnheader">Bedeutung für Sie</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>I</td>
-      <td>Eine Person als Alleineigentümer</td>
-      <td>Klare Verhältnisse, ein Verkäufer</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell" data-label="Abteilung">I</td>
+      <td role="cell" data-label="Eintragung">Eine Person als Alleineigentümer</td>
+      <td role="cell" data-label="Bedeutung für Sie">Klare Verhältnisse, ein Verkäufer</td>
       </tr>
-      <tr>
-      <td>II</td>
-      <td>Lebenslanges Wohnrecht für einen Angehörigen</td>
-      <td>Eigennutzung blockiert, deutliche Wertminderung</td>
+      <tr role="row">
+      <td role="cell" data-label="Abteilung">II</td>
+      <td role="cell" data-label="Eintragung">Lebenslanges Wohnrecht für einen Angehörigen</td>
+      <td role="cell" data-label="Bedeutung für Sie">Eigennutzung blockiert, deutliche Wertminderung</td>
       </tr>
-      <tr>
-      <td>III</td>
-      <td>Grundschuld über 250.000 € der Verkäuferbank</td>
-      <td>Muss bis zur Übergabe abgelöst und gelöscht werden</td>
+      <tr role="row">
+      <td role="cell" data-label="Abteilung">III</td>
+      <td role="cell" data-label="Eintragung">Grundschuld über 250.000 € der Verkäuferbank</td>
+      <td role="cell" data-label="Bedeutung für Sie">Muss bis zur Übergabe abgelöst und gelöscht werden</td>
       </tr>
       </tbody>
       </table>

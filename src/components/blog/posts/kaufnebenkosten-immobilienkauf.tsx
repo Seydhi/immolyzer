@@ -2,7 +2,7 @@ export default function KaufnebenkostenImmobilienkauf() {
   return (
     <>
       <p>
-        Der Kaufpreis steht im Exposé. Was dort nicht steht: die tausende Euro an Nebenkosten, die beim Immobilienkauf zusätzlich anfallen. Je nach Bundesland und Situation können das 5,5 % bis über 15 % des Kaufpreises sein. Bei einer Immobilie für 400.000 € bedeutet das 22.000 bis 60.000 € — Geld, das die meisten Käufer aus Eigenkapital aufbringen müssen, weil Banken Nebenkosten selten mitfinanzieren.
+        Der Kaufpreis steht im Exposé. Was dort nicht steht: die tausende Euro an Nebenkosten, die beim Immobilienkauf zusätzlich anfallen. Je nach Bundesland sind das 5,5 bis 8,5 % des Kaufpreises, mit Makler rund 9 bis 12 %. Bei einer Immobilie für 400.000 € bedeutet das 22.000 bis 48.280 € — Geld, das die meisten Käufer aus Eigenkapital aufbringen müssen, weil Banken Nebenkosten selten mitfinanzieren.
       </p>
       <p>
         Wichtig: Diese einmaligen Nebenkosten sind nicht das Gleiche wie die <a href="/blog/nebenkosten-laufende-kosten">laufenden monatlichen Kosten</a> — beides muss separat eingeplant werden.
@@ -67,10 +67,9 @@ export default function KaufnebenkostenImmobilienkauf() {
         </thead>
         <tbody>
           <tr><td>Grunderwerbsteuer</td><td>3,5 %</td><td>6,5 %</td><td>14.000–26.000 €</td></tr>
-          <tr><td>Notar</td><td>1,0 %</td><td>1,5 %</td><td>4.000–6.000 €</td></tr>
-          <tr><td>Grundbuch</td><td>0,3 %</td><td>0,5 %</td><td>1.200–2.000 €</td></tr>
+          <tr><td>Notar und Grundbuch (Faustwert)</td><td>2,0 %</td><td>2,0 %</td><td>8.000 €</td></tr>
           <tr><td>Makler (Käuferanteil)</td><td>0 %</td><td>3,57 %</td><td>0–14.280 €</td></tr>
-          <tr><td><strong>Gesamt</strong></td><td><strong>4,8 %</strong></td><td><strong>12,07 %</strong></td><td><strong>19.200–48.280 €</strong></td></tr>
+          <tr><td><strong>Gesamt</strong></td><td><strong>5,5 %</strong></td><td><strong>12,07 %</strong></td><td><strong>22.000–48.280 €</strong></td></tr>
         </tbody>
       </table>
 
@@ -105,7 +104,7 @@ export default function KaufnebenkostenImmobilienkauf() {
 
       <h3>8. Finanzierungsnebenkosten</h3>
       <p>
-        Die Bank verlangt in der Regel eine Grundschuldbestellung (in den Notarkosten enthalten) und ggf. eine Schätzgebühr von 200–500 €. Manche Banken berechnen eine Bereitstellungszins von 0,25 % pro Monat auf noch nicht abgerufene Darlehensteile — relevant bei Neubau oder Sanierung, wenn das Geld in Raten fließt.
+        Die Bank verlangt in der Regel eine Grundschuldbestellung (in den Notarkosten enthalten) und ggf. eine Schätzgebühr von 200–500 €. Manche Banken berechnen einen Bereitstellungszins von 0,25 % pro Monat auf noch nicht abgerufene Darlehensteile — relevant bei Neubau oder Sanierung, wenn das Geld in Raten fließt.
       </p>
 
       <h3>9. Erschließungskosten (bei Häusern)</h3>
@@ -159,12 +158,12 @@ export default function KaufnebenkostenImmobilienkauf() {
         </tbody>
       </table>
       <p>
-        Die tatsächlichen Kosten liegen fast 72.000 € über dem Kaufpreis — das sind 19 % mehr. Bei einer 90-%-Finanzierung müssten Sie mindestens 71.706 € Eigenkapital mitbringen (alle Nebenkosten + 10 % des Kaufpreises).
+        Die tatsächlichen Kosten liegen fast 72.000 € über dem Kaufpreis — das sind 19 % mehr. Bei einer 90-%-Finanzierung müssten Sie rund 109.700 € Eigenkapital mitbringen: 71.706 € für Nebenkosten, Renovierung, Küche und Umzug plus 38.000 € für die fehlenden 10 % des Kaufpreises.
       </p>
 
       <h2>Drei Tipps zur Nebenkosten-Optimierung</h2>
       <ol>
-        <li><strong>Provisionsfrei kaufen:</strong> Achten Sie gezielt auf Inserate ohne Käuferprovision. Privatverkäufe oder Bauträger bieten oft provisionsfrei an. Ersparnis: bis zu 14.000 € bei 400.000 € Kaufpreis.</li>
+        <li><strong>Provisionsfrei kaufen:</strong> Achten Sie gezielt auf Inserate ohne Käuferprovision. Privatverkäufe oder Bauträger bieten oft provisionsfrei an. Ersparnis: bis zu 14.280 € bei 400.000 € Kaufpreis.</li>
         <li><strong>Inventar separat kaufen:</strong> Einbauküche, Sauna oder Markise können im Kaufvertrag separat aufgeführt werden. Auf diesen Anteil fällt keine Grunderwerbsteuer an. Bei 15.000 € Inventar sparen Sie bis zu 975 € (bei 6,5 % GrESt).</li>
         <li><strong>Bundesland beachten:</strong> Wer flexibel ist, kann durch einen Kauf im günstigeren Bundesland tausende Euro Grunderwerbsteuer sparen. Der Unterschied zwischen Bayern (3,5 %) und NRW (6,5 %) beträgt bei 400.000 € genau 12.000 €.</li>
       </ol>

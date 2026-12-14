@@ -124,6 +124,14 @@
     font-weight: 400;
     line-height: 1.25rem;
   }
+  .karten-handy td:empty { display: none; }
+  /* Viele kurze Werte (Ja/Nein) stehen nebeneinander statt untereinander */
+  .karten-kompakt td:nth-child(n + 3) {
+    display: inline-flex;
+    gap: 0.25rem;
+    margin-right: 0.875rem;
+  }
+  .karten-kompakt td:nth-child(n + 3)::before { flex: none; }
   .karten-handy td:first-child {
     display: block;
     padding-bottom: 0.25rem;
@@ -207,6 +215,17 @@
   /* Tabellen nicht in der Mitte umbrechen */
   table {
     page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Überschriften bleiben bei ihrem Inhalt, Karten werden nicht zerschnitten.
+     Nur die großen Abschnittsrahmen (.druck-umbruch) dürfen über Seiten laufen. */
+  .druck-kopf {
+    break-inside: avoid;
+    break-after: avoid;
+  }
+  .bericht [class*="rounded-xl"]:not(.druck-umbruch),
+  .bericht [class*="rounded-lg"]:not(.druck-umbruch) {
     break-inside: avoid;
   }
 

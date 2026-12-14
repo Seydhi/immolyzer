@@ -31,45 +31,45 @@ export default function HeizungsartenVergleichKosten() {
       
       <h2>Heizungsarten im direkten Vergleich</h2>
       <p>Die folgende Tabelle fasst die wichtigsten Eigenschaften zusammen. Die Werte sind grobe Orientierungswerte (Stand 2026) und können je nach Gebäude, Region und Vertrag abweichen.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>System</th>
-      <th>Anschaffung (grob)</th>
-      <th>Brennstoff</th>
-      <th>Zukunftssicherheit</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">System</th>
+      <th role="columnheader">Anschaffung (grob)</th>
+      <th role="columnheader">Brennstoff</th>
+      <th role="columnheader">Zukunftssicherheit</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Wärmepumpe</td>
-      <td>18.000 bis 35.000 €</td>
-      <td>Strom (Umweltwärme)</td>
-      <td>Hoch, hohe Förderung</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Wärmepumpe</td>
+      <td role="cell" data-label="Anschaffung">18.000 bis 35.000 €</td>
+      <td role="cell" data-label="Brennstoff">Strom (Umweltwärme)</td>
+      <td role="cell" data-label="Zukunftssicherheit">Hoch, hohe Förderung</td>
       </tr>
-      <tr>
-      <td>Gasheizung</td>
-      <td>8.000 bis 12.000 €</td>
-      <td>Erdgas (fossil)</td>
-      <td>Eher gering</td>
+      <tr role="row">
+      <td role="cell">Gasheizung</td>
+      <td role="cell" data-label="Anschaffung">8.000 bis 12.000 €</td>
+      <td role="cell" data-label="Brennstoff">Erdgas (fossil)</td>
+      <td role="cell" data-label="Zukunftssicherheit">Eher gering</td>
       </tr>
-      <tr>
-      <td>Pelletheizung</td>
-      <td>20.000 bis 30.000 €</td>
-      <td>Holzpellets (erneuerbar)</td>
-      <td>Solide, Lagerraum nötig</td>
+      <tr role="row">
+      <td role="cell">Pelletheizung</td>
+      <td role="cell" data-label="Anschaffung">20.000 bis 30.000 €</td>
+      <td role="cell" data-label="Brennstoff">Holzpellets (erneuerbar)</td>
+      <td role="cell" data-label="Zukunftssicherheit">Solide, Lagerraum nötig</td>
       </tr>
-      <tr>
-      <td>Fernwärme</td>
-      <td>Gering, wo verfügbar</td>
-      <td>Anbieterabhängig</td>
-      <td>Abhängig vom Anbieter</td>
+      <tr role="row">
+      <td role="cell">Fernwärme</td>
+      <td role="cell" data-label="Anschaffung">Gering, wo verfügbar</td>
+      <td role="cell" data-label="Brennstoff">Anbieterabhängig</td>
+      <td role="cell" data-label="Zukunftssicherheit">Abhängig vom Anbieter</td>
       </tr>
-      <tr>
-      <td>Ölheizung</td>
-      <td>Bestand</td>
-      <td>Heizöl (fossil)</td>
-      <td>Auslaufmodell</td>
+      <tr role="row">
+      <td role="cell">Ölheizung</td>
+      <td role="cell" data-label="Anschaffung">Bestand</td>
+      <td role="cell" data-label="Brennstoff">Heizöl (fossil)</td>
+      <td role="cell" data-label="Zukunftssicherheit">Auslaufmodell</td>
       </tr>
       </tbody>
       </table>

@@ -17,15 +17,15 @@ export default function EigentumswohnungKaufenExpose() {
       <p>
         Meist nur die Gesamtsumme: "Hausgeld 340 €/Monat". Das sagt wenig. Entscheidend ist die Aufschlüsselung:
       </p>
-      <table>
-        <thead>
-          <tr><th>Position</th><th>Typischer Anteil</th><th>Worauf achten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Position</th><th role="columnheader">Typischer Anteil</th><th role="columnheader">Worauf achten</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Betriebskosten</td><td>50–60 %</td><td>Umlagefähig bei Vermietung. Wasser, Müll, Versicherung, Reinigung.</td></tr>
-          <tr><td>Heizkosten-Vorauszahlung</td><td>15–25 %</td><td>Abhängig von Energieklasse. Kann stark schwanken.</td></tr>
-          <tr><td>Instandhaltungsrücklage</td><td>15–25 %</td><td>Mindestens 1,50 €/m² bei Altbau. Der wichtigste Posten.</td></tr>
-          <tr><td>Verwaltungskosten</td><td>5–10 %</td><td>Ca. 25–35 €/Einheit/Monat. Nicht umlagefähig.</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Betriebskosten</td><td role="cell" data-label="Typischer Anteil">40–55 %</td><td role="cell" data-label="Worauf achten">Umlagefähig bei Vermietung. Wasser, Müll, Versicherung, Reinigung.</td></tr>
+          <tr role="row"><td role="cell">Heizkosten-Vorauszahlung</td><td role="cell" data-label="Typischer Anteil">15–25 %</td><td role="cell" data-label="Worauf achten">Abhängig von Energieklasse. Kann stark schwanken.</td></tr>
+          <tr role="row"><td role="cell">Instandhaltungsrücklage</td><td role="cell" data-label="Typischer Anteil">15–25 %</td><td role="cell" data-label="Worauf achten">Mindestens 1,50 €/m² bei Altbau. Der wichtigste Posten.</td></tr>
+          <tr role="row"><td role="cell">Verwaltungskosten</td><td role="cell" data-label="Typischer Anteil">5–10 %</td><td role="cell" data-label="Worauf achten">Ca. 25–40 €/Einheit/Monat. Nicht umlagefähig.</td></tr>
         </tbody>
       </table>
 
@@ -77,14 +77,14 @@ export default function EigentumswohnungKaufenExpose() {
       <p>
         Die Teilungserklärung ist die Verfassung Ihrer WEG. Sie regelt:
       </p>
-      <table>
-        <thead>
-          <tr><th>Begriff</th><th>Was es ist</th><th>Beispiele</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Begriff</th><th role="columnheader">Was es ist</th><th role="columnheader">Beispiele</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Sondereigentum</strong></td><td>Gehört Ihnen allein</td><td>Wohnung (Innenwände, Böden, Deckenbelag), Innentüren</td></tr>
-          <tr><td><strong>Gemeinschaftseigentum</strong></td><td>Gehört allen</td><td>Dach, Fassade, Treppenhaus, Heizung, tragende Wände, Fenster (außen!), Balkone (oft!)</td></tr>
-          <tr><td><strong>Sondernutzungsrecht</strong></td><td>Gehört der Gemeinschaft, Sie dürfen es nutzen</td><td>Garten, Stellplatz, Kellerraum, Terrasse</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Sondereigentum</strong></td><td role="cell" data-label="Was es ist">Gehört Ihnen allein</td><td role="cell" data-label="Beispiele">Wohnung (Innenwände, Böden, Deckenbelag), Innentüren</td></tr>
+          <tr role="row"><td role="cell"><strong>Gemeinschaftseigentum</strong></td><td role="cell" data-label="Was es ist">Gehört allen</td><td role="cell" data-label="Beispiele">Dach, Fassade, Treppenhaus, Heizung, tragende Wände, Fenster (außen!), Balkone (oft!)</td></tr>
+          <tr role="row"><td role="cell"><strong>Sondernutzungsrecht</strong></td><td role="cell" data-label="Was es ist">Gehört der Gemeinschaft, Sie dürfen es nutzen</td><td role="cell" data-label="Beispiele">Garten, Stellplatz, Kellerraum, Terrasse</td></tr>
         </tbody>
       </table>
       <p>
@@ -103,15 +103,15 @@ export default function EigentumswohnungKaufenExpose() {
       </p>
 
       <h3>Etage</h3>
-      <table>
-        <thead>
-          <tr><th>Etage</th><th>Vorteile</th><th>Nachteile</th><th>Preiseffekt</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Etage</th><th role="columnheader">Vorteile</th><th role="columnheader">Nachteile</th><th role="columnheader">Preiseffekt</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Erdgeschoss</td><td>Barrierefreier Zugang, oft Garten</td><td>Einbruchrisiko, Straßenlärm, weniger Licht</td><td>−5 bis −15 %</td></tr>
-          <tr><td>1.–3. OG</td><td>Guter Kompromiss, Aufzug nicht zwingend</td><td>—</td><td>Referenzpreis</td></tr>
-          <tr><td>Ab 4. OG ohne Aufzug</td><td>Mehr Ruhe, besserer Blick</td><td>Treppen tragen, Umzug schwierig, Barrierefreiheit</td><td>−5 bis −10 %</td></tr>
-          <tr><td>Dachgeschoss</td><td>Blick, oft Terrasse, ruhig</td><td>Hitze im Sommer, Schrägen, teils schlecht gedämmt</td><td>Variabel</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Erdgeschoss</td><td role="cell" data-label="Vorteile">Barrierefreier Zugang, oft Garten</td><td role="cell" data-label="Nachteile">Einbruchrisiko, Straßenlärm, weniger Licht</td><td role="cell" data-label="Preiseffekt">−5 bis −15 %</td></tr>
+          <tr role="row"><td role="cell">1.–3. OG</td><td role="cell" data-label="Vorteile">Guter Kompromiss, Aufzug nicht zwingend</td><td role="cell" data-label="Nachteile">—</td><td role="cell" data-label="Preiseffekt">Referenzpreis</td></tr>
+          <tr role="row"><td role="cell">Ab 4. OG ohne Aufzug</td><td role="cell" data-label="Vorteile">Mehr Ruhe, besserer Blick</td><td role="cell" data-label="Nachteile">Treppen tragen, Umzug schwierig, Barrierefreiheit</td><td role="cell" data-label="Preiseffekt">−5 bis −10 %</td></tr>
+          <tr role="row"><td role="cell">Dachgeschoss</td><td role="cell" data-label="Vorteile">Blick, oft Terrasse, ruhig</td><td role="cell" data-label="Nachteile">Hitze im Sommer, Schrägen, teils schlecht gedämmt</td><td role="cell" data-label="Preiseffekt">Variabel</td></tr>
         </tbody>
       </table>
 

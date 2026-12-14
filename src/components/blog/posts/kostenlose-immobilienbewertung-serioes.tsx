@@ -31,44 +31,44 @@ export default function KostenloseImmobilienbewertungSerioes() {
       
       <h2>Verkäuferseitige Gratis-Tools und käuferseitige Einschätzung im Vergleich</h2>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Merkmal</th>
-      <th>Klassisches Gratis-Tool (Portal/Makler)</th>
-      <th>Käuferseitige Ersteinschätzung</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Merkmal</th>
+      <th role="columnheader">Klassisches Gratis-Tool (Portal/Makler)</th>
+      <th role="columnheader">Käuferseitige Ersteinschätzung</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Primäres Ziel</td>
-      <td>Verkaufs-Lead gewinnen</td>
-      <td>Kaufentscheidung des Nutzers unterstützen</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Primäres Ziel</td>
+      <td role="cell" data-label="Gratis-Tool">Verkaufs-Lead gewinnen</td>
+      <td role="cell" data-label="Käuferseitig">Kaufentscheidung des Nutzers unterstützen</td>
       </tr>
-      <tr>
-      <td>Kontaktdaten Pflicht</td>
-      <td>Meist ja (Name, Telefon, E-Mail)</td>
-      <td>Idealerweise nicht erforderlich</td>
+      <tr role="row">
+      <td role="cell">Kontaktdaten Pflicht</td>
+      <td role="cell" data-label="Gratis-Tool">Meist ja (Name, Telefon, E-Mail)</td>
+      <td role="cell" data-label="Käuferseitig">Idealerweise nicht erforderlich</td>
       </tr>
-      <tr>
-      <td>Folgekontakt</td>
-      <td>Anrufe/E-Mails von Maklern möglich</td>
-      <td>Keine Makler-Anrufe</td>
+      <tr role="row">
+      <td role="cell">Folgekontakt</td>
+      <td role="cell" data-label="Gratis-Tool">Anrufe/E-Mails von Maklern möglich</td>
+      <td role="cell" data-label="Käuferseitig">Keine Makler-Anrufe</td>
       </tr>
-      <tr>
-      <td>Interessenlage</td>
-      <td>Verkäuferorientiert</td>
-      <td>Käuferorientiert</td>
+      <tr role="row">
+      <td role="cell">Interessenlage</td>
+      <td role="cell" data-label="Gratis-Tool">Verkäuferorientiert</td>
+      <td role="cell" data-label="Käuferseitig">Käuferorientiert</td>
       </tr>
-      <tr>
-      <td>Datenweitergabe</td>
-      <td>Teils an Partnermakler</td>
-      <td>Keine Weitergabe als Verkaufs-Lead</td>
+      <tr role="row">
+      <td role="cell">Datenweitergabe</td>
+      <td role="cell" data-label="Gratis-Tool">Teils an Partnermakler</td>
+      <td role="cell" data-label="Käuferseitig">Keine Weitergabe als Verkaufs-Lead</td>
       </tr>
-      <tr>
-      <td>Typischer Nutzen für Käufer</td>
-      <td>Grobe Marktorientierung</td>
-      <td>Prüfung des konkreten Angebotspreises</td>
+      <tr role="row">
+      <td role="cell">Typischer Nutzen für Käufer</td>
+      <td role="cell" data-label="Gratis-Tool">Grobe Marktorientierung</td>
+      <td role="cell" data-label="Käuferseitig">Prüfung des konkreten Angebotspreises</td>
       </tr>
       </tbody>
       </table>

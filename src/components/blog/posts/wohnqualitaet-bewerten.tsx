@@ -141,18 +141,18 @@ export default function WohnqualitaetBewerten() {
       <p>
         Typische Qualitätsaspekte, die systematisch unter den Tisch fallen:
       </p>
-      <table>
-        <thead>
-          <tr><th>Qualitätsfaktor</th><th>Warum meist unsichtbar</th><th>Wie prüfbar</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Qualitätsfaktor</th><th role="columnheader">Warum meist unsichtbar</th><th role="columnheader">Wie prüfbar</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Hellhörigkeit</td><td>Subjektiv, juristisch heikel</td><td>Besichtigung, Hausverwaltung fragen, Bewohner ansprechen</td></tr>
-          <tr><td>Schimmel-Historie</td><td>Wertmindernd</td><td>Wände hinter Möbeln, Ecken, Balkon-Übergänge prüfen</td></tr>
-          <tr><td>Nachbarschaft</td><td>Rechtlich sensibel</td><td>Vor Ort mehrfach vorbeigehen, Klingelschilder ansehen</td></tr>
-          <tr><td>Lärmquellen zeitlich</td><td>Fotos + Text zeigen nur einen Moment</td><td>Lärmkarte + Besichtigung zu verschiedenen Zeiten</td></tr>
-          <tr><td>Stauraum real</td><td>Fotos mit Weitwinkel, leere Schränke</td><td>Grundriss nachmessen, Möbel einzeichnen</td></tr>
-          <tr><td>Sommerlicher Wärmeschutz</td><td>Nicht Teil des Energieausweises (nur Heizwärme)</td><td>Ausrichtung, Verschattung, Fenstertyp prüfen</td></tr>
-          <tr><td>WEG-Konflikte / Rücklagenlage (ETW)</td><td>Werterheblich, oft unbequem</td><td>Protokolle der letzten 3 Jahre anfordern</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Hellhörigkeit</td><td role="cell" data-label="Warum unsichtbar">Subjektiv, juristisch heikel</td><td role="cell" data-label="Wie prüfbar">Besichtigung, Hausverwaltung fragen, Bewohner ansprechen</td></tr>
+          <tr role="row"><td role="cell">Schimmel-Historie</td><td role="cell" data-label="Warum unsichtbar">Wertmindernd</td><td role="cell" data-label="Wie prüfbar">Wände hinter Möbeln, Ecken, Balkon-Übergänge prüfen</td></tr>
+          <tr role="row"><td role="cell">Nachbarschaft</td><td role="cell" data-label="Warum unsichtbar">Rechtlich sensibel</td><td role="cell" data-label="Wie prüfbar">Vor Ort mehrfach vorbeigehen, Klingelschilder ansehen</td></tr>
+          <tr role="row"><td role="cell">Lärmquellen zeitlich</td><td role="cell" data-label="Warum unsichtbar">Fotos + Text zeigen nur einen Moment</td><td role="cell" data-label="Wie prüfbar">Lärmkarte + Besichtigung zu verschiedenen Zeiten</td></tr>
+          <tr role="row"><td role="cell">Stauraum real</td><td role="cell" data-label="Warum unsichtbar">Fotos mit Weitwinkel, leere Schränke</td><td role="cell" data-label="Wie prüfbar">Grundriss nachmessen, Möbel einzeichnen</td></tr>
+          <tr role="row"><td role="cell">Sommerlicher Wärmeschutz</td><td role="cell" data-label="Warum unsichtbar">Nicht Teil des Energieausweises (nur Heizwärme)</td><td role="cell" data-label="Wie prüfbar">Ausrichtung, Verschattung, Fenstertyp prüfen</td></tr>
+          <tr role="row"><td role="cell">WEG-Konflikte / Rücklagenlage (ETW)</td><td role="cell" data-label="Warum unsichtbar">Werterheblich, oft unbequem</td><td role="cell" data-label="Wie prüfbar">Protokolle der letzten 3 Jahre anfordern</td></tr>
         </tbody>
       </table>
       <p>

@@ -141,19 +141,19 @@ export default function BesichtigungVorbereitung() {
       <p>
         Diese Punkte prüfen Sie, ohne zu fragen. Eine ausführliche Route mit Zeiten steht im <a href="/blog/immobilie-zustand-pruefen-leitfaden">Leitfaden zu Bausubstanz und Zustand</a>.
       </p>
-      <table>
-        <thead>
-          <tr><th>Bereich</th><th>Worauf Sie achten</th><th>Was es bedeuten kann</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Bereich</th><th role="columnheader">Worauf Sie achten</th><th role="columnheader">Was es bedeuten kann</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Außen</td><td>Putzrisse, fehlende Dachziegel, durchhängende Regenrinnen</td><td>Aufgeschobene Instandhaltung</td></tr>
-          <tr><td>Keller</td><td>Feuchte Flecken, weiße Ausblühungen, muffiger Geruch</td><td>Feuchtigkeit, teure Abdichtung</td></tr>
-          <tr><td>Heizungsraum</td><td>Baujahr auf dem Typenschild, Rost, Öl- oder Wasserspuren</td><td>Tausch steht an</td></tr>
-          <tr><td>Wände und Decken</td><td>Risse, Verfärbungen, einzelne frisch gestrichene Stellen</td><td>Setzung oder überdeckte Mängel</td></tr>
-          <tr><td>Fenster</td><td>Kondenswasser zwischen den Scheiben, schwergängige Griffe</td><td>Verglasung oder Dichtung defekt</td></tr>
-          <tr><td>Elektrik</td><td>Alter Sicherungskasten, wenige Steckdosen</td><td>Erneuerung nötig</td></tr>
-          <tr><td>Bad und Küche</td><td>Wasserdruck, Abfluss, dunkle Silikonfugen</td><td>Alte Leitungen oder undichte Stellen</td></tr>
-          <tr><td>Dachboden</td><td>Wasserflecken am Holz, Dämmung, kleine Bohrlöcher</td><td>Undichtes Dach oder Schädlinge im Holz</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Außen</td><td role="cell" data-label="Worauf Sie achten">Putzrisse, fehlende Dachziegel, durchhängende Regenrinnen</td><td role="cell" data-label="Kann heißen">Aufgeschobene Instandhaltung</td></tr>
+          <tr role="row"><td role="cell">Keller</td><td role="cell" data-label="Worauf Sie achten">Feuchte Flecken, weiße Ausblühungen, muffiger Geruch</td><td role="cell" data-label="Kann heißen">Feuchtigkeit, teure Abdichtung</td></tr>
+          <tr role="row"><td role="cell">Heizungsraum</td><td role="cell" data-label="Worauf Sie achten">Baujahr auf dem Typenschild, Rost, Öl- oder Wasserspuren</td><td role="cell" data-label="Kann heißen">Tausch steht an</td></tr>
+          <tr role="row"><td role="cell">Wände und Decken</td><td role="cell" data-label="Worauf Sie achten">Risse, Verfärbungen, einzelne frisch gestrichene Stellen</td><td role="cell" data-label="Kann heißen">Setzung oder überdeckte Mängel</td></tr>
+          <tr role="row"><td role="cell">Fenster</td><td role="cell" data-label="Worauf Sie achten">Kondenswasser zwischen den Scheiben, schwergängige Griffe</td><td role="cell" data-label="Kann heißen">Verglasung oder Dichtung defekt</td></tr>
+          <tr role="row"><td role="cell">Elektrik</td><td role="cell" data-label="Worauf Sie achten">Alter Sicherungskasten, wenige Steckdosen</td><td role="cell" data-label="Kann heißen">Erneuerung nötig</td></tr>
+          <tr role="row"><td role="cell">Bad und Küche</td><td role="cell" data-label="Worauf Sie achten">Wasserdruck, Abfluss, dunkle Silikonfugen</td><td role="cell" data-label="Kann heißen">Alte Leitungen oder undichte Stellen</td></tr>
+          <tr role="row"><td role="cell">Dachboden</td><td role="cell" data-label="Worauf Sie achten">Wasserflecken am Holz, Dämmung, kleine Bohrlöcher</td><td role="cell" data-label="Kann heißen">Undichtes Dach oder Schädlinge im Holz</td></tr>
         </tbody>
       </table>
       <p>

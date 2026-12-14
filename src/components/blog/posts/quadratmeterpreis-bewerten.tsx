@@ -10,7 +10,31 @@ export default function QuadratmeterpreisBewerten() {
         Viele Käufer vergleichen den Quadratmeterpreis einer Immobilie mit dem regionalen Durchschnitt und ziehen daraus Schlüsse. Das Problem: Durchschnittswerte vermischen Neubauten mit Altbauten, Dachgeschosswohnungen mit Erdgeschoss, sanierte Objekte mit unsanierten. Ein Vergleich ohne Kontext ist wie ein Preisvergleich zwischen einem Neuwagen und einem Gebrauchtwagen — die Zahl allein sagt nichts über den Wert.
       </p>
       <p>
-        Anfang 2026 lagen die durchschnittlichen Quadratmeterpreise in Deutschland bei rund 3.520 €/m² für Eigentumswohnungen und 3.009 €/m² für Einfamilienhäuser im Bestand. In München werden jedoch über 9.000 €/m² aufgerufen, während in Teilen Sachsen-Anhalts unter 1.200 €/m² üblich sind. Wer den Gesamtpreis prüfen möchte, findet in <a href="/blog/angebotspreis-fair">Angebotspreis fair?</a> drei Methoden zur Preiseinordnung.
+        Wie wenig der Bundesschnitt hilft, zeigen die Angebotspreise im dritten Quartal 2026: Eine Bestandswohnung kostete im Schnitt 2.653 €/m², ein Bestandshaus 2.955 €/m². In München waren es für eine Bestandswohnung 8.309 €/m², in Leipzig 3.074 €/m². Wer den Gesamtpreis prüfen möchte, findet in <a href="/blog/angebotspreis-fair">Angebotspreis fair?</a> drei Methoden zur Preiseinordnung.
+      </p>
+
+      <h2>Quadratmeterpreise in acht Großstädten: gefordert und bezahlt</h2>
+      <p>
+        Im Inserat steht eine Forderung. Bezahlt wird meist weniger. Die Tabelle verbindet deshalb zwei Werte: den durchschnittlichen Angebotspreis für Bestandswohnungen und den Abstand, um den die beurkundeten Kaufpreise darunter lagen.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Stadt</th><th>Angebotspreis je m²</th><th>Abstand zum Kaufpreis</th><th>Preis je m² nach Abzug</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>München</td><td>8.309 €</td><td>5,9 %</td><td>7.820 €</td></tr>
+          <tr><td>Frankfurt am Main</td><td>5.385 €</td><td>5,2 %</td><td>5.100 €</td></tr>
+          <tr><td>Hamburg</td><td>5.319 €</td><td>7,8 %</td><td>4.900 €</td></tr>
+          <tr><td>Berlin</td><td>4.879 €</td><td>5,5 %</td><td>4.610 €</td></tr>
+          <tr><td>Stuttgart</td><td>4.750 €</td><td>6,6 %</td><td>4.440 €</td></tr>
+          <tr><td>Düsseldorf</td><td>4.611 €</td><td>1,4 %</td><td>4.550 €</td></tr>
+          <tr><td>Köln</td><td>4.471 €</td><td>9,2 %</td><td>4.060 €</td></tr>
+          <tr><td>Leipzig</td><td>3.074 €</td><td>0,0 %</td><td>3.070 €</td></tr>
+          <tr><td><strong>Deutschland</strong></td><td><strong>2.653 €</strong></td><td><strong>5,8 %</strong></td><td><strong>2.500 €</strong></td></tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>So sind die Zahlen entstanden:</strong> Die Angebotspreise stammen aus dem <a href="https://www.immobilienscout24.de/unternehmen/news-medien/news/default-title/kaufmarkt-bleibt-preisstabil-hoehere-zinsen-daempfen-nachfrage/" target="_blank" rel="noopener noreferrer">WohnBarometer von ImmoScout24</a> für das dritte Quartal 2026 und gelten für eine 3-Zimmer-Bestandswohnung mit 80 m². Den Abstand haben <a href="https://www.scout24.com/fileadmin/user_upload/IS24_20260213_Verhandlungsspielraum.pdf" target="_blank" rel="noopener noreferrer">ImmoScout24 und Sprengnetter</a> aus rund 1,4 Millionen Angebotspreisen und rund 339.000 beurkundeten Kaufpreisen berechnet (Stichtag 1. Januar 2026). Die letzte Spalte ist unsere Rechnung aus beiden Werten, auf 10 € gerundet. Nutzen Sie sie als Orientierung: Lage, Zustand und Energieklasse Ihrer Wohnung wiegen schwerer als jeder Stadtdurchschnitt.
       </p>
 
       <h2>Diese 7 Faktoren beeinflussen den fairen Quadratmeterpreis</h2>
@@ -36,7 +60,7 @@ export default function QuadratmeterpreisBewerten() {
 
       <h3>3. Energieeffizienz</h3>
       <p>
-        Die Energieeffizienzklasse hat einen messbaren Einfluss auf den Immobilienwert. Wohnungen der Klasse A+/A sind im Schnitt rund 650 €/m² teurer als solche der Klasse D/E. Häuser der schlechtesten Klasse H haben etwa 14 % weniger Marktwert als der Durchschnitt.
+        Die Energieeffizienzklasse hat einen messbaren Einfluss auf den Immobilienwert. Eine <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">Auswertung von immowelt</a> für 2025 zeigt: Wohnungen der Klasse A werden im Schnitt 15 % teurer angeboten als vergleichbare Wohnungen der Klasse D, Wohnungen der Klasse H 9 % günstiger. Bei Häusern sind es plus 7 % und minus 17 %. Die Werte für alle Klassen stehen im Ratgeber zum <a href="/blog/energieausweis-expose">Energieausweis im Exposé</a>.
       </p>
       <p>
         Bei der Bewertung des Quadratmeterpreises sollten Sie die jährlichen Heizkosten gegenrechnen. Eine Wohnung mit Klasse F (ca. 180 kWh/m²a) kostet bei 80 m² und Gasheizung rund 1.440 € Heizkosten pro Jahr. Ein Neubau mit Klasse A (40 kWh/m²a) nur 320 €. Die Differenz von 1.120 € jährlich summiert sich über 20 Jahre auf über 22.000 €.
@@ -85,7 +109,7 @@ export default function QuadratmeterpreisBewerten() {
         </tbody>
       </table>
       <p>
-        Bei einem Kaufpreis von 350.000 € kommen so schnell 25.000–44.000 € Nebenkosten hinzu. Der tatsächliche Quadratmeterpreis inklusive Nebenkosten liegt damit deutlich über dem Angebotspreis.
+        Bei einem Kaufpreis von 350.000 € kommen so rund 19.000 bis 42.000 € Nebenkosten hinzu. Der tatsächliche Quadratmeterpreis inklusive Nebenkosten liegt damit deutlich über dem Angebotspreis.
       </p>
 
       <h2>Praxisbeispiel: Zwei Wohnungen im Vergleich</h2>

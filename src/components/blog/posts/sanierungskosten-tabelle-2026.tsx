@@ -47,16 +47,16 @@ export default function SanierungskostenTabelle2026() {
       <p>Ab etwa 1.500 €/m² nähern sich die Kosten dem Neubauniveau — dann gehört der Vergleich <a href="/blog/altbau-oder-neubau-kaufen">Altbau oder Neubau?</a> auf den Tisch. Die Spannen decken sich mit der Praxis: Ein unsaniertes Haus der 1970er mit fälliger Heizung, Fenstern, Fassade, Bad und Elektrik landet typisch bei 60.000 bis 125.000 € — vor Förderung.</p>
 
       <h2>Typischer Sanierungsbedarf nach Baujahr</h2>
-      <table>
-      <thead>
-      <tr><th>Baujahr</th><th>Typische offene Posten (falls unsaniert)</th><th>Größenordnung EFH</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Baujahr</th><th role="columnheader">Typische offene Posten (falls unsaniert)</th><th role="columnheader">Größenordnung EFH</th></tr>
       </thead>
-      <tbody>
-      <tr><td>vor 1949</td><td>Substanzabhängig: Dach, Leitungen, Elektrik, Feuchtigkeit, teils Statik — große Streuung</td><td>800–1.500 €/m², im Einzelfall mehr</td></tr>
-      <tr><td>1950–1979</td><td>Heizung, Fenster, Dach, Elektrik, Dämmung fehlen meist komplett; Asbest möglich</td><td>60.000–125.000 €</td></tr>
-      <tr><td>1980–1999</td><td>Heizung fällig, Fenster/Bäder je nach Pflege, Dämmung dünn</td><td>25.000–50.000 €</td></tr>
-      <tr><td>2000–2015</td><td>Heizung am Lebensdauer-Ende, Bäder optisch, sonst meist solide</td><td>10.000–30.000 €</td></tr>
-      <tr><td>ab 2016</td><td>Kein struktureller Bedarf; laufende Instandhaltungsrücklage einplanen</td><td>Rücklage statt Sanierung</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell" data-label="Baujahr:">vor 1949</td><td role="cell" data-label="Offene Posten">Substanzabhängig: Dach, Leitungen, Elektrik, Feuchtigkeit, teils Statik — große Streuung</td><td role="cell" data-label="Kosten (EFH)">800–1.500 €/m², im Einzelfall mehr</td></tr>
+      <tr role="row"><td role="cell" data-label="Baujahr:">1950–1979</td><td role="cell" data-label="Offene Posten">Heizung, Fenster, Dach, Elektrik, Dämmung fehlen meist komplett; Asbest möglich</td><td role="cell" data-label="Kosten (EFH)">60.000–125.000 €</td></tr>
+      <tr role="row"><td role="cell" data-label="Baujahr:">1980–1999</td><td role="cell" data-label="Offene Posten">Heizung fällig, Fenster/Bäder je nach Pflege, Dämmung dünn</td><td role="cell" data-label="Kosten (EFH)">25.000–50.000 €</td></tr>
+      <tr role="row"><td role="cell" data-label="Baujahr:">2000–2015</td><td role="cell" data-label="Offene Posten">Heizung am Lebensdauer-Ende, Bäder optisch, sonst meist solide</td><td role="cell" data-label="Kosten (EFH)">10.000–30.000 €</td></tr>
+      <tr role="row"><td role="cell" data-label="Baujahr:">ab 2016</td><td role="cell" data-label="Offene Posten">Kein struktureller Bedarf; laufende Instandhaltungsrücklage einplanen</td><td role="cell" data-label="Kosten (EFH)">Rücklage statt Sanierung</td></tr>
       </tbody>
       </table>
       <p>Wie Sie das Baujahr eines Objekts systematisch einordnen und welche Modernisierungen wirklich zählen, vertieft <a href="/blog/baujahr-und-modernisierung">Baujahr und Modernisierung</a>. Bei Verdachtsfällen (Asbest, Feuchtigkeit, Risse) gehört vor den Kauf ein Profi — Kosten und Nutzen zeigt <a href="/blog/bausachverstaendiger-hauskauf-kosten">Bausachverständiger beim Hauskauf</a>.</p>

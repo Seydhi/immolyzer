@@ -5,23 +5,23 @@ export default function FristenImmobilienkauf() {
       <p>Hier stehen die zwölf wichtigsten Fristen, ungefähr in der Reihenfolge, in der sie auf Sie zukommen. Wie der Kauf insgesamt abläuft, zeigt der <a href="/blog/hauskauf-ablauf-leitfaden">Leitfaden zum Ablauf des Hauskaufs</a>.</p>
 
       <h2>Alle Fristen beim Hauskauf in einer Tabelle</h2>
-      <table>
-        <thead>
-          <tr><th>Was</th><th>Frist</th><th>Wer sie festlegt</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Was</th><th role="columnheader">Frist</th><th role="columnheader">Wer sie festlegt</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Darlehensvertrag widerrufen</td><td>14 Tage</td><td>Gesetz (§ 355 BGB)</td></tr>
-          <tr><td>Vertragsentwurf prüfen, Kauf vom Unternehmer</td><td>in der Regel 2 Wochen vor der Beurkundung</td><td>Gesetz (§ 17 Abs. 2a BeurkG)</td></tr>
-          <tr><td>Vertragsentwurf prüfen, Kauf von privat</td><td>keine feste Frist, 2 Wochen sind sinnvoll</td><td>Absprache mit dem Notar</td></tr>
-          <tr><td>Vorkaufsrecht der Gemeinde (nur Haus und Grundstück)</td><td>bis zu 3 Monate</td><td>Gesetz (§ 28 BauGB)</td></tr>
-          <tr><td>Kaufpreis zahlen</td><td>meist 10 bis 14 Tage nach der Fälligkeitsmitteilung</td><td>Kaufvertrag</td></tr>
-          <tr><td>Grunderwerbsteuer zahlen</td><td>1 Monat nach Bekanntgabe des Bescheids</td><td>Gesetz (§ 15 GrEStG)</td></tr>
-          <tr><td>Eigene Mietwohnung kündigen</td><td>knapp 3 Monate</td><td>Gesetz (§ 573c BGB)</td></tr>
-          <tr><td>Wohnsitz ummelden</td><td>2 Wochen nach dem Einzug</td><td>Gesetz (§ 17 BMG)</td></tr>
-          <tr><td>Gebäudeversicherung des Verkäufers kündigen</td><td>1 Monat nach dem Eigentumserwerb</td><td>Gesetz (§ 96 VVG)</td></tr>
-          <tr><td>Geschossdecke und Rohre dämmen</td><td>2 Jahre ab dem Eigentumsübergang</td><td>Gesetz (§§ 35 und 69 GModG)</td></tr>
-          <tr><td>Kauf wegen arglistiger Täuschung anfechten</td><td>1 Jahr ab der Entdeckung</td><td>Gesetz (§ 124 BGB)</td></tr>
-          <tr><td>Mängel am Gebäude geltend machen</td><td>5 Jahre ab der Übergabe, wenn die Haftung nicht ausgeschlossen ist</td><td>Gesetz (§ 438 BGB)</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Darlehensvertrag widerrufen</td><td role="cell" data-label="Frist">14 Tage</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 355 BGB)</td></tr>
+          <tr role="row"><td role="cell">Vertragsentwurf prüfen, Kauf vom Unternehmer</td><td role="cell" data-label="Frist">in der Regel 2 Wochen vor der Beurkundung</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 17 Abs. 2a BeurkG)</td></tr>
+          <tr role="row"><td role="cell">Vertragsentwurf prüfen, Kauf von privat</td><td role="cell" data-label="Frist">keine feste Frist, 2 Wochen sind sinnvoll</td><td role="cell" data-label="Wer sie festlegt">Absprache mit dem Notar</td></tr>
+          <tr role="row"><td role="cell">Vorkaufsrecht der Gemeinde (nur Haus und Grundstück)</td><td role="cell" data-label="Frist">bis zu 3 Monate</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 28 BauGB)</td></tr>
+          <tr role="row"><td role="cell">Kaufpreis zahlen</td><td role="cell" data-label="Frist">meist 10 bis 14 Tage nach der Fälligkeitsmitteilung</td><td role="cell" data-label="Wer sie festlegt">Kaufvertrag</td></tr>
+          <tr role="row"><td role="cell">Grunderwerbsteuer zahlen</td><td role="cell" data-label="Frist">1 Monat nach Bekanntgabe des Bescheids</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 15 GrEStG)</td></tr>
+          <tr role="row"><td role="cell">Eigene Mietwohnung kündigen</td><td role="cell" data-label="Frist">knapp 3 Monate</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 573c BGB)</td></tr>
+          <tr role="row"><td role="cell">Wohnsitz ummelden</td><td role="cell" data-label="Frist">2 Wochen nach dem Einzug</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 17 BMG)</td></tr>
+          <tr role="row"><td role="cell">Gebäudeversicherung des Verkäufers kündigen</td><td role="cell" data-label="Frist">1 Monat nach dem Eigentumserwerb</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 96 VVG)</td></tr>
+          <tr role="row"><td role="cell">Geschossdecke und Rohre dämmen</td><td role="cell" data-label="Frist">2 Jahre ab dem Eigentumsübergang</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§§ 35 und 69 GModG)</td></tr>
+          <tr role="row"><td role="cell">Kauf wegen arglistiger Täuschung anfechten</td><td role="cell" data-label="Frist">1 Jahr ab der Entdeckung</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 124 BGB)</td></tr>
+          <tr role="row"><td role="cell">Mängel am Gebäude geltend machen</td><td role="cell" data-label="Frist">5 Jahre ab der Übergabe, wenn die Haftung nicht ausgeschlossen ist</td><td role="cell" data-label="Wer sie festlegt">Gesetz (§ 438 BGB)</td></tr>
         </tbody>
       </table>
 

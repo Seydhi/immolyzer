@@ -20,7 +20,7 @@ export default function HausUeberteuertErkennen() {
       <p>Ein unsanierter Altbau zum Neubaupreis ist der Klassiker des überteuerten Angebots. Faustregeln: Ein unsaniertes Haus der 1960er bis 1970er sollte 20 bis 35 Prozent unter Neubauniveau liegen, eines der 1980er bis 1990er 10 bis 25 Prozent. Rechnen Sie den absehbaren Sanierungsstau (Heizung 15.000–30.000 €, Dach 15.000–30.000 €, Fenster 10.000–25.000 €, Elektrik 8.000–15.000 €) auf den Kaufpreis drauf — erst diese Gesamtinvestition ist vergleichbar.</p>
 
       <h3>5. Die Energieklasse als Preisspiegel</h3>
-      <p>Der Markt preist Energieeffizienz messbar ein: Objekte der Klassen A+/A erzielen im Schnitt rund 650 €/m² mehr als D/E, Klasse-H-Häuser liegen etwa 14 Prozent unter dem Durchschnitt. Ein Klasse-F-Haus, das preislich wie ein Klasse-B-Haus auftritt, ist überteuert — die Sanierungskosten von 30.000 bis 80.000 € stecken sonst doppelt in Ihrer Rechnung.</p>
+      <p>Der Markt preist Energieeffizienz messbar ein: Häuser der Klasse B werden laut <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a> im Schnitt 4 Prozent teurer angeboten als vergleichbare Häuser der Klasse D, Häuser der Klasse F 7 Prozent und der Klasse H 17 Prozent günstiger. Ein Klasse-F-Haus, das preislich wie ein Klasse-B-Haus auftritt, ist überteuert — die Sanierungskosten von 30.000 bis 80.000 € stecken sonst doppelt in Ihrer Rechnung.</p>
 
       <h3>6. Standdauer und Preishistorie</h3>
       <p>Der Markt hat bereits abgestimmt: Steht ein Objekt über 3 Monate online, findet es zum aufgerufenen Preis keinen Käufer — über 6 Monate ist es fast sicher überteuert (oder hat verdeckte Probleme). Preissenkungen in der Historie bestätigen die Diagnose. Fragen Sie den Makler direkt nach Standdauer und Preisänderungen; die Antwort gehört zu Ihren stärksten Verhandlungsargumenten.</p>
@@ -54,7 +54,7 @@ export default function HausUeberteuertErkennen() {
 
       <h2>Fazit</h2>
       <p>Überteuert ist kein Gefühl, sondern ein Messergebnis: zu teuer im Vergleich, zu teuer für den Zustand, zu teuer im Verhältnis zur Miete, zu lange am Markt. Wer die sieben Punkte durchgeht, erkennt überhöhte Preise vor der Besichtigung — und verhandelt danach mit Zahlen statt Hoffnung.</p>
-      <p><strong>ImmoPrüf</strong> nimmt Ihnen genau diese Prüfung ab: Preisbewertung mit regionalen Vergleichswerten und Quellenangaben, Kaufpreisfaktor, Zustands- und Energiehinweise, vollständige Nebenkosten und Verhandlungsansätze — aus dem Exposé-Link oder PDF in wenigen Minuten. <a href="/expose-pruefen-lassen">Jetzt Exposé prüfen lassen</a>.</p>
+      <p><strong>ImmoPrüf</strong> nimmt Ihnen genau diese Prüfung ab: Preisbewertung mit regionalen Vergleichswerten und Quellenangaben, Kaufpreisfaktor, Zustands- und Energiehinweise, vollständige Nebenkosten und Verhandlungsansätze — aus dem Exposé-Link oder PDF, meist innerhalb von 30 Minuten. <a href="/expose-pruefen-lassen">Jetzt Exposé prüfen lassen</a>.</p>
     </>
   )
 }

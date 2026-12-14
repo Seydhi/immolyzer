@@ -135,30 +135,30 @@ export default function ImmobilienVergleichen() {
       <p>
         Auch eine vergleichbare Kennzahl führt in die Irre, wenn Sie nur auf sie schauen. Das passiert vor allem bei diesen fünf Werten:
       </p>
-      <table>
-        <thead>
-          <tr><th>Kennzahl</th><th>Warum sie täuscht</th><th>Stattdessen prüfen</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Kennzahl</th><th role="columnheader">Warum sie täuscht</th><th role="columnheader">Stattdessen prüfen</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Niedriger Quadratmeterpreis</td><td>Dahinter stecken oft Sanierungsstau, eine schlechte Energieklasse oder eine laute Lage.</td><td>Kennzahl 2: Gesamtinvestition pro Quadratmeter</td></tr>
-          <tr><td>Junges Baujahr</td><td>Auch in einem Haus von 2005 kann die erste Heizung fällig sein. Sie hält meist 15 bis 25 Jahre, eine Flachdachabdichtung 20 bis 30 Jahre.</td><td>Kennzahl 5: Was wurde wann zuletzt erneuert?</td></tr>
-          <tr><td>Gute Energieklasse</td><td>Die Klasse misst Energie, nicht Kosten. Strom kostet je kWh rund dreimal so viel wie Gas (<a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_345_61243.html" target="_blank" rel="noopener noreferrer">Destatis, 1. Halbjahr 2026</a>). Klasse B mit Stromheizung kann deshalb teurer sein als Klasse C mit Gas.</td><td>Energieträger, Ausweistyp und Heizkosten des letzten Jahres</td></tr>
-          <tr><td>Niedriger Kaufpreis</td><td>50.000 € Preisvorteil sind bei 300 € höheren Kosten im Monat nach rund 14 Jahren aufgebraucht.</td><td>Kennzahl 3: monatliche Gesamtbelastung</td></tr>
-          <tr><td>Große Wohnfläche</td><td>Flure zählen voll mit. Von 95 m² mit 20 m² Flur bleiben 75 m² für die Räume.</td><td><a href="/blog/grundriss-richtig-lesen">Grundriss</a> und Stellflächen</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Niedriger Quadratmeterpreis</td><td role="cell" data-label="Warum sie täuscht">Dahinter stecken oft Sanierungsstau, eine schlechte Energieklasse oder eine laute Lage.</td><td role="cell" data-label="Stattdessen prüfen">Kennzahl 2: Gesamtinvestition pro Quadratmeter</td></tr>
+          <tr role="row"><td role="cell">Junges Baujahr</td><td role="cell" data-label="Warum sie täuscht">Auch in einem Haus von 2005 kann die erste Heizung fällig sein. Sie hält meist 15 bis 25 Jahre, eine Flachdachabdichtung 20 bis 30 Jahre.</td><td role="cell" data-label="Stattdessen prüfen">Kennzahl 5: Was wurde wann zuletzt erneuert?</td></tr>
+          <tr role="row"><td role="cell">Gute Energieklasse</td><td role="cell" data-label="Warum sie täuscht">Die Klasse misst Energie, nicht Kosten. Strom kostet je kWh rund dreimal so viel wie Gas (<a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_345_61243.html" target="_blank" rel="noopener noreferrer">Destatis, 1. Halbjahr 2026</a>). Klasse B mit Stromheizung kann deshalb teurer sein als Klasse C mit Gas.</td><td role="cell" data-label="Stattdessen prüfen">Energieträger, Ausweistyp und Heizkosten des letzten Jahres</td></tr>
+          <tr role="row"><td role="cell">Niedriger Kaufpreis</td><td role="cell" data-label="Warum sie täuscht">50.000 € Preisvorteil sind bei 300 € höheren Kosten im Monat nach rund 14 Jahren aufgebraucht.</td><td role="cell" data-label="Stattdessen prüfen">Kennzahl 3: monatliche Gesamtbelastung</td></tr>
+          <tr role="row"><td role="cell">Große Wohnfläche</td><td role="cell" data-label="Warum sie täuscht">Flure zählen voll mit. Von 95 m² mit 20 m² Flur bleiben 75 m² für die Räume.</td><td role="cell" data-label="Stattdessen prüfen"><a href="/blog/grundriss-richtig-lesen">Grundriss</a> und Stellflächen</td></tr>
         </tbody>
       </table>
 
       <h3>Rechenbeispiel zum Quadratmeterpreis</h3>
-      <table>
-        <thead>
-          <tr><th></th><th>Objekt A</th><th>Objekt B</th><th>Abstand</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader"></th><th role="columnheader">Objekt A</th><th role="columnheader">Objekt B</th><th role="columnheader">Abstand</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Kaufpreis und Wohnfläche</td><td>224.000 €, 80 m²</td><td>290.000 €, 82 m²</td><td></td></tr>
-          <tr><td>€/m² Kaufpreis</td><td>2.800 €</td><td>3.537 €</td><td>737 €</td></tr>
-          <tr><td>Nebenkosten (9 %)</td><td>20.160 €</td><td>26.100 €</td><td></td></tr>
-          <tr><td>Sanierungsbedarf</td><td>55.000 €</td><td>5.000 €</td><td></td></tr>
-          <tr><td><strong>€/m² Gesamt</strong></td><td><strong>3.740 €</strong></td><td><strong>3.916 €</strong></td><td><strong>176 €</strong></td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Kaufpreis und Wohnfläche</td><td role="cell" data-label="Objekt A">224.000 €, 80 m²</td><td role="cell" data-label="Objekt B">290.000 €, 82 m²</td><td role="cell" data-label="Abstand"></td></tr>
+          <tr role="row"><td role="cell">€/m² Kaufpreis</td><td role="cell" data-label="Objekt A">2.800 €</td><td role="cell" data-label="Objekt B">3.537 €</td><td role="cell" data-label="Abstand">737 €</td></tr>
+          <tr role="row"><td role="cell">Nebenkosten (9 %)</td><td role="cell" data-label="Objekt A">20.160 €</td><td role="cell" data-label="Objekt B">26.100 €</td><td role="cell" data-label="Abstand"></td></tr>
+          <tr role="row"><td role="cell">Sanierungsbedarf</td><td role="cell" data-label="Objekt A">55.000 €</td><td role="cell" data-label="Objekt B">5.000 €</td><td role="cell" data-label="Abstand"></td></tr>
+          <tr role="row"><td role="cell"><strong>€/m² Gesamt</strong></td><td role="cell" data-label="Objekt A"><strong>3.740 €</strong></td><td role="cell" data-label="Objekt B"><strong>3.916 €</strong></td><td role="cell" data-label="Abstand"><strong>176 €</strong></td></tr>
         </tbody>
       </table>
       <p>

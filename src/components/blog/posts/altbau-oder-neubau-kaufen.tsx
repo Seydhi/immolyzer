@@ -1,30 +1,30 @@
 export default function AltbauOderNeubauKaufen() {
   return (
     <>
-      <p>Wer eine Immobilie kaufen will, steht früher oder später vor der Grundsatzfrage: charmanter Altbau mit Sanierungsbedarf oder schlüsselfertiger Neubau mit Aufpreis? Auf den ersten Blick spricht der Kaufpreis für den Bestand — ein Neubau kostet je nach Region etwa 20 bis 40 % mehr pro Quadratmeter als ein vergleichbares Bestandsobjekt. Doch dieser Vergleich greift zu kurz.</p>
+      <p>Wer eine Immobilie kaufen will, steht früher oder später vor der Grundsatzfrage: charmanter Altbau mit Sanierungsbedarf oder schlüsselfertiger Neubau mit Aufpreis? Auf den ersten Blick spricht der Kaufpreis für den Bestand — ein neues Haus kostet im Bundesschnitt rund 35 % mehr pro Quadratmeter als ein Haus aus dem Bestand. Doch dieser Vergleich greift zu kurz.</p>
       <p>Beim Altbau kommen häufig Sanierungskosten in fünf- bis sechsstelliger Höhe hinzu, dazu gesetzliche Nachrüstpflichten und höhere Energiekosten. Beim Neubau wiederum lauern Fertigstellungsrisiken und Zusatzkosten, die im Prospekt nicht auftauchen. Dieser Artikel vergleicht beide Optionen ehrlich — mit konkreten Zahlen zu Kosten, Risiken und Förderung, damit Sie am Ende rechnen können statt raten.</p>
       
       <h2>Der Kaufpreis: Wie groß ist der Unterschied wirklich?</h2>
-      <p>Neubauten kosten je nach Region rund 20 bis 40 % mehr pro Quadratmeter als vergleichbare Bestandsimmobilien. Bei einem Haus mit 120 m², das im Bestand 3.500 €/m² kostet, bedeutet das: Der Neubau liegt zwischen etwa 4.200 und 4.900 €/m² — ein Unterschied von 84.000 bis 168.000 € auf den Gesamtpreis.</p>
-      <p>Innerhalb des Bestands differenziert der Markt inzwischen stark nach Energiequalität. Sanierte Objekte der Energieklassen A+ oder A erzielen im Schnitt rund 650 €/m² Aufschlag gegenüber den Klassen D oder E. Häuser der schlechtesten Klasse H werden dagegen etwa 14 % unter dem Durchschnitt gehandelt. Der vermeintlich günstige unsanierte Altbau ist also nicht zufällig günstig — der Markt preist den Sanierungsstau bereits ein. Was die Energieklasse im Inserat konkret aussagt, erklärt unser Beitrag zum <a href="/blog/energieausweis-expose">Energieausweis im Exposé</a>.</p>
+      <p>Im dritten Quartal 2026 wurden neue Häuser im Bundesschnitt für 3.975 €/m² angeboten, Häuser aus dem Bestand für 2.955 €/m². Das zeigt das <a href="https://www.immobilienscout24.de/unternehmen/news-medien/news/default-title/kaufmarkt-bleibt-preisstabil-hoehere-zinsen-daempfen-nachfrage/" target="_blank" rel="noopener noreferrer">WohnBarometer von ImmoScout24</a>. Der Neubau kostet also rund 35 % mehr. Bei 120 m² macht das gut 122.000 € aus. Bei Wohnungen ist der Abstand noch größer: 4.196 €/m² im Neubau gegenüber 2.653 €/m² im Bestand, das sind rund 58 % mehr.</p>
+      <p>Innerhalb des Bestands unterscheidet der Markt inzwischen stark nach Energiequalität. Häuser der Klasse A+ werden laut <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a> im Schnitt 15 % teurer angeboten als vergleichbare Häuser der Klasse D, Häuser der Klasse H 17 % günstiger. Der vermeintlich günstige unsanierte Altbau ist also nicht zufällig günstig — der Markt preist den Sanierungsstau bereits ein. Was die Energieklasse im Inserat konkret aussagt, erklärt unser Beitrag zum <a href="/blog/energieausweis-expose">Energieausweis im Exposé</a>.</p>
       <p>Bei den Kaufnebenkosten gibt es dagegen kaum Unterschiede: Die Grunderwerbsteuer liegt je nach Bundesland zwischen 3,5 und 6,5 % (alle Sätze in unserer <a href="/blog/grunderwerbsteuer-2026-bundeslaender">Übersicht zur Grunderwerbsteuer 2026</a>), Notar und Grundbuch kosten zusammen rund 2 % — bei Alt- wie Neubau. Ein Pluspunkt des Neubaus: Beim Kauf direkt vom Bauträger entfällt häufig die Maklerprovision.</p>
       
       <h2>Altbau und Neubau im direkten Vergleich</h2>
       <p>Die folgende Tabelle fasst die wichtigsten Unterschiede zusammen — als Tendenz, nicht als Garantie für den Einzelfall:</p>
-      <table>
-      <thead>
-      <tr><th>Kriterium</th><th>Altbau (Bestand)</th><th>Neubau</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Kriterium</th><th role="columnheader">Altbau (Bestand)</th><th role="columnheader">Neubau</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Kaufpreis pro m²</td><td>Basisniveau, je nach Energieklasse</td><td>ca. 20–40 % höher</td></tr>
-      <tr><td>Energiekosten</td><td>je nach Klasse deutlich höher</td><td>niedrig</td></tr>
-      <tr><td>Sanierungsbedarf</td><td>oft kurzfristig, teils gesetzlich verpflichtend</td><td>in der Regel keiner für 15–20 Jahre</td></tr>
-      <tr><td>Gewährleistung</td><td>im Vertrag meist ausgeschlossen</td><td>5 Jahre beim Bauträger</td></tr>
-      <tr><td>Förderung</td><td>BEG-Zuschüsse, 30 bis 80 % beim Heizungstausch</td><td>zinsgünstige KfW-Kredite (z. B. 297/298)</td></tr>
-      <tr><td>Maklerprovision</td><td>häufig fällig</td><td>vom Bauträger oft provisionsfrei</td></tr>
-      <tr><td>Verfügbarkeit</td><td>sofort nach Übergabe</td><td>Wartezeit, Fertigstellungsrisiko</td></tr>
-      <tr><td>AfA bei Vermietung</td><td>2 % linear</td><td>3 % linear (Fertigstellung ab 2023)</td></tr>
-      <tr><td>Kaufnebenkosten</td><td>Grunderwerbsteuer 3,5–6,5 %, Notar ca. 2 %</td><td>identisch, aber oft ohne Provision</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Kaufpreis pro m²</td><td role="cell" data-label="Altbau (Bestand)">Basisniveau, je nach Energieklasse</td><td role="cell" data-label="Neubau">bei Häusern im Schnitt rund 35 % höher</td></tr>
+      <tr role="row"><td role="cell">Energiekosten</td><td role="cell" data-label="Altbau (Bestand)">je nach Klasse deutlich höher</td><td role="cell" data-label="Neubau">niedrig</td></tr>
+      <tr role="row"><td role="cell">Sanierungsbedarf</td><td role="cell" data-label="Altbau (Bestand)">oft kurzfristig, teils gesetzlich verpflichtend</td><td role="cell" data-label="Neubau">in der Regel keiner für 15–20 Jahre</td></tr>
+      <tr role="row"><td role="cell">Gewährleistung</td><td role="cell" data-label="Altbau (Bestand)">im Vertrag meist ausgeschlossen</td><td role="cell" data-label="Neubau">5 Jahre beim Bauträger</td></tr>
+      <tr role="row"><td role="cell">Förderung</td><td role="cell" data-label="Altbau (Bestand)">BEG-Zuschüsse, 30 bis 80 % beim Heizungstausch</td><td role="cell" data-label="Neubau">zinsgünstige KfW-Kredite (z. B. 297/298)</td></tr>
+      <tr role="row"><td role="cell">Maklerprovision</td><td role="cell" data-label="Altbau (Bestand)">häufig fällig</td><td role="cell" data-label="Neubau">vom Bauträger oft provisionsfrei</td></tr>
+      <tr role="row"><td role="cell">Verfügbarkeit</td><td role="cell" data-label="Altbau (Bestand)">sofort nach Übergabe</td><td role="cell" data-label="Neubau">Wartezeit, Fertigstellungsrisiko</td></tr>
+      <tr role="row"><td role="cell">AfA bei Vermietung</td><td role="cell" data-label="Altbau (Bestand)">2 % linear</td><td role="cell" data-label="Neubau">3 % linear (Fertigstellung ab 2023)</td></tr>
+      <tr role="row"><td role="cell">Kaufnebenkosten</td><td role="cell" data-label="Altbau (Bestand)">Grunderwerbsteuer 3,5–6,5 %, Notar ca. 2 %</td><td role="cell" data-label="Neubau">identisch, aber oft ohne Provision</td></tr>
       </tbody>
       </table>
       <p>Entscheidend ist nicht, welche Spalte mehr Häkchen sammelt, sondern was die Punkte in Euro bedeuten — und das hängt beim Altbau vor allem vom Baujahr ab.</p>

@@ -19,18 +19,18 @@ export default function EinfamilienhausKaufenExpose() {
       </p>
 
       <h3>Was Sie prüfen müssen</h3>
-      <table>
-        <thead>
-          <tr><th>Faktor</th><th>Warum wichtig</th><th>Wo prüfen</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Faktor</th><th role="columnheader">Warum wichtig</th><th role="columnheader">Wo prüfen</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Bodenrichtwert</strong></td><td>Grundstückswert = Fläche × BRW. Zeigt ob der Kaufpreis zur Lage passt.</td><td>BORIS-Portal des Bundeslandes</td></tr>
-          <tr><td><strong>Grundstückszuschnitt</strong></td><td>Rechteckig und eben = ideal. Hanglage oder Keilform mindert Nutzbarkeit.</td><td>Flurkarte, Google Maps</td></tr>
-          <tr><td><strong>Ausrichtung</strong></td><td>Südgarten = Aufschlag. Nordgarten = Abschlag. Für Solaranlage relevant.</td><td>Google Maps, Kompass</td></tr>
-          <tr><td><strong>Bebauungsplan</strong></td><td>Was darf gebaut/verändert werden? Nachverdichtung möglich?</td><td>Gemeinde-Website oder Rathaus</td></tr>
-          <tr><td><strong>Erschließung</strong></td><td>Voll erschlossen? Sonst drohen Nachforderungen bis 30.000 €.</td><td>Tiefbauamt der Gemeinde</td></tr>
-          <tr><td><strong>Baulasten</strong></td><td>Abstandsflächen, Zufahrtsrechte. Können Umbaupläne verhindern.</td><td>Baulastenverzeichnis beim Bauamt</td></tr>
-          <tr><td><strong>Altlasten</strong></td><td>Ehemalige Tankstelle, Werkstatt, Industrie. Sanierungspflicht geht auf Käufer über.</td><td>Altlastenkataster der Gemeinde</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Bodenrichtwert</strong></td><td role="cell" data-label="Warum wichtig">Grundstückswert = Fläche × BRW. Zeigt ob der Kaufpreis zur Lage passt.</td><td role="cell" data-label="Wo prüfen">BORIS-Portal des Bundeslandes</td></tr>
+          <tr role="row"><td role="cell"><strong>Grundstückszuschnitt</strong></td><td role="cell" data-label="Warum wichtig">Rechteckig und eben = ideal. Hanglage oder Keilform mindert Nutzbarkeit.</td><td role="cell" data-label="Wo prüfen">Flurkarte, Google Maps</td></tr>
+          <tr role="row"><td role="cell"><strong>Ausrichtung</strong></td><td role="cell" data-label="Warum wichtig">Südgarten = Aufschlag. Nordgarten = Abschlag. Für Solaranlage relevant.</td><td role="cell" data-label="Wo prüfen">Google Maps, Kompass</td></tr>
+          <tr role="row"><td role="cell"><strong>Bebauungsplan</strong></td><td role="cell" data-label="Warum wichtig">Was darf gebaut/verändert werden? Nachverdichtung möglich?</td><td role="cell" data-label="Wo prüfen">Gemeinde-Website oder Rathaus</td></tr>
+          <tr role="row"><td role="cell"><strong>Erschließung</strong></td><td role="cell" data-label="Warum wichtig">Voll erschlossen? Sonst drohen Nachforderungen bis 30.000 €.</td><td role="cell" data-label="Wo prüfen">Tiefbauamt der Gemeinde</td></tr>
+          <tr role="row"><td role="cell"><strong>Baulasten</strong></td><td role="cell" data-label="Warum wichtig">Abstandsflächen, Zufahrtsrechte. Können Umbaupläne verhindern.</td><td role="cell" data-label="Wo prüfen">Baulastenverzeichnis beim Bauamt</td></tr>
+          <tr role="row"><td role="cell"><strong>Altlasten</strong></td><td role="cell" data-label="Warum wichtig">Ehemalige Tankstelle, Werkstatt, Industrie. Sanierungspflicht geht auf Käufer über.</td><td role="cell" data-label="Wo prüfen">Altlastenkataster der Gemeinde</td></tr>
         </tbody>
       </table>
       <p>
@@ -48,14 +48,14 @@ export default function EinfamilienhausKaufenExpose() {
       </p>
 
       <h3>Was Sie wissen müssen</h3>
-      <table>
-        <thead>
-          <tr><th>Dachtyp</th><th>Lebensdauer</th><th>Sanierungskosten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Dachtyp</th><th role="columnheader">Lebensdauer</th><th role="columnheader">Sanierungskosten</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Steildach (Ziegel/Betondachstein)</td><td>40–60 Jahre</td><td>15.000–30.000 €</td></tr>
-          <tr><td>Steildach (Schiefer)</td><td>80–100 Jahre</td><td>25.000–50.000 €</td></tr>
-          <tr><td>Flachdach</td><td>20–30 Jahre</td><td>10.000–20.000 €</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Steildach (Ziegel/Betondachstein)</td><td role="cell" data-label="Lebensdauer">40–60 Jahre</td><td role="cell" data-label="Sanierungskosten">15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Steildach (Schiefer)</td><td role="cell" data-label="Lebensdauer">80–100 Jahre</td><td role="cell" data-label="Sanierungskosten">25.000–50.000 €</td></tr>
+          <tr role="row"><td role="cell">Flachdach</td><td role="cell" data-label="Lebensdauer">20–30 Jahre</td><td role="cell" data-label="Sanierungskosten">10.000–20.000 €</td></tr>
         </tbody>
       </table>
       <p>
@@ -84,16 +84,16 @@ export default function EinfamilienhausKaufenExpose() {
       </p>
 
       <h3>Die Fakten</h3>
-      <table>
-        <thead>
-          <tr><th>Heizungstyp</th><th>Lebensdauer</th><th>Tauschkosten</th><th>Rechtslage</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Heizungstyp</th><th role="columnheader">Lebensdauer</th><th role="columnheader">Tauschkosten</th><th role="columnheader">Rechtslage</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Gas-Niedertemperatur</td><td>15–25 Jahre</td><td>8.000–15.000 €</td><td>Keine Tauschpflicht mehr</td></tr>
-          <tr><td>Gas-Brennwert</td><td>15–25 Jahre</td><td>8.000–12.000 €</td><td>Keine Tauschpflicht</td></tr>
-          <tr><td>Ölheizung</td><td>15–25 Jahre</td><td>10.000–18.000 € (Öltank-Entsorgung extra)</td><td>Keine Tauschpflicht mehr</td></tr>
-          <tr><td>Wärmepumpe</td><td>15–20 Jahre</td><td>18.000–35.000 €</td><td>Erneuerbar, keine Auflagen</td></tr>
-          <tr><td>Pellet-/Holzheizung</td><td>15–20 Jahre</td><td>12.000–25.000 €</td><td>Erneuerbar, keine Auflagen</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Gas-Niedertemperatur</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Tauschkosten">8.000–15.000 €</td><td role="cell" data-label="Rechtslage">Keine Tauschpflicht mehr</td></tr>
+          <tr role="row"><td role="cell">Gas-Brennwert</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Tauschkosten">8.000–12.000 €</td><td role="cell" data-label="Rechtslage">Keine Tauschpflicht</td></tr>
+          <tr role="row"><td role="cell">Ölheizung</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Tauschkosten">10.000–18.000 € (Öltank-Entsorgung extra)</td><td role="cell" data-label="Rechtslage">Keine Tauschpflicht mehr</td></tr>
+          <tr role="row"><td role="cell">Wärmepumpe</td><td role="cell" data-label="Lebensdauer">15–20 Jahre</td><td role="cell" data-label="Tauschkosten">18.000–35.000 €</td><td role="cell" data-label="Rechtslage">Erneuerbar, keine Auflagen</td></tr>
+          <tr role="row"><td role="cell">Pellet-/Holzheizung</td><td role="cell" data-label="Lebensdauer">15–20 Jahre</td><td role="cell" data-label="Tauschkosten">20.000–30.000 €</td><td role="cell" data-label="Rechtslage">Erneuerbar, keine Auflagen</td></tr>
         </tbody>
       </table>
       <p>
@@ -204,25 +204,25 @@ export default function EinfamilienhausKaufenExpose() {
       </p>
 
       <h2>Checkliste: EFH-Exposé prüfen</h2>
-      <table>
-        <thead>
-          <tr><th>Prüfpunkt</th><th>Im Exposé?</th><th>Anfordern?</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Prüfpunkt</th><th role="columnheader">Im Exposé?</th><th role="columnheader">Anfordern?</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Kaufpreis + €/m²</td><td>Ja</td><td>—</td></tr>
-          <tr><td>Grundstücksgröße + Bodenrichtwert</td><td>Größe ja, BRW selten</td><td>BORIS-Portal selbst prüfen</td></tr>
-          <tr><td>Baujahr + Sanierungshistorie</td><td>Baujahr ja, Sanierung selten</td><td>Liste aller Maßnahmen mit Jahreszahl</td></tr>
-          <tr><td>Energieausweis</td><td>Pflichtangaben ja</td><td>Vollständiges Dokument</td></tr>
-          <tr><td>Dach: Alter, Zustand, Dämmung</td><td>Selten</td><td>Beim Verkäufer nachfragen</td></tr>
-          <tr><td>Heizung: Typ, Alter, Wartung</td><td>Typ oft, Alter selten</td><td>Schornsteinfegerprotokoll</td></tr>
-          <tr><td>Fenster: Verglasung, Alter</td><td>Selten</td><td>Bei Besichtigung prüfen</td></tr>
-          <tr><td>Keller: Zustand, Feuchtigkeit</td><td>Selten</td><td>Fotos + bei Besichtigung prüfen</td></tr>
-          <tr><td>Elektrik: Alter, FI-Schutz</td><td>Nie</td><td>Bei Besichtigung Sicherungskasten prüfen</td></tr>
-          <tr><td>Grundbuchauszug</td><td>Nie</td><td>Vor dem Kauf anfordern</td></tr>
-          <tr><td>Baulastenverzeichnis</td><td>Nie</td><td>Beim Bauamt anfordern</td></tr>
-          <tr><td>Bebauungsplan</td><td>Selten</td><td>Gemeinde-Website prüfen</td></tr>
-          <tr><td>Erschließungsstatus</td><td>Nie</td><td>Beim Tiefbauamt anfragen</td></tr>
-          <tr><td>Altlastenauskunft</td><td>Nie</td><td>Bei Verdacht beim Umweltamt anfragen</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Kaufpreis + €/m²</td><td role="cell" data-label="Im Exposé?">Ja</td><td role="cell" data-label="Anfordern?">—</td></tr>
+          <tr role="row"><td role="cell">Grundstücksgröße + Bodenrichtwert</td><td role="cell" data-label="Im Exposé?">Größe ja, BRW selten</td><td role="cell" data-label="Anfordern?">BORIS-Portal selbst prüfen</td></tr>
+          <tr role="row"><td role="cell">Baujahr + Sanierungshistorie</td><td role="cell" data-label="Im Exposé?">Baujahr ja, Sanierung selten</td><td role="cell" data-label="Anfordern?">Liste aller Maßnahmen mit Jahreszahl</td></tr>
+          <tr role="row"><td role="cell">Energieausweis</td><td role="cell" data-label="Im Exposé?">Pflichtangaben ja</td><td role="cell" data-label="Anfordern?">Vollständiges Dokument</td></tr>
+          <tr role="row"><td role="cell">Dach: Alter, Zustand, Dämmung</td><td role="cell" data-label="Im Exposé?">Selten</td><td role="cell" data-label="Anfordern?">Beim Verkäufer nachfragen</td></tr>
+          <tr role="row"><td role="cell">Heizung: Typ, Alter, Wartung</td><td role="cell" data-label="Im Exposé?">Typ oft, Alter selten</td><td role="cell" data-label="Anfordern?">Schornsteinfegerprotokoll</td></tr>
+          <tr role="row"><td role="cell">Fenster: Verglasung, Alter</td><td role="cell" data-label="Im Exposé?">Selten</td><td role="cell" data-label="Anfordern?">Bei Besichtigung prüfen</td></tr>
+          <tr role="row"><td role="cell">Keller: Zustand, Feuchtigkeit</td><td role="cell" data-label="Im Exposé?">Selten</td><td role="cell" data-label="Anfordern?">Fotos + bei Besichtigung prüfen</td></tr>
+          <tr role="row"><td role="cell">Elektrik: Alter, FI-Schutz</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Anfordern?">Bei Besichtigung Sicherungskasten prüfen</td></tr>
+          <tr role="row"><td role="cell">Grundbuchauszug</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Anfordern?">Vor dem Kauf anfordern</td></tr>
+          <tr role="row"><td role="cell">Baulastenverzeichnis</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Anfordern?">Beim Bauamt anfordern</td></tr>
+          <tr role="row"><td role="cell">Bebauungsplan</td><td role="cell" data-label="Im Exposé?">Selten</td><td role="cell" data-label="Anfordern?">Gemeinde-Website prüfen</td></tr>
+          <tr role="row"><td role="cell">Erschließungsstatus</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Anfordern?">Beim Tiefbauamt anfragen</td></tr>
+          <tr role="row"><td role="cell">Altlastenauskunft</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Anfordern?">Bei Verdacht beim Umweltamt anfragen</td></tr>
         </tbody>
       </table>
 

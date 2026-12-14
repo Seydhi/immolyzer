@@ -5,16 +5,16 @@ export default function WohnungKaufenVermietenKapitalanlage() {
       <p>Dieser Artikel zeigt Ihnen, welche Kennzahlen Sie für eine vermietete Eigentumswohnung verstehen sollten, wie sich Steuern und laufende Kosten auf den Cashflow auswirken und welche Risiken Sie vor dem Kauf realistisch einplanen müssen. Die Beispielrechnungen sind bewusst einfach gehalten, damit Sie das Prinzip auf eigene Objekte übertragen können. Dies ist keine Anlageberatung.</p>
       <h2>Bruttomietrendite, Nettomietrendite und Kaufpreisfaktor</h2>
       <p>Drei Kennzahlen ordnen ein Angebot schnell ein. Die <strong>Bruttomietrendite</strong> setzt die Jahreskaltmiete ins Verhältnis zum Kaufpreis. Bei einer Wohnung für 300.000 € mit 1.000 € Kaltmiete pro Monat sind das 12.000 € im Jahr, also eine Bruttomietrendite von 4,0 %.</p>
-      <p>Die <strong>Nettomietrendite</strong> ist aussagekräftiger, weil sie zusätzlich die Kaufnebenkosten und die nicht-umlagefähigen Bewirtschaftungskosten berücksichtigt. Kommen im Beispiel rund 30.000 € Kaufnebenkosten hinzu und bleiben nach Abzug nicht-umlagefähiger Kosten etwa 10.500 € Nettomiete im Jahr, sinkt die Rendite auf rund 3,2 % bezogen auf den Gesamtaufwand von 330.000 €.</p>
+      <p>Die <strong>Nettomietrendite</strong> ist aussagekräftiger, weil sie zusätzlich die Kaufnebenkosten und die nicht-umlagefähigen Bewirtschaftungskosten berücksichtigt. Kommen im Beispiel rund 30.000 € Kaufnebenkosten hinzu und gehen 22 % der Kaltmiete für nicht-umlagefähige Kosten ab, bleiben 9.360 € Nettomiete im Jahr. Bezogen auf den Gesamtaufwand von 330.000 € sinkt die Rendite auf rund 2,8 %.</p>
       <p>Der <strong>Kaufpreisfaktor</strong> (Kaufpreis geteilt durch Jahreskaltmiete) ordnet das Preisniveau ein. Im Beispiel ergibt 300.000 € geteilt durch 12.000 € einen Faktor von 25. Wie Sie diese Werte einordnen, vertieft der Beitrag zum <a href="/blog/kaufpreisfaktor-mietrendite">Kaufpreisfaktor und zur Mietrendite</a>.</p>
-      <table>
-      <thead>
-      <tr><th>Kennzahl</th><th>Formel</th><th>Beispiel (300.000 € Kaufpreis)</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Kennzahl</th><th role="columnheader">Formel</th><th role="columnheader">Beispiel (300.000 € Kaufpreis)</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Bruttomietrendite</td><td>Jahreskaltmiete geteilt durch Kaufpreis</td><td>12.000 € / 300.000 € = 4,0 %</td></tr>
-      <tr><td>Nettomietrendite</td><td>Nettomiete geteilt durch Gesamtaufwand</td><td>ca. 3,2 %</td></tr>
-      <tr><td>Kaufpreisfaktor</td><td>Kaufpreis geteilt durch Jahreskaltmiete</td><td>300.000 € / 12.000 € = 25</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Bruttomietrendite</td><td role="cell" data-label="Formel">Jahreskaltmiete geteilt durch Kaufpreis</td><td role="cell" data-label="Bei 300.000 €">12.000 € / 300.000 € = 4,0 %</td></tr>
+      <tr role="row"><td role="cell">Nettomietrendite</td><td role="cell" data-label="Formel">Nettomiete geteilt durch Gesamtaufwand</td><td role="cell" data-label="Bei 300.000 €">9.360 € / 330.000 € = rund 2,8 %</td></tr>
+      <tr role="row"><td role="cell">Kaufpreisfaktor</td><td role="cell" data-label="Formel">Kaufpreis geteilt durch Jahreskaltmiete</td><td role="cell" data-label="Bei 300.000 €">300.000 € / 12.000 € = 25</td></tr>
       </tbody>
       </table>
       <h2>Die realistische Mietannahme entscheidet</h2>
@@ -28,7 +28,7 @@ export default function WohnungKaufenVermietenKapitalanlage() {
       <p>Konkret bedeutet das für die Praxis: Die steuerliche Behandlung kann den Unterschied zwischen einer rechnerisch knappen und einer auskömmlichen Anlage ausmachen. Werden viele Kosten absetzbar gestellt und der Gebäudeanteil sinnvoll abgeschrieben, fällt die Steuerlast auf die Mieteinnahmen niedriger aus. Wie stark dieser Effekt ist, hängt allerdings von Ihrem persönlichen Steuersatz ab und lässt sich nicht pauschal beziffern. Genau deshalb gehört eine individuelle steuerliche Einschätzung zu jeder seriösen Kalkulation dazu.</p>
       <h2>Cashflow: Was bleibt am Monatsende?</h2>
       <p>Die Rendite sagt noch nichts darüber aus, ob die Wohnung Sie monatlich Geld kostet oder Geld einbringt. Dafür schauen Sie auf den Cashflow. Die Logik ist: <strong>Mieteinnahme minus Zins minus Tilgung minus nicht-umlagefähige Kosten</strong>. Zu diesen nicht-umlagefähigen Kosten zählen unter anderem Verwaltung, Instandhaltungsrücklage und ein Mietausfallwagnis. Als grobe Faustregel werden hierfür oft 20 bis 25 % der Kaltmiete angesetzt.</p>
-      <p>Ein vereinfachtes Beispiel für die 300.000-€-Wohnung mit 1.000 € Kaltmiete bei einem typischen Finanzierungszins (je nach Bank verschieden):</p>
+      <p>Ein vereinfachtes Beispiel für die 300.000-€-Wohnung mit 1.000 € Kaltmiete. Gerechnet ist mit 135.000 € Eigenkapital und einem Darlehen von 195.000 € zu 4,0 % Zins:</p>
       <table>
       <thead>
       <tr><th>Position</th><th>Monatlich</th></tr>
@@ -36,8 +36,8 @@ export default function WohnungKaufenVermietenKapitalanlage() {
       <tbody>
       <tr><td>Kaltmiete</td><td>+1.000 €</td></tr>
       <tr><td>nicht-umlagefähige Kosten (ca. 22 %)</td><td>-220 €</td></tr>
-      <tr><td>Zins (Beispielannahme)</td><td>-650 €</td></tr>
-      <tr><td>Tilgung (Beispielannahme)</td><td>-450 €</td></tr>
+      <tr><td>Zins (4,0 % auf 195.000 €)</td><td>-650 €</td></tr>
+      <tr><td>Tilgung (anfangs rund 2,8 %)</td><td>-450 €</td></tr>
       <tr><td>Cashflow vor Steuer</td><td>-320 €</td></tr>
       </tbody>
       </table>

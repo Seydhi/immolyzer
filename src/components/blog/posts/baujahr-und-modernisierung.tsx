@@ -12,18 +12,18 @@ export default function BaujahrUndModernisierung() {
       <p>
         Das Baujahr sagt Ihnen, was original verbaut wurde: Welche Baumaterialien, welcher Energiestandard, welche Haustechnik. Aber es sagt Ihnen nicht, was davon noch da ist. Ein Haus von 1975 kann zwei völlig verschiedene Zustände haben:
       </p>
-      <table>
-        <thead>
-          <tr><th></th><th>Haus A: Bj. 1975, unsaniert</th><th>Haus B: Bj. 1975, saniert 2020</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader"></th><th role="columnheader">Haus A: Bj. 1975, unsaniert</th><th role="columnheader">Haus B: Bj. 1975, saniert 2020</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Heizung</td><td>Original Ölheizung, 50 Jahre alt</td><td>Gas-Brennwert, 5 Jahre alt</td></tr>
-          <tr><td>Fenster</td><td>Doppelverglasung 1975, undicht</td><td>Dreifachverglasung 2020</td></tr>
-          <tr><td>Dach</td><td>Original, möglicherweise undicht</td><td>Neu eingedeckt und gedämmt 2020</td></tr>
-          <tr><td>Elektrik</td><td>50 Jahre alt, kein FI-Schutz</td><td>Komplett erneuert 2020</td></tr>
-          <tr><td>Energieklasse</td><td>F–G (180–250 kWh/m²a)</td><td>B (55 kWh/m²a)</td></tr>
-          <tr><td>Sanierungsbedarf</td><td>70.000–120.000 €</td><td>0–5.000 €</td></tr>
-          <tr><td>Fairer Kaufpreis</td><td>Deutlich unter Markt</td><td>Nahe Neubauniveau</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Heizung</td><td role="cell" data-label="Haus A, unsaniert">Original Ölheizung, 50 Jahre alt</td><td role="cell" data-label="Haus B, saniert">Gas-Brennwert, 5 Jahre alt</td></tr>
+          <tr role="row"><td role="cell">Fenster</td><td role="cell" data-label="Haus A, unsaniert">Doppelverglasung 1975, undicht</td><td role="cell" data-label="Haus B, saniert">Dreifachverglasung 2020</td></tr>
+          <tr role="row"><td role="cell">Dach</td><td role="cell" data-label="Haus A, unsaniert">Original, möglicherweise undicht</td><td role="cell" data-label="Haus B, saniert">Neu eingedeckt und gedämmt 2020</td></tr>
+          <tr role="row"><td role="cell">Elektrik</td><td role="cell" data-label="Haus A, unsaniert">50 Jahre alt, kein FI-Schutz</td><td role="cell" data-label="Haus B, saniert">Komplett erneuert 2020</td></tr>
+          <tr role="row"><td role="cell">Energieklasse</td><td role="cell" data-label="Haus A, unsaniert">F–G (180–250 kWh/m²a)</td><td role="cell" data-label="Haus B, saniert">B (55 kWh/m²a)</td></tr>
+          <tr role="row"><td role="cell">Sanierungsbedarf</td><td role="cell" data-label="Haus A, unsaniert">70.000–120.000 €</td><td role="cell" data-label="Haus B, saniert">0–5.000 €</td></tr>
+          <tr role="row"><td role="cell">Fairer Kaufpreis</td><td role="cell" data-label="Haus A, unsaniert">Deutlich unter Markt</td><td role="cell" data-label="Haus B, saniert">Nahe Neubauniveau</td></tr>
         </tbody>
       </table>
       <p>
@@ -34,18 +34,18 @@ export default function BaujahrUndModernisierung() {
       <p>
         Solange nichts erneuert wurde, verrät das Baujahr viel über Bauweise und typische Schwachstellen. Die Grenzen zwischen den Epochen sind fließend.
       </p>
-      <table>
-        <thead>
-          <tr><th>Baujahr</th><th>Typische Merkmale</th><th>Typische Schwachstellen</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Baujahr</th><th role="columnheader">Typische Merkmale</th><th role="columnheader">Typische Schwachstellen</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Vor 1920</td><td>Massive Ziegelwände (38–51 cm), Decken aus Holzbalken, hohe Räume (3,00–3,50 m)</td><td>Aufsteigende Feuchtigkeit ohne Horizontalsperre, Schwamm in den Decken, häufig Denkmalschutz</td></tr>
-          <tr><td>1920–1945</td><td>Siedlungsbau, dünnere Wände (25–38 cm), schwankende Qualität</td><td>Schwacher Schall- und Wärmeschutz, reparierte Kriegsschäden</td></tr>
-          <tr><td>1950–1965</td><td>Dünne Wände (24 cm), niedrige Decken (2,40–2,50 m), kleine Räume und Bäder</td><td>Feuchte Keller ohne Abdichtung, schlechter Schall- und Wärmeschutz</td></tr>
-          <tr><td>1965–1980</td><td>Betonbauweise, größere Räume und Bäder, Fertighäuser kommen auf</td><td>Ungedämmte Fassaden, alte Flachdächer, Schadstoffe (Asbest, PAK in Parkettklebern, alte Mineralwolle)</td></tr>
-          <tr><td>1980–1995</td><td>Bessere Dämmung durch erste Vorschriften (ab 1977), Fenster doppelt verglast</td><td>Heizung und Fenster am Ende ihrer Lebensdauer, Schallschutz unter heutigem Standard</td></tr>
-          <tr><td>1995–2010</td><td>Strengere Vorschriften (EnEV ab 2002), Gas-Brennwert, erste Wärmepumpen</td><td>Heizung fällig oder bald fällig, Solarthermie oft schlecht gewartet</td></tr>
-          <tr><td>Ab 2010</td><td>Fenster dreifach verglast, Wärmepumpe, Lüftungsanlage, oft Photovoltaik</td><td>Teils Baumängel vom Bauträger, Haustechnik braucht mehr Wartung</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell" data-label="Baujahr:">Vor 1920</td><td role="cell" data-label="Merkmale">Massive Ziegelwände (38–51 cm), Decken aus Holzbalken, hohe Räume (3,00–3,50 m)</td><td role="cell" data-label="Schwachstellen">Aufsteigende Feuchtigkeit ohne Horizontalsperre, Schwamm in den Decken, häufig Denkmalschutz</td></tr>
+          <tr role="row"><td role="cell" data-label="Baujahr:">1920–1945</td><td role="cell" data-label="Merkmale">Siedlungsbau, dünnere Wände (25–38 cm), schwankende Qualität</td><td role="cell" data-label="Schwachstellen">Schwacher Schall- und Wärmeschutz, reparierte Kriegsschäden</td></tr>
+          <tr role="row"><td role="cell" data-label="Baujahr:">1950–1965</td><td role="cell" data-label="Merkmale">Dünne Wände (24 cm), niedrige Decken (2,40–2,50 m), kleine Räume und Bäder</td><td role="cell" data-label="Schwachstellen">Feuchte Keller ohne Abdichtung, schlechter Schall- und Wärmeschutz</td></tr>
+          <tr role="row"><td role="cell" data-label="Baujahr:">1965–1980</td><td role="cell" data-label="Merkmale">Betonbauweise, größere Räume und Bäder, Fertighäuser kommen auf</td><td role="cell" data-label="Schwachstellen">Ungedämmte Fassaden, alte Flachdächer, Schadstoffe (Asbest, PAK in Parkettklebern, alte Mineralwolle)</td></tr>
+          <tr role="row"><td role="cell" data-label="Baujahr:">1980–1995</td><td role="cell" data-label="Merkmale">Bessere Dämmung durch erste Vorschriften (ab 1977), Fenster doppelt verglast</td><td role="cell" data-label="Schwachstellen">Heizung und Fenster am Ende ihrer Lebensdauer, Schallschutz unter heutigem Standard</td></tr>
+          <tr role="row"><td role="cell" data-label="Baujahr:">1995–2010</td><td role="cell" data-label="Merkmale">Strengere Vorschriften (EnEV ab 2002), Gas-Brennwert, erste Wärmepumpen</td><td role="cell" data-label="Schwachstellen">Heizung fällig oder bald fällig, Solarthermie oft schlecht gewartet</td></tr>
+          <tr role="row"><td role="cell" data-label="Baujahr:">Ab 2010</td><td role="cell" data-label="Merkmale">Fenster dreifach verglast, Wärmepumpe, Lüftungsanlage, oft Photovoltaik</td><td role="cell" data-label="Schwachstellen">Teils Baumängel vom Bauträger, Haustechnik braucht mehr Wartung</td></tr>
         </tbody>
       </table>
       <ul>
@@ -62,16 +62,16 @@ export default function BaujahrUndModernisierung() {
       </p>
 
       <h3>1. Heizung</h3>
-      <table>
-        <thead>
-          <tr><th>Heizungstyp</th><th>Lebensdauer</th><th>Tauschkosten</th><th>Rechtslage</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Heizungstyp</th><th role="columnheader">Lebensdauer</th><th role="columnheader">Tauschkosten</th><th role="columnheader">Rechtslage</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Öl-Niedertemperatur</td><td>15–25 Jahre</td><td>15.000–25.000 €</td><td>Keine Tauschpflicht mehr</td></tr>
-          <tr><td>Gas-Niedertemperatur</td><td>15–25 Jahre</td><td>8.000–15.000 €</td><td>Keine Tauschpflicht mehr</td></tr>
-          <tr><td>Gas-Brennwert</td><td>15–25 Jahre</td><td>8.000–12.000 €</td><td>Keine Tauschpflicht</td></tr>
-          <tr><td>Wärmepumpe</td><td>15–20 Jahre</td><td>18.000–35.000 €</td><td>Zukunftssicher</td></tr>
-          <tr><td>Pellet/Holz</td><td>15–20 Jahre</td><td>12.000–25.000 €</td><td>Erneuerbar, keine Auflagen</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Öl-Niedertemperatur</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Tauschkosten">15.000–25.000 €</td><td role="cell" data-label="Rechtslage">Keine Tauschpflicht mehr</td></tr>
+          <tr role="row"><td role="cell">Gas-Niedertemperatur</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Tauschkosten">8.000–15.000 €</td><td role="cell" data-label="Rechtslage">Keine Tauschpflicht mehr</td></tr>
+          <tr role="row"><td role="cell">Gas-Brennwert</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Tauschkosten">8.000–12.000 €</td><td role="cell" data-label="Rechtslage">Keine Tauschpflicht</td></tr>
+          <tr role="row"><td role="cell">Wärmepumpe</td><td role="cell" data-label="Lebensdauer">15–20 Jahre</td><td role="cell" data-label="Tauschkosten">18.000–35.000 €</td><td role="cell" data-label="Rechtslage">Zukunftssicher</td></tr>
+          <tr role="row"><td role="cell">Pellet/Holz</td><td role="cell" data-label="Lebensdauer">15–20 Jahre</td><td role="cell" data-label="Tauschkosten">20.000–30.000 €</td><td role="cell" data-label="Rechtslage">Erneuerbar, keine Auflagen</td></tr>
         </tbody>
       </table>
       <p>
@@ -100,7 +100,7 @@ export default function BaujahrUndModernisierung() {
 
       <h3>4. Fassade und Dämmung</h3>
       <ul>
-        <li><strong>Ungedämmt (vor 1977):</strong> Massive Energieverluste. Nachrüstung 100–200 €/m² Fassadenfläche.</li>
+        <li><strong>Ungedämmt (vor 1977):</strong> Massive Energieverluste. Nachrüstung 100–250 €/m² Fassadenfläche.</li>
         <li><strong>Erste WDVS-Generation (1980–2000):</strong> Möglicherweise Risse, Algen, Spechte. Instandsetzung teuer.</li>
         <li><strong>Modernes WDVS (ab 2005):</strong> In der Regel in gutem Zustand. Lebensdauer 30–40 Jahre.</li>
         <li><strong>Klinker:</strong> Praktisch wartungsfrei. Fugensanierung nach 30–40 Jahren.</li>
@@ -123,25 +123,23 @@ export default function BaujahrUndModernisierung() {
 
       <h2>Die Modernisierungs-Matrix: Was ist wirklich erneuert?</h2>
       <p>
-        Erstellen Sie für jedes Objekt eine einfache Matrix die zeigt, welche Bauteile original und welche erneuert sind:
+        Tragen Sie für jedes Bauteil ein, wann es zuletzt erneuert wurde. So sieht das für ein Haus von 1978 aus, bei dem nur Heizung und Fenster neu sind:
       </p>
-      <table>
-        <thead>
-          <tr><th>Bauteil</th><th>Original (Baujahr)</th><th>Erneuert (Jahr)</th><th>Restlebensdauer</th><th>Kosten bei Erneuerung</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Bauteil</th><th role="columnheader">Zuletzt erneuert</th><th role="columnheader">Hält meist</th><th role="columnheader">Kosten in den nächsten Jahren</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Heizung</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td>Fenster</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td>Dach</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td>Fassade/Dämmung</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td>Elektrik</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td>Leitungen</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td>Bäder</td><td></td><td></td><td></td><td></td></tr>
-          <tr><td colSpan={4}><strong>Geschätzter Sanierungsbedarf gesamt</strong></td><td><strong>Summe</strong></td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Heizung</td><td role="cell" data-label="Zuletzt erneuert">2019</td><td role="cell" data-label="Hält meist">15–25 Jahre</td><td role="cell" data-label="Kosten">noch keine</td></tr>
+          <tr role="row"><td role="cell">Fenster</td><td role="cell" data-label="Zuletzt erneuert">2020</td><td role="cell" data-label="Hält meist">25–40 Jahre</td><td role="cell" data-label="Kosten">noch keine</td></tr>
+          <tr role="row"><td role="cell">Dach (Ziegel)</td><td role="cell" data-label="Zuletzt erneuert">nie</td><td role="cell" data-label="Hält meist">40–60 Jahre</td><td role="cell" data-label="Kosten">15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Elektrik</td><td role="cell" data-label="Zuletzt erneuert">nie</td><td role="cell" data-label="Hält meist">30–40 Jahre</td><td role="cell" data-label="Kosten">8.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Wasserleitungen (Kupfer)</td><td role="cell" data-label="Zuletzt erneuert">nie</td><td role="cell" data-label="Hält meist">lange haltbar</td><td role="cell" data-label="Kosten">noch keine</td></tr>
+          <tr role="row"><td role="cell">Fassade</td><td role="cell" data-label="Zuletzt erneuert">nie</td><td role="cell" data-label="Hält meist">30–50 Jahre</td><td role="cell" data-label="Kosten">Dämmung freiwillig, 100–250 €/m²</td></tr>
         </tbody>
       </table>
       <p>
-        Wenn der Verkäufer die Spalte "Erneuert" für kein einziges Bauteil füllen kann, wissen Sie: Seit dem Bau wurde nichts Wesentliches gemacht. Die Spalte "Kosten" füllt sich dann automatisch.
+        Für Dach und Elektrik kommen hier also 23.000 bis 45.000 € zusammen. Kann der Verkäufer für kein Bauteil ein neueres Jahr nennen, wurde seit dem Bau nichts Wesentliches gemacht. Rechnen Sie dann mit allen Posten.
       </p>
 
       <h2>5 typische Kombinationen und was sie bedeuten</h2>
@@ -159,7 +157,7 @@ export default function BaujahrUndModernisierung() {
         <strong>Beispiel:</strong> Baujahr 1978, neue Heizung 2019 und neue Fenster 2020. Dach, Elektrik und Fassade original.
       </p>
       <p>
-        <strong>Bewertung:</strong> Die teuersten laufenden Kosten (Heizung, Fenster) sind erledigt. Aber Dach (48 Jahre alt) und Elektrik (48 Jahre alt) stehen als nächstes an. Geschätzter Restbedarf: 25.000–45.000 €. Preis sollte entsprechend unter Vollanierung liegen.
+        <strong>Bewertung:</strong> Die teuersten laufenden Kosten (Heizung, Fenster) sind erledigt. Aber Dach (48 Jahre alt) und Elektrik (48 Jahre alt) stehen als nächstes an. Geschätzter Restbedarf: 23.000–45.000 €. Der Preis sollte entsprechend unter dem eines vollständig sanierten Hauses liegen.
       </p>
 
       <h3>Kombination 3: Altes Baujahr + keine Sanierung</h3>

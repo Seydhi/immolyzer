@@ -18,34 +18,34 @@ export default function HochwasserRisikoImmobiliePruefen() {
       <h2>Die ZÜRS-Gefährdungsklassen der Versicherer verstehen</h2>
       <p>Versicherer beurteilen das Risiko über das <strong>ZÜRS-System</strong>. Es teilt Adressen in vier Gefährdungsklassen von GK1 bis GK4 ein. Je höher die Klasse, desto höher das statistische Überschwemmungsrisiko an dieser Stelle. Diese Einstufung entscheidet maßgeblich darüber, ob und zu welchem Preis Sie eine Versicherung gegen Naturgefahren bekommen.</p>
       <p>Die folgende Übersicht ordnet die Klassen grob ein:</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Gefährdungsklasse</th>
-      <th>Bedeutung (vereinfacht)</th>
-      <th>Auswirkung auf die Versicherung</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Gefährdungsklasse</th>
+      <th role="columnheader">Bedeutung (vereinfacht)</th>
+      <th role="columnheader">Auswirkung auf die Versicherung</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>GK1</td>
-      <td>Geringes Risiko, seltene Betroffenheit</td>
-      <td>In der Regel problemlos versicherbar</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">GK1</td>
+      <td role="cell" data-label="Bedeutung">Geringes Risiko, seltene Betroffenheit</td>
+      <td role="cell" data-label="Versicherung">In der Regel problemlos versicherbar</td>
       </tr>
-      <tr>
-      <td>GK2</td>
-      <td>Mittleres Risiko</td>
-      <td>Meist versicherbar, je nach Anbieter</td>
+      <tr role="row">
+      <td role="cell">GK2</td>
+      <td role="cell" data-label="Bedeutung">Mittleres Risiko</td>
+      <td role="cell" data-label="Versicherung">Meist versicherbar, je nach Anbieter</td>
       </tr>
-      <tr>
-      <td>GK3</td>
-      <td>Hohes Risiko</td>
-      <td>Teuer oder nur schwer erhältlich</td>
+      <tr role="row">
+      <td role="cell">GK3</td>
+      <td role="cell" data-label="Bedeutung">Hohes Risiko</td>
+      <td role="cell" data-label="Versicherung">Teuer oder nur schwer erhältlich</td>
       </tr>
-      <tr>
-      <td>GK4</td>
-      <td>Sehr hohes Risiko</td>
-      <td>Teuer oder nur schwer erhältlich</td>
+      <tr role="row">
+      <td role="cell">GK4</td>
+      <td role="cell" data-label="Bedeutung">Sehr hohes Risiko</td>
+      <td role="cell" data-label="Versicherung">Teuer oder nur schwer erhältlich</td>
       </tr>
       </tbody>
       </table>
@@ -54,7 +54,7 @@ export default function HochwasserRisikoImmobiliePruefen() {
       <h2>Warum die normale Gebäudeversicherung nicht ausreicht</h2>
       <p>Ein verbreiteter Irrtum ist, dass die Wohngebäudeversicherung alle Wasserschäden abdeckt. Das ist nicht der Fall. Schäden durch <strong>Hochwasser, Starkregen und Rückstau</strong> deckt nur eine <strong>Elementarschadenversicherung</strong> ab, die als Zusatzbaustein zur <a href="/blog/wohngebaeudeversicherung-hauskauf">Wohngebäudeversicherung beim Hauskauf</a> abgeschlossen wird. Die normale Gebäudeversicherung allein reicht für diese Gefahren nicht.</p>
       <p>Der Unterschied ist im Schadensfall erheblich. Steht das Erdgeschoss nach einem Starkregen unter Wasser, leistet die Standard-Police nicht, wenn der Elementarbaustein fehlt. Die Sanierungskosten tragen Sie dann selbst, und sie können schnell einen fünfstelligen Bereich erreichen.</p>
-      <p>Über eine mögliche <strong>Pflicht zur Elementarversicherung</strong> wird politisch diskutiert. Stand 2026 sollten Sie sich jedoch nicht darauf verlassen, sondern den Versicherungsschutz für die konkrete Adresse selbst prüfen, bevor Sie kaufen.</p>
+      <p>Die Bundesregierung will den Elementarschutz zum Standard in jeder Wohngebäudeversicherung machen. Bisher gibt es dazu aber nur ein <a href="https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/1021_Elementarschadenversicherung.html" target="_blank" rel="noopener noreferrer">Diskussionspapier vom Oktober 2026</a>, kein Gesetz. Prüfen Sie den Versicherungsschutz für die konkrete Adresse deshalb selbst, bevor Sie kaufen. Was geplant ist, steht im Ratgeber zur <a href="/blog/wohngebaeudeversicherung-hauskauf">Wohngebäudeversicherung beim Hauskauf</a>.</p>
       
       <h2>Was Sie beim Kauf konkret prüfen sollten</h2>
       <p>Neben den Karten und der Versicherungsfrage gibt es eine Reihe von Punkten, die Sie am Objekt selbst und im Gespräch mit dem Verkäufer klären sollten. Diese Punkte zeigen, wie verwundbar das konkrete Gebäude ist.</p>

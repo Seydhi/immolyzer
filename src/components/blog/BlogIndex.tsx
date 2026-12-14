@@ -4,6 +4,7 @@ import { BLOG_POSTS } from './posts'
 import { KATEGORIEN } from './kategorien'
 import AiImage from './AiImage'
 import { useSEO, breadcrumbSchema } from '../../lib/useSEO'
+import { zahlMitEinheit } from '../../lib/text'
 
 interface BlogIndexProps {
   onNavigate: (slug: string) => void
@@ -134,7 +135,7 @@ export function PostCard({ post, postIndex, onNavigate }: { post: BlogMeta; post
         <h2 className="font-display text-[15px] font-semibold text-ink group-hover:text-green transition-colors mb-2 leading-snug">
           {post.title}
         </h2>
-        <p className="text-xs text-ink-mid leading-relaxed mb-3 flex-1">{post.description}</p>
+        <p className="text-xs text-ink-mid leading-relaxed mb-3 flex-1">{zahlMitEinheit(post.description)}</p>
         <div className="flex items-center gap-2 text-[10px] text-ink-light mt-auto pt-2 border-t border-ink/8">
           <time dateTime={germanDateToIso(post.date).slice(0, 10)}>{post.date}</time>
           <span className="text-ink/20">·</span>

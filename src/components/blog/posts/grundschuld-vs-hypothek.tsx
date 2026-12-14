@@ -24,41 +24,41 @@ export default function GrundschuldVsHypothek() {
       <p>Die Grundschuld ist der heutige Standard, weil sie flexibler ist. Da sie nicht an eine bestimmte Forderung gebunden ist, lässt sich dieselbe Grundschuld für eine Anschlussfinanzierung oder eine Umschuldung wiederverwenden, ohne dass sie neu eingetragen werden muss.</p>
       <p>Das spielt vor allem am Ende der Zinsbindung eine Rolle. Wenn Ihr erstes Darlehen ausläuft und noch eine Restschuld offen ist, brauchen Sie eine Anschlussfinanzierung. Wechseln Sie dafür die Bank, kann die bestehende Grundschuld in vielen Fällen auf die neue Bank übertragen werden, statt eine komplett neue einzutragen. Das spart Gebühren und Aufwand. Wie eine solche Anschlussfinanzierung abläuft, beschreibt der Beitrag zur <a href="/blog/anschlussfinanzierung-forward-darlehen">Anschlussfinanzierung und zum Forward-Darlehen</a>.</p>
       <p>Auch innerhalb derselben Bank ist die Grundschuld praktisch: Möchten Sie später eine zusätzliche Renovierung finanzieren, kann unter Umständen die bereits eingetragene Grundschuld wieder als Sicherheit dienen, solange der Rahmen reicht. Die folgende Tabelle fasst die wichtigsten Unterschiede zusammen.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Merkmal</th>
-      <th>Hypothek</th>
-      <th>Grundschuld</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Merkmal</th>
+      <th role="columnheader">Hypothek</th>
+      <th role="columnheader">Grundschuld</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Bindung</td>
-      <td>Akzessorisch, fest an die Darlehensforderung gebunden</td>
-      <td>Abstrakt, unabhängig von der konkreten Forderung</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Bindung</td>
+      <td role="cell" data-label="Hypothek">Akzessorisch, fest an die Darlehensforderung gebunden</td>
+      <td role="cell" data-label="Grundschuld">Abstrakt, unabhängig von der konkreten Forderung</td>
       </tr>
-      <tr>
-      <td>Verhalten bei Tilgung</td>
-      <td>Sinkt mit der Tilgung, erlischt bei vollständiger Rückzahlung</td>
-      <td>Bleibt in voller eingetragener Höhe bestehen</td>
+      <tr role="row">
+      <td role="cell">Verhalten bei Tilgung</td>
+      <td role="cell" data-label="Hypothek">Sinkt mit der Tilgung, erlischt bei vollständiger Rückzahlung</td>
+      <td role="cell" data-label="Grundschuld">Bleibt in voller eingetragener Höhe bestehen</td>
       </tr>
-      <tr>
-      <td>Wiederverwendbarkeit</td>
-      <td>Eingeschränkt, an die ursprüngliche Forderung gebunden</td>
-      <td>Für Anschlussfinanzierung oder Umschuldung nutzbar</td>
+      <tr role="row">
+      <td role="cell">Wiederverwendbarkeit</td>
+      <td role="cell" data-label="Hypothek">Eingeschränkt, an die ursprüngliche Forderung gebunden</td>
+      <td role="cell" data-label="Grundschuld">Für Anschlussfinanzierung oder Umschuldung nutzbar</td>
       </tr>
-      <tr>
-      <td>Verbreitung heute</td>
-      <td>Eher selten</td>
-      <td>Heutiger Standard</td>
+      <tr role="row">
+      <td role="cell">Verbreitung heute</td>
+      <td role="cell" data-label="Hypothek">Eher selten</td>
+      <td role="cell" data-label="Grundschuld">Heutiger Standard</td>
       </tr>
       </tbody>
       </table>
       
       <h2>Eintragung und Kosten</h2>
       <p>Ob Grundschuld oder Hypothek, die Eintragung erfolgt immer notariell beim Grundbuchamt. Sie können ein Grundpfandrecht also nicht privat zwischen sich und der Bank vereinbaren, sondern müssen den formellen Weg über den Notar gehen. Dieser veranlasst die Eintragung in Abteilung III.</p>
-      <p>Die Kosten dafür sind Teil der Notar- und Grundbuchkosten, die ohnehin beim Immobilienkauf anfallen. Als grobe Größenordnung können Sie für die Eintragung der Grundschuld rund 0,8 bis 1 % der Grundschuldsumme ansetzen. Bei einer Grundschuld über 300.000 € liegen die Kosten für die Eintragung also typischerweise in einem Bereich von etwa 2.400 bis 3.000 €. Das ist eine Orientierung, die genaue Höhe hängt je nach Fall vom konkreten Gebührensatz ab, prüfen Sie hier den aktuellen Stand.</p>
+      <p>Die Kosten dafür sind Teil der Notar- und Grundbuchkosten, die ohnehin beim Immobilienkauf anfallen. Notar und Grundbuchamt berechnen in der Regel je eine volle Gebühr nach der Höhe der Grundschuld (<a href="https://www.gesetze-im-internet.de/gnotkg/__34.html" target="_blank" rel="noopener noreferrer">§ 34 GNotKG</a>). Bei 300.000 € sind das je 635 €, beim Notar kommen 19 % Umsatzsteuer und kleine Auslagen dazu. Zusammen zahlen Sie rund 1.400 €, also knapp 0,5 % der Grundschuld. Für Ihren Betrag rechnet das der <a href="/notarkosten-rechner">Notarkosten-Rechner</a> aus.</p>
       <p>Diese Eintragungskosten sind ein Posten unter mehreren bei den Kaufnebenkosten. Wie sich Notar- und Grundbuchkosten insgesamt zusammensetzen und in welcher Größenordnung sie liegen, erläutert der Beitrag zu den <a href="/blog/notarkosten-grundbuchkosten-immobilienkauf">Notarkosten und Grundbuchkosten beim Immobilienkauf</a>.</p>
       
       <h2>Was passiert nach der vollständigen Tilgung?</h2>

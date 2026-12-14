@@ -61,13 +61,13 @@ export default function SchimmelFeuchtigkeitHauskauf() {
       </tr>
       <tr>
       <td>Kellerabdichtung von außen</td>
-      <td>10.000 bis 30.000 €</td>
+      <td>20.000 bis 40.000 €</td>
       <td>Drückendes Wasser, undichte Kellerwände</td>
       </tr>
       </tbody>
       </table>
       
-      <p>Ein Beispiel zur Einordnung: Wird ein Haus für 400.000 € angeboten und stellt sich heraus, dass eine Kellerabdichtung von außen mit rund 20.000 € nötig ist, entspricht das etwa 5 % des Kaufpreises. Diesen Betrag sollten Sie entweder in die Preisverhandlung einbringen oder fest in Ihre Finanzierungsplanung einrechnen. Eine oberflächliche Behandlung für 1.000 € fällt dagegen kaum ins Gewicht, sofern die Ursache wirklich oberflächlich ist und nicht ein tieferliegendes Problem nur überdeckt wird.</p>
+      <p>Ein Beispiel zur Einordnung: Wird ein Haus für 400.000 € angeboten und stellt sich heraus, dass eine Kellerabdichtung von außen mit rund 30.000 € nötig ist, entspricht das 7,5 % des Kaufpreises. Diesen Betrag sollten Sie entweder in die Preisverhandlung einbringen oder fest in Ihre Finanzierungsplanung einrechnen. Eine oberflächliche Behandlung für 1.000 € fällt dagegen kaum ins Gewicht, sofern die Ursache wirklich oberflächlich ist und nicht ein tieferliegendes Problem nur überdeckt wird.</p>
       
       <p>Beachten Sie außerdem, dass Schimmel nicht nur ein bautechnisches, sondern auch ein <strong>Gesundheitsrisiko</strong> ist. Eine reine Kostenrechnung greift deshalb zu kurz, wenn die Ursache nicht dauerhaft beseitigt wird. Wie Sie Sanierungsbedarf insgesamt einschätzen, behandelt unser Beitrag zum <a href="/blog/sanierungsbedarf-erkennen">Sanierungsbedarf erkennen</a>.</p>
       
@@ -109,7 +109,7 @@ export default function SchimmelFeuchtigkeitHauskauf() {
       </tr>
       <tr>
       <td>Kellerabdichtung von außen</td>
-      <td>10.000 bis 30.000 €</td>
+      <td>20.000 bis 40.000 €</td>
       </tr>
       </tbody>
       </table>

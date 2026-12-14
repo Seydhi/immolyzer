@@ -2,6 +2,7 @@
 // Feld innerhalb einer Komponente definiert, verliert es nach jeder Ziffer den Fokus.
 import { useId, useState } from 'react'
 import { STAND_ISO, STAND_TEXT, type Quelle } from '../lib/quellen'
+import { zahlMitEinheit } from '../lib/text'
 
 /**
  * Zahlenfeld. Solange getippt wird, bleibt der eingegebene Text stehen; auf min/max
@@ -77,8 +78,8 @@ export function FaqSection({ items, title = 'Häufige Fragen', quellen }: { item
       <div className="space-y-3">
         {items.map((item) => (
           <div key={item.question} className="bg-white border border-ink/10 rounded-lg px-4 py-3">
-            <h3 className="text-sm font-medium text-ink leading-snug">{item.question}</h3>
-            <p className="text-[13px] text-ink-mid leading-relaxed mt-1.5">{item.answer}</p>
+            <h3 className="text-sm font-medium text-ink leading-snug">{zahlMitEinheit(item.question)}</h3>
+            <p className="text-[13px] text-ink-mid leading-relaxed mt-1.5">{zahlMitEinheit(item.answer)}</p>
           </div>
         ))}
       </div>

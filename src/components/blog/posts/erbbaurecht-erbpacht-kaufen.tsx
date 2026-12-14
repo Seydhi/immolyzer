@@ -29,39 +29,39 @@ export default function ErbbaurechtErbpachtKaufen() {
       <p>Den niedrigeren Einstiegskosten stehen handfeste Nachteile gegenüber. Der erste ist die dauerhafte Zinszahlung. Anders als beim Grundstückskauf, der einmalig erfolgt, läuft der Erbbauzins über die gesamte Laufzeit. Über Jahrzehnte summiert sich das zu einem erheblichen Betrag, der zudem durch die Anpassungsklausel steigen kann.</p>
       <p>Zweitens ist die Beleihbarkeit oft eingeschränkt. Manche Banken finanzieren Erbbaurechte zurückhaltender oder zu schlechteren Konditionen, weil ihnen das Grundstück als Sicherheit fehlt und das Recht zeitlich begrenzt ist. Das kann Ihre Finanzierung verteuern oder erschweren.</p>
       <p>Drittens ist die Verkäuflichkeit häufig schwerer. Nicht jeder Käufer möchte ein Haus auf fremdem Grund, und mit sinkender Restlaufzeit wird ein Verkauf zunehmend schwieriger. Hinzu kommen Zustimmungsvorbehalte des Erbbaugebers: Bei einem Verkauf oder bei baulichen Veränderungen wie einem Umbau muss der Erbbaugeber je nach Vertrag zustimmen. Diese Abhängigkeit sollten Sie einkalkulieren.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Aspekt</th>
-      <th>Vorteil Erbbaurecht</th>
-      <th>Nachteil Erbbaurecht</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Aspekt</th>
+      <th role="columnheader">Vorteil Erbbaurecht</th>
+      <th role="columnheader">Nachteil Erbbaurecht</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Kapitalbedarf</td>
-      <td>Geringer, da kein Grundstückskauf</td>
-      <td>Dauerhafter jährlicher Erbbauzins</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Kapitalbedarf</td>
+      <td role="cell" data-label="Vorteil">Geringer, da kein Grundstückskauf</td>
+      <td role="cell" data-label="Nachteil">Dauerhafter jährlicher Erbbauzins</td>
       </tr>
-      <tr>
-      <td>Kosten über die Zeit</td>
-      <td>Niedrigerer Kaufpreis beim Einstieg</td>
-      <td>Zins kann durch Indexierung steigen</td>
+      <tr role="row">
+      <td role="cell">Kosten über die Zeit</td>
+      <td role="cell" data-label="Vorteil">Niedrigerer Kaufpreis beim Einstieg</td>
+      <td role="cell" data-label="Nachteil">Zins kann durch Indexierung steigen</td>
       </tr>
-      <tr>
-      <td>Finanzierung</td>
-      <td>Kleinerer Kreditbetrag nötig</td>
-      <td>Beleihbarkeit oft eingeschränkt</td>
+      <tr role="row">
+      <td role="cell">Finanzierung</td>
+      <td role="cell" data-label="Vorteil">Kleinerer Kreditbetrag nötig</td>
+      <td role="cell" data-label="Nachteil">Beleihbarkeit oft eingeschränkt</td>
       </tr>
-      <tr>
-      <td>Verkauf und Umbau</td>
-      <td>Recht ist veräußerlich und vererblich</td>
-      <td>Zustimmungsvorbehalte des Erbbaugebers</td>
+      <tr role="row">
+      <td role="cell">Verkauf und Umbau</td>
+      <td role="cell" data-label="Vorteil">Recht ist veräußerlich und vererblich</td>
+      <td role="cell" data-label="Nachteil">Zustimmungsvorbehalte des Erbbaugebers</td>
       </tr>
-      <tr>
-      <td>Vertragsende</td>
-      <td>Entschädigung meist vorgesehen</td>
-      <td>Gebäude fällt an den Grundstückseigentümer</td>
+      <tr role="row">
+      <td role="cell">Vertragsende</td>
+      <td role="cell" data-label="Vorteil">Entschädigung meist vorgesehen</td>
+      <td role="cell" data-label="Nachteil">Gebäude fällt an den Grundstückseigentümer</td>
       </tr>
       </tbody>
       </table>

@@ -13,65 +13,155 @@ export default function NeubauBautraegerVertragMabv() {
       
       <h2>Abschlagszahlungen nach MaBV: zahlen nach Baufortschritt</h2>
       <p>Das Kernstück des Bauträgerkaufs sind die Abschlagszahlungen. Sie zahlen den Kaufpreis nicht auf einen Schlag, sondern in mehreren Raten, jeweils nachdem ein bestimmter Bauabschnitt erreicht ist. So fließt Ihr Geld immer erst dann, wenn die entsprechende Leistung tatsächlich erbracht wurde.</p>
-      <p>Die Makler- und Bauträgerverordnung erlaubt höchstens 7 Raten (§ 3 Abs. 2 MaBV). Diese werden aus einem gesetzlichen Katalog von 13 möglichen Bauabschnitten zusammengesetzt — Sie zahlen also in maximal sieben Teilbeträgen, nicht in dreizehn. Eine typische Staffelung orientiert sich am Baufortschritt, zum Beispiel nach Beginn der Erdarbeiten, nach Rohbau und Richtfest, nach den Dachflächen, nach dem Einbau der Fenster, nach dem Innenputz, nach Bezugsfertigkeit und schließlich nach der vollständigen Fertigstellung.</p>
-      <p>Die genaue Höhe der einzelnen Raten richtet sich nach dem jeweiligen Bauabschnitt und ist im Vertrag festgelegt. Wichtig für Sie: Eine Rate wird erst fällig, wenn der zugehörige Bauabschnitt nachweislich erreicht ist. Zahlen Sie nie im Voraus für einen Schritt, der noch nicht erbracht wurde.</p>
-      <p>Die folgende Tabelle zeigt ein vereinfachtes Beispiel für eine Staffelung in 7 Schritten bei einem Kaufpreis von 400.000 €. Die Prozentsätze dienen nur der Veranschaulichung und können im konkreten Vertrag je nach Objekt abweichen.</p>
+      <p>Die Makler- und Bauträgerverordnung erlaubt höchstens 7 Raten (<a href="https://www.gesetze-im-internet.de/gewo_34cdv/__3.html" target="_blank" rel="noopener noreferrer">§ 3 Abs. 2 MaBV</a>). Diese werden aus einem gesetzlichen Katalog von 13 Bauabschnitten zusammengesetzt — Sie zahlen also in maximal sieben Teilbeträgen, nicht in dreizehn. Nach Beginn der Erdarbeiten darf der Bauträger 30 % der Vertragssumme verlangen. Die übrigen 70 % verteilt die Verordnung auf zwölf Abschnitte, vom Rohbau bis zur vollständigen Fertigstellung.</p>
+      <p>Umgerechnet auf den Gesamtpreis ergeben sich daraus diese Höchstwerte:</p>
       <table>
       <thead>
       <tr>
       <th>Bauabschnitt</th>
-      <th>Anteil (Beispiel)</th>
-      <th>Rate bei 400.000 €</th>
+      <th>Höchstanteil</th>
+      <th>Bei 400.000 €</th>
       </tr>
       </thead>
       <tbody>
       <tr>
-      <td>Nach Beginn der Erdarbeiten</td>
-      <td>20 %</td>
-      <td>80.000 €</td>
+      <td>Beginn der Erdarbeiten</td>
+      <td>30,0 %</td>
+      <td>120.000 €</td>
       </tr>
       <tr>
-      <td>Rohbau und Richtfest</td>
-      <td>25 %</td>
-      <td>100.000 €</td>
+      <td>Rohbau einschließlich Zimmererarbeiten</td>
+      <td>28,0 %</td>
+      <td>112.000 €</td>
       </tr>
       <tr>
-      <td>Dachflächen</td>
-      <td>10 %</td>
-      <td>40.000 €</td>
+      <td>Dachflächen und Dachrinnen</td>
+      <td>5,6 %</td>
+      <td>22.400 €</td>
       </tr>
       <tr>
-      <td>Fenster und Außenputz</td>
-      <td>15 %</td>
-      <td>60.000 €</td>
+      <td>Rohinstallation Heizung</td>
+      <td>2,1 %</td>
+      <td>8.400 €</td>
+      </tr>
+      <tr>
+      <td>Rohinstallation Sanitär</td>
+      <td>2,1 %</td>
+      <td>8.400 €</td>
+      </tr>
+      <tr>
+      <td>Rohinstallation Elektro</td>
+      <td>2,1 %</td>
+      <td>8.400 €</td>
+      </tr>
+      <tr>
+      <td>Fenster einschließlich Verglasung</td>
+      <td>7,0 %</td>
+      <td>28.000 €</td>
       </tr>
       <tr>
       <td>Innenputz</td>
-      <td>10 %</td>
-      <td>40.000 €</td>
+      <td>4,2 %</td>
+      <td>16.800 €</td>
       </tr>
       <tr>
-      <td>Bezugsfertigkeit</td>
-      <td>15 %</td>
-      <td>60.000 €</td>
+      <td>Estrich</td>
+      <td>2,1 %</td>
+      <td>8.400 €</td>
+      </tr>
+      <tr>
+      <td>Fliesen im Sanitärbereich</td>
+      <td>2,8 %</td>
+      <td>11.200 €</td>
+      </tr>
+      <tr>
+      <td>Bezugsfertigkeit, gegen Übergabe</td>
+      <td>8,4 %</td>
+      <td>33.600 €</td>
+      </tr>
+      <tr>
+      <td>Fassade</td>
+      <td>2,1 %</td>
+      <td>8.400 €</td>
       </tr>
       <tr>
       <td>Vollständige Fertigstellung</td>
-      <td>5 %</td>
-      <td>20.000 €</td>
+      <td>3,5 %</td>
+      <td>14.000 €</td>
+      </tr>
+      <tr>
+      <td><strong>Summe</strong></td>
+      <td><strong>100 %</strong></td>
+      <td><strong>400.000 €</strong></td>
       </tr>
       </tbody>
       </table>
-      <p>Die konkrete Aufteilung ist Verhandlungssache und steht im Vertrag. Prüfen Sie, ob die Summe der Raten exakt dem vereinbarten Kaufpreis entspricht und ob die einzelnen Schritte sinnvoll an den Baufortschritt geknüpft sind.</p>
+      <p>Fällt ein Abschnitt weg, verteilt sich sein Anteil auf die übrigen Raten. Kaufen Sie statt des Grundstücks ein Erbbaurecht, beträgt die erste Rate höchstens 20 %.</p>
+
+      <h3>Beispiel: 7 Raten bei 400.000 € Kaufpreis</h3>
+      <p>Der Vertrag bündelt die 13 Abschnitte zu höchstens sieben Raten. So kann das aussehen:</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Rate</th>
+      <th>Fällig nach</th>
+      <th>Betrag</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>1</td>
+      <td>Beginn der Erdarbeiten</td>
+      <td>120.000 €</td>
+      </tr>
+      <tr>
+      <td>2</td>
+      <td>Rohbau einschließlich Zimmererarbeiten</td>
+      <td>112.000 €</td>
+      </tr>
+      <tr>
+      <td>3</td>
+      <td>Dach sowie Rohinstallation von Heizung, Sanitär und Elektro</td>
+      <td>47.600 €</td>
+      </tr>
+      <tr>
+      <td>4</td>
+      <td>Fenster und Innenputz</td>
+      <td>44.800 €</td>
+      </tr>
+      <tr>
+      <td>5</td>
+      <td>Estrich und Fliesen im Sanitärbereich</td>
+      <td>19.600 €</td>
+      </tr>
+      <tr>
+      <td>6</td>
+      <td>Bezugsfertigkeit, Übergabe und Fassade</td>
+      <td>42.000 €</td>
+      </tr>
+      <tr>
+      <td>7</td>
+      <td>Vollständige Fertigstellung</td>
+      <td>14.000 €</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>Eine Rate wird erst fällig, wenn alle zugehörigen Abschnitte nachweislich erledigt sind. Zahlen Sie nie im Voraus für einen Schritt, der noch nicht erbracht wurde.</p>
+      <p>Die Prozentsätze sind gesetzliche Obergrenzen. Höhere oder frühere Raten darf der Bauträger nicht mit Ihnen vereinbaren (<a href="https://www.gesetze-im-internet.de/gewo_34cdv/__12.html" target="_blank" rel="noopener noreferrer">§ 12 MaBV</a>). Eine Ausnahme gilt nur, wenn er eine Sicherheit für alle Ihre Rückzahlungsansprüche stellt, meist eine Bankbürgschaft (<a href="https://www.gesetze-im-internet.de/gewo_34cdv/__7.html" target="_blank" rel="noopener noreferrer">§ 7 MaBV</a>). Verhandeln können Sie, welche Abschnitte zu einer Rate zusammengefasst werden. Prüfen Sie außerdem, ob die Summe der Raten exakt dem vereinbarten Kaufpreis entspricht.</p>
+
+      <h3>5 % Sicherheit bei der ersten Rate</h3>
+      <p>Als Verbraucher steht Ihnen bei der ersten Rate eine Sicherheit von 5 % des Gesamtpreises zu. Sie sichert ab, dass die Immobilie rechtzeitig und ohne wesentliche Mängel fertig wird (<a href="https://www.gesetze-im-internet.de/bgb/__650m.html" target="_blank" rel="noopener noreferrer">§ 650m Abs. 2 BGB</a>). Bei 400.000 € sind das 20.000 €. Der Bauträger kann dafür eine Bürgschaft stellen oder verlangen, dass Sie den Betrag einbehalten. Im Beispiel überweisen Sie dann als erste Rate 100.000 € statt 120.000 €. Fehlt diese Regelung im Vertragsentwurf, sprechen Sie den Notar darauf an.</p>
       
       <h2>Die erste Rate: diese Sicherungen müssen vorliegen</h2>
       <p>Bevor der Bauträger überhaupt die erste Rate verlangen darf, müssen bestimmte Sicherungen vorliegen. Das ist der entscheidende Schutz für Sie als Käufer. Verlangt der Bauträger Geld, ohne dass diese Voraussetzungen erfüllt sind, sollten Sie nicht zahlen.</p>
-      <p>Zwei Sicherungen sind besonders wichtig:</p>
+      <p><a href="https://www.gesetze-im-internet.de/gewo_34cdv/__3.html" target="_blank" rel="noopener noreferrer">§ 3 Abs. 1 MaBV</a> nennt vier Voraussetzungen:</p>
       <ul>
-      <li><strong>Eingetragene Auflassungsvormerkung:</strong> Sie sichert Ihren Anspruch auf das Eigentum im Grundbuch. Niemand anderes kann die Immobilie zwischenzeitlich an einen Dritten verkaufen oder zusätzlich belasten, ohne dass Ihr Recht vorgeht.</li>
-      <li><strong>Freistellungserklärung der finanzierenden Bank:</strong> Die Bank, die den Bauträger finanziert, erklärt, dass sie das Grundstück lastenfrei an Sie übergibt, sobald Sie gezahlt haben. So bleiben Sie nicht auf den Grundschulden des Bauträgers sitzen.</li>
+      <li><strong>Wirksamer Vertrag:</strong> Alle nötigen Genehmigungen liegen vor, und der Notar bestätigt das schriftlich. Ein vertragliches Rücktrittsrecht darf sich der Bauträger nicht vorbehalten.</li>
+      <li><strong>Eingetragene Auflassungsvormerkung:</strong> Sie sichert Ihren Anspruch auf das Eigentum im Grundbuch. Verkauft oder belastet der Bauträger die Immobilie danach noch einmal, geht Ihr Recht vor. Bei Eigentumswohnungen muss außerdem die Aufteilung des Hauses im Grundbuch vollzogen sein.</li>
+      <li><strong>Freistellungserklärung der finanzierenden Bank:</strong> Die Bank, die den Bauträger finanziert, sichert zu, dass ihre Grundschulden gelöscht werden, sobald Sie gezahlt haben. So bleiben Sie nicht auf den Grundschulden des Bauträgers sitzen. Die Erklärung muss Ihnen ausgehändigt werden.</li>
+      <li><strong>Baugenehmigung:</strong> Sie ist erteilt, oder der Bau darf nach dem Baurecht auch ohne sie beginnen.</li>
       </ul>
-      <p>Diese beiden Sicherungen sorgen gemeinsam dafür, dass Sie gegen eine Insolvenz des Bauträgers abgesichert sind und nur für tatsächlich erbrachte Leistung zahlen. Sollte der Bauträger während des Baus zahlungsunfähig werden, verlieren Sie nicht Ihr gesamtes bereits gezahltes Geld, weil Ihr Anspruch im Grundbuch gesichert ist. Wie genau die Vormerkung wirkt, erklärt der Beitrag zur <a href="/blog/auflassungsvormerkung-erklaert">Auflassungsvormerkung</a>.</p>
+      <p>Zusammen mit den Raten nach Baufortschritt begrenzen diese Sicherungen Ihren Schaden, falls der Bauträger zahlungsunfähig wird: Ihr Anspruch auf das Eigentum ist im Grundbuch gesichert, und bezahlt haben Sie nur erbrachte Leistung. Nicht abgedeckt sind Mehrkosten, wenn andere Firmen den Bau zu Ende führen müssen. Wie genau die Vormerkung wirkt, erklärt der Beitrag zur <a href="/blog/auflassungsvormerkung-erklaert">Auflassungsvormerkung</a>.</p>
       
       <h2>Gewährleistung: 5 Jahre für Baumängel</h2>
       <p>Ein großer Vorteil des Neubaukaufs gegenüber dem Bestandskauf liegt bei der Gewährleistung. Weil eine Bauleistung erbracht wird, gilt das Werkvertragsrecht. Für Baumängel beträgt die Verjährungsfrist 5 Jahre. Maßgeblich ist § 634a BGB.</p>
@@ -125,11 +215,15 @@ export default function NeubauBautraegerVertragMabv() {
       </tr>
       <tr>
       <td>Abschlagszahlungen</td>
-      <td>Raten nach Baufortschritt, Summe gleich Kaufpreis, höchstens 7 Raten</td>
+      <td>Höchstens 7 Raten nach Baufortschritt, erste Rate höchstens 30 %, Summe gleich Kaufpreis</td>
       </tr>
       <tr>
       <td>Sicherungen vor erster Rate</td>
-      <td>Auflassungsvormerkung eingetragen, Freistellungserklärung der Bank liegt vor</td>
+      <td>Vertrag wirksam, Auflassungsvormerkung eingetragen, Freistellungserklärung der Bank und Baugenehmigung liegen vor</td>
+      </tr>
+      <tr>
+      <td>Sicherheit für Verbraucher</td>
+      <td>5 % des Gesamtpreises bei der ersten Rate, als Einbehalt oder Bürgschaft</td>
       </tr>
       <tr>
       <td>Leistungsbeschreibung</td>
@@ -151,7 +245,7 @@ export default function NeubauBautraegerVertragMabv() {
       </table>
       
       <h2>Fazit: Sicherheit durch MaBV und einen klaren Vertrag</h2>
-      <p>Beim Kauf vom Bauträger erwerben Sie Grundstück und Gebäude zusammen, und der Vertrag muss notariell beurkundet werden. Die Makler- und Bauträgerverordnung schützt Sie, indem Sie nur in Abschlägen nach Baufortschritt zahlen, höchstens in 7 Raten, die aus einem Katalog von 13 Bauabschnitten gebildet werden. Die erste Rate darf erst nach eingetragener Auflassungsvormerkung und Freistellungserklärung der Bank fließen. Für Baumängel gilt eine Verjährungsfrist von 5 Jahren nach § 634a BGB. Entscheidend sind außerdem eine genaue Leistungsbeschreibung, ein verbindlicher Termin mit Verzugsregelung und eine sorgfältige Abnahme mit Protokoll.</p>
+      <p>Beim Kauf vom Bauträger erwerben Sie Grundstück und Gebäude zusammen, und der Vertrag muss notariell beurkundet werden. Die Makler- und Bauträgerverordnung schützt Sie, indem Sie nur in Abschlägen nach Baufortschritt zahlen, höchstens in 7 Raten, die aus einem Katalog von 13 Bauabschnitten gebildet werden. Die erste Rate beträgt höchstens 30 % und darf erst fließen, wenn Auflassungsvormerkung, Freistellungserklärung der Bank und Baugenehmigung vorliegen. Dazu kommt für Verbraucher eine Sicherheit von 5 % des Gesamtpreises. Für Baumängel gilt eine Verjährungsfrist von 5 Jahren nach § 634a BGB. Entscheidend sind außerdem eine genaue Leistungsbeschreibung, ein verbindlicher Termin mit Verzugsregelung und eine sorgfältige Abnahme mit Protokoll.</p>
       <p>Bevor Sie sich für ein bestimmtes Neubauangebot entscheiden, sollten Sie wissen, ob Preis, Standort und Konditionen stimmen. Genau dabei hilft <strong>ImmoPrüf</strong>: Aus dem Exposé-Link erstellt das Tool eine strukturierte Ersteinschätzung mit Preisbewertung, Kaufnebenkosten, Standortanalyse, Risikohinweisen und Finanzierungs-Szenarien. So gehen Sie mit einem klaren Bild in die Verhandlung mit dem Bauträger und zum Notar.</p>
     </>
   )

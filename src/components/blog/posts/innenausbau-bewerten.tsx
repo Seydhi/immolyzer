@@ -33,18 +33,18 @@ export default function InnenausbauBewerten() {
       <p>
         Der Innenausbau ist kein Einzelelement, sondern ein Paket aus Gewerken. Jedes hat eigene Lebensdauer, eigene Sanierungskosten und eigene Risikoprofile:
       </p>
-      <table>
-        <thead>
-          <tr><th>Gewerk</th><th>Kauf-Relevanz</th><th>Sanierungs-Ungefähr (Richtwerte)</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Gewerk</th><th role="columnheader">Kauf-Relevanz</th><th role="columnheader">Sanierungs-Ungefähr (Richtwerte)</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Bodenbeläge</td><td>Hoch — sichtbar, kostenintensiv, alltagsprägend</td><td>40–150 €/m² je nach Material</td></tr>
-          <tr><td>Wandbeläge (Putz, Tapete, Farbe)</td><td>Mittel — einfacher zu modernisieren</td><td>15–35 €/m² Wand</td></tr>
-          <tr><td>Innentüren</td><td>Mittel — einzeln austauschbar</td><td>250–800 € pro Tür inkl. Einbau</td></tr>
-          <tr><td>Sanitärausstattung (WC, Waschtisch, Armaturen)</td><td>Hoch — Wasserkontakt + Stilalter</td><td>1.500–4.000 € je Bad für Sanitär</td></tr>
-          <tr><td>Heizkörper + Verteilung</td><td>Hoch — Energieeffizienz, Komfort</td><td>3.000–8.000 € pro Wohnung (Verteilung)</td></tr>
-          <tr><td>Elektrik-Verteilung (sichtbar: Schalter, Steckdosen)</td><td>Hoch — Sicherheit, Normen</td><td>5.000–15.000 € Komplettwohnung</td></tr>
-          <tr><td>Einbauten (Küche, Schränke)</td><td>Niedrig — meist Eigenleistung/Nachrüstung</td><td>Variabel</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Bodenbeläge</td><td role="cell" data-label="Kauf-Relevanz">Hoch — sichtbar, kostenintensiv, alltagsprägend</td><td role="cell" data-label="Richtwert">40–150 €/m² je nach Material</td></tr>
+          <tr role="row"><td role="cell">Wandbeläge (Putz, Tapete, Farbe)</td><td role="cell" data-label="Kauf-Relevanz">Mittel — einfacher zu modernisieren</td><td role="cell" data-label="Richtwert">15–35 €/m² Wand</td></tr>
+          <tr role="row"><td role="cell">Innentüren</td><td role="cell" data-label="Kauf-Relevanz">Mittel — einzeln austauschbar</td><td role="cell" data-label="Richtwert">250–800 € pro Tür inkl. Einbau</td></tr>
+          <tr role="row"><td role="cell">Sanitärausstattung (WC, Waschtisch, Armaturen)</td><td role="cell" data-label="Kauf-Relevanz">Hoch — Wasserkontakt + Stilalter</td><td role="cell" data-label="Richtwert">1.500–4.000 € je Bad für Sanitär</td></tr>
+          <tr role="row"><td role="cell">Heizkörper + Verteilung</td><td role="cell" data-label="Kauf-Relevanz">Hoch — Energieeffizienz, Komfort</td><td role="cell" data-label="Richtwert">3.000–8.000 € pro Wohnung (Verteilung)</td></tr>
+          <tr role="row"><td role="cell">Elektrik-Verteilung (sichtbar: Schalter, Steckdosen)</td><td role="cell" data-label="Kauf-Relevanz">Hoch — Sicherheit, Normen</td><td role="cell" data-label="Richtwert">5.000–15.000 € Komplettwohnung</td></tr>
+          <tr role="row"><td role="cell">Einbauten (Küche, Schränke)</td><td role="cell" data-label="Kauf-Relevanz">Niedrig — meist Eigenleistung/Nachrüstung</td><td role="cell" data-label="Richtwert">Variabel</td></tr>
         </tbody>
       </table>
       <p>

@@ -9,18 +9,18 @@ export default function Energieausweis2027WasSichAendert() {
       <p>Wichtig für Käufer: Ein Energieausweis, der vor diesem Datum ausgestellt wurde, bleibt gültig. Er wird für zehn Jahre ausgestellt (§ 79 Absatz 3 GModG), und das Gesetz verlangt keinen Austausch bestehender Ausweise. Sie werden 2027 und in den Folgejahren also Exposés mit altem und mit neuem Ausweis nebeneinander sehen.</p>
 
       <h2>Die Änderungen im Überblick</h2>
-      <table>
-        <thead>
-          <tr><th>Punkt</th><th>Bis 31. Dezember 2026</th><th>Ab 1. Januar 2027</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Punkt</th><th role="columnheader">Bis 31. Dezember 2026</th><th role="columnheader">Ab 1. Januar 2027</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Format</td><td>Keine Vorgabe zum digitalen Format</td><td>Digital und maschinenlesbar, auf Verlangen zusätzlich auf Papier (§ 79 Abs. 2)</td></tr>
-          <tr><td>Wohnhaus mit weniger als fünf Wohnungen, Bauantrag vor 1. November 1977</td><td>Grundsätzlich Bedarfsausweis Pflicht</td><td>Sonderregel entfällt; Verbrauchs- oder Bedarfsausweis möglich (§ 80 Abs. 3)</td></tr>
-          <tr><td>Verbrauchsausweis</td><td>Abrechnungen aus 36 Monaten</td><td>Verbrauch aus zwei Jahren; nur für Gebäude, die ausschließlich Wohnzwecken dienen (§ 82 Abs. 1)</td></tr>
-          <tr><td>Nichtwohngebäude bei Verkauf oder Vermietung</td><td>Bedarfs- oder Verbrauchsausweis</td><td>Nur noch Bedarfsausweis auf Grundlage einer energetischen Bilanzierung (§ 80 Abs. 3)</td></tr>
-          <tr><td>Pflichtangaben in der Immobilienanzeige</td><td>Endenergiebedarf oder -verbrauch, Energieträger, Baujahr, Effizienzklasse</td><td>Ausstellungsdatum, Jahres-Primärenergiebedarf, Effizienzklasse, Baujahr, Energieträger (§ 87)</td></tr>
-          <tr><td>Effizienzklassen für Wohngebäude</td><td>A+ bis H nach Endenergie</td><td>Weiterhin A+ bis H nach Endenergie (§ 86 Abs. 2, Anlage 10)</td></tr>
-          <tr><td>Verlängerung eines Mietvertrags</td><td>Kein Anlass für einen Ausweis</td><td>Löst die Pflicht aus, wenn kein gültiger Ausweis vorliegt (§ 80 Abs. 3)</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Format</td><td role="cell" data-label="Bis 31.12.2026">Keine Vorgabe zum digitalen Format</td><td role="cell" data-label="Ab 1.1.2027">Digital und maschinenlesbar, auf Verlangen zusätzlich auf Papier (§ 79 Abs. 2)</td></tr>
+          <tr role="row"><td role="cell">Wohnhaus mit weniger als fünf Wohnungen, Bauantrag vor 1. November 1977</td><td role="cell" data-label="Bis 31.12.2026">Grundsätzlich Bedarfsausweis Pflicht</td><td role="cell" data-label="Ab 1.1.2027">Sonderregel entfällt; Verbrauchs- oder Bedarfsausweis möglich (§ 80 Abs. 3)</td></tr>
+          <tr role="row"><td role="cell">Verbrauchsausweis</td><td role="cell" data-label="Bis 31.12.2026">Abrechnungen aus 36 Monaten</td><td role="cell" data-label="Ab 1.1.2027">Verbrauch aus zwei Jahren; nur für Gebäude, die ausschließlich Wohnzwecken dienen (§ 82 Abs. 1)</td></tr>
+          <tr role="row"><td role="cell">Nichtwohngebäude bei Verkauf oder Vermietung</td><td role="cell" data-label="Bis 31.12.2026">Bedarfs- oder Verbrauchsausweis</td><td role="cell" data-label="Ab 1.1.2027">Nur noch Bedarfsausweis auf Grundlage einer energetischen Bilanzierung (§ 80 Abs. 3)</td></tr>
+          <tr role="row"><td role="cell">Pflichtangaben in der Immobilienanzeige</td><td role="cell" data-label="Bis 31.12.2026">Endenergiebedarf oder -verbrauch, Energieträger, Baujahr, Effizienzklasse</td><td role="cell" data-label="Ab 1.1.2027">Ausstellungsdatum, Jahres-Primärenergiebedarf, Effizienzklasse, Baujahr, Energieträger (§ 87)</td></tr>
+          <tr role="row"><td role="cell">Effizienzklassen für Wohngebäude</td><td role="cell" data-label="Bis 31.12.2026">A+ bis H nach Endenergie</td><td role="cell" data-label="Ab 1.1.2027">Weiterhin A+ bis H nach Endenergie (§ 86 Abs. 2, Anlage 10)</td></tr>
+          <tr role="row"><td role="cell">Verlängerung eines Mietvertrags</td><td role="cell" data-label="Bis 31.12.2026">Kein Anlass für einen Ausweis</td><td role="cell" data-label="Ab 1.1.2027">Löst die Pflicht aus, wenn kein gültiger Ausweis vorliegt (§ 80 Abs. 3)</td></tr>
         </tbody>
       </table>
 

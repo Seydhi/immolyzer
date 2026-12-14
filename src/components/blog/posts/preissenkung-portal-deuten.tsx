@@ -14,15 +14,15 @@ export default function PreissenkungPortalDeuten() {
       </ul>
 
       <h2>Wie viele Senkungen — und wie viel sagt was aus?</h2>
-      <table>
-      <thead>
-      <tr><th>Muster</th><th>Wahrscheinliche Deutung</th><th>Ihre Position</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Muster</th><th role="columnheader">Wahrscheinliche Deutung</th><th role="columnheader">Ihre Position</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Eine moderate Senkung nach längerer Standzeit</td><td>Preis war leicht zu hoch, Verkäufer wird realistisch</td><td>Gut — weiter verhandelbar</td></tr>
-      <tr><td>Mehrere Senkungen in kurzen Abständen</td><td>Preis deutlich zu hoch angesetzt oder wachsender Zeitdruck</td><td>Stark — deutlicher Spielraum</td></tr>
-      <tr><td>Große Einzelsenkung (über 10 %)</td><td>Verkäufer will endlich verkaufen oder korrigiert einen Fehlpreis</td><td>Stark, aber Ursache prüfen (verdeckte Mängel?)</td></tr>
-      <tr><td>Senkung + sehr lange Standzeit (über 6 Monate)</td><td>Objekt findet keinen Käufer, möglicherweise Problemimmobilie</td><td>Sehr stark — aber gründlich prüfen, warum</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Eine moderate Senkung nach längerer Standzeit</td><td role="cell" data-label="Deutung">Preis war leicht zu hoch, Verkäufer wird realistisch</td><td role="cell" data-label="Ihre Position">Gut — weiter verhandelbar</td></tr>
+      <tr role="row"><td role="cell">Mehrere Senkungen in kurzen Abständen</td><td role="cell" data-label="Deutung">Preis deutlich zu hoch angesetzt oder wachsender Zeitdruck</td><td role="cell" data-label="Ihre Position">Stark — deutlicher Spielraum</td></tr>
+      <tr role="row"><td role="cell">Große Einzelsenkung (über 10 %)</td><td role="cell" data-label="Deutung">Verkäufer will endlich verkaufen oder korrigiert einen Fehlpreis</td><td role="cell" data-label="Ihre Position">Stark, aber Ursache prüfen (verdeckte Mängel?)</td></tr>
+      <tr role="row"><td role="cell">Senkung + sehr lange Standzeit (über 6 Monate)</td><td role="cell" data-label="Deutung">Objekt findet keinen Käufer, möglicherweise Problemimmobilie</td><td role="cell" data-label="Ihre Position">Sehr stark — aber gründlich prüfen, warum</td></tr>
       </tbody>
       </table>
       <p>Wichtig ist die Doppelrichtung: Eine Senkung stärkt Ihre Verhandlungsposition — aber ein Objekt, das nach mehreren Senkungen und langer Standzeit immer noch niemand kauft, hat oft einen Grund. Prüfen Sie deshalb parallel Zustand, Lage und Unterlagen besonders gründlich, statt nur auf den gefallenen Preis zu schauen.</p>

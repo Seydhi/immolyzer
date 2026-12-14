@@ -177,7 +177,7 @@ export default function LagebewertungHauskauf() {
         <li>ÖPNV-Anbindung hat höchstes Gewicht (oft kein Zweitauto)</li>
         <li>Nahversorgung in Laufweite wichtiger</li>
         <li>Etage und Ausrichtung: Erdgeschoss zur Straße vs. 4. OG zum Hinterhof</li>
-        <li>Milieuschutzgebiete beachten: Vorkaufsrecht der Gemeinde kann Kauf verzögern</li>
+        <li>Milieuschutzgebiet? Dann brauchen größere Umbauten eine Genehmigung. Ein <a href="/blog/vorkaufsrecht-gemeinde-milieuschutz">Vorkaufsrecht der Gemeinde</a> gibt es bei Eigentumswohnungen nicht.</li>
       </ul>
 
       <h3>Einfamilienhaus</h3>

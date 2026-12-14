@@ -1,5 +1,6 @@
 import { STAND_ISO } from '../lib/quellen'
 import { useSEO, breadcrumbSchema, faqSchema } from '../lib/useSEO'
+import { zahlMitEinheit } from '../lib/text'
 
 // Landingpage für das Ziel-Keyword „Exposé prüfen lassen" (transaktionale Suchintention).
 // SEO-Analyse 07/2026: schwächste SERP im Themenfeld (nur lokale Gutachter) bei
@@ -276,7 +277,7 @@ export default function ExposePruefenLassen() {
           {FAQ_ITEMS.map((f) => (
             <div key={f.question} className="bg-white border border-ink/10 rounded-xl p-5">
               <h3 className="font-medium text-sm text-ink mb-2">{f.question}</h3>
-              <p className="text-[13px] text-ink-mid leading-relaxed">{f.answer}</p>
+              <p className="text-[13px] text-ink-mid leading-relaxed">{zahlMitEinheit(f.answer)}</p>
             </div>
           ))}
         </div>

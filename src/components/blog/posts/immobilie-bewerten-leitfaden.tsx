@@ -60,33 +60,33 @@ export default function ImmobilieBewertenLeitfaden() {
 
       <p>Sachverständige arbeiten nach der Immobilienwertermittlungsverordnung (ImmoWertV). Die Verordnung kennt drei Verfahren. Der Gutachter wählt je nach Objektart und Datenlage eines oder mehrere davon und begründet die Wahl. Am Ende steht der <a href="/blog/verkehrswert-kaufpreis-unterschied">Verkehrswert</a>, also der Marktwert zum Stichtag.</p>
 
-      <table>
-      <thead>
-      <tr>
-      <th>Verfahren</th>
-      <th>So wird gerechnet</th>
-      <th>Passt vor allem für</th>
-      <th>Schwachstelle</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Verfahren</th>
+      <th role="columnheader">So wird gerechnet</th>
+      <th role="columnheader">Passt vor allem für</th>
+      <th role="columnheader">Schwachstelle</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Vergleichswertverfahren</td>
-      <td>Kaufpreise ähnlicher Immobilien aus der Umgebung</td>
-      <td>Objekte mit genug Vergleichsfällen</td>
-      <td>Versagt bei Einzelstücken, etwa Denkmälern</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Vergleichswertverfahren</td>
+      <td role="cell" data-label="Rechnung">Kaufpreise ähnlicher Immobilien aus der Umgebung</td>
+      <td role="cell" data-label="Passt für">Objekte mit genug Vergleichsfällen</td>
+      <td role="cell" data-label="Schwachstelle">Versagt bei Einzelstücken, etwa Denkmälern</td>
       </tr>
-      <tr>
-      <td>Sachwertverfahren</td>
-      <td>Heutige Baukosten abzüglich Altersabschlag, plus Bodenwert</td>
-      <td>Einfamilienhäuser und Objekte ohne Vergleichsdaten</td>
-      <td>Baukosten sind kein Marktpreis, das Ergebnis muss an den Markt angepasst werden</td>
+      <tr role="row">
+      <td role="cell">Sachwertverfahren</td>
+      <td role="cell" data-label="Rechnung">Heutige Baukosten abzüglich Altersabschlag, plus Bodenwert</td>
+      <td role="cell" data-label="Passt für">Einfamilienhäuser und Objekte ohne Vergleichsdaten</td>
+      <td role="cell" data-label="Schwachstelle">Baukosten sind kein Marktpreis, das Ergebnis muss an den Markt angepasst werden</td>
       </tr>
-      <tr>
-      <td>Ertragswertverfahren</td>
-      <td>Jährlicher Reinertrag aus der Miete, mit dem Liegenschaftszins auf einen Wert umgerechnet</td>
-      <td>Mehrfamilienhäuser und vermietete Wohnungen</td>
-      <td>Für Selbstnutzer nur bedingt aussagekräftig</td>
+      <tr role="row">
+      <td role="cell">Ertragswertverfahren</td>
+      <td role="cell" data-label="Rechnung">Jährlicher Reinertrag aus der Miete, mit dem Liegenschaftszins auf einen Wert umgerechnet</td>
+      <td role="cell" data-label="Passt für">Mehrfamilienhäuser und vermietete Wohnungen</td>
+      <td role="cell" data-label="Schwachstelle">Für Selbstnutzer nur bedingt aussagekräftig</td>
       </tr>
       </tbody>
       </table>
@@ -154,64 +154,64 @@ export default function ImmobilieBewertenLeitfaden() {
       
       <p>Die einzelnen Bausteine ergeben erst im Zusammenspiel ein belastbares Bild. Die folgende Übersicht ordnet die Prüfschritte den jeweiligen Fragen und Werkzeugen zu, damit Sie Ihre eigene Bewertung strukturiert abarbeiten können.</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Prüfschritt</th>
-      <th>Leitfrage</th>
-      <th>Worauf es ankommt</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Prüfschritt</th>
+      <th role="columnheader">Leitfrage</th>
+      <th role="columnheader">Worauf es ankommt</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Exposé lesen</td>
-      <td>Welche Fakten stehen drin, welche fehlen?</td>
-      <td>Harte Daten von Werbesprache trennen</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Exposé lesen</td>
+      <td role="cell" data-label="Leitfrage">Welche Fakten stehen drin, welche fehlen?</td>
+      <td role="cell" data-label="Worauf es ankommt">Harte Daten von Werbesprache trennen</td>
       </tr>
-      <tr>
-      <td>Warnsignale</td>
-      <td>Verstecken sich Hinweise auf Probleme?</td>
-      <td>Codewörter und Lücken erkennen</td>
+      <tr role="row">
+      <td role="cell">Warnsignale</td>
+      <td role="cell" data-label="Leitfrage">Verstecken sich Hinweise auf Probleme?</td>
+      <td role="cell" data-label="Worauf es ankommt">Codewörter und Lücken erkennen</td>
       </tr>
-      <tr>
-      <td>Angebotspreis</td>
-      <td>Ist der geforderte Preis gerechtfertigt?</td>
-      <td>Vergleichsmaßstäbe statt Bauchgefühl</td>
+      <tr role="row">
+      <td role="cell">Angebotspreis</td>
+      <td role="cell" data-label="Leitfrage">Ist der geforderte Preis gerechtfertigt?</td>
+      <td role="cell" data-label="Worauf es ankommt">Vergleichsmaßstäbe statt Bauchgefühl</td>
       </tr>
-      <tr>
-      <td>Quadratmeterpreis</td>
-      <td>Wie ordnet sich der Preis je m² ein?</td>
-      <td>Nur vergleichbare Objekte heranziehen</td>
+      <tr role="row">
+      <td role="cell">Quadratmeterpreis</td>
+      <td role="cell" data-label="Leitfrage">Wie ordnet sich der Preis je m² ein?</td>
+      <td role="cell" data-label="Worauf es ankommt">Nur vergleichbare Objekte heranziehen</td>
       </tr>
-      <tr>
-      <td>Wohnfläche (WoFlV)</td>
-      <td>Stimmt die angegebene Fläche?</td>
-      <td>Anrechnung nach WoFlV prüfen</td>
+      <tr role="row">
+      <td role="cell">Wohnfläche (WoFlV)</td>
+      <td role="cell" data-label="Leitfrage">Stimmt die angegebene Fläche?</td>
+      <td role="cell" data-label="Worauf es ankommt">Anrechnung nach WoFlV prüfen</td>
       </tr>
-      <tr>
-      <td>Grundriss</td>
-      <td>Ist der Schnitt sinnvoll und nutzbar?</td>
-      <td>Ausrichtung, Wege und Stellflächen</td>
+      <tr role="row">
+      <td role="cell">Grundriss</td>
+      <td role="cell" data-label="Leitfrage">Ist der Schnitt sinnvoll und nutzbar?</td>
+      <td role="cell" data-label="Worauf es ankommt">Ausrichtung, Wege und Stellflächen</td>
       </tr>
-      <tr>
-      <td>Lage</td>
-      <td>Stimmen Makro- und Mikrolage?</td>
-      <td>Umfeld zu verschiedenen Zeiten prüfen</td>
+      <tr role="row">
+      <td role="cell">Lage</td>
+      <td role="cell" data-label="Leitfrage">Stimmen Makro- und Mikrolage?</td>
+      <td role="cell" data-label="Worauf es ankommt">Umfeld zu verschiedenen Zeiten prüfen</td>
       </tr>
-      <tr>
-      <td>Bodenrichtwert</td>
-      <td>Wie hoch ist der Bodenanteil?</td>
-      <td>Amtlichen Orientierungswert einordnen</td>
+      <tr role="row">
+      <td role="cell">Bodenrichtwert</td>
+      <td role="cell" data-label="Leitfrage">Wie hoch ist der Bodenanteil?</td>
+      <td role="cell" data-label="Worauf es ankommt">Amtlichen Orientierungswert einordnen</td>
       </tr>
-      <tr>
-      <td>Kaufpreisfaktor &amp; Rendite</td>
-      <td>Lohnt sich das wirtschaftlich?</td>
-      <td>Kennzahlen mit Nebenkosten verbinden</td>
+      <tr role="row">
+      <td role="cell">Kaufpreisfaktor &amp; Rendite</td>
+      <td role="cell" data-label="Leitfrage">Lohnt sich das wirtschaftlich?</td>
+      <td role="cell" data-label="Worauf es ankommt">Kennzahlen mit Nebenkosten verbinden</td>
       </tr>
-      <tr>
-      <td>Nebenkosten &amp; Steuern</td>
-      <td>Was kostet der Erwerb insgesamt?</td>
-      <td>Gesamtkosten statt nur Kaufpreis</td>
+      <tr role="row">
+      <td role="cell">Nebenkosten &amp; Steuern</td>
+      <td role="cell" data-label="Leitfrage">Was kostet der Erwerb insgesamt?</td>
+      <td role="cell" data-label="Worauf es ankommt">Gesamtkosten statt nur Kaufpreis</td>
       </tr>
       </tbody>
       </table>

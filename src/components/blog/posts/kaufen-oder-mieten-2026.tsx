@@ -27,7 +27,7 @@ export default function KaufenOderMieten2026() {
       
       <h2>Was beim Kauf 2026 wirklich auf der Rechnung steht</h2>
       
-      <p>Der Kaufpreis ist nur der Anfang. Dazu kommen Kaufnebenkosten von typischerweise 10 bis 12 Prozent: Grunderwerbsteuer je nach Bundesland 3,5 bis 6,5 Prozent, Notar und Grundbuch rund 2 Prozent, gegebenenfalls Maklerprovision bis 3,57 Prozent. Diese Summe ist mit dem Tag des Kaufs verloren — sie baut kein Vermögen auf und muss durch Wertsteigerung erst wieder hereingeholt werden. Eine detaillierte Aufschlüsselung finden Sie im Beitrag <a href="/blog/kaufnebenkosten-immobilienkauf">Kaufnebenkosten beim Immobilienkauf</a>.</p>
+      <p>Der Kaufpreis ist nur der Anfang. Dazu kommen Kaufnebenkosten von 5,5 bis 8,5 Prozent, mit Makler rund 9 bis 12 Prozent: Grunderwerbsteuer je nach Bundesland 3,5 bis 6,5 Prozent, Notar und Grundbuch rund 2 Prozent, gegebenenfalls Maklerprovision bis 3,57 Prozent. Diese Summe ist mit dem Tag des Kaufs verloren — sie baut kein Vermögen auf und muss durch Wertsteigerung erst wieder hereingeholt werden. Eine detaillierte Aufschlüsselung finden Sie im Beitrag <a href="/blog/kaufnebenkosten-immobilienkauf">Kaufnebenkosten beim Immobilienkauf</a>.</p>
       
       <p>Hinzu kommt die Finanzierung: Bei Zinsen von rund 4,0 bis 4,4 Prozent zahlen Sie über die Laufzeit erhebliche Summen an die Bank. Wie viel Eigenkapital Sie mitbringen, beeinflusst Zinssatz und Monatsrate erheblich — mehr dazu im Artikel <a href="/blog/eigenkapital-immobilienkauf">Eigenkapital beim Immobilienkauf</a>.</p>
       
@@ -35,7 +35,7 @@ export default function KaufenOderMieten2026() {
       
       <h2>Die Beispielrechnung: 389.000 € kaufen oder 1.140 € mieten?</h2>
       
-      <p>Rechnen wir das Beispiel von oben über 20 Jahre durch. Wichtig: Alle Zahlen sind ein illustratives Beispiel mit vereinfachten Annahmen — Ihre konkrete Rechnung kann je nach Region, Zinssatz und Objektzustand deutlich abweichen.</p>
+      <p>Rechnen wir das Beispiel von oben über 20 Jahre durch. Die Annahmen: 120.000 € Eigenkapital, 11 Prozent Nebenkosten, 4,0 Prozent Sollzins, 2 Prozent Tilgung, 1 Prozent des Kaufpreises pro Jahr für Instandhaltung, 2 Prozent Wertsteigerung und 2 Prozent Mietsteigerung pro Jahr. Der Mieter legt das Eigenkapital und die monatliche Differenz zu 5 Prozent an. Alle Zahlen können Sie im <a href="/mieten-oder-kaufen-rechner">Mieten-oder-Kaufen-Rechner</a> mit Ihren eigenen Werten nachrechnen.</p>
       
       <table>
       <thead>
@@ -43,15 +43,22 @@ export default function KaufenOderMieten2026() {
       </thead>
       <tbody>
       <tr><td>Kaufpreis bzw. Kaltmiete</td><td>389.000 €</td><td>1.140 € pro Monat</td></tr>
-      <tr><td>Nebenkosten und Sanierung zu Beginn</td><td>ca. 73.000 €</td><td>entfällt</td></tr>
-      <tr><td>Gesamtinvestition zum Start</td><td>ca. 462.000 €</td><td>entfällt</td></tr>
-      <tr><td>Gesamtkosten über 20 Jahre</td><td>ca. 592.000 € (inkl. Zinsen)</td><td>ca. 328.000 € (bei 2 % Mietsteigerung pro Jahr)</td></tr>
-      <tr><td>Vermögen nach 20 Jahren</td><td>ca. 180.000 € getilgt plus Immobilienwert</td><td>0 € — sofern die Differenz nicht investiert wird</td></tr>
-      <tr><td>Kaufpreisfaktor</td><td>28,4</td><td>—</td></tr>
+      <tr><td>Nebenkosten zu Beginn</td><td>42.790 €</td><td>entfällt</td></tr>
+      <tr><td>Darlehen nach 120.000 € Eigenkapital</td><td>311.790 €</td><td>entfällt</td></tr>
+      <tr><td>Belastung im ersten Jahr</td><td>1.883 € pro Monat (Rate 1.559 €, Instandhaltung 324 €)</td><td>1.140 € pro Monat</td></tr>
+      <tr><td>Gezahlt in 20 Jahren</td><td>rund 452.000 € (davon 184.000 € Zinsen)</td><td>rund 332.000 € Kaltmiete</td></tr>
+      <tr><td>Vermögen nach 20 Jahren</td><td><strong>rund 457.000 €</strong> (Immobilienwert 578.000 € minus 121.000 € Restschuld)</td><td><strong>rund 533.000 €</strong> (Eigenkapital und Differenz angelegt)</td></tr>
       </tbody>
       </table>
       
-      <p>Auf den ersten Blick gewinnt das Mieten deutlich: 328.000 € gegen 592.000 €. Vollständig ist der Vergleich aber erst mit der Vermögensseite. Der Käufer hat nach 20 Jahren rund 180.000 € getilgt und besitzt eine Immobilie, deren Wert je nach Region gestiegen, stabil geblieben oder gefallen sein kann. Der Mieter hat rund 264.000 € weniger ausgegeben — und die entscheidende Frage lautet, was er mit diesem Geld gemacht hat.</p>
+      <p>In diesem Beispiel liegt der Mieter nach 20 Jahren rund 76.000 € vorn, aber nur, wenn er die Differenz wirklich jeden Monat anlegt. Zwei Annahmen entscheiden das Ergebnis:</p>
+
+      <ul>
+      <li><strong>Wertsteigerung der Immobilie:</strong> Bei 1 Prozent pro Jahr kommt der Käufer auf rund 353.000 €, bei 3 Prozent auf rund 581.000 €. Gleichstand herrscht bei etwa 2,6 Prozent pro Jahr.</li>
+      <li><strong>Rendite der Geldanlage:</strong> Erzielt der Mieter nur 4 Prozent statt 5 Prozent, stehen beide mit rund 455.000 € gleichauf. Bei 3 Prozent liegt der Käufer rund 71.000 € vorn.</li>
+      </ul>
+
+      <p>Der Kaufpreisfaktor von 28,4 hat die Richtung also richtig angezeigt, entschieden ist die Frage damit nicht.</p>
       
       <h2>Mieten plus ETF: das ehrliche Gegenargument</h2>
       
@@ -86,7 +93,7 @@ export default function KaufenOderMieten2026() {
       
       <p>Es gibt keine allgemeingültige Antwort auf die Frage „Kaufen oder Mieten 2026". Es gibt nur Ihre Antwort — und die ergibt sich aus dem Kaufpreisfaktor Ihres konkreten Objekts, den Vollkosten Ihrer Finanzierung, Ihrer realistischen Haltedauer und Ihrer ehrlichen Selbsteinschätzung beim Sparen. Wer diese Punkte durchrechnet, statt Stammtischweisheiten zu folgen, trifft eine Entscheidung, die auch in zehn Jahren noch trägt.</p>
       
-      <p>Wenn Sie ein konkretes Objekt im Blick haben, nimmt Ihnen <strong>ImmoPrüf</strong> genau diese Rechenarbeit ab: Jede Analyse enthält einen Kaufen-vs.-Mieten-Vergleich über 20 Jahre sowie Finanzierungs-Szenarien mit Stresstest — damit Sie nicht nur wissen, ob sich der Kauf heute rechnet, sondern auch, ob er steigende Zinsen und unerwartete Kosten verkraftet. Laden Sie das Exposé hoch und erhalten Sie in wenigen Minuten eine strukturierte Ersteinschätzung.</p>
+      <p>Wenn Sie ein konkretes Objekt im Blick haben, nimmt Ihnen <strong>ImmoPrüf</strong> genau diese Rechenarbeit ab: Jede Analyse enthält einen Kaufen-vs.-Mieten-Vergleich über 20 Jahre sowie Finanzierungs-Szenarien mit Stresstest — damit Sie nicht nur wissen, ob sich der Kauf heute rechnet, sondern auch, ob er steigende Zinsen und unerwartete Kosten verkraftet. Laden Sie das Exposé hoch und erhalten Sie meist innerhalb von 30 Minuten eine strukturierte Ersteinschätzung.</p>
     </>
   )
 }

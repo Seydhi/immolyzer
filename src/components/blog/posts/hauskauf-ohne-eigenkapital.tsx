@@ -16,7 +16,7 @@ export default function HauskaufOhneEigenkapital() {
       <li><strong>110-Prozent-Finanzierung:</strong> Das Darlehen deckt zusätzlich auch die Kaufnebenkosten ab. Sie bringen also rechnerisch gar kein eigenes Geld mit. Das ist die echte Vollfinanzierung ohne Eigenkapital.</li>
       </ul>
       
-      <p>Der Unterschied ist erheblich. Bei der 100-Prozent-Variante müssen Sie immerhin die Nebenkosten von rund 10 bis 12 Prozent des Kaufpreises selbst stemmen. Erst die 110-Prozent-Finanzierung kommt vollständig ohne Eigenkapital aus – und genau diese ist am schwersten zu bekommen und am teuersten. Wie viel Eigenkapital im Normalfall empfohlen wird, lesen Sie in unserem Beitrag zum <a href="/blog/eigenkapital-immobilienkauf">Eigenkapital beim Immobilienkauf</a>.</p>
+      <p>Der Unterschied ist erheblich. Bei der 100-Prozent-Variante müssen Sie immerhin die Nebenkosten selbst stemmen: 5,5 bis 8,5 Prozent des Kaufpreises ohne Makler, rund 9 bis 12 Prozent mit Makler. Erst die 110-Prozent-Finanzierung kommt vollständig ohne Eigenkapital aus – und genau diese ist am schwersten zu bekommen und am teuersten. Wie viel Eigenkapital im Normalfall empfohlen wird, lesen Sie in unserem Beitrag zum <a href="/blog/eigenkapital-immobilienkauf">Eigenkapital beim Immobilienkauf</a>.</p>
       
       <h2>Für wen kommt eine Vollfinanzierung infrage?</h2>
       
@@ -34,50 +34,50 @@ export default function HauskaufOhneEigenkapital() {
       
       <p>Eigenkapital senkt den Zinssatz, weil es den sogenannten Beleihungsauslauf reduziert – also den Anteil des Kaufpreises, den die Bank über das Darlehen finanziert. Je höher dieser Anteil, desto höher das Risiko für die Bank und desto höher der Zins.</p>
       
-      <p>Ohne Eigenkapital liegt der Beleihungsauslauf bei 100 Prozent oder mehr. Der Sollzins ist dadurch spürbar höher als bei einer Finanzierung mit 20 Prozent Eigenkapital. Je nach Bank müssen Sie grob mit einem Aufschlag von 0,5 bis 1,0 Prozentpunkten rechnen. Bei einem Darlehen über mehrere hunderttausend Euro summiert sich das über die Jahre auf einen fünfstelligen Betrag.</p>
+      <p>Ohne Eigenkapital liegt der Beleihungsauslauf bei 100 Prozent oder mehr. Der Sollzins ist dadurch spürbar höher als bei einer Finanzierung mit 20 Prozent Eigenkapital. Schon unterhalb der Vollfinanzierung ist der Effekt messbar: Interhyp nennt für zehn Jahre Zinsbindung im Durchschnitt 4,05 % effektiv bei 80 Prozent Beleihungsauslauf und 4,34 % über 90 Prozent (Quelle: <a href="https://www.interhyp.de/zinsen/" target="_blank" rel="noopener noreferrer">Interhyp-Zinstabelle</a>, Angebote vom 6. bis 12. Dezember 2026). Für 100 und 110 Prozent müssen Sie je nach Bank grob mit einem Aufschlag von 0,5 bis 1,0 Prozentpunkten rechnen. Bei einem Darlehen über mehrere hunderttausend Euro summiert sich das über die Jahre auf einen fünfstelligen Betrag.</p>
       
       <p>Wie ein Annuitätendarlehen Zins und Tilgung verrechnet und warum eine höhere Tilgung die Laufzeit verkürzt, erklärt unser Beitrag <a href="/blog/annuitaetendarlehen-erklaert">Annuitätendarlehen erklärt</a>.</p>
       
       <h2>Beispielrechnung: 400.000-€-Objekt mit und ohne Eigenkapital</h2>
       
-      <p>Wie stark sich der fehlende Eigenanteil auswirkt, zeigt der direkte Vergleich. Ausgangspunkt ist ein Objekt für 400.000 € mit Kaufnebenkosten von rund 12 Prozent, also etwa 48.000 €. Verglichen werden eine klassische Finanzierung mit 20 Prozent Eigenkapital und eine 110-Prozent-Vollfinanzierung. Die Zinssätze sind illustrativ für Mitte 2026 angesetzt, die Monatsrate ergibt sich aus Darlehenssumme mal Zins plus Tilgung, geteilt durch zwölf.</p>
+      <p>Wie stark sich der fehlende Eigenanteil auswirkt, zeigt der direkte Vergleich. Ausgangspunkt ist ein Objekt für 400.000 € mit Kaufnebenkosten von rund 12 Prozent, also etwa 48.000 €. Verglichen werden eine klassische Finanzierung mit 20 Prozent Eigenkapital und eine 110-Prozent-Vollfinanzierung. Die 4,0 % Sollzins für das 80-Prozent-Darlehen entsprechen dem Marktniveau im Dezember 2026. Die 4,5 % und 4,8 % für die Vollfinanzierung sind unsere Annahme aus dem genannten Aufschlag und kein Bankangebot. Die Monatsrate ergibt sich aus Darlehenssumme mal Zins plus Tilgung, geteilt durch zwölf.</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Modell</th>
-      <th>Eingebrachtes Eigenkapital</th>
-      <th>Darlehenssumme</th>
-      <th>Zins (illustrativ, Mitte 2026)</th>
-      <th>Monatsrate (Beispiel)</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Modell</th>
+      <th role="columnheader">Eingebrachtes Eigenkapital</th>
+      <th role="columnheader">Darlehenssumme</th>
+      <th role="columnheader">Sollzins (Beispiel)</th>
+      <th role="columnheader">Monatsrate bei 2 % Tilgung</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>20 % Eigenkapital plus Nebenkosten</td>
-      <td>ca. 128.000 €</td>
-      <td>320.000 €</td>
-      <td>ca. 3,5 %</td>
-      <td>1.467 € (3,5 % Zins, 2 % Tilgung)</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">20 % Eigenkapital plus Nebenkosten</td>
+      <td role="cell" data-label="Eigenkapital">ca. 128.000 €</td>
+      <td role="cell" data-label="Darlehen">320.000 €</td>
+      <td role="cell" data-label="Sollzins">4,0 %</td>
+      <td role="cell" data-label="Monatsrate">1.600 €</td>
       </tr>
-      <tr>
-      <td>100 % (Nebenkosten selbst getragen)</td>
-      <td>ca. 48.000 €</td>
-      <td>400.000 €</td>
-      <td>ca. 4,0 %</td>
-      <td>2.000 € (4,0 % Zins, 2 % Tilgung)</td>
+      <tr role="row">
+      <td role="cell">100 % (Nebenkosten selbst getragen)</td>
+      <td role="cell" data-label="Eigenkapital">ca. 48.000 €</td>
+      <td role="cell" data-label="Darlehen">400.000 €</td>
+      <td role="cell" data-label="Sollzins">4,5 %</td>
+      <td role="cell" data-label="Monatsrate">2.167 €</td>
       </tr>
-      <tr>
-      <td>110 % (Vollfinanzierung)</td>
-      <td>0 €</td>
-      <td>448.000 €</td>
-      <td>ca. 4,3 %</td>
-      <td>2.351 € (4,3 % Zins, 2 % Tilgung)</td>
+      <tr role="row">
+      <td role="cell">110 % (Vollfinanzierung)</td>
+      <td role="cell" data-label="Eigenkapital">0 €</td>
+      <td role="cell" data-label="Darlehen">448.000 €</td>
+      <td role="cell" data-label="Sollzins">4,8 %</td>
+      <td role="cell" data-label="Monatsrate">2.539 €</td>
       </tr>
       </tbody>
       </table>
       
-      <p>Der Sprung ist deutlich: Zwischen der klassischen Finanzierung und der Vollfinanzierung liegen im Beispiel rund 884 € Monatsrate – Monat für Monat über die gesamte Zinsbindung. Dabei spielen zwei Effekte zusammen, die sich gegenseitig verstärken: Das Darlehen ist um 128.000 € größer, und gleichzeitig ist jeder geliehene Euro durch den höheren Zins teurer. Welche Posten in die rund 48.000 € Nebenkosten fließen, schlüsselt unser Beitrag zu den <a href="/blog/kaufnebenkosten-immobilienkauf">Kaufnebenkosten beim Immobilienkauf</a> auf.</p>
+      <p>Der Sprung ist deutlich: Zwischen der klassischen Finanzierung und der Vollfinanzierung liegen im Beispiel rund 939 € Monatsrate – Monat für Monat über die gesamte Zinsbindung. Dabei spielen zwei Effekte zusammen, die sich gegenseitig verstärken: Das Darlehen ist um 128.000 € größer, und gleichzeitig ist jeder geliehene Euro durch den höheren Zins teurer. Welche Posten in die rund 48.000 € Nebenkosten fließen, schlüsselt unser Beitrag zu den <a href="/blog/kaufnebenkosten-immobilienkauf">Kaufnebenkosten beim Immobilienkauf</a> auf.</p>
       
       <h2>Warum die Kaufnebenkosten das Kernproblem sind</h2>
       
@@ -89,7 +89,7 @@ export default function HauskaufOhneEigenkapital() {
       <li><strong>Maklerprovision:</strong> sofern ein Makler beteiligt ist, für Käufer bis zu 3,57 Prozent.</li>
       </ul>
       
-      <p>In Summe ergeben sich 10 bis 12 Prozent des Kaufpreises. Das Problem: Die meisten Banken finanzieren diese Kosten ungern mit, weil sie keinen verwertbaren Gegenwert schaffen. Grunderwerbsteuer und Notargebühren lassen sich im Ernstfall nicht weiterverkaufen. Wer die Nebenkosten dennoch mitfinanzieren lässt, landet automatisch bei der 110-Prozent-Finanzierung mit dem höchsten Zinssatz. Genau deshalb sollten die Nebenkosten – wenn irgend möglich – aus eigenen Mitteln stammen, selbst wenn der Kaufpreis komplett finanziert wird.</p>
+      <p>In Summe ergeben sich 5,5 bis 8,5 Prozent des Kaufpreises ohne Makler und rund 9 bis 12 Prozent mit Makler. Das Problem: Die meisten Banken finanzieren diese Kosten ungern mit, weil sie keinen verwertbaren Gegenwert schaffen. Grunderwerbsteuer und Notargebühren lassen sich im Ernstfall nicht weiterverkaufen. Wer die Nebenkosten dennoch mitfinanzieren lässt, landet automatisch bei der 110-Prozent-Finanzierung mit dem höchsten Zinssatz. Genau deshalb sollten die Nebenkosten – wenn irgend möglich – aus eigenen Mitteln stammen, selbst wenn der Kaufpreis komplett finanziert wird.</p>
       
       <h2>Die Risiken im Überblick</h2>
       

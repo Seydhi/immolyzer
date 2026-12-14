@@ -7,13 +7,13 @@ export default function EigenkapitalImmobilienkauf() {
       
       <h2>Die Grundregel: mindestens 20 Prozent plus Kaufnebenkosten</h2>
       
-      <p>Die verbreitete Empfehlung lautet: Bringen Sie mindestens 20 Prozent des Kaufpreises plus die kompletten Kaufnebenkosten aus Eigenkapital mit. Ideal sind 30 Prozent. Die Kaufnebenkosten liegen je nach Bundesland und Maklerbeteiligung bei etwa 10 bis 12 Prozent des Kaufpreises – und sie sollten immer aus eigenen Mitteln stammen.</p>
+      <p>Die verbreitete Empfehlung lautet: Bringen Sie mindestens 20 Prozent des Kaufpreises plus die kompletten Kaufnebenkosten aus Eigenkapital mit. Ideal sind 30 Prozent. Die Kaufnebenkosten liegen je nach Bundesland bei 5,5 bis 8,5 Prozent des Kaufpreises, mit Makler bei rund 9 bis 12 Prozent – und sie sollten immer aus eigenen Mitteln stammen.</p>
       
       <p>Der Grund: Banken finanzieren Nebenkosten ungern mit. Grunderwerbsteuer, Notargebühren und Maklerprovision schaffen keinen Gegenwert, den die Bank im Ernstfall verwerten könnte. Eine sogenannte 110-Prozent-Finanzierung, bei der auch die Nebenkosten kreditfinanziert werden, vergeben Banken nur an Käufer mit Top-Bonität – und sie ist deutlich teurer als eine klassische Finanzierung. Welche Posten im Einzelnen anfallen, lesen Sie in unserem Beitrag zu den <a href="/blog/kaufnebenkosten-immobilienkauf">Kaufnebenkosten beim Immobilienkauf</a>; den größten Einzelposten erklärt der Überblick zur <a href="/blog/grunderwerbsteuer-2026-bundeslaender">Grunderwerbsteuer 2026 nach Bundesländern</a>.</p>
       
       <h2>Rechenbeispiel: Eigenkapitalbedarf bei einem 400.000-€-Objekt</h2>
       
-      <p>Wie viel Geld Sie konkret brauchen, zeigt eine Beispielrechnung an einem Objekt für 400.000 €. Die Kaufnebenkosten betragen hier etwa 40.000 bis 48.000 €. Daraus ergibt sich je nach Eigenkapitalquote folgender Gesamtbedarf:</p>
+      <p>Wie viel Geld Sie konkret brauchen, zeigt eine Beispielrechnung an einem Objekt für 400.000 €. Mit Makler betragen die Kaufnebenkosten hier je nach Bundesland etwa 36.000 bis 48.000 €; wir rechnen mit rund 45.000 €. Daraus ergibt sich je nach Eigenkapitalquote folgender Gesamtbedarf:</p>
       
       <ul>
       <li><strong>10 Prozent Eigenkapital:</strong> 40.000 € plus Nebenkosten – Gesamtbedarf rund 85.000 €</li>
@@ -25,53 +25,53 @@ export default function EigenkapitalImmobilienkauf() {
       
       <h2>Eigenkapitalquote im Vergleich: Zins, Darlehen und Monatsrate</h2>
       
-      <p>Banken kalkulieren den Zinssatz nach dem Beleihungsauslauf, also danach, welcher Anteil des Kaufpreises über das Darlehen finanziert wird. Je weniger Eigenkapital Sie einbringen, desto höher fällt der Zinsaufschlag aus. Zur Mitte des Jahres 2026 bewegen sich die Konditionen illustrativ in folgenden Spannen:</p>
+      <p>Banken kalkulieren den Zinssatz nach dem Beleihungsauslauf, also danach, welcher Anteil des Kaufpreises über das Darlehen finanziert wird. Je weniger Eigenkapital Sie einbringen, desto höher fällt der Zinsaufschlag aus. Im Dezember 2026 nennt Interhyp für zehn Jahre Zinsbindung im Durchschnitt 3,97 % effektiv bei einem Beleihungsauslauf unter 70 Prozent, 4,05 % bei 80 Prozent und 4,34 % über 90 Prozent (Quelle: <a href="https://www.interhyp.de/zinsen/" target="_blank" rel="noopener noreferrer">Interhyp-Zinstabelle</a>, Angebote vom 6. bis 12. Dezember 2026). Auf das 400.000-€-Objekt übertragen heißt das:</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Eigenkapitalquote</th>
-      <th>Eigenkapital (zzgl. Nebenkosten)</th>
-      <th>Darlehenssumme</th>
-      <th>Zins (illustrativ, Mitte 2026)</th>
-      <th>Monatsrate (Beispiel)</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Eigenkapitalquote</th>
+      <th role="columnheader">Eigenkapital (zzgl. Nebenkosten)</th>
+      <th role="columnheader">Darlehenssumme</th>
+      <th role="columnheader">Effektivzins für 10 Jahre (Dezember 2026)</th>
+      <th role="columnheader">Monatsrate (Beispiel)</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>10 Prozent</td>
-      <td>40.000 €</td>
-      <td>360.000 €</td>
-      <td>ca. 3,8 bis 3,95 %</td>
-      <td>1.635 € (3,95 % Zins, 1,5 % Tilgung)</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell" data-label="Eigenkapital:">10 Prozent</td>
+      <td role="cell" data-label="Eigenkapital">40.000 €</td>
+      <td role="cell" data-label="Darlehen">360.000 €</td>
+      <td role="cell" data-label="Effektivzins">bis 4,34 %</td>
+      <td role="cell" data-label="Monatsrate">1.740 € (4,3 % Sollzins, 1,5 % Tilgung)</td>
       </tr>
-      <tr>
-      <td>20 Prozent</td>
-      <td>80.000 €</td>
-      <td>320.000 €</td>
-      <td>ca. 3,5 bis 3,65 %</td>
-      <td>1.493 € (3,6 % Zins, 2 % Tilgung)</td>
+      <tr role="row">
+      <td role="cell" data-label="Eigenkapital:">20 Prozent</td>
+      <td role="cell" data-label="Eigenkapital">80.000 €</td>
+      <td role="cell" data-label="Darlehen">320.000 €</td>
+      <td role="cell" data-label="Effektivzins">4,05 %</td>
+      <td role="cell" data-label="Monatsrate">1.600 € (4,0 % Sollzins, 2 % Tilgung)</td>
       </tr>
-      <tr>
-      <td>30 Prozent</td>
-      <td>120.000 €</td>
-      <td>280.000 €</td>
-      <td>ca. 3,3 bis 3,45 %</td>
-      <td>1.260 € (3,4 % Zins, 2 % Tilgung)</td>
+      <tr role="row">
+      <td role="cell" data-label="Eigenkapital:">30 Prozent</td>
+      <td role="cell" data-label="Eigenkapital">120.000 €</td>
+      <td role="cell" data-label="Darlehen">280.000 €</td>
+      <td role="cell" data-label="Effektivzins">3,97 %</td>
+      <td role="cell" data-label="Monatsrate">1.377 € (3,9 % Sollzins, 2 % Tilgung)</td>
       </tr>
       </tbody>
       </table>
       
-      <p>Die Monatsrate folgt einer einfachen Formel: Darlehenssumme × (Zinssatz + Tilgungssatz) ÷ 12. Bei 320.000 € Darlehen, 3,6 % Zins und 2 % anfänglicher Tilgung ergeben sich 1.493 € pro Monat. Im 10-Prozent-Szenario zahlen Sie trotz abgesenkter Tilgung von 1,5 % bereits 1.635 € monatlich – bei 360.000 € Darlehen und 3,95 % Zins. Sie zahlen also spürbar mehr und tilgen gleichzeitig langsamer.</p>
+      <p>Die Monatsrate folgt einer einfachen Formel: Darlehenssumme × (Zinssatz + Tilgungssatz) ÷ 12. Bei 320.000 € Darlehen, 4,0 % Sollzins und 2 % anfänglicher Tilgung ergeben sich 1.600 € pro Monat. Im 10-Prozent-Szenario zahlen Sie trotz abgesenkter Tilgung von 1,5 % bereits 1.740 € monatlich – bei 360.000 € Darlehen und 4,3 % Sollzins. Sie zahlen also spürbar mehr und tilgen gleichzeitig langsamer.</p>
       
-      <p>Genau hier liegt der doppelte Effekt des Eigenkapitals: Es senkt nicht nur die Darlehenssumme, sondern über den besseren Zinssatz auch die Kosten jedes einzelnen geliehenen Euros. Zwischen dem 10- und dem 30-Prozent-Szenario liegen im Beispiel 375 € Monatsrate – Monat für Monat, über die gesamte Zinsbindung.</p>
+      <p>Genau hier liegt der doppelte Effekt des Eigenkapitals: Es senkt nicht nur die Darlehenssumme, sondern über den besseren Zinssatz auch die Kosten jedes einzelnen geliehenen Euros. Zwischen dem 10- und dem 30-Prozent-Szenario liegen im Beispiel 363 € Monatsrate – Monat für Monat, über die gesamte Zinsbindung.</p>
       
       <h2>Wie viel Rate ist tragbar? Zwei Faustregeln</h2>
       
       <p>Ob eine Rate zu Ihrem Leben passt, entscheidet Ihr Haushaltseinkommen. Zwei Faustregeln haben sich bewährt:</p>
       
       <ul>
-      <li><strong>Die Rate sollte maximal 35 bis 40 Prozent des Nettohaushaltseinkommens betragen.</strong> Bei 4.000 € netto im Monat wären das 1.400 bis 1.600 €: Das 20-Prozent-Szenario aus der Tabelle passt, das 10-Prozent-Szenario liegt bereits an der Obergrenze.</li>
+      <li><strong>Die Rate sollte maximal 35 bis 40 Prozent des Nettohaushaltseinkommens betragen.</strong> Bei 4.000 € netto im Monat wären das 1.400 bis 1.600 €: Das 30-Prozent-Szenario aus der Tabelle passt, das 20-Prozent-Szenario liegt an der Obergrenze, das 10-Prozent-Szenario darüber.</li>
       <li><strong>Behalten Sie drei Netto-Monatsgehälter als Notreserve zurück.</strong> Dieses Geld gehört nicht in die Finanzierung. Eine defekte Heizung, eine Autoreparatur oder ein Jobwechsel dürfen die Rate nicht gefährden.</li>
       </ul>
       
@@ -110,7 +110,7 @@ export default function EigenkapitalImmobilienkauf() {
       <p>Eine Finanzierung mit wenig Eigenkapital ist machbar, hat aber drei strukturelle Nachteile, die Sie kennen sollten:</p>
       
       <ol>
-      <li><strong>Höhere Monatsrate:</strong> Größeres Darlehen und höherer Zinssatz addieren sich. Im Beispiel kostet das 10-Prozent-Szenario 142 € mehr pro Monat als das 20-Prozent-Szenario – bei gleichzeitig niedrigerer Tilgung.</li>
+      <li><strong>Höhere Monatsrate:</strong> Größeres Darlehen und höherer Zinssatz addieren sich. Im Beispiel kostet das 10-Prozent-Szenario 140 € mehr pro Monat als das 20-Prozent-Szenario – bei gleichzeitig niedrigerer Tilgung.</li>
       <li><strong>Höhere Restschuld nach der Zinsbindung:</strong> Wer langsamer tilgt, steht nach Ablauf der Zinsbindung mit einer deutlich größeren Restschuld da – und muss diese zu den dann gültigen Zinsen anschlussfinanzieren.</li>
       <li><strong>Unterdeckung bei Preisrückgang:</strong> Sinkt der Marktwert der Immobilie, kann die Restschuld über dem Beleihungswert liegen. Im ungünstigsten Fall verlangt die Bank zusätzliche Sicherheiten.</li>
       </ol>

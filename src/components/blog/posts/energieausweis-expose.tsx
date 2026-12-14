@@ -27,17 +27,17 @@ export default function EnergieausweisExpose() {
       <p>
         Dieser Unterschied wird häufig missverstanden — dabei ist er entscheidend für die Aussagekraft der Werte.
       </p>
-      <table>
-        <thead>
-          <tr><th></th><th>Verbrauchsausweis</th><th>Bedarfsausweis</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader"></th><th role="columnheader">Verbrauchsausweis</th><th role="columnheader">Bedarfsausweis</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Grundlage</strong></td><td>Tatsächlicher Energieverbrauch der letzten 3 Jahre</td><td>Rechnerischer Bedarf basierend auf Gebäudehülle und Technik</td></tr>
-          <tr><td><strong>Abhängig von</strong></td><td>Heizverhalten der Bewohner</td><td>Bauphysikalischen Eigenschaften</td></tr>
-          <tr><td><strong>Problem</strong></td><td>Sparsame Vormieter = gute Werte trotz schlechter Dämmung</td><td>Kann theoretisch besser sein als der reale Verbrauch</td></tr>
-          <tr><td><strong>Aussagekraft</strong></td><td>Eingeschränkt</td><td>Höher — vergleichbar zwischen Objekten</td></tr>
-          <tr><td><strong>Vorschrift</strong></td><td>Frei wählbar bei mind. 5 Wohneinheiten oder Bauantrag ab 01.11.1977 (bzw. entsprechend saniert)</td><td>Pflicht nur bei unter 5 Wohneinheiten und Bauantrag vor dem 01.11.1977 — sonst ebenfalls frei wählbar</td></tr>
-          <tr><td><strong>Kosten</strong></td><td>ca. 50–100 €</td><td>ca. 300–500 €</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Grundlage</strong></td><td role="cell" data-label="Verbrauchsausweis">Tatsächlicher Energieverbrauch der letzten 3 Jahre</td><td role="cell" data-label="Bedarfsausweis">Rechnerischer Bedarf basierend auf Gebäudehülle und Technik</td></tr>
+          <tr role="row"><td role="cell"><strong>Abhängig von</strong></td><td role="cell" data-label="Verbrauchsausweis">Heizverhalten der Bewohner</td><td role="cell" data-label="Bedarfsausweis">Bauphysikalischen Eigenschaften</td></tr>
+          <tr role="row"><td role="cell"><strong>Problem</strong></td><td role="cell" data-label="Verbrauchsausweis">Sparsame Vormieter = gute Werte trotz schlechter Dämmung</td><td role="cell" data-label="Bedarfsausweis">Kann theoretisch besser sein als der reale Verbrauch</td></tr>
+          <tr role="row"><td role="cell"><strong>Aussagekraft</strong></td><td role="cell" data-label="Verbrauchsausweis">Eingeschränkt</td><td role="cell" data-label="Bedarfsausweis">Höher — vergleichbar zwischen Objekten</td></tr>
+          <tr role="row"><td role="cell"><strong>Vorschrift</strong></td><td role="cell" data-label="Verbrauchsausweis">Frei wählbar bei mind. 5 Wohneinheiten oder Bauantrag ab 01.11.1977 (bzw. entsprechend saniert)</td><td role="cell" data-label="Bedarfsausweis">Pflicht nur bei unter 5 Wohneinheiten und Bauantrag vor dem 01.11.1977 — sonst ebenfalls frei wählbar</td></tr>
+          <tr role="row"><td role="cell"><strong>Kosten</strong></td><td role="cell" data-label="Verbrauchsausweis">ca. 50–100 €</td><td role="cell" data-label="Bedarfsausweis">ca. 300–500 €</td></tr>
         </tbody>
       </table>
       <p>
@@ -48,20 +48,20 @@ export default function EnergieausweisExpose() {
       <p>
         Die Klassen A+ bis H geben einen schnellen Überblick über die energetische Qualität:
       </p>
-      <table>
-        <thead>
-          <tr><th>Klasse</th><th>kWh/m²a</th><th>Einordnung</th><th>Typisches Gebäude</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Klasse</th><th role="columnheader">kWh/m²a</th><th role="columnheader">Einordnung</th><th role="columnheader">Typisches Gebäude</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>A+</strong></td><td>unter 30</td><td>Passivhaus-Niveau</td><td>Neubau KfW 40</td></tr>
-          <tr><td><strong>A</strong></td><td>30–50</td><td>Sehr gut</td><td>Neubau ab 2016</td></tr>
-          <tr><td><strong>B</strong></td><td>50–75</td><td>Gut</td><td>Gut sanierter Altbau, Neubau bis 2016</td></tr>
-          <tr><td><strong>C</strong></td><td>75–100</td><td>Durchschnitt</td><td>Sanierter Bestand</td></tr>
-          <tr><td><strong>D</strong></td><td>100–130</td><td>Unterdurchschnitt</td><td>Teilsanierter Altbau</td></tr>
-          <tr><td><strong>E</strong></td><td>130–160</td><td>Sanierungsbedarf</td><td>Unsanierter Bau 1980–2000</td></tr>
-          <tr><td><strong>F</strong></td><td>160–200</td><td>Erheblicher Bedarf</td><td>Unsanierter Bau 1960–1980</td></tr>
-          <tr><td><strong>G</strong></td><td>200–250</td><td>Hoher Bedarf</td><td>Unsanierter Vorkriegsbau</td></tr>
-          <tr><td><strong>H</strong></td><td>über 250</td><td>Dringender Bedarf</td><td>Ungedämmt, alte Heizung</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>A+</strong></td><td role="cell" data-label="kWh/m²a">unter 30</td><td role="cell" data-label="Einordnung">Passivhaus-Niveau</td><td role="cell" data-label="Gebäude">Neubau KfW 40</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>A</strong></td><td role="cell" data-label="kWh/m²a">30–50</td><td role="cell" data-label="Einordnung">Sehr gut</td><td role="cell" data-label="Gebäude">Neubau ab 2016</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>B</strong></td><td role="cell" data-label="kWh/m²a">50–75</td><td role="cell" data-label="Einordnung">Gut</td><td role="cell" data-label="Gebäude">Gut sanierter Altbau, Neubau bis 2016</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>C</strong></td><td role="cell" data-label="kWh/m²a">75–100</td><td role="cell" data-label="Einordnung">Durchschnitt</td><td role="cell" data-label="Gebäude">Sanierter Bestand</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>D</strong></td><td role="cell" data-label="kWh/m²a">100–130</td><td role="cell" data-label="Einordnung">Unterdurchschnitt</td><td role="cell" data-label="Gebäude">Teilsanierter Altbau</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>E</strong></td><td role="cell" data-label="kWh/m²a">130–160</td><td role="cell" data-label="Einordnung">Sanierungsbedarf</td><td role="cell" data-label="Gebäude">Unsanierter Bau 1980–2000</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>F</strong></td><td role="cell" data-label="kWh/m²a">160–200</td><td role="cell" data-label="Einordnung">Erheblicher Bedarf</td><td role="cell" data-label="Gebäude">Unsanierter Bau 1960–1980</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>G</strong></td><td role="cell" data-label="kWh/m²a">200–250</td><td role="cell" data-label="Einordnung">Hoher Bedarf</td><td role="cell" data-label="Gebäude">Unsanierter Vorkriegsbau</td></tr>
+          <tr role="row"><td role="cell" data-label="Klasse"><strong>H</strong></td><td role="cell" data-label="kWh/m²a">über 250</td><td role="cell" data-label="Einordnung">Dringender Bedarf</td><td role="cell" data-label="Gebäude">Ungedämmt, alte Heizung</td></tr>
         </tbody>
       </table>
       <p>
@@ -98,13 +98,30 @@ export default function EnergieausweisExpose() {
 
       <h2>Energieklasse und Immobilienwert</h2>
       <p>
-        Die Effizienzklasse beeinflusst nicht nur die laufenden Kosten, sondern auch den Marktwert der Immobilie:
+        Die Effizienzklasse beeinflusst nicht nur die laufenden Kosten, sondern auch den Preis. immowelt hat dafür Verkaufsanzeigen aus dem Jahr 2025 ausgewertet. Die Tabelle zeigt, wie stark sich der Angebotspreis von einer sonst vergleichbaren Immobilie der Klasse D unterscheidet:
       </p>
-      <ul>
-        <li>Wohnungen der Klasse A+/A sind im Durchschnitt rund <strong>650 €/m² teurer</strong> als solche der Klasse D/E</li>
-        <li>Häuser der Klasse H haben etwa <strong>14 % weniger Marktwert</strong> als der Durchschnitt</li>
-        <li>Die energetische Sanierung von D/E auf A+/A kostet ca. <strong>700 €/m²</strong></li>
-      </ul>
+      <table>
+        <thead>
+          <tr><th>Energieklasse</th><th>Häuser</th><th>Wohnungen</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>A+</strong></td><td>+15 %</td><td>+20 %</td></tr>
+          <tr><td><strong>A</strong></td><td>+7 %</td><td>+15 %</td></tr>
+          <tr><td><strong>B</strong></td><td>+4 %</td><td>+8 %</td></tr>
+          <tr><td><strong>C</strong></td><td>+1 %</td><td>+1 %</td></tr>
+          <tr><td><strong>D</strong></td><td>Vergleichswert</td><td>Vergleichswert</td></tr>
+          <tr><td><strong>E</strong></td><td>−4 %</td><td>−1 %</td></tr>
+          <tr><td><strong>F</strong></td><td>−7 %</td><td>−2 %</td></tr>
+          <tr><td><strong>G</strong></td><td>−10 %</td><td>−6 %</td></tr>
+          <tr><td><strong>H</strong></td><td>−17 %</td><td>−9 %</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Quelle: <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a>, 19. März 2026. Ein Beispiel: Würde ein Haus mit Klasse D für 400.000 € angeboten, wären es mit Klasse H im Schnitt rund 332.000 €.
+      </p>
+      <p>
+        <strong>Auf die Art des Ausweises kommt es an.</strong> Das <a href="https://www.ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/83fd31c8-c3c5-4dcd-a5f8-43b6808a0bfa-KPB180_GreenSignals_de.pdf" target="_blank" rel="noopener noreferrer">Kieler Institut für Weltwirtschaft</a> hat Wohnungen in 19 Städten untersucht. Von 2022 bis Mitte 2024 brachte Klasse A+ oder A gegenüber D oder E einen Aufschlag von 652 €/m², wenn ein Bedarfsausweis vorlag. Mit Verbrauchsausweis waren es nur 226 €/m². Die energiebedingten Mehrkosten für eine solche Sanierung schätzt das Institut auf rund 705 €/m² samt Finanzierung. Im Wiederverkauf holen Sie das also nur annähernd herein, wenn Sie einen Bedarfsausweis vorlegen können.
+      </p>
       <p>
         Das bedeutet: Ein niedriger Kaufpreis bei schlechter Energieklasse kann ein gutes Geschäft sein — wenn die Sanierungskosten den Preisunterschied nicht auffressen. Oder es kann eine Kostenfalle sein, wenn die Sanierung teurer wird als der Preisabschlag.
       </p>
@@ -137,7 +154,7 @@ export default function EnergieausweisExpose() {
       </p>
       <ul>
         <li><strong>Klasse E oder schlechter bei hohem Kaufpreis:</strong> Der Preis sollte den Sanierungsbedarf widerspiegeln. Wenn nicht, ist die Immobilie überteuert.</li>
-        <li><strong>Konstanttemperatur-/Standard-Ölheizung älter als 30 Jahre:</strong> Eine gesetzliche Austauschpflicht besteht hier seit dem 29. Juli 2026 nicht mehr — das frühere Betriebsverbot nach § 72 GEG wurde aufgehoben. Wirtschaftlich ist ein solcher Kessel aber ein klarer Austauschkandidat. Ein Ersatz durch eine Wärmepumpe kostet grob 27.000–45.000 € vor Förderung; die KfW übernimmt davon 30 bis 70 %, bei niedrigem Einkommen bis zu 80 %, gerechnet auf höchstens 28.000 € (Zuschuss 458). Welche weiteren Pflichten beim Erwerb eines Bestandsgebäudes auf Sie zukommen, fasst unser Ratgeber zu <a href="/blog/geg-sanierungspflichten-altbau-kauf">den GEG-Sanierungspflichten beim Altbau-Kauf</a> zusammen.</li>
+        <li><strong>Konstanttemperatur-/Standard-Ölheizung älter als 30 Jahre:</strong> Eine gesetzliche Austauschpflicht besteht hier seit dem 29. Juli 2026 nicht mehr — das frühere Betriebsverbot nach § 72 GEG wurde aufgehoben. Wirtschaftlich ist ein solcher Kessel aber ein klarer Austauschkandidat. Ein Ersatz durch eine Wärmepumpe kostet grob 18.000–35.000 € vor Förderung; die KfW übernimmt davon 30 bis 70 %, bei niedrigem Einkommen bis zu 80 %, gerechnet auf höchstens 28.000 € (Zuschuss 458). Welche weiteren Pflichten beim Erwerb eines Bestandsgebäudes auf Sie zukommen, fasst unser Ratgeber zu <a href="/blog/geg-sanierungspflichten-altbau-kauf">den GEG-Sanierungspflichten beim Altbau-Kauf</a> zusammen.</li>
         <li><strong>Kein Energieausweis bei der Besichtigung:</strong> Spätestens dann muss er Ihnen vorgelegt werden. Fehlt er auch jetzt, haken Sie nach und planen Sie vorsichtig mit einer schlechten Klasse.</li>
         <li><strong>Großer Unterschied zwischen Verbrauchs- und Bedarfswert:</strong> Wenn vorhanden, deutet das auf ungewöhnliches Heizverhalten oder Messfehler hin.</li>
         <li><strong>Hoher Energiebedarf + keine Angabe zu vergangenen Sanierungen:</strong> Wahrscheinlich wurde seit Jahrzehnten nichts investiert — Dach, Fenster, Leitungen könnten alle am Ende sein.</li>

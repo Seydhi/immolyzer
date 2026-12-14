@@ -14,21 +14,21 @@ export default function HausgeldRuecklagenSonderumlage() {
       </p>
 
       <h3>Woraus sich das Hausgeld zusammensetzt</h3>
-      <table>
-        <thead>
-          <tr><th>Position</th><th>Anteil</th><th>Umlagefähig bei Vermietung?</th><th>Typische Höhe</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Position</th><th role="columnheader">Anteil</th><th role="columnheader">Umlagefähig bei Vermietung?</th><th role="columnheader">Typische Höhe</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Betriebskosten</strong></td><td>40–55 %</td><td>Ja</td><td>1,50–2,50 €/m²</td></tr>
-          <tr><td>↳ Wasser/Abwasser</td><td></td><td>Ja</td><td></td></tr>
-          <tr><td>↳ Müllentsorgung</td><td></td><td>Ja</td><td></td></tr>
-          <tr><td>↳ Gebäudeversicherung</td><td></td><td>Ja</td><td></td></tr>
-          <tr><td>↳ Treppenhausreinigung</td><td></td><td>Ja</td><td></td></tr>
-          <tr><td>↳ Gartenpflege</td><td></td><td>Ja</td><td></td></tr>
-          <tr><td>↳ Aufzugkosten</td><td></td><td>Ja</td><td></td></tr>
-          <tr><td><strong>Heizkosten-Vorauszahlung</strong></td><td>15–25 %</td><td>Ja</td><td>0,50–1,50 €/m²</td></tr>
-          <tr><td><strong>Instandhaltungsrücklage</strong></td><td>15–25 %</td><td>Nein</td><td>0,80–2,50 €/m²</td></tr>
-          <tr><td><strong>Verwaltungskosten</strong></td><td>5–10 %</td><td>Nein</td><td>25–40 €/Einheit/Mon.</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Betriebskosten</strong></td><td role="cell" data-label="Anteil">40–55 %</td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe">1,50–2,50 €/m²</td></tr>
+          <tr role="row"><td role="cell">↳ Wasser/Abwasser</td><td role="cell" data-label="Anteil"></td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe"></td></tr>
+          <tr role="row"><td role="cell">↳ Müllentsorgung</td><td role="cell" data-label="Anteil"></td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe"></td></tr>
+          <tr role="row"><td role="cell">↳ Gebäudeversicherung</td><td role="cell" data-label="Anteil"></td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe"></td></tr>
+          <tr role="row"><td role="cell">↳ Treppenhausreinigung</td><td role="cell" data-label="Anteil"></td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe"></td></tr>
+          <tr role="row"><td role="cell">↳ Gartenpflege</td><td role="cell" data-label="Anteil"></td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe"></td></tr>
+          <tr role="row"><td role="cell">↳ Aufzugkosten</td><td role="cell" data-label="Anteil"></td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe"></td></tr>
+          <tr role="row"><td role="cell"><strong>Heizkosten-Vorauszahlung</strong></td><td role="cell" data-label="Anteil">15–25 %</td><td role="cell" data-label="Umlagefähig?">Ja</td><td role="cell" data-label="Typische Höhe">0,50–1,50 €/m²</td></tr>
+          <tr role="row"><td role="cell"><strong>Instandhaltungsrücklage</strong></td><td role="cell" data-label="Anteil">15–25 %</td><td role="cell" data-label="Umlagefähig?">Nein</td><td role="cell" data-label="Typische Höhe">0,80–2,50 €/m²</td></tr>
+          <tr role="row"><td role="cell"><strong>Verwaltungskosten</strong></td><td role="cell" data-label="Anteil">5–10 %</td><td role="cell" data-label="Umlagefähig?">Nein</td><td role="cell" data-label="Typische Höhe">25–40 €/Einheit/Mon.</td></tr>
         </tbody>
       </table>
 
@@ -110,18 +110,18 @@ export default function HausgeldRuecklagenSonderumlage() {
       </p>
 
       <h3>Typische Anlässe und Kosten</h3>
-      <table>
-        <thead>
-          <tr><th>Maßnahme</th><th>Gesamtkosten (10-Parteien-Haus)</th><th>Ihr Anteil (pro Einheit)</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Maßnahme</th><th role="columnheader">Gesamtkosten (10-Parteien-Haus)</th><th role="columnheader">Ihr Anteil (pro Einheit)</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Dachsanierung</td><td>80.000–150.000 €</td><td>8.000–15.000 €</td></tr>
-          <tr><td>Heizungstausch (Zentralheizung)</td><td>50.000–120.000 €</td><td>5.000–12.000 €</td></tr>
-          <tr><td>Fassadendämmung (WDVS)</td><td>100.000–200.000 €</td><td>10.000–20.000 €</td></tr>
-          <tr><td>Aufzugsanierung</td><td>30.000–80.000 €</td><td>3.000–8.000 €</td></tr>
-          <tr><td>Leitungssanierung (Steigleitungen)</td><td>50.000–100.000 €</td><td>5.000–10.000 €</td></tr>
-          <tr><td>Balkonsanierung</td><td>40.000–80.000 €</td><td>4.000–8.000 €</td></tr>
-          <tr><td>Tiefgaragensanierung</td><td>60.000–150.000 €</td><td>6.000–15.000 €</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Dachsanierung</td><td role="cell" data-label="Gesamtkosten">80.000–150.000 €</td><td role="cell" data-label="Ihr Anteil">8.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Heizungstausch (Zentralheizung)</td><td role="cell" data-label="Gesamtkosten">50.000–120.000 €</td><td role="cell" data-label="Ihr Anteil">5.000–12.000 €</td></tr>
+          <tr role="row"><td role="cell">Fassadendämmung (WDVS)</td><td role="cell" data-label="Gesamtkosten">100.000–200.000 €</td><td role="cell" data-label="Ihr Anteil">10.000–20.000 €</td></tr>
+          <tr role="row"><td role="cell">Aufzugsanierung</td><td role="cell" data-label="Gesamtkosten">30.000–80.000 €</td><td role="cell" data-label="Ihr Anteil">3.000–8.000 €</td></tr>
+          <tr role="row"><td role="cell">Leitungssanierung (Steigleitungen)</td><td role="cell" data-label="Gesamtkosten">50.000–100.000 €</td><td role="cell" data-label="Ihr Anteil">5.000–10.000 €</td></tr>
+          <tr role="row"><td role="cell">Balkonsanierung</td><td role="cell" data-label="Gesamtkosten">40.000–80.000 €</td><td role="cell" data-label="Ihr Anteil">4.000–8.000 €</td></tr>
+          <tr role="row"><td role="cell">Tiefgaragensanierung</td><td role="cell" data-label="Gesamtkosten">60.000–150.000 €</td><td role="cell" data-label="Ihr Anteil">6.000–15.000 €</td></tr>
         </tbody>
       </table>
       <p>
@@ -218,28 +218,28 @@ export default function HausgeldRuecklagenSonderumlage() {
         </thead>
         <tbody>
           <tr><td>Kaufpreis</td><td>280.000 €</td><td>310.000 €</td></tr>
-          <tr><td>Kreditrate (3,5 %, 2 % Tilgung)</td><td>1.283 €/Mon.</td><td>1.421 €/Mon.</td></tr>
+          <tr><td>Kreditrate (4,0 % Zins, 2 % Tilgung)</td><td>1.400 €/Mon.</td><td>1.550 €/Mon.</td></tr>
           <tr><td>Hausgeld</td><td>420 €/Mon.</td><td>280 €/Mon.</td></tr>
-          <tr><td><strong>Monatliche Belastung</strong></td><td><strong>1.703 €</strong></td><td><strong>1.701 €</strong></td></tr>
+          <tr><td><strong>Monatliche Belastung</strong></td><td><strong>1.820 €</strong></td><td><strong>1.830 €</strong></td></tr>
           <tr><td>Sonderumlage-Risiko</td><td>Hoch (leere Rücklage)</td><td>Gering (gut gefüllt)</td></tr>
         </tbody>
       </table>
       <p>
-        Gleiche monatliche Belastung — aber Wohnung A hat ein hohes Sonderumlage-Risiko dazu. Die günstigere Wohnung ist unter dem Strich teurer und riskanter.
+        Fast die gleiche monatliche Belastung — aber Wohnung A hat ein hohes Sonderumlage-Risiko dazu. Die günstigere Wohnung ist unter dem Strich teurer und riskanter.
       </p>
 
       <h2>Checkliste: Was Sie vor dem Kauf prüfen müssen</h2>
-      <table>
-        <thead>
-          <tr><th>Dokument</th><th>Was darin steht</th><th>Wo anfordern</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Dokument</th><th role="columnheader">Was darin steht</th><th role="columnheader">Wo anfordern</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Hausgeldabrechnung</strong></td><td>Aufschlüsselung aller Positionen, Abrechnungszeitraum</td><td>Verkäufer oder Verwalter</td></tr>
-          <tr><td><strong>Wirtschaftsplan</strong></td><td>Geplante Kosten des laufenden Jahres, Hausgeldhöhe</td><td>Verkäufer oder Verwalter</td></tr>
-          <tr><td><strong>Kontoauszug Rücklage</strong></td><td>Aktueller Kontostand der Instandhaltungsrücklage</td><td>Verwalter</td></tr>
-          <tr><td><strong>WEG-Protokolle (3 Jahre)</strong></td><td>Beschlüsse, Sanierungen, Sonderumlagen, Streitigkeiten</td><td>Verkäufer oder Verwalter</td></tr>
-          <tr><td><strong>Teilungserklärung</strong></td><td>Kostenverteilungsschlüssel, Sonder-/Gemeinschaftseigentum</td><td>Verkäufer, Grundbuchamt</td></tr>
-          <tr><td><strong>Instandhaltungsplan</strong></td><td>Langfristige Sanierungsplanung (falls vorhanden)</td><td>Verwalter</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Hausgeldabrechnung</strong></td><td role="cell" data-label="Was darin steht">Aufschlüsselung aller Positionen, Abrechnungszeitraum</td><td role="cell" data-label="Wo anfordern">Verkäufer oder Verwalter</td></tr>
+          <tr role="row"><td role="cell"><strong>Wirtschaftsplan</strong></td><td role="cell" data-label="Was darin steht">Geplante Kosten des laufenden Jahres, Hausgeldhöhe</td><td role="cell" data-label="Wo anfordern">Verkäufer oder Verwalter</td></tr>
+          <tr role="row"><td role="cell"><strong>Kontoauszug Rücklage</strong></td><td role="cell" data-label="Was darin steht">Aktueller Kontostand der Instandhaltungsrücklage</td><td role="cell" data-label="Wo anfordern">Verwalter</td></tr>
+          <tr role="row"><td role="cell"><strong>WEG-Protokolle (3 Jahre)</strong></td><td role="cell" data-label="Was darin steht">Beschlüsse, Sanierungen, Sonderumlagen, Streitigkeiten</td><td role="cell" data-label="Wo anfordern">Verkäufer oder Verwalter</td></tr>
+          <tr role="row"><td role="cell"><strong>Teilungserklärung</strong></td><td role="cell" data-label="Was darin steht">Kostenverteilungsschlüssel, Sonder-/Gemeinschaftseigentum</td><td role="cell" data-label="Wo anfordern">Verkäufer, Grundbuchamt</td></tr>
+          <tr role="row"><td role="cell"><strong>Instandhaltungsplan</strong></td><td role="cell" data-label="Was darin steht">Langfristige Sanierungsplanung (falls vorhanden)</td><td role="cell" data-label="Wo anfordern">Verwalter</td></tr>
         </tbody>
       </table>
 

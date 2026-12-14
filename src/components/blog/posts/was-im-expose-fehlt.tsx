@@ -74,15 +74,15 @@ export default function WasImExposeFehlt() {
       <p>
         Die Gesamtzahl allein sagt wenig. Entscheidend ist die Aufschlüsselung:
       </p>
-      <table>
-        <thead>
-          <tr><th>Position</th><th>Worauf achten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Position</th><th role="columnheader">Worauf achten</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Betriebskosten</td><td>Müll, Wasser, Versicherung, Reinigung — üblich und umlagefähig</td></tr>
-          <tr><td>Verwaltungskosten</td><td>ca. 25–35 €/Einheit/Monat — nicht umlagefähig bei Vermietung</td></tr>
-          <tr><td>Instandhaltungsrücklage</td><td>Mindestens 1,50 €/m² bei Altbau. Deutlich weniger = Warnsignal</td></tr>
-          <tr><td>Heizkosten-Vorauszahlung</td><td>Oft im Hausgeld enthalten — muss separat betrachtet werden</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Betriebskosten</td><td role="cell" data-label="Worauf achten">Müll, Wasser, Versicherung, Reinigung — üblich und umlagefähig</td></tr>
+          <tr role="row"><td role="cell">Verwaltungskosten</td><td role="cell" data-label="Worauf achten">ca. 25–35 €/Einheit/Monat — nicht umlagefähig bei Vermietung</td></tr>
+          <tr role="row"><td role="cell">Instandhaltungsrücklage</td><td role="cell" data-label="Worauf achten">Mindestens 1,50 €/m² bei Altbau. Deutlich weniger = Warnsignal</td></tr>
+          <tr role="row"><td role="cell">Heizkosten-Vorauszahlung</td><td role="cell" data-label="Worauf achten">Oft im Hausgeld enthalten — muss separat betrachtet werden</td></tr>
         </tbody>
       </table>
       <p>
@@ -168,16 +168,16 @@ export default function WasImExposeFehlt() {
       <p>
         Diese Punkte können den Wert und die Nutzbarkeit einer Immobilie massiv beeinflussen:
       </p>
-      <table>
-        <thead>
-          <tr><th>Thema</th><th>Was es bedeutet</th><th>Wo Sie es finden</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Thema</th><th role="columnheader">Was es bedeutet</th><th role="columnheader">Wo Sie es finden</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Baulasten</strong></td><td>Verpflichtungen auf dem Grundstück (z.B. Abstandsflächen, Zufahrtsrechte). Können Umbaupläne verhindern.</td><td>Baulastenverzeichnis beim Bauamt (nicht im Grundbuch!)</td></tr>
-          <tr><td><strong>Grundbuch Abt. II</strong></td><td>Wegerechte, Wohnrechte, Nießbrauch, Vorkaufsrechte</td><td>Grundbuchauszug beim Amtsgericht</td></tr>
-          <tr><td><strong>Denkmalschutz</strong></td><td>Massive Auflagen bei Sanierung. Dafür steuerliche Vorteile.</td><td>Denkmalschutzbehörde</td></tr>
-          <tr><td><strong>Milieuschutz</strong></td><td>Gemeinde hat Vorkaufsrecht. Kann Kauf um Monate verzögern.</td><td>Stadtplanungsamt</td></tr>
-          <tr><td><strong>Erschließung</strong></td><td>Nicht voll erschlossene Straßen = Nachforderungen bis 30.000 €</td><td>Tiefbauamt der Gemeinde</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Baulasten</strong></td><td role="cell" data-label="Was es bedeutet">Verpflichtungen auf dem Grundstück (z.B. Abstandsflächen, Zufahrtsrechte). Können Umbaupläne verhindern.</td><td role="cell" data-label="Wo Sie es finden">Baulastenverzeichnis beim Bauamt (nicht im Grundbuch!)</td></tr>
+          <tr role="row"><td role="cell"><strong>Grundbuch Abt. II</strong></td><td role="cell" data-label="Was es bedeutet">Wegerechte, Wohnrechte, Nießbrauch, Vorkaufsrechte</td><td role="cell" data-label="Wo Sie es finden">Grundbuchauszug beim Amtsgericht</td></tr>
+          <tr role="row"><td role="cell"><strong>Denkmalschutz</strong></td><td role="cell" data-label="Was es bedeutet">Massive Auflagen bei Sanierung. Dafür steuerliche Vorteile.</td><td role="cell" data-label="Wo Sie es finden">Denkmalschutzbehörde</td></tr>
+          <tr role="row"><td role="cell"><strong>Milieuschutz</strong></td><td role="cell" data-label="Was es bedeutet">Größere Umbauten brauchen eine Genehmigung. Beim Haus kann die Gemeinde ein <a href="/blog/vorkaufsrecht-gemeinde-milieuschutz">Vorkaufsrecht</a> haben.</td><td role="cell" data-label="Wo Sie es finden">Stadtplanungsamt</td></tr>
+          <tr role="row"><td role="cell"><strong>Erschließung</strong></td><td role="cell" data-label="Was es bedeutet">Nicht voll erschlossene Straßen = Nachforderungen bis 30.000 €</td><td role="cell" data-label="Wo Sie es finden">Tiefbauamt der Gemeinde</td></tr>
         </tbody>
       </table>
 
@@ -207,7 +207,7 @@ export default function WasImExposeFehlt() {
         Was fehlt: <strong>Klare Angabe zur Käuferprovision</strong> und der <strong>Grund für den Verkauf</strong>.
       </p>
       <p>
-        Die Provision muss im Exposé angegeben werden. Fehlt sie, fragen Sie sofort nach — es macht einen Unterschied von bis zu 14.000 € bei einem Kaufpreis von 400.000 €.
+        Die Provision muss im Exposé angegeben werden. Fehlt sie, fragen Sie sofort nach — bei einem Kaufpreis von 400.000 € und dem üblichen Käuferanteil von 3,57 % geht es um 14.280 €.
       </p>
       <p>
         Den Verkaufsgrund nennen Exposés selten. Aber er gibt wichtige Hinweise:

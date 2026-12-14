@@ -52,18 +52,18 @@ export default function ZustandFolgekosten() {
       <p>
         Jedes Bauteil hat eine Lebensdauer. Bei einem unsanierten Gebäude Baujahr 1975 sind nach 50 Jahren fast alle Bauteile am Ende:
       </p>
-      <table>
-        <thead>
-          <tr><th>Bauteil</th><th>Lebensdauer</th><th>Status nach 50 Jahren</th><th>Erneuerungskosten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Bauteil</th><th role="columnheader">Lebensdauer</th><th role="columnheader">Status nach 50 Jahren</th><th role="columnheader">Erneuerungskosten</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Heizung</td><td>15–25 Jahre</td><td>Längst überfällig</td><td>15.000–30.000 €</td></tr>
-          <tr><td>Fenster</td><td>25–40 Jahre</td><td>Am Ende</td><td>10.000–25.000 €</td></tr>
-          <tr><td>Dach (Ziegel)</td><td>40–60 Jahre</td><td>Bald fällig</td><td>15.000–30.000 €</td></tr>
-          <tr><td>Elektrik</td><td>30–40 Jahre</td><td>Überfällig</td><td>8.000–15.000 €</td></tr>
-          <tr><td>Wasserleitungen</td><td>30–50 Jahre</td><td>Kritisch</td><td>5.000–15.000 €</td></tr>
-          <tr><td>Bäder</td><td>20–30 Jahre</td><td>Überfällig</td><td>10.000–25.000 € pro Bad</td></tr>
-          <tr><td>Fassade/Putz</td><td>30–50 Jahre</td><td>Bald fällig</td><td>15.000–40.000 €</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Heizung</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Längst überfällig</td><td role="cell" data-label="Erneuerungskosten">15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Fenster</td><td role="cell" data-label="Lebensdauer">25–40 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Am Ende</td><td role="cell" data-label="Erneuerungskosten">10.000–25.000 €</td></tr>
+          <tr role="row"><td role="cell">Dach (Ziegel)</td><td role="cell" data-label="Lebensdauer">40–60 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Bald fällig</td><td role="cell" data-label="Erneuerungskosten">15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Elektrik</td><td role="cell" data-label="Lebensdauer">30–40 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Überfällig</td><td role="cell" data-label="Erneuerungskosten">8.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Wasserleitungen</td><td role="cell" data-label="Lebensdauer">30–50 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Kritisch</td><td role="cell" data-label="Erneuerungskosten">5.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Bäder</td><td role="cell" data-label="Lebensdauer">20–30 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Überfällig</td><td role="cell" data-label="Erneuerungskosten">10.000–25.000 € pro Bad</td></tr>
+          <tr role="row"><td role="cell">Fassade/Putz</td><td role="cell" data-label="Lebensdauer">30–50 Jahre</td><td role="cell" data-label="Nach 50 Jahren">Bald fällig</td><td role="cell" data-label="Erneuerungskosten">15.000–40.000 €</td></tr>
         </tbody>
       </table>
       <p>
@@ -123,7 +123,7 @@ export default function ZustandFolgekosten() {
         Günstige Immobilien mit schlechtem Zustand verlieren überproportional an Wert. Drei Faktoren beschleunigen den Wertverlust:
       </p>
       <ul>
-        <li><strong>Energieeffizienz:</strong> Klasse H verliert ca. 14 % Marktwert gegenüber dem Durchschnitt. Tendenz steigend durch höhere CO₂- und Energiepreise.</li>
+        <li><strong>Energieeffizienz:</strong> Häuser der Klasse H werden laut <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a> im Schnitt 17 % günstiger angeboten als vergleichbare Häuser der Klasse D, Wohnungen 9 % günstiger.</li>
         <li><strong>Sanierungspflichten:</strong> Nach einem Eigentümerwechsel müssen Käufer innerhalb von zwei Jahren unter anderem die oberste Geschossdecke dämmen, wenn sie bisher ungedämmt ist. Die frühere Austauschpflicht für alte Heizkessel ist seit dem 29. Juli 2026 entfallen. Offene Nachrüstpflichten mindern den Wiederverkaufspreis.</li>
         <li><strong>Käuferpräferenzen:</strong> Jüngere Käufer achten stärker auf Energieeffizienz und modernen Standard. Unsanierte Altbauten werden schwerer verkäuflich.</li>
       </ul>
@@ -150,7 +150,7 @@ export default function ZustandFolgekosten() {
         </thead>
         <tbody>
           <tr><td>Kaufpreis</td><td></td></tr>
-          <tr><td>+ Kaufnebenkosten (8–12 %)</td><td></td></tr>
+          <tr><td>+ Kaufnebenkosten (5,5–12 %)</td><td></td></tr>
           <tr><td>+ Sanierung in den nächsten 5 Jahren</td><td></td></tr>
           <tr><td><strong>= Gesamtinvestition</strong></td><td></td></tr>
           <tr><td>+ Heizkosten × 20 Jahre</td><td></td></tr>
@@ -174,7 +174,7 @@ export default function ZustandFolgekosten() {
         <li>Ergebnis: Die günstige Immobilie ist nicht günstiger — nur umständlicher</li>
       </ul>
       <p>
-        Die günstige Variante lohnt sich nur wenn der Kaufpreis den Sanierungsbedarf vollständig einpreist UND Sie nach der Sanierung einen Wertzuwachs erzielen — zum Beispiel durch Verbesserung der Energieklasse von E auf B (Wertsteigerung ca. 650 €/m²).
+        Die günstige Variante lohnt sich nur wenn der Kaufpreis den Sanierungsbedarf vollständig einpreist UND Sie nach der Sanierung einen Wertzuwachs erzielen — zum Beispiel durch eine bessere Energieklasse. Häuser der Klasse B werden im Schnitt rund 8 % teurer angeboten als solche der Klasse E.
       </p>
 
       <h2>3 Fragen die günstige Angebote entlarven</h2>

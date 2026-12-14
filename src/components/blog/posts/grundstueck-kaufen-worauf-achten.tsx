@@ -16,25 +16,25 @@ export default function GrundstueckKaufenWoraufAchten() {
       <p>Ein praktisches Beispiel: Möchten Sie ein zweigeschossiges Haus errichten, in der Umgebung stehen aber überwiegend eingeschossige Bungalows, kann das Vorhaben am Einfügen scheitern. Verlassen Sie sich deshalb nie allein auf die Angaben im Exposé, sondern prüfen Sie die tatsächlich zulässige Bebauung. Bei einem vorhandenen Bebauungsplan erhalten Sie diesen in der Regel kostenlos oder gegen geringe Gebühr bei der Gemeinde. Lesen Sie ihn aufmerksam, denn auch Nebenanlagen wie Garagen, Stellplätze und Abstandsflächen sind dort häufig geregelt.</p>
       <h2>Erschließungszustand klären</h2>
       <p>Ein Grundstück kann technisch und rechtlich erschlossen sein oder eben nicht. Achten Sie im Exposé auf die genaue Formulierung. Üblich sind drei Angaben:</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Angabe</th>
-      <th>Bedeutung</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Angabe</th>
+      <th role="columnheader">Bedeutung</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Erschlossen</td>
-      <td>Anschlüsse für Straße, Wasser, Abwasser, Strom und oft Telekommunikation liegen bereit, Beiträge typischerweise bereits gezahlt.</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Erschlossen</td>
+      <td role="cell" data-label="Bedeutung">Anschlüsse für Straße, Wasser, Abwasser, Strom und oft Telekommunikation liegen bereit, Beiträge typischerweise bereits gezahlt.</td>
       </tr>
-      <tr>
-      <td>Teilerschlossen</td>
-      <td>Nur ein Teil der Anschlüsse ist vorhanden, weitere Arbeiten und Kosten stehen aus.</td>
+      <tr role="row">
+      <td role="cell">Teilerschlossen</td>
+      <td role="cell" data-label="Bedeutung">Nur ein Teil der Anschlüsse ist vorhanden, weitere Arbeiten und Kosten stehen aus.</td>
       </tr>
-      <tr>
-      <td>Unerschlossen</td>
-      <td>Es bestehen noch keine Anschlüsse, die volle Erschließung muss erst hergestellt werden.</td>
+      <tr role="row">
+      <td role="cell">Unerschlossen</td>
+      <td role="cell" data-label="Bedeutung">Es bestehen noch keine Anschlüsse, die volle Erschließung muss erst hergestellt werden.</td>
       </tr>
       </tbody>
       </table>

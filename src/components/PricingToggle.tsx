@@ -65,7 +65,7 @@ export default function PricingToggle({ selected, onChange }: PricingToggleProps
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2 flex-wrap">
               <span className="text-base">📋</span>
-              <span className={`font-display text-base font-medium ${isPremiumSelected ? 'text-amber-900' : 'text-ink'}`}>
+              <span className={`font-display text-[15px] sm:text-base font-medium ${isPremiumSelected ? 'text-amber-900' : 'text-ink'}`}>
                 Kaufentscheidungs-Report
               </span>
               <span className="bg-gold text-white text-[9px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">

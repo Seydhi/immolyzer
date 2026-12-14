@@ -71,34 +71,34 @@ export default function KfwWohneigentumFamilien2026() {
       
       <p>Neben dem familienspezifischen WEF-Programm gibt es das allgemeine KfW-Wohneigentumsprogramm mit der Programmnummer 124. Beide fördern selbst genutztes Wohneigentum, unterscheiden sich aber grundlegend in Voraussetzungen und Konditionen.</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Merkmal</th>
-      <th>WEF (300) – Wohneigentum für Familien</th>
-      <th>Wohneigentumsprogramm (124)</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Merkmal</th>
+      <th role="columnheader">WEF (300) – Wohneigentum für Familien</th>
+      <th role="columnheader">Wohneigentumsprogramm (124)</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Zielgruppe</td>
-      <td>Familien mit mindestens einem minderjährigen Kind</td>
-      <td>alle Selbstnutzer, ohne Familienbindung</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Zielgruppe</td>
+      <td role="cell" data-label="WEF (300)">Familien mit mindestens einem minderjährigen Kind</td>
+      <td role="cell" data-label="Programm 124">alle Selbstnutzer, ohne Familienbindung</td>
       </tr>
-      <tr>
-      <td>Einkommensgrenze</td>
-      <td>ja, gestaffelt nach Kinderzahl</td>
-      <td>nein</td>
+      <tr role="row">
+      <td role="cell">Einkommensgrenze</td>
+      <td role="cell" data-label="WEF (300)">ja, gestaffelt nach Kinderzahl</td>
+      <td role="cell" data-label="Programm 124">nein</td>
       </tr>
-      <tr>
-      <td>Energetische Auflage</td>
-      <td>Effizienzhaus 40 (QNG nur für die höhere Förderstufe)</td>
-      <td>keine Energie-Auflage</td>
+      <tr role="row">
+      <td role="cell">Energetische Auflage</td>
+      <td role="cell" data-label="WEF (300)">Effizienzhaus 40 (QNG nur für die höhere Förderstufe)</td>
+      <td role="cell" data-label="Programm 124">keine Energie-Auflage</td>
       </tr>
-      <tr>
-      <td>Konditionen</td>
-      <td>stark zinsverbilligt</td>
-      <td>marktnäher, geringerer Zinsvorteil</td>
+      <tr role="row">
+      <td role="cell">Konditionen</td>
+      <td role="cell" data-label="WEF (300)">stark zinsverbilligt</td>
+      <td role="cell" data-label="Programm 124">marktnäher, geringerer Zinsvorteil</td>
       </tr>
       </tbody>
       </table>
@@ -109,27 +109,27 @@ export default function KfwWohneigentumFamilien2026() {
       
       <p>Wie stark ein zinsverbilligter Kredit entlastet, lässt sich an einem vereinfachten Beispiel zeigen. Angenommen, eine Familie finanziert einen Teilbetrag von 150.000 € über die KfW statt über die Hausbank. Der Zinsunterschied ist hier nur illustrativ angesetzt, weil die tatsächlichen KfW-Konditionen vom Stand 2026 abweichen können und je nach Bank variieren.</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Finanzierungsbaustein</th>
-      <th>Betrag</th>
-      <th>Sollzins (illustrativ)</th>
-      <th>Jährliche Zinslast im ersten Jahr</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Finanzierungsbaustein</th>
+      <th role="columnheader">Betrag</th>
+      <th role="columnheader">Sollzins (illustrativ)</th>
+      <th role="columnheader">Jährliche Zinslast im ersten Jahr</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Bankdarlehen ohne Förderung</td>
-      <td>150.000 €</td>
-      <td>3,5 %</td>
-      <td>5.250 €</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Bankdarlehen ohne Förderung</td>
+      <td role="cell" data-label="Betrag">150.000 €</td>
+      <td role="cell" data-label="Beispielzins">3,5 %</td>
+      <td role="cell" data-label="Zinsen im 1. Jahr">5.250 €</td>
       </tr>
-      <tr>
-      <td>KfW-Förderkredit (zinsverbilligt)</td>
-      <td>150.000 €</td>
-      <td>2,5 %</td>
-      <td>3.750 €</td>
+      <tr role="row">
+      <td role="cell">KfW-Förderkredit (zinsverbilligt)</td>
+      <td role="cell" data-label="Betrag">150.000 €</td>
+      <td role="cell" data-label="Beispielzins">2,5 %</td>
+      <td role="cell" data-label="Zinsen im 1. Jahr">3.750 €</td>
       </tr>
       </tbody>
       </table>

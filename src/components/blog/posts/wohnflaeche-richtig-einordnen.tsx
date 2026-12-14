@@ -34,7 +34,7 @@ export default function WohnflaecheRichtigEinordnen() {
 
       <h2>Dachschrägen: Die größte Flächenillusion</h2>
       <p>
-        Dachgeschosswohnungen sind die häufigste Quelle für Flächentäuschungen. Ein Raum mit 16 m² Grundfläche kann nur 10 m² nutzbare Fläche haben, wenn die Hälfte unter 1,50 m Raumhöhe liegt.
+        Dachgeschosswohnungen sind die häufigste Quelle für Flächentäuschungen. Ein Raum mit 16 m² Grundfläche kann nur 10 m² nutzbare Fläche haben, wenn gut ein Drittel davon unter 1,50 m Raumhöhe liegt.
       </p>
 
       <h3>Was die Regeln sagen</h3>
@@ -133,23 +133,23 @@ export default function WohnflaecheRichtigEinordnen() {
       <p>
         Drei Wohnungen im Vergleich — nominaler vs. bereinigter Quadratmeterpreis:
       </p>
-      <table>
-        <thead>
-          <tr><th></th><th>Wohnung A</th><th>Wohnung B</th><th>Wohnung C</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader"></th><th role="columnheader">Wohnung A</th><th role="columnheader">Wohnung B</th><th role="columnheader">Wohnung C</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Kaufpreis</td><td>310.000 €</td><td>295.000 €</td><td>340.000 €</td></tr>
-          <tr><td>Wohnfläche (Exposé)</td><td>88 m²</td><td>85 m²</td><td>92 m²</td></tr>
-          <tr><td>€/m² nominal</td><td>3.523 €</td><td>3.471 €</td><td>3.696 €</td></tr>
-          <tr><td>Berechnungsgrundlage</td><td>DIN 277</td><td>WoFlV</td><td>WoFlV</td></tr>
-          <tr><td>Wohnfläche bereinigt (WoFlV)</td><td>76 m²</td><td>85 m²</td><td>92 m²</td></tr>
-          <tr><td>Flurfläche</td><td>17 m² (22 %)</td><td>10 m² (12 %)</td><td>11 m² (12 %)</td></tr>
-          <tr><td>Nutzbare Fläche</td><td>59 m²</td><td>75 m²</td><td>81 m²</td></tr>
-          <tr><td><strong>€/m² nutzbar</strong></td><td><strong>5.254 €</strong></td><td><strong>3.933 €</strong></td><td><strong>4.198 €</strong></td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Kaufpreis</td><td role="cell" data-label="Wohnung A">310.000 €</td><td role="cell" data-label="Wohnung B">295.000 €</td><td role="cell" data-label="Wohnung C">340.000 €</td></tr>
+          <tr role="row"><td role="cell">Wohnfläche (Exposé)</td><td role="cell" data-label="Wohnung A">88 m²</td><td role="cell" data-label="Wohnung B">85 m²</td><td role="cell" data-label="Wohnung C">92 m²</td></tr>
+          <tr role="row"><td role="cell">€/m² nominal</td><td role="cell" data-label="Wohnung A">3.523 €</td><td role="cell" data-label="Wohnung B">3.471 €</td><td role="cell" data-label="Wohnung C">3.696 €</td></tr>
+          <tr role="row"><td role="cell">Berechnungsgrundlage</td><td role="cell" data-label="Wohnung A">DIN 277</td><td role="cell" data-label="Wohnung B">WoFlV</td><td role="cell" data-label="Wohnung C">WoFlV</td></tr>
+          <tr role="row"><td role="cell">Wohnfläche bereinigt (WoFlV)</td><td role="cell" data-label="Wohnung A">76 m²</td><td role="cell" data-label="Wohnung B">85 m²</td><td role="cell" data-label="Wohnung C">92 m²</td></tr>
+          <tr role="row"><td role="cell">Flurfläche</td><td role="cell" data-label="Wohnung A">17 m² (22 %)</td><td role="cell" data-label="Wohnung B">10 m² (12 %)</td><td role="cell" data-label="Wohnung C">11 m² (12 %)</td></tr>
+          <tr role="row"><td role="cell">Nutzbare Fläche</td><td role="cell" data-label="Wohnung A">59 m²</td><td role="cell" data-label="Wohnung B">75 m²</td><td role="cell" data-label="Wohnung C">81 m²</td></tr>
+          <tr role="row"><td role="cell"><strong>€/m² nutzbar</strong></td><td role="cell" data-label="Wohnung A"><strong>5.254 €</strong></td><td role="cell" data-label="Wohnung B"><strong>3.933 €</strong></td><td role="cell" data-label="Wohnung C"><strong>4.198 €</strong></td></tr>
         </tbody>
       </table>
       <p>
-        Wohnung A wirkt im Exposé am günstigsten (3.523 €/m²). In Wahrheit ist sie mit 5.254 €/m² nutzbarer Fläche die teuerste — weil die Fläche nach DIN 277 berechnet wurde und der Grundriss 22 % Fluranteil hat. Wohnung B ist pro nutzbarem Quadratmeter am günstigsten.
+        Im Exposé liegt Wohnung A mit 3.523 €/m² fast gleichauf mit Wohnung B (3.471 €/m²) und unter Wohnung C. In Wahrheit ist sie mit 5.254 €/m² nutzbarer Fläche die teuerste — weil die Fläche nach DIN 277 berechnet wurde und der Grundriss 22 % Fluranteil hat. Wohnung B ist pro nutzbarem Quadratmeter am günstigsten.
       </p>
 
       <h2>Wohnfläche nach Objekttyp</h2>

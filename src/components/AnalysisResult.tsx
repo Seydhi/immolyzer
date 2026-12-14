@@ -1,5 +1,6 @@
-import { useState, type ReactNode } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import type { AnalysisResult as AnalysisResultType, AnalysisOptions, Scores, Objektdaten } from '../lib/types'
+import { einheitenVerbinden, wertUndZusatz } from '../lib/text'
 import PremiumReport from './PremiumReport'
 
 // ════════════════════════════════════════════════════════════════════
@@ -26,12 +27,13 @@ interface AnalysisResultProps {
   onBack?: () => void
 }
 
-export default function AnalysisResult({ result, options, url, showBackButton = true, onBack }: AnalysisResultProps) {
+export default function AnalysisResult({ result: ergebnis, options, url, showBackButton = true, onBack }: AnalysisResultProps) {
+  const result = useMemo(() => einheitenVerbinden(ergebnis), [ergebnis])
   const [copied, setCopied] = useState(false)
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({})
 
   const copyLetter = () => {
-    navigator.clipboard.writeText(result.makleranschreiben).then(() => {
+    navigator.clipboard.writeText(ergebnis.makleranschreiben).then(() => {
       setCopied(true)
       setTimeout(() => setCopied(false), 2000)
     })
@@ -45,7 +47,7 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
   const cleanUrl = url.split('#')[0].split('?')[0]
 
   return (
-    <div className="pb-8">
+    <div className="bericht pb-8 max-sm:hyphens-auto">
       {showBackButton && (
         <button
           onClick={onBack || (() => { window.location.href = '/' })}
@@ -154,10 +156,10 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
             <div className="bg-green/5 px-4 py-2.5 text-xs font-medium text-green tracking-wider uppercase border-b border-ink/8">Kaufnebenkosten</div>
             <table className="w-full text-[13.5px]">
               <tbody>
-                <KVRow label={`Grunderwerbsteuer (${result.gesamtkosten.kaufnebenkosten?.grunderwerbsteuer?.satz || '—'})`} value={result.gesamtkosten.kaufnebenkosten?.grunderwerbsteuer?.betrag || '—'} i={0} />
-                <KVRow label={`Notar (${result.gesamtkosten.kaufnebenkosten?.notar?.satz || '—'})`} value={result.gesamtkosten.kaufnebenkosten?.notar?.betrag || '—'} i={1} />
-                <KVRow label={`Grundbuch (${result.gesamtkosten.kaufnebenkosten?.grundbuch?.satz || '—'})`} value={result.gesamtkosten.kaufnebenkosten?.grundbuch?.betrag || '—'} i={2} />
-                <KVRow label={`Makler (${result.gesamtkosten.kaufnebenkosten?.makler?.satz || '—'})`} value={result.gesamtkosten.kaufnebenkosten?.makler?.betrag || '—'} i={3} />
+                <KVRow label={mitSatz('Grunderwerbsteuer', result.gesamtkosten.kaufnebenkosten?.grunderwerbsteuer?.satz)} value={result.gesamtkosten.kaufnebenkosten?.grunderwerbsteuer?.betrag || '—'} i={0} />
+                <KVRow label={mitSatz('Notar', result.gesamtkosten.kaufnebenkosten?.notar?.satz)} value={result.gesamtkosten.kaufnebenkosten?.notar?.betrag || '—'} i={1} />
+                <KVRow label={mitSatz('Grundbuch', result.gesamtkosten.kaufnebenkosten?.grundbuch?.satz)} value={result.gesamtkosten.kaufnebenkosten?.grundbuch?.betrag || '—'} i={2} />
+                <KVRow label={mitSatz('Makler', result.gesamtkosten.kaufnebenkosten?.makler?.satz)} value={result.gesamtkosten.kaufnebenkosten?.makler?.betrag || '—'} i={3} />
                 <tr className="bg-green/5 font-medium">
                   <td className="px-3.5 py-2.5 text-green text-xs tracking-wide">Nebenkosten Gesamt</td>
                   <td className="px-3.5 py-2.5 text-green font-display text-base">{result.gesamtkosten.kaufnebenkosten.gesamt}</td>
@@ -177,12 +179,12 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
             </table>
           </div>
 
-          <div className="bg-green text-cream rounded-xl px-4 py-3.5 flex items-center justify-between">
-            <div>
+          <div className="bg-green text-cream rounded-xl px-4 py-3.5 flex items-center justify-between gap-3">
+            <div className="min-w-0">
               <div className="text-cream/70 text-[10px] tracking-wider uppercase mb-0.5">Gesamtinvestition</div>
               <div className="text-xs text-cream/60">Kaufpreis + Nebenkosten + Sanierung</div>
             </div>
-            <div className="font-display text-2xl font-medium">{result.gesamtkosten?.gesamtinvestition || '—'}</div>
+            <div className="shrink-0 font-display text-2xl font-medium">{result.gesamtkosten?.gesamtinvestition || '—'}</div>
           </div>
 
           <div className="bg-white border border-ink/10 rounded-xl overflow-hidden">
@@ -219,9 +221,9 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
         <div className="space-y-3 mb-5">
           <SubSectionHeader icon={<BankIcon />} title="Finanzierungs-Szenarien" />
           {result.finanzierung?.empfohleneEigenkapitalquote && (
-            <div className="bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 flex items-center justify-between">
-              <div className="text-sm text-blue-800">Empfohlene Eigenkapitalquote</div>
-              <div className="font-display text-lg font-medium text-blue-900">{result.finanzierung.empfohleneEigenkapitalquote}</div>
+            <div className="bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+              <div className="text-sm text-blue-800 sm:shrink-0">Empfohlene Eigenkapitalquote</div>
+              <div className="font-display text-base sm:text-lg font-medium text-blue-900 sm:text-right">{result.finanzierung.empfohleneEigenkapitalquote}</div>
             </div>
           )}
           <div className="grid gap-2">
@@ -266,12 +268,12 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
             <div className="grid grid-cols-2 gap-3 mb-3">
               <div className="min-w-0 text-center p-3 rounded-lg bg-cream">
                 <div className="text-[10px] text-ink-light tracking-wider uppercase mb-1">Mieten</div>
-                <div className="font-display text-lg text-ink font-medium [overflow-wrap:anywhere]">{result.finanzierung?.kaufenVsMieten?.kostenMiete20Jahre}</div>
+                <BetragMitZusatz text={result.finanzierung?.kaufenVsMieten?.kostenMiete20Jahre} />
                 <div className="text-[11px] text-ink-light [overflow-wrap:anywhere]">{result.finanzierung?.kaufenVsMieten?.mpiMieteMonat}/Monat</div>
               </div>
               <div className={`min-w-0 text-center p-3 rounded-lg ${result.finanzierung?.kaufenVsMieten?.vorteil === 'kaufen' ? 'bg-emerald-50' : 'bg-cream'}`}>
                 <div className="text-[10px] text-ink-light tracking-wider uppercase mb-1">Kaufen</div>
-                <div className="font-display text-lg text-ink font-medium [overflow-wrap:anywhere]">{result.finanzierung?.kaufenVsMieten?.kostenKauf20Jahre}</div>
+                <BetragMitZusatz text={result.finanzierung?.kaufenVsMieten?.kostenKauf20Jahre} />
                 <div className="text-[11px] text-emerald-600 font-medium">{result.finanzierung?.kaufenVsMieten?.vorteil === 'kaufen' ? '✓ Empfohlen' : ''}</div>
               </div>
             </div>
@@ -292,15 +294,15 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
         <div className="mb-5">
           <CollapsibleCard title="💥 Finanzierungs-Stresstest" expanded={expandedSections['stress'] ?? false} onToggle={() => toggleSection('stress')}>
             {(result.finanzierung?.stresstest || []).map((st, i) => (
-              <tr key={i} className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
-                <td className="px-3.5 py-2 text-xs text-ink-mid w-[40%]">{st.szenario}</td>
-                <td className="px-3.5 py-2 text-xs">
+              <tr key={i} className={`max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:gap-x-3 max-sm:gap-y-1 max-sm:px-3.5 max-sm:py-3 border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
+                <td className="max-sm:p-0 max-sm:text-ink max-sm:font-medium px-3.5 py-2 text-xs text-ink-mid sm:w-[40%]">{st.szenario}</td>
+                <td className="max-sm:p-0 max-sm:order-last max-sm:col-span-2 px-3.5 py-2 text-xs">
                   {st.monatlicheRate}
                   {st.belastungsquote && <div className="text-[11px] text-ink-light mt-0.5">{st.belastungsquote}</div>}
                   {st.erlaeuterung && <div className="text-[11px] text-ink-light mt-0.5 leading-snug">{st.erlaeuterung}</div>}
                 </td>
-                <td className="px-3.5 py-2 text-right">
-                  <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${
+                <td className="max-sm:p-0 px-3.5 py-2 text-right">
+                  <span className={`whitespace-nowrap text-xs font-medium px-2 py-0.5 rounded-full ${
                     st.bewertung === 'tragbar' ? 'bg-emerald-50 text-emerald-700' :
                     st.bewertung === 'kritisch' ? 'bg-red-50 text-red-700' :
                     'bg-amber-50 text-amber-700'
@@ -376,7 +378,7 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
       {result.modernisierung && (
         <div className="space-y-3 mb-5">
           <SubSectionHeader icon={<WrenchIcon />} title="Modernisierungs-Check" />
-          <div className="bg-amber-50 border border-amber-200 rounded-xl px-4 py-3 flex items-center justify-between">
+          <div className="bg-amber-50 border border-amber-200 rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5">
             <div className="text-sm text-amber-800"><span className="font-medium">Geschätzter Sanierungsstau:</span></div>
             <div className="font-display text-xl text-amber-700 font-medium">{result.modernisierung.sanierungsstauGesamt}</div>
           </div>
@@ -437,7 +439,7 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
       {/* Standard: Standortanalyse */}
       {result.standortanalyse && (
         <div className="space-y-3 mb-5">
-          <div className="text-xs text-ink-light mb-2">Gesamt-Score: <span className="font-medium text-ink">{result.standortanalyse.gesamtScore}/10</span></div>
+          <div className="druck-kopf text-xs text-ink-light mb-2">Gesamt-Score: <span className="font-medium text-ink">{result.standortanalyse.gesamtScore}/10</span></div>
 
           <div className="bg-white border border-ink/10 rounded-xl overflow-hidden">
             {(result.standortanalyse?.kategorien || []).map((kat, i) => (
@@ -620,7 +622,7 @@ export default function AnalysisResult({ result, options, url, showBackButton = 
             <p className="text-xs text-ink-light mb-3 leading-relaxed">
               Diese Ersteinschätzung kombiniert Angebotsdaten, regionale Vergleichswerte und öffentlich zugängliche Standort- und Markthinweise. Nicht alle Angaben stammen direkt aus dem Angebot; geschätzte Werte sind jeweils als solche gekennzeichnet.
             </p>
-            <div className="grid sm:grid-cols-2 gap-x-4 gap-y-2">
+            <div className="grid sm:grid-cols-2 print:grid-cols-1 gap-x-4 gap-y-2">
               {result.quellen.map((q, i) => (
                 <a
                   key={i}
@@ -795,7 +797,7 @@ function CoverPage({ objektdaten, ampel, ampelText, preisProQm, regionalerDurchs
             <div className="text-sm font-medium">{ampelLabel}{ampelText ? ` — ${ampelText}` : ''}</div>
           </div>
           {preisProQm && regionalerDurchschnitt && (
-            <div className="text-right text-xs">
+            <div className="sm:text-right text-xs">
               <div className="opacity-70">Diese Immobilie</div>
               <div className="font-medium">{preisProQm} · Region: {regionalerDurchschnitt}</div>
             </div>
@@ -901,7 +903,7 @@ function ScoreCards({ scores }: { scores: Scores }) {
 
 function SectionDivider({ icon, title }: { icon: string; title: string }) {
   return (
-    <div className="flex items-center gap-3 mb-5 mt-10 first:mt-0">
+    <div className="druck-kopf flex items-center gap-3 mb-5 mt-10 first:mt-0">
       <span className="text-2xl">{icon}</span>
       <h2 className="font-display text-2xl sm:text-3xl font-medium text-green">{title}</h2>
       <div className="flex-1 border-t border-ink/15 ml-2" />
@@ -911,7 +913,7 @@ function SectionDivider({ icon, title }: { icon: string; title: string }) {
 
 function SubSectionHeader({ icon, title }: { icon: React.ReactNode; title: string }) {
   return (
-    <div className="flex items-center gap-2.5 mb-3 mt-2">
+    <div className="druck-kopf flex items-center gap-2.5 mb-3 mt-2">
       <div className="w-7 h-7 bg-green rounded-md flex items-center justify-center shrink-0">{icon}</div>
       <div className="font-display text-base font-medium text-green">{title}</div>
     </div>
@@ -976,12 +978,28 @@ function ValueCell({ children }: { children: ReactNode }) {
   )
 }
 
+/** Steuersatz steht als "6,0% (Berlin)" im Ergebnis und bringt seine Klammer schon mit. */
+function mitSatz(name: string, satz?: string) {
+  return satz?.includes('(') ? `${name} ${satz}` : `${name} (${satz || '—'})`
+}
+
 function KVRow({ label, value, i, highlight }: { label: string; value: string; i: number; highlight?: boolean }) {
   return (
     <tr className={`border-b border-ink/8 last:border-b-0 ${i % 2 === 1 ? 'bg-cream/50' : ''}`}>
-      <td className="px-3.5 py-2 text-ink-light text-xs font-medium tracking-wide w-[38%] [overflow-wrap:anywhere]">{label}</td>
+      <td className="px-3.5 py-2 text-ink-light text-xs font-medium tracking-wide w-[43%] sm:w-[38%] [overflow-wrap:anywhere]">{label}</td>
       <td className={`px-3.5 py-2 text-[13.5px] [overflow-wrap:anywhere] ${highlight ? 'font-medium text-green' : ''}`}><ValueCell>{value}</ValueCell></td>
     </tr>
+  )
+}
+
+/** „481.476 € (Rate + Eigentümerkosten über 20 Jahre)": Betrag groß, Klammerzusatz klein darunter. */
+function BetragMitZusatz({ text }: { text?: string }) {
+  const { wert, zusatz } = wertUndZusatz(text)
+  return (
+    <>
+      <div className="font-display text-lg text-ink font-medium [overflow-wrap:anywhere]">{wert}</div>
+      {zusatz && <div className="text-[11px] text-ink-light leading-snug mb-1">{zusatz}</div>}
+    </>
   )
 }
 
@@ -990,6 +1008,7 @@ function CollapsibleCard({ title, expanded, onToggle, children }: { title: strin
     <div className="bg-white border border-ink/10 rounded-xl overflow-hidden">
       <button
         onClick={onToggle}
+        aria-expanded={expanded}
         className="w-full px-4 py-2.5 flex items-center justify-between text-xs font-medium text-green tracking-wider uppercase bg-green/5 hover:bg-green/8 transition-colors"
       >
         {title}
@@ -997,7 +1016,7 @@ function CollapsibleCard({ title, expanded, onToggle, children }: { title: strin
       </button>
       {/* Im Druck/PDF sind Buttons ausgeblendet und eingeklappte Abschnitte sollen nicht fehlen:
           Titel als Text und Tabelle dort immer zeigen. */}
-      <div className="hidden print:block px-4 py-2 text-xs font-medium text-green tracking-wider uppercase bg-green/5">{title}</div>
+      <div className="druck-kopf hidden print:block px-4 py-2 text-xs font-medium text-green tracking-wider uppercase bg-green/5">{title}</div>
       <table className={`w-full text-[13.5px] ${expanded ? '' : 'hidden print:table'}`}><tbody>{children}</tbody></table>
     </div>
   )

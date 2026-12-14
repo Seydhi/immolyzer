@@ -48,10 +48,10 @@ export default function FehlerImmobilienkauf() {
         <strong>Die Realität:</strong> Die Energieklasse bestimmt Ihre Heizkosten für die nächsten 20+ Jahre und beeinflusst den Wiederverkaufswert massiv. Eine 85-m²-Wohnung mit Klasse F (180 kWh/m²a) kostet Sie rund 1.530 € Heizkosten pro Jahr. Mit Klasse B (60 kWh/m²a) nur 510 €. Das sind 1.020 € Unterschied — pro Jahr. Über 20 Jahre: 20.400 €.
       </p>
       <p>
-        Dazu kommt: Wohnungen der Klasse A+/A sind im Schnitt 650 €/m² mehr wert als Klasse D/E. Bei 85 m² sind das 55.250 € Wertunterschied. Wer die Energieklasse ignoriert, zahlt doppelt — bei den Heizkosten und beim Wiederverkauf.
+        Dazu kommt der Wiederverkauf: Wohnungen der Klasse B werden laut <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a> im Schnitt 8 % teurer angeboten als vergleichbare Wohnungen der Klasse D, Wohnungen der Klasse F 2 % günstiger. Bei einer Wohnung, die mit Klasse D 300.000 € kosten würde, liegen zwischen B und F also rund 30.000 €. Wer die Energieklasse ignoriert, zahlt doppelt — bei den Heizkosten und beim Wiederverkauf.
       </p>
       <p>
-        <strong>So vermeiden Sie es:</strong> Berechnen Sie bei jedem Objekt die jährlichen Heizkosten. Rechnen Sie bei Klasse D oder schlechter die Sanierungskosten für eine energetische Verbesserung ein (Faustregel: ca. 700 €/m² für Sanierung von E auf B).
+        <strong>So vermeiden Sie es:</strong> Berechnen Sie bei jedem Objekt die jährlichen Heizkosten. Rechnen Sie bei Klasse D oder schlechter die Sanierungskosten für eine energetische Verbesserung ein (Faustregel: rund 700 €/m² für eine umfassende energetische Sanierung).
       </p>
 
       <h2>Fehler 4: Die Lage nicht selbst prüfen</h2>

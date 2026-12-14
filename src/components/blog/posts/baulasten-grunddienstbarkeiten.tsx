@@ -15,39 +15,39 @@ export default function BaulastenGrunddienstbarkeiten() {
       
       <p>Eine <strong>Baulast</strong> ist dagegen eine öffentlich-rechtliche Verpflichtung des Eigentümers gegenüber der Baubehörde, zum Beispiel eine Abstandsflächen-, Zuwegungs- oder Stellplatzbaulast. Sie steht nicht im Grundbuch, sondern im Baulastenverzeichnis der Gemeinde beziehungsweise der Bauaufsicht. Genau deshalb genügt ein Blick ins Grundbuch nicht, um alle Lasten zu erkennen.</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Merkmal</th>
-      <th>Grunddienstbarkeit</th>
-      <th>Baulast</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Merkmal</th>
+      <th role="columnheader">Grunddienstbarkeit</th>
+      <th role="columnheader">Baulast</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Rechtsnatur</td>
-      <td>privatrechtlich</td>
-      <td>öffentlich-rechtlich</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Rechtsnatur</td>
+      <td role="cell" data-label="Grunddienstbarkeit">privatrechtlich</td>
+      <td role="cell" data-label="Baulast">öffentlich-rechtlich</td>
       </tr>
-      <tr>
-      <td>Eingetragen in</td>
-      <td>Grundbuch, Abteilung II</td>
-      <td>Baulastenverzeichnis der Gemeinde</td>
+      <tr role="row">
+      <td role="cell">Eingetragen in</td>
+      <td role="cell" data-label="Grunddienstbarkeit">Grundbuch, Abteilung II</td>
+      <td role="cell" data-label="Baulast">Baulastenverzeichnis der Gemeinde</td>
       </tr>
-      <tr>
-      <td>Berechtigter</td>
-      <td>Nachbargrundstück oder Person</td>
-      <td>Baubehörde</td>
+      <tr role="row">
+      <td role="cell">Berechtigter</td>
+      <td role="cell" data-label="Grunddienstbarkeit">Nachbargrundstück oder Person</td>
+      <td role="cell" data-label="Baulast">Baubehörde</td>
       </tr>
-      <tr>
-      <td>Typische Beispiele</td>
-      <td>Wegerecht, Geh-/Fahrtrecht, Leitungsrecht (Wohnrecht und Nießbrauch sind persönliche Dienstbarkeiten)</td>
-      <td>Abstandsflächen-, Zuwegungs-, Stellplatzbaulast</td>
+      <tr role="row">
+      <td role="cell">Typische Beispiele</td>
+      <td role="cell" data-label="Grunddienstbarkeit">Wegerecht, Geh-/Fahrtrecht, Leitungsrecht (Wohnrecht und Nießbrauch sind persönliche Dienstbarkeiten)</td>
+      <td role="cell" data-label="Baulast">Abstandsflächen-, Zuwegungs-, Stellplatzbaulast</td>
       </tr>
-      <tr>
-      <td>Wirkt gegen neuen Eigentümer</td>
-      <td>ja</td>
-      <td>ja</td>
+      <tr role="row">
+      <td role="cell">Wirkt gegen neuen Eigentümer</td>
+      <td role="cell" data-label="Grunddienstbarkeit">ja</td>
+      <td role="cell" data-label="Baulast">ja</td>
       </tr>
       </tbody>
       </table>
@@ -93,29 +93,29 @@ export default function BaulastenGrunddienstbarkeiten() {
       
       <p>Wie stark eine versteckte Last den wirtschaftlichen Wert verändern kann, zeigt ein vereinfachtes Beispiel. Angenommen, Sie interessieren sich für ein Grundstück mit Haus zum Kaufpreis von 400.000 €. Drei unterschiedliche Lasten hätten ganz verschiedene Folgen:</p>
       
-      <table>
-      <thead>
-      <tr>
-      <th>Eingetragene Last</th>
-      <th>Register</th>
-      <th>Wirkung für Sie</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Eingetragene Last</th>
+      <th role="columnheader">Register</th>
+      <th role="columnheader">Wirkung für Sie</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Eigenes Geh- und Fahrtrecht über das Nachbargrundstück</td>
-      <td>Grundbuch, Abt. II</td>
-      <td>Sichert die Zufahrt, wirkt wertstabilisierend</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Eigenes Geh- und Fahrtrecht über das Nachbargrundstück</td>
+      <td role="cell" data-label="Register">Grundbuch, Abt. II</td>
+      <td role="cell" data-label="Wirkung für Sie">Sichert die Zufahrt, wirkt wertstabilisierend</td>
       </tr>
-      <tr>
-      <td>Fremdes Wegerecht quer über Ihre Einfahrt</td>
-      <td>Grundbuch, Abt. II</td>
-      <td>Dauerhafte Duldungspflicht, wertmindernd</td>
+      <tr role="row">
+      <td role="cell">Fremdes Wegerecht quer über Ihre Einfahrt</td>
+      <td role="cell" data-label="Register">Grundbuch, Abt. II</td>
+      <td role="cell" data-label="Wirkung für Sie">Dauerhafte Duldungspflicht, wertmindernd</td>
       </tr>
-      <tr>
-      <td>Abstandsflächenbaulast zugunsten des Nachbarn</td>
-      <td>Baulastenverzeichnis</td>
-      <td>Teil des Gartens bleibt unbebaubar, Anbau nicht möglich</td>
+      <tr role="row">
+      <td role="cell">Abstandsflächenbaulast zugunsten des Nachbarn</td>
+      <td role="cell" data-label="Register">Baulastenverzeichnis</td>
+      <td role="cell" data-label="Wirkung für Sie">Teil des Gartens bleibt unbebaubar, Anbau nicht möglich</td>
       </tr>
       </tbody>
       </table>

@@ -72,7 +72,7 @@ export default function NotarkostenRechner() {
     {
       question: 'Wie hoch sind die Notarkosten beim Hauskauf?',
       answer:
-        'Als grobe Faustregel liegen Notar- und Grundbuchkosten zusammen bei rund 1,5 % des Kaufpreises. Die Gebühren sind bundesweit einheitlich im GNotKG geregelt und richten sich nach dem Geschäftswert (Kaufpreis bzw. Darlehen), nicht nach dem Aufwand. Bei 400.000 € Kaufpreis mit Finanzierung sind es typischerweise rund 5.000 bis 6.000 €.',
+        'Bei 400.000 € Kaufpreis und 320.000 € Grundschuld sind es rund 5.400 €, also knapp 1,4 % des Kaufpreises. Rund 3.600 € davon gehen an den Notar, rund 1.800 € an das Grundbuchamt. Viele Banken rechnen vorsichtig mit 2 %. Die Gebühren sind bundesweit einheitlich im GNotKG geregelt und richten sich nach Kaufpreis und Grundschuld, nicht nach dem Aufwand.',
     },
     {
       question: 'Wer zahlt die Notarkosten — Käufer oder Verkäufer?',

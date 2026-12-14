@@ -32,15 +32,15 @@ export default function SanierungsbedarfErkennen() {
       <p>
         Die Begriffe "saniert", "modernisiert" und "renoviert" werden im Exposé oft austauschbar verwendet. Dabei meinen sie Verschiedenes:
       </p>
-      <table>
-        <thead>
-          <tr><th>Begriff</th><th>Was er bedeutet</th><th>Was er nicht bedeutet</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Begriff</th><th role="columnheader">Was er bedeutet</th><th role="columnheader">Was er nicht bedeutet</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Renoviert</strong></td><td>Kosmetische Auffrischung: Tapeten, Anstrich, Bodenbeläge</td><td>Keine technische Erneuerung (Heizung, Elektrik, Leitungen)</td></tr>
-          <tr><td><strong>Modernisiert</strong></td><td>Einzelne Bauteile erneuert: z.B. neue Fenster, neues Bad</td><td>Nicht zwingend umfassend — kann auch nur ein Bauteil sein</td></tr>
-          <tr><td><strong>Saniert</strong></td><td>Substanzielle Erneuerung: Dach, Fassade, Haustechnik</td><td>Keine Garantie, dass alles saniert wurde</td></tr>
-          <tr><td><strong>Kernsaniert</strong></td><td>Gebäude bis auf die Grundstruktur zurückgebaut und neu aufgebaut</td><td>Selten — prüfen Sie genau, was tatsächlich gemacht wurde</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Renoviert</strong></td><td role="cell" data-label="Heißt">Kosmetische Auffrischung: Tapeten, Anstrich, Bodenbeläge</td><td role="cell" data-label="Heißt nicht">Keine technische Erneuerung (Heizung, Elektrik, Leitungen)</td></tr>
+          <tr role="row"><td role="cell"><strong>Modernisiert</strong></td><td role="cell" data-label="Heißt">Einzelne Bauteile erneuert: z.B. neue Fenster, neues Bad</td><td role="cell" data-label="Heißt nicht">Nicht zwingend umfassend — kann auch nur ein Bauteil sein</td></tr>
+          <tr role="row"><td role="cell"><strong>Saniert</strong></td><td role="cell" data-label="Heißt">Substanzielle Erneuerung: Dach, Fassade, Haustechnik</td><td role="cell" data-label="Heißt nicht">Keine Garantie, dass alles saniert wurde</td></tr>
+          <tr role="row"><td role="cell"><strong>Kernsaniert</strong></td><td role="cell" data-label="Heißt">Gebäude bis auf die Grundstruktur zurückgebaut und neu aufgebaut</td><td role="cell" data-label="Heißt nicht">Selten — prüfen Sie genau, was tatsächlich gemacht wurde</td></tr>
         </tbody>
       </table>
       <p>
@@ -54,13 +54,13 @@ export default function SanierungsbedarfErkennen() {
         Eine schlechte Energieklasse ist der deutlichste Hinweis auf Sanierungsstau. Klasse E (130–160 kWh/m²a) oder schlechter bedeutet: Die Gebäudehülle ist unzureichend gedämmt und/oder die Heizung ist veraltet. Typische Sanierungskosten:
       </p>
       <ul>
-        <li>Fassadendämmung (WDVS): 100–200 €/m² Fassadenfläche</li>
+        <li>Fassadendämmung (WDVS): 100–250 €/m² Fassadenfläche</li>
         <li>Dachdämmung: 50–150 €/m² Dachfläche</li>
         <li>Fenster (3-fach Verglasung): 500–800 € pro Fenster</li>
-        <li>Heizungstausch (Wärmepumpe): 15.000–30.000 €</li>
+        <li>Heizungstausch (Wärmepumpe): 18.000–35.000 € vor Förderung</li>
       </ul>
       <p>
-        Die energetische Sanierung von Klasse E auf Klasse B kostet durchschnittlich ca. 700 €/m² Wohnfläche. Bei 100 m² sind das 70.000 €. Dem steht eine Wertsteigerung von ca. 650 €/m² gegenüber — die Sanierung finanziert sich also langfristig fast selbst, ist aber kurzfristig eine erhebliche Belastung.
+        Für den Sprung von Klasse D oder E auf A rechnet das <a href="https://www.ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/83fd31c8-c3c5-4dcd-a5f8-43b6808a0bfa-KPB180_GreenSignals_de.pdf" target="_blank" rel="noopener noreferrer">Kieler Institut für Weltwirtschaft</a> bei Wohnungen mit rund 705 €/m², bei 100 m² also mit gut 70.000 €. Gemeint sind nur die Mehrkosten für die Energieeinsparung, samt Finanzierung. Ob der Wert entsprechend steigt, hängt vom Energieausweis ab: Mit Bedarfsausweis lag der Preisaufschlag bei 652 €/m², mit Verbrauchsausweis bei nur 226 €/m². Rechnen Sie also nicht fest damit, dass sich die Sanierung über den Wiederverkauf bezahlt macht.
       </p>
 
       <h3>2. Heizungstyp Öl oder Gas ohne Altersangabe</h3>
@@ -83,17 +83,17 @@ export default function SanierungsbedarfErkennen() {
       <p>
         Wenn im Exposé keine einzige Sanierungsmaßnahme mit Jahreszahl genannt wird, wurde wahrscheinlich seit dem Bau nichts Wesentliches gemacht. Bei einem Gebäude Baujahr 1985 bedeutet das: 40 Jahre ohne technische Erneuerung. Folgende Bauteile sind dann typischerweise am Ende:
       </p>
-      <table>
-        <thead>
-          <tr><th>Bauteil</th><th>Lebensdauer</th><th>Status bei 40 Jahren</th><th>Erneuerung</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Bauteil</th><th role="columnheader">Lebensdauer</th><th role="columnheader">Status bei 40 Jahren</th><th role="columnheader">Erneuerung</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Heizung</td><td>15–25 Jahre</td><td>Längst überfällig</td><td>15.000–30.000 €</td></tr>
-          <tr><td>Fenster</td><td>25–40 Jahre</td><td>Am Ende</td><td>10.000–25.000 €</td></tr>
-          <tr><td>Elektrik</td><td>30–40 Jahre</td><td>Kritisch (kein FI-Schutz?)</td><td>8.000–15.000 €</td></tr>
-          <tr><td>Wasserleitungen</td><td>30–50 Jahre</td><td>Prüfen (Blei? Kupfer?)</td><td>5.000–15.000 €</td></tr>
-          <tr><td>Dach</td><td>40–60 Jahre</td><td>Bald fällig</td><td>15.000–30.000 €</td></tr>
-          <tr><td>Bäder</td><td>20–30 Jahre</td><td>Überfällig</td><td>10.000–25.000 € pro Bad</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Heizung</td><td role="cell" data-label="Lebensdauer">15–25 Jahre</td><td role="cell" data-label="Nach 40 Jahren">Längst überfällig</td><td role="cell" data-label="Erneuerung">15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Fenster</td><td role="cell" data-label="Lebensdauer">25–40 Jahre</td><td role="cell" data-label="Nach 40 Jahren">Am Ende</td><td role="cell" data-label="Erneuerung">10.000–25.000 €</td></tr>
+          <tr role="row"><td role="cell">Elektrik</td><td role="cell" data-label="Lebensdauer">30–40 Jahre</td><td role="cell" data-label="Nach 40 Jahren">Kritisch (kein FI-Schutz?)</td><td role="cell" data-label="Erneuerung">8.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Wasserleitungen</td><td role="cell" data-label="Lebensdauer">30–50 Jahre</td><td role="cell" data-label="Nach 40 Jahren">Prüfen (Blei? Kupfer?)</td><td role="cell" data-label="Erneuerung">5.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Dach</td><td role="cell" data-label="Lebensdauer">40–60 Jahre</td><td role="cell" data-label="Nach 40 Jahren">Bald fällig</td><td role="cell" data-label="Erneuerung">15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Bäder</td><td role="cell" data-label="Lebensdauer">20–30 Jahre</td><td role="cell" data-label="Nach 40 Jahren">Überfällig</td><td role="cell" data-label="Erneuerung">10.000–25.000 € pro Bad</td></tr>
         </tbody>
       </table>
       <p>

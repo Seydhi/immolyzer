@@ -24,17 +24,17 @@ export default function ZweiteBesichtigungCheckliste() {
       </ul>
 
       <h3>Technische Substanz gezielt prüfen</h3>
-      <table>
-      <thead>
-      <tr><th>Bereich</th><th>Worauf achten</th><th>Wie prüfen</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Bereich</th><th role="columnheader">Worauf achten</th><th role="columnheader">Wie prüfen</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Feuchtigkeit</td><td>Muffiger Geruch, Stockflecken, Salzausblühungen im Keller, frisch überstrichene Einzelwände</td><td>Nase, Feuchtemessgerät an Verdachtsstellen, hinter Möbel schauen</td></tr>
-      <tr><td>Heizung</td><td>Baujahr am Typenschild, Wartungsprotokoll, Rippenheizkörper = alt</td><td>Heizungsraum betreten, Typenschild fotografieren, nach Schornsteinfegerprotokoll fragen</td></tr>
-      <tr><td>Elektrik</td><td>Sicherungskasten: Schraubsicherungen statt Automaten, FI-Schalter vorhanden?</td><td>Kasten öffnen (lassen), auf Prüftaste „T" achten</td></tr>
-      <tr><td>Fenster</td><td>Verglasung (2- oder 3-fach), Dichtungen, Beschläge gängig?</td><td>Öffnen und schließen, auf Zugluft und beschlagene Scheiben achten</td></tr>
-      <tr><td>Wasser</td><td>Wasserdruck, Ablaufgeschwindigkeit, Warmwasser-Wartezeit</td><td>Wasserhähne aufdrehen, Toilette spülen, Dusche testen</td></tr>
-      <tr><td>Böden und Wände</td><td>Risse (Verlauf beachten), Höhenversatz, hohl klingende Fliesen</td><td>Fingerknöchel-Klopftest bei Fliesen, Risse fotografieren mit Maßstab</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Feuchtigkeit</td><td role="cell" data-label="Worauf achten">Muffiger Geruch, Stockflecken, Salzausblühungen im Keller, frisch überstrichene Einzelwände</td><td role="cell" data-label="Wie prüfen">Nase, Feuchtemessgerät an Verdachtsstellen, hinter Möbel schauen</td></tr>
+      <tr role="row"><td role="cell">Heizung</td><td role="cell" data-label="Worauf achten">Baujahr am Typenschild, Wartungsprotokoll, Rippenheizkörper = alt</td><td role="cell" data-label="Wie prüfen">Heizungsraum betreten, Typenschild fotografieren, nach Schornsteinfegerprotokoll fragen</td></tr>
+      <tr role="row"><td role="cell">Elektrik</td><td role="cell" data-label="Worauf achten">Sicherungskasten: Schraubsicherungen statt Automaten, FI-Schalter vorhanden?</td><td role="cell" data-label="Wie prüfen">Kasten öffnen (lassen), auf Prüftaste „T" achten</td></tr>
+      <tr role="row"><td role="cell">Fenster</td><td role="cell" data-label="Worauf achten">Verglasung (2- oder 3-fach), Dichtungen, Beschläge gängig?</td><td role="cell" data-label="Wie prüfen">Öffnen und schließen, auf Zugluft und beschlagene Scheiben achten</td></tr>
+      <tr role="row"><td role="cell">Wasser</td><td role="cell" data-label="Worauf achten">Wasserdruck, Ablaufgeschwindigkeit, Warmwasser-Wartezeit</td><td role="cell" data-label="Wie prüfen">Wasserhähne aufdrehen, Toilette spülen, Dusche testen</td></tr>
+      <tr role="row"><td role="cell">Böden und Wände</td><td role="cell" data-label="Worauf achten">Risse (Verlauf beachten), Höhenversatz, hohl klingende Fliesen</td><td role="cell" data-label="Wie prüfen">Fingerknöchel-Klopftest bei Fliesen, Risse fotografieren mit Maßstab</td></tr>
       </tbody>
       </table>
       <p>Wie Sie einzelne Befunde einordnen, vertiefen die Ratgeber zu <a href="/blog/risse-im-mauerwerk-beurteilen">Rissen im Mauerwerk</a>, <a href="/blog/schimmel-feuchtigkeit-hauskauf">Schimmel und Feuchtigkeit</a> und <a href="/blog/elektroinstallation-altbau-pruefen">Elektroinstallation im Altbau</a>.</p>

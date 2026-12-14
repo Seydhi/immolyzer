@@ -43,19 +43,19 @@ export default function BilderImExposeBewerten() {
       </p>
 
       <h3>Zustandsindikatoren auf Fotos</h3>
-      <table>
-        <thead>
-          <tr><th>Was Sie sehen</th><th>Was es über den Zustand sagt</th><th>Geschätzte Kosten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Was Sie sehen</th><th role="columnheader">Was es über den Zustand sagt</th><th role="columnheader">Geschätzte Kosten</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Alte Rippenheizkörper (gusseisern)</td><td>Heizung wahrscheinlich Vor-Brennwert-Ära, mindestens 25+ Jahre alt</td><td>Heizungstausch 15.000–30.000 €</td></tr>
-          <tr><td>Pastellfarbene Badezimmerfliesen</td><td>Original 70er/80er Jahre. Bad komplett veraltet.</td><td>Bad-Erneuerung 10.000–25.000 €</td></tr>
-          <tr><td>Holzfenster mit Sprossen</td><td>Charme, aber möglicherweise Einfach- oder alte Doppelverglasung</td><td>Fenstertausch 500–800 € pro Fenster</td></tr>
-          <tr><td>Vergilbte Kunststoff-Rollläden</td><td>Alter über 25 Jahre, Mechanik oft defekt</td><td>Rollladentausch 300–600 € pro Fenster</td></tr>
-          <tr><td>PVC-Boden oder durchgehend Teppich</td><td>Verdeckt möglicherweise beschädigten Untergrund (Estrich, Dielen)</td><td>Bodenbelag + ggf. Estrich: 3.000–10.000 €</td></tr>
-          <tr><td>Alte Steckdosen (rund, Bakelit)</td><td>Elektrik aus den 60er/70er Jahren, kein FI-Schutz</td><td>Elektrik-Erneuerung 8.000–15.000 €</td></tr>
-          <tr><td>Deckenbalken sichtbar</td><td>Holzbalkendecke — prüfen auf Schwamm, Tragfähigkeit</td><td>Deckensanierung 5.000–20.000 €</td></tr>
-          <tr><td>Frischer Anstrich überall</td><td>Normal bei Verkauf — oder Überdeckung von Rissen und Feuchtigkeit</td><td>Mängelbehebung 1.000–20.000 €</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Alte Rippenheizkörper (gusseisern)</td><td role="cell" data-label="Was es bedeutet">Heizung wahrscheinlich Vor-Brennwert-Ära, mindestens 25+ Jahre alt</td><td role="cell" data-label="Geschätzte Kosten">Heizungstausch 15.000–30.000 €</td></tr>
+          <tr role="row"><td role="cell">Pastellfarbene Badezimmerfliesen</td><td role="cell" data-label="Was es bedeutet">Original 70er/80er Jahre. Bad komplett veraltet.</td><td role="cell" data-label="Geschätzte Kosten">Bad-Erneuerung 10.000–25.000 €</td></tr>
+          <tr role="row"><td role="cell">Holzfenster mit Sprossen</td><td role="cell" data-label="Was es bedeutet">Charme, aber möglicherweise Einfach- oder alte Doppelverglasung</td><td role="cell" data-label="Geschätzte Kosten">Fenstertausch 500–800 € pro Fenster</td></tr>
+          <tr role="row"><td role="cell">Vergilbte Kunststoff-Rollläden</td><td role="cell" data-label="Was es bedeutet">Alter über 25 Jahre, Mechanik oft defekt</td><td role="cell" data-label="Geschätzte Kosten">Rollladentausch 300–600 € pro Fenster</td></tr>
+          <tr role="row"><td role="cell">PVC-Boden oder durchgehend Teppich</td><td role="cell" data-label="Was es bedeutet">Verdeckt möglicherweise beschädigten Untergrund (Estrich, Dielen)</td><td role="cell" data-label="Geschätzte Kosten">Bodenbelag + ggf. Estrich: 3.000–10.000 €</td></tr>
+          <tr role="row"><td role="cell">Alte Steckdosen (rund, Bakelit)</td><td role="cell" data-label="Was es bedeutet">Elektrik aus den 60er/70er Jahren, kein FI-Schutz</td><td role="cell" data-label="Geschätzte Kosten">Elektrik-Erneuerung 8.000–15.000 €</td></tr>
+          <tr role="row"><td role="cell">Deckenbalken sichtbar</td><td role="cell" data-label="Was es bedeutet">Holzbalkendecke — prüfen auf Schwamm, Tragfähigkeit</td><td role="cell" data-label="Geschätzte Kosten">Deckensanierung 5.000–20.000 €</td></tr>
+          <tr role="row"><td role="cell">Frischer Anstrich überall</td><td role="cell" data-label="Was es bedeutet">Normal bei Verkauf — oder Überdeckung von Rissen und Feuchtigkeit</td><td role="cell" data-label="Geschätzte Kosten">Mängelbehebung 1.000–20.000 €</td></tr>
         </tbody>
       </table>
 

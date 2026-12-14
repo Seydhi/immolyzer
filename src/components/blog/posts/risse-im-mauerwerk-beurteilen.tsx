@@ -11,16 +11,16 @@ export default function RisseImMauerwerkBeurteilen() {
       <h3>Die Rissbreite als grobe Orientierung</h3>
       <p>Die Breite eines Risses ist ein erster, grober Anhaltspunkt – mehr aber auch nicht. Als Faustregel gilt in der Praxis: Feine Haarrisse bis etwa 0,2 mm sind meist unkritisch und überwiegend kosmetischer Natur. Ab einer Breite von rund 0,2 bis 0,5 mm lohnt sich genaueres Hinsehen, und deutlich breitere Risse ab etwa 2 bis 3 mm – vor allem in tragenden Wänden – sollten fachlich beurteilt werden. Diese Werte sind Orientierungsgrößen, keine festen Grenzen: Ein schmaler, aber treppenförmiger Riss über einem Fenster kann gefährlicher sein als ein breiter, ruhender Putzriss.</p>
       
-      <table>
-      <thead>
-      <tr><th>Merkmal</th><th>Eher harmlos</th><th>Genauer prüfen lassen</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Merkmal</th><th role="columnheader">Eher harmlos</th><th role="columnheader">Genauer prüfen lassen</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Lage</td><td>Nur in Putz, Tapete oder Anstrich</td><td>Durchgehend durchs Mauerwerk, innen &amp; außen</td></tr>
-      <tr><td>Verlauf</td><td>Fein, netzartig, senkrecht oder unregelmäßig</td><td>Diagonal oder treppenförmig über Öffnungen</td></tr>
-      <tr><td>Breite (Orientierung)</td><td>Haarrisse bis ca. 0,2 mm</td><td>Ab ca. 0,2–0,5 mm, klaffend oder breiter werdend</td></tr>
-      <tr><td>Verhalten</td><td>Unverändert über lange Zeit (ruhend)</td><td>Wird breiter oder kehrt nach Reparatur zurück (aktiv)</td></tr>
-      <tr><td>Begleiterscheinungen</td><td>Keine</td><td>Klemmende Türen/Fenster, schiefe Böden</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Lage</td><td role="cell" data-label="Eher harmlos">Nur in Putz, Tapete oder Anstrich</td><td role="cell" data-label="Prüfen lassen">Durchgehend durchs Mauerwerk, innen &amp; außen</td></tr>
+      <tr role="row"><td role="cell">Verlauf</td><td role="cell" data-label="Eher harmlos">Fein, netzartig, senkrecht oder unregelmäßig</td><td role="cell" data-label="Prüfen lassen">Diagonal oder treppenförmig über Öffnungen</td></tr>
+      <tr role="row"><td role="cell">Breite (Orientierung)</td><td role="cell" data-label="Eher harmlos">Haarrisse bis ca. 0,2 mm</td><td role="cell" data-label="Prüfen lassen">Ab ca. 0,2–0,5 mm, klaffend oder breiter werdend</td></tr>
+      <tr role="row"><td role="cell">Verhalten</td><td role="cell" data-label="Eher harmlos">Unverändert über lange Zeit (ruhend)</td><td role="cell" data-label="Prüfen lassen">Wird breiter oder kehrt nach Reparatur zurück (aktiv)</td></tr>
+      <tr role="row"><td role="cell">Begleiterscheinungen</td><td role="cell" data-label="Eher harmlos">Keine</td><td role="cell" data-label="Prüfen lassen">Klemmende Türen/Fenster, schiefe Böden</td></tr>
       </tbody>
       </table>
       

@@ -36,7 +36,7 @@ export default function Budgetrechner() {
     {
       question: 'Werden die Kaufnebenkosten ins Budget eingerechnet?',
       answer:
-        'Ja. Die Kaufnebenkosten von rund 10 bis 12 % des Kaufpreises müssen in der Regel aus Eigenkapital bezahlt werden, weil Banken sie meist nicht mitfinanzieren. Der Rechner zieht sie deshalb vom Eigenkapital ab.',
+        'Ja. Die Kaufnebenkosten (5,5 bis 8,5 % des Kaufpreises, mit Makler rund 9 bis 12 %) müssen in der Regel aus Eigenkapital bezahlt werden, weil Banken sie meist nicht mitfinanzieren. Der Rechner zieht sie deshalb vom Eigenkapital ab.',
     },
     {
       question: 'Wie viel Eigenkapital sollte ich einplanen?',

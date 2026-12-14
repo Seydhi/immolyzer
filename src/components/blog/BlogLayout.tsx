@@ -5,6 +5,7 @@ import { kategorieForTags } from './kategorien'
 import AiImage from './AiImage'
 import { useSEO, articleSchema, breadcrumbSchema, faqSchema, FOUNDER_ID } from '../../lib/useSEO'
 import { track } from '../../lib/track'
+import { zahlMitEinheit } from '../../lib/text'
 
 // Benannter Autor (E-E-A-T): Seydhan Cakmak ist laut /ueber-uns redaktionell
 // verantwortlich für die Inhalte; Energie-Artikel prüft zusätzlich Ahmad El Chouli.
@@ -127,11 +128,6 @@ const RECHNER_FEST: Record<string, string[]> = {
   'exposes-richtig-lesen': ['/wohnflaechen-rechner', '/grunderwerbsteuer-rechner'],
   'maklersprache-glossar': ['/wohnflaechen-rechner'],
   'kaufpreis-verhandeln-immobilie': ['/wohnflaechen-rechner', '/mietrendite-rechner'],
-}
-
-// Wie der Vite-Schritt für die Artikeltexte: „200 €“ bleibt auch in Kurzantwort und FAQ zusammen.
-function zahlMitEinheit(text: string): string {
-  return text.replace(/(\d) (?=(?:€|%|m²)(?!\w))/g, '$1\u00a0')
 }
 
 function normalize(s: string): string {

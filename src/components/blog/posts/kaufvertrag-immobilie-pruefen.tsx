@@ -26,24 +26,24 @@ export default function KaufvertragImmobiliePruefen() {
       <h2>Inventar separat ausweisen und Steuer sparen</h2>
       <p>Werden mit der Immobilie bewegliche Sachen mitverkauft, etwa eine Einbauküche, eine Markise oder ein Gartenhaus, lohnt es sich, diese im Vertrag gesondert auszuweisen. Der Grund: Solche beweglichen Sachen gehören nicht zur Bemessungsgrundlage der Grunderwerbsteuer. Ein gesonderter, realistischer Ausweis im Vertrag senkt damit die Steuer.</p>
       <p>Ein Beispiel verdeutlicht den Effekt. Angenommen, der Gesamtpreis beträgt 400.000 €, davon entfallen 15.000 € auf eine hochwertige Einbauküche und weiteres Inventar. Wird das Inventar separat ausgewiesen, fällt die Grunderwerbsteuer nur noch auf 385.000 € an:</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Variante</th>
-      <th>Bemessungsgrundlage</th>
-      <th>Grunderwerbsteuer (Beispiel 5,0 %)</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Variante</th>
+      <th role="columnheader">Bemessungsgrundlage</th>
+      <th role="columnheader">Grunderwerbsteuer (Beispiel 5,0 %)</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Ohne Inventar-Ausweis</td>
-      <td>400.000 €</td>
-      <td>20.000 €</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Ohne Inventar-Ausweis</td>
+      <td role="cell" data-label="Zu versteuern">400.000 €</td>
+      <td role="cell" data-label="Steuer bei 5,0 %">20.000 €</td>
       </tr>
-      <tr>
-      <td>Mit Inventar-Ausweis (15.000 €)</td>
-      <td>385.000 €</td>
-      <td>19.250 €</td>
+      <tr role="row">
+      <td role="cell">Mit Inventar-Ausweis (15.000 €)</td>
+      <td role="cell" data-label="Zu versteuern">385.000 €</td>
+      <td role="cell" data-label="Steuer bei 5,0 %">19.250 €</td>
       </tr>
       </tbody>
       </table>

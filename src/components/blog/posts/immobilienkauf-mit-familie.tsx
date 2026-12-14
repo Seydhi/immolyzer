@@ -12,16 +12,16 @@ export default function ImmobilienkaufMitFamilie() {
       <p>
         Familien kaufen nicht für 5 Jahre, sondern für 15–20 Jahre. In dieser Zeit wachsen Kinder vom Baby zum Teenager. Was heute passt, muss auch in 10 Jahren noch funktionieren:
       </p>
-      <table>
-        <thead>
-          <tr><th>Lebensphase</th><th>Alter der Kinder</th><th>Was gebraucht wird</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Lebensphase</th><th role="columnheader">Alter der Kinder</th><th role="columnheader">Was gebraucht wird</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Kleinkind</td><td>0–3</td><td>Kinderzimmer nah am Elternschlafzimmer, sichere Treppen, Garten/Balkon, Kita-Nähe</td></tr>
-          <tr><td>Kindergarten</td><td>3–6</td><td>Spielplatz in der Nähe, Kita erreichbar, Stauraum für Spielzeug</td></tr>
-          <tr><td>Grundschule</td><td>6–10</td><td>Schulweg unter 15 Min., Freunde in der Nachbarschaft, eigenes Zimmer</td></tr>
-          <tr><td>Teenager</td><td>10–18</td><td>Eigenes Bad (ideal), Privatsphäre, ÖPNV-Anbindung, Schallschutz</td></tr>
-          <tr><td>Auszug</td><td>18+</td><td>Zimmer werden frei — Büro, Gästezimmer oder verkleinern?</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Kleinkind</td><td role="cell" data-label="Alter der Kinder">0–3</td><td role="cell" data-label="Was gebraucht wird">Kinderzimmer nah am Elternschlafzimmer, sichere Treppen, Garten/Balkon, Kita-Nähe</td></tr>
+          <tr role="row"><td role="cell">Kindergarten</td><td role="cell" data-label="Alter der Kinder">3–6</td><td role="cell" data-label="Was gebraucht wird">Spielplatz in der Nähe, Kita erreichbar, Stauraum für Spielzeug</td></tr>
+          <tr role="row"><td role="cell">Grundschule</td><td role="cell" data-label="Alter der Kinder">6–10</td><td role="cell" data-label="Was gebraucht wird">Schulweg unter 15 Min., Freunde in der Nachbarschaft, eigenes Zimmer</td></tr>
+          <tr role="row"><td role="cell">Teenager</td><td role="cell" data-label="Alter der Kinder">10–18</td><td role="cell" data-label="Was gebraucht wird">Eigenes Bad (ideal), Privatsphäre, ÖPNV-Anbindung, Schallschutz</td></tr>
+          <tr role="row"><td role="cell">Auszug</td><td role="cell" data-label="Alter der Kinder">18+</td><td role="cell" data-label="Was gebraucht wird">Zimmer werden frei — Büro, Gästezimmer oder verkleinern?</td></tr>
         </tbody>
       </table>
       <p>
@@ -42,17 +42,17 @@ export default function ImmobilienkaufMitFamilie() {
       <p>
         Der Grundriss entscheidet über den Familienalltag:
       </p>
-      <table>
-        <thead>
-          <tr><th>Kriterium</th><th>Familientauglich</th><th>Problematisch</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Kriterium</th><th role="columnheader">Familientauglich</th><th role="columnheader">Problematisch</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Kinderzimmer</td><td>Eigenständig, mindestens 10 m², Fenster</td><td>Durchgangszimmer, unter 9 m², fensterlos</td></tr>
-          <tr><td>Elternschlafzimmer</td><td>Mindestens 14 m², Platz für Beistellbett</td><td>Unter 12 m², kein Platz für Babybett</td></tr>
-          <tr><td>Bäder</td><td>2 Bäder (oder Bad + Gäste-WC)</td><td>1 Bad für 4+ Personen = Morgenchaos</td></tr>
-          <tr><td>Küche</td><td>Essplatz in der Küche oder offene Wohnküche</td><td>Winzige Küche ohne Essbereich</td></tr>
-          <tr><td>Flure</td><td>Breit genug für Kinderwagen, Garderobe</td><td>Schmal, kein Platz für Jacken und Schuhe</td></tr>
-          <tr><td>Erdgeschoss</td><td>Direkt zugänglich zum Garten</td><td>Kein ebenerdiger Zugang zu Außenfläche</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Kinderzimmer</td><td role="cell" data-label="Familientauglich">Eigenständig, mindestens 10 m², Fenster</td><td role="cell" data-label="Problematisch">Durchgangszimmer, unter 9 m², fensterlos</td></tr>
+          <tr role="row"><td role="cell">Elternschlafzimmer</td><td role="cell" data-label="Familientauglich">Mindestens 14 m², Platz für Beistellbett</td><td role="cell" data-label="Problematisch">Unter 12 m², kein Platz für Babybett</td></tr>
+          <tr role="row"><td role="cell">Bäder</td><td role="cell" data-label="Familientauglich">2 Bäder (oder Bad + Gäste-WC)</td><td role="cell" data-label="Problematisch">1 Bad für 4+ Personen = Morgenchaos</td></tr>
+          <tr role="row"><td role="cell">Küche</td><td role="cell" data-label="Familientauglich">Essplatz in der Küche oder offene Wohnküche</td><td role="cell" data-label="Problematisch">Winzige Küche ohne Essbereich</td></tr>
+          <tr role="row"><td role="cell">Flure</td><td role="cell" data-label="Familientauglich">Breit genug für Kinderwagen, Garderobe</td><td role="cell" data-label="Problematisch">Schmal, kein Platz für Jacken und Schuhe</td></tr>
+          <tr role="row"><td role="cell">Erdgeschoss</td><td role="cell" data-label="Familientauglich">Direkt zugänglich zum Garten</td><td role="cell" data-label="Problematisch">Kein ebenerdiger Zugang zu Außenfläche</td></tr>
         </tbody>
       </table>
       <p>
@@ -155,7 +155,7 @@ export default function ImmobilienkaufMitFamilie() {
         </tbody>
       </table>
       <p>
-        Die Differenz zwischen Klasse B und F beträgt für eine Familie fast 1.900 € pro Jahr — über 15 Jahre sind das 28.500 €. Energieeffizienz ist für Familien noch wichtiger als für Singles.
+        Die Differenz zwischen Klasse B und F beträgt für eine Familie fast 1.900 € pro Jahr — über 15 Jahre sind das rund 28.000 €. Energieeffizienz ist für Familien noch wichtiger als für Singles.
       </p>
 
       <h3>10. Entwicklungsperspektive: Passt es in 10 Jahren noch?</h3>
@@ -171,21 +171,21 @@ export default function ImmobilienkaufMitFamilie() {
       </ul>
 
       <h2>Familien-Checkliste fürs Exposé</h2>
-      <table>
-        <thead>
-          <tr><th>Kriterium</th><th>Im Exposé prüfbar?</th><th>Zusätzlich recherchieren</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Kriterium</th><th role="columnheader">Im Exposé prüfbar?</th><th role="columnheader">Zusätzlich recherchieren</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Zimmeranzahl (≥ Personen + 1)</td><td>Ja</td><td>Grundriss: Größe jedes Zimmers</td></tr>
-          <tr><td>Grundriss familientauglich</td><td>Wenn vorhanden</td><td>Grundriss anfordern falls fehlend</td></tr>
-          <tr><td>Garten/Balkon/Terrasse</td><td>Meist ja</td><td>Größe, Ausrichtung, einsehbar?</td></tr>
-          <tr><td>Schule/Kita in der Nähe</td><td>Selten konkret</td><td>Google Maps + Gemeinde-Website</td></tr>
-          <tr><td>Spielplatz in Laufweite</td><td>Nie</td><td>Google Maps</td></tr>
-          <tr><td>Verkehrssituation (Tempo 30?)</td><td>Nie</td><td>Google Street View + Besichtigung</td></tr>
-          <tr><td>Stauraum (Keller, Abstellraum)</td><td>Teilweise</td><td>Grundriss prüfen</td></tr>
-          <tr><td>Schallschutz</td><td>Nie</td><td>Aus Baujahr ableiten + Besichtigung</td></tr>
-          <tr><td>Energieklasse</td><td>Pflichtangabe</td><td>Heizkosten für Familie berechnen</td></tr>
-          <tr><td>Erweiterungspotenzial</td><td>Selten</td><td>Bebauungsplan prüfen</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Zimmeranzahl (≥ Personen + 1)</td><td role="cell" data-label="Im Exposé prüfbar?">Ja</td><td role="cell" data-label="Zusätzlich prüfen">Grundriss: Größe jedes Zimmers</td></tr>
+          <tr role="row"><td role="cell">Grundriss familientauglich</td><td role="cell" data-label="Im Exposé prüfbar?">Wenn vorhanden</td><td role="cell" data-label="Zusätzlich prüfen">Grundriss anfordern falls fehlend</td></tr>
+          <tr role="row"><td role="cell">Garten/Balkon/Terrasse</td><td role="cell" data-label="Im Exposé prüfbar?">Meist ja</td><td role="cell" data-label="Zusätzlich prüfen">Größe, Ausrichtung, einsehbar?</td></tr>
+          <tr role="row"><td role="cell">Schule/Kita in der Nähe</td><td role="cell" data-label="Im Exposé prüfbar?">Selten konkret</td><td role="cell" data-label="Zusätzlich prüfen">Google Maps + Gemeinde-Website</td></tr>
+          <tr role="row"><td role="cell">Spielplatz in Laufweite</td><td role="cell" data-label="Im Exposé prüfbar?">Nie</td><td role="cell" data-label="Zusätzlich prüfen">Google Maps</td></tr>
+          <tr role="row"><td role="cell">Verkehrssituation (Tempo 30?)</td><td role="cell" data-label="Im Exposé prüfbar?">Nie</td><td role="cell" data-label="Zusätzlich prüfen">Google Street View + Besichtigung</td></tr>
+          <tr role="row"><td role="cell">Stauraum (Keller, Abstellraum)</td><td role="cell" data-label="Im Exposé prüfbar?">Teilweise</td><td role="cell" data-label="Zusätzlich prüfen">Grundriss prüfen</td></tr>
+          <tr role="row"><td role="cell">Schallschutz</td><td role="cell" data-label="Im Exposé prüfbar?">Nie</td><td role="cell" data-label="Zusätzlich prüfen">Aus Baujahr ableiten + Besichtigung</td></tr>
+          <tr role="row"><td role="cell">Energieklasse</td><td role="cell" data-label="Im Exposé prüfbar?">Pflichtangabe</td><td role="cell" data-label="Zusätzlich prüfen">Heizkosten für Familie berechnen</td></tr>
+          <tr role="row"><td role="cell">Erweiterungspotenzial</td><td role="cell" data-label="Im Exposé prüfbar?">Selten</td><td role="cell" data-label="Zusätzlich prüfen">Bebauungsplan prüfen</td></tr>
         </tbody>
       </table>
 

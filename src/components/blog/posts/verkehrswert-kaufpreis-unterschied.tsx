@@ -10,7 +10,7 @@ export default function VerkehrswertKaufpreisUnterschied() {
 
       <h2>Angebotspreis: die Forderung des Verkäufers</h2>
       <p>Der <strong>Angebotspreis</strong> ist die Zahl im Exposé — eine strategische Setzung des Verkäufers, kein ermittelter Wert. Er kann bewusst hoch angesetzt sein (Verhandlungspuffer), bewusst niedrig (um viele Interessenten anzulocken, teils fürs Bieterverfahren) oder schlicht falsch, weil der Verkäufer den Markt nicht kennt.</p>
-      <p>Nach den Preiskorrekturen 2022 bis 2024 liegen Angebotspreise im Schnitt 5 bis 15 Prozent über den tatsächlich beurkundeten Preisen. Der Angebotspreis ist damit der Startpunkt einer Verhandlung — wie Sie daraus einen realistischen Zielpreis machen, zeigt <a href="/blog/kaufpreis-verhandeln-immobilie">Kaufpreis verhandeln: Strategie und übliche Nachlässe</a>.</p>
+      <p>Wie weit Forderung und Ergebnis auseinanderliegen, zeigt eine Auswertung für Eigentumswohnungen: Anfang 2026 waren die beurkundeten Preise im Schnitt <a href="https://www.scout24.com/fileadmin/user_upload/IS24_20260213_Verhandlungsspielraum.pdf" target="_blank" rel="noopener noreferrer">5,8 Prozent niedriger als die Angebotspreise</a>. Der Angebotspreis ist damit der Startpunkt einer Verhandlung — wie Sie daraus einen realistischen Zielpreis machen, zeigt <a href="/blog/kaufpreis-verhandeln-immobilie">Kaufpreis verhandeln: Strategie und übliche Nachlässe</a>.</p>
 
       <h2>Kaufpreis: das Verhandlungsergebnis</h2>
       <p>Der <strong>Kaufpreis</strong> ist die Zahl, die am Ende im notariellen Kaufvertrag steht — das Ergebnis von Angebot, Nachfrage und Verhandlung. Er kann über oder unter dem Verkehrswert liegen: In überhitzten Märkten zahlen Käufer Aufschläge, bei Zeitdruck des Verkäufers (Erbschaft, Scheidung) oder Objektschwächen liegt er darunter.</p>
@@ -21,15 +21,15 @@ export default function VerkehrswertKaufpreisUnterschied() {
       <p>Praktische Folge: Die Bank finanziert nicht „den Kaufpreis", sondern orientiert ihre Konditionen am Beleihungswert und am Beleihungsauslauf (Kreditsumme im Verhältnis zum Beleihungswert). Wer mehr zahlt, als die Bank ansetzt, muss die Differenz mit Eigenkapital decken — ein überteuerter Kauf verschlechtert also doppelt: höherer Preis und schlechtere Zinskondition.</p>
 
       <h2>Die vier Begriffe im Überblick</h2>
-      <table>
-      <thead>
-      <tr><th>Begriff</th><th>Wer legt ihn fest</th><th>Charakter</th><th>Typisches Verhältnis</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Begriff</th><th role="columnheader">Wer legt ihn fest</th><th role="columnheader">Charakter</th><th role="columnheader">Typisches Verhältnis</th></tr>
       </thead>
-      <tbody>
-      <tr><td>Angebotspreis</td><td>Verkäufer / Makler</td><td>Forderung, strategisch gesetzt</td><td>im Schnitt 5–15 % über dem späteren Kaufpreis</td></tr>
-      <tr><td>Verkehrswert (§ 194 BauGB)</td><td>Sachverständiger (ImmoWertV)</td><td>Objektiver Marktwert mit Begründung</td><td>Referenzgröße</td></tr>
-      <tr><td>Kaufpreis</td><td>Verhandlungsergebnis</td><td>Beurkundete Realität</td><td>um den Verkehrswert herum, je nach Markt</td></tr>
-      <tr><td>Beleihungswert</td><td>Bank</td><td>Konservativer Sicherheitswert</td><td>meist ca. 10–20 % unter dem Verkehrswert</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell">Angebotspreis</td><td role="cell" data-label="Wer legt ihn fest">Verkäufer / Makler</td><td role="cell" data-label="Charakter">Forderung, strategisch gesetzt</td><td role="cell" data-label="Verhältnis">bei Wohnungen im Schnitt rund 6 % über dem späteren Kaufpreis</td></tr>
+      <tr role="row"><td role="cell">Verkehrswert (§ 194 BauGB)</td><td role="cell" data-label="Wer legt ihn fest">Sachverständiger (ImmoWertV)</td><td role="cell" data-label="Charakter">Objektiver Marktwert mit Begründung</td><td role="cell" data-label="Verhältnis">Referenzgröße</td></tr>
+      <tr role="row"><td role="cell">Kaufpreis</td><td role="cell" data-label="Wer legt ihn fest">Verhandlungsergebnis</td><td role="cell" data-label="Charakter">Beurkundete Realität</td><td role="cell" data-label="Verhältnis">um den Verkehrswert herum, je nach Markt</td></tr>
+      <tr role="row"><td role="cell">Beleihungswert</td><td role="cell" data-label="Wer legt ihn fest">Bank</td><td role="cell" data-label="Charakter">Konservativer Sicherheitswert</td><td role="cell" data-label="Verhältnis">meist ca. 10–20 % unter dem Verkehrswert</td></tr>
       </tbody>
       </table>
 
@@ -38,7 +38,7 @@ export default function VerkehrswertKaufpreisUnterschied() {
       <li><strong>Vergleichen Sie nie Angebotspreise mit Angebotspreisen allein.</strong> Sie vergleichen dann Forderungen mit Forderungen. Ziehen Sie amtliche Anker hinzu: den <a href="/blog/bodenrichtwert-verstehen-abfragen">Bodenrichtwert</a> für den Grundstücksanteil und — wo verfügbar — Grundstücksmarktberichte der Gutachterausschüsse mit echten Kaufpreisen.</li>
       <li><strong>Ein Kaufpreis über dem Verkehrswert braucht einen Grund.</strong> Emotionale Aufschläge („unser Traumhaus") sind legitim — aber sie sollten bewusst gezahlt werden, nicht aus Unkenntnis.</li>
       <li><strong>Denken Sie die Bank mit.</strong> Liegt Ihr Kaufpreis deutlich über dem, was die Bank als Beleihungswert ansetzt, steigen Eigenkapitalbedarf und Zinssatz. Fragen Sie im Finanzierungsgespräch ruhig, wie die Bank das Objekt bewertet — die Antwort ist ein kostenloser Realitätscheck.</li>
-      <li><strong>Ein volles Verkehrswertgutachten (oft 1.500 € und mehr) lohnt sich nicht für jede Vorauswahl</strong> — wohl aber bei ernsthaften Kandidaten mit Auffälligkeiten oder für die Verhandlung. Für die Vorauswahl reicht eine strukturierte Ersteinschätzung mit Marktvergleich.</li>
+      <li><strong>Ein volles Verkehrswertgutachten (meist 2.000 bis 5.000 €) lohnt sich nicht für jede Vorauswahl</strong> — wohl aber bei ernsthaften Kandidaten mit Auffälligkeiten oder für die Verhandlung. Für die Vorauswahl reicht eine strukturierte Ersteinschätzung mit Marktvergleich.</li>
       </ul>
 
       <h2>Fazit</h2>

@@ -45,14 +45,14 @@ export default function ExposesRichtigLesen() {
 
       <h3>1. Kaufpreis und Quadratmeterpreis</h3>
       <p>
-        Teilen Sie den Kaufpreis durch die Wohnfläche. Das Ergebnis ist der Quadratmeterpreis — die wichtigste Vergleichszahl. Anfang 2026 lagen die Durchschnitte bei:
+        Teilen Sie den Kaufpreis durch die Wohnfläche. Das Ergebnis ist der Quadratmeterpreis — die wichtigste Vergleichszahl. Im dritten Quartal 2026 lagen die Angebotspreise im Bundesschnitt bei (<a href="https://www.immobilienscout24.de/unternehmen/news-medien/news/default-title/kaufmarkt-bleibt-preisstabil-hoehere-zinsen-daempfen-nachfrage/" target="_blank" rel="noopener noreferrer">WohnBarometer von ImmoScout24</a>):
       </p>
       <ul>
-        <li>Eigentumswohnung: ca. 3.520 €/m²</li>
-        <li>Einfamilienhaus: ca. 3.009 €/m²</li>
+        <li>Wohnung im Bestand: 2.653 €/m²</li>
+        <li>Haus im Bestand: 2.955 €/m²</li>
       </ul>
       <p>
-        Diese Werte variieren regional stark. In München zahlen Sie über 9.000 €/m², in Teilen Sachsen-Anhalts unter 1.200 €/m². Vergleichen Sie immer mit ähnlichen Angeboten in der gleichen Stadt, nicht mit dem Bundesdurchschnitt.
+        Diese Werte variieren regional stark. In München kostet eine Bestandswohnung im Schnitt 8.309 €/m², in Leipzig 3.074 €/m². Vergleichen Sie immer mit ähnlichen Angeboten in der gleichen Stadt, nicht mit dem Bundesdurchschnitt.
       </p>
       <p>
         <strong>Einsteiger-Fehler:</strong> Nur den Gesamtpreis vergleichen. Eine 60-m²-Wohnung für 240.000 € (4.000 €/m²) ist teurer pro Quadratmeter als eine 100-m²-Wohnung für 350.000 € (3.500 €/m²).
@@ -88,7 +88,7 @@ export default function ExposesRichtigLesen() {
         <li><strong>F bis H:</strong> Hohe Heizkosten. Sanierung wird in den nächsten Jahren nötig — kalkulieren Sie 30.000–80.000 € ein.</li>
       </ul>
       <p>
-        <strong>Einsteiger-Fehler:</strong> Die Energieklasse ignorieren, weil der Kaufpreis stimmt. Eine Wohnung mit Klasse F kostet Sie über 20 Jahre rund 20.000 € mehr Heizkosten als eine mit Klasse B — und der Marktwert ist ca. 650 €/m² niedriger.
+        <strong>Einsteiger-Fehler:</strong> Die Energieklasse ignorieren, weil der Kaufpreis stimmt. Eine Wohnung mit Klasse F kostet Sie über 20 Jahre rund 20.000 € mehr Heizkosten als eine mit Klasse B. Auch beim Wiederverkauf macht sich das bemerkbar: Wohnungen der Klasse B werden laut <a href="https://www.immowelt.de/ueberuns/presse/pressemitteilungenkontakt/immoweltde/2026/gute-energiebilanz-zahlt-sich-aus-bis-zu-20-prozent-preisaufschlag-fuer-effiziente-immobilien/" target="_blank" rel="noopener noreferrer">immowelt</a> im Schnitt 8 % teurer angeboten als vergleichbare Wohnungen der Klasse D, Wohnungen der Klasse F 2 % günstiger.
       </p>
 
       <h3>4. Hausgeld (bei Eigentumswohnungen)</h3>
@@ -154,27 +154,27 @@ export default function ExposesRichtigLesen() {
       <ol>
         <li><strong>Quadratmeterpreis berechnen</strong> und mit 2–3 ähnlichen Angeboten in der gleichen Stadt vergleichen. Liegt er deutlich über dem Schnitt? Dann muss es einen Grund geben (Neubau, saniert, Top-Lage) — oder er ist zu hoch.</li>
         <li><strong>Baujahr plus Energieklasse prüfen:</strong> Passt beides zusammen? Baujahr 1970 mit Klasse E ist normal. Baujahr 2010 mit Klasse E wäre ungewöhnlich.</li>
-        <li><strong>Nebenkosten addieren:</strong> Kaufpreis plus mindestens 8 % Nebenkosten. Das ist die Mindestinvestition. Dazu geschätzte Renovierung oder Sanierung.</li>
+        <li><strong>Nebenkosten addieren:</strong> Kaufpreis plus 5,5 bis 8,5 % Nebenkosten, mit Makler rund 9 bis 12 %. Das ist die Mindestinvestition. Dazu geschätzte Renovierung oder Sanierung.</li>
         <li><strong>Monatliche Belastung überschlagen:</strong> Online-Rechner nutzen. Kreditrate plus 300–500 € laufende Kosten. Passt das zu Ihrem Budget (max. 35–40 % des Nettoeinkommens)?</li>
         <li><strong>Lücken notieren:</strong> Was steht nicht im Exposé? Jede Lücke wird eine Frage für die Besichtigung oder den Makler.</li>
       </ol>
 
       <h2>Glossar: Begriffe die Einsteiger kennen sollten</h2>
-      <table>
-        <thead>
-          <tr><th>Begriff</th><th>Bedeutung</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Begriff</th><th role="columnheader">Bedeutung</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Wohnfläche</strong></td><td>Fläche nach Wohnflächenverordnung (WoFlV). Balkone zählen nur zu 25 %.</td></tr>
-          <tr><td><strong>Nutzfläche</strong></td><td>Gesamtfläche inkl. Keller, Dachboden etc. Nicht mit Wohnfläche verwechseln.</td></tr>
-          <tr><td><strong>Hausgeld</strong></td><td>Monatliche Vorauszahlung an die WEG für Betriebskosten und Rücklage.</td></tr>
-          <tr><td><strong>Instandhaltungsrücklage</strong></td><td>Sparkonto der Eigentümergemeinschaft für Reparaturen und Sanierungen.</td></tr>
-          <tr><td><strong>Sonderumlage</strong></td><td>Einmalzahlung wenn die Rücklage nicht reicht (z.B. für neues Dach).</td></tr>
-          <tr><td><strong>Teilungserklärung</strong></td><td>Dokument das festlegt, was Ihnen gehört und was der Gemeinschaft.</td></tr>
-          <tr><td><strong>Bodenrichtwert</strong></td><td>Offizieller Grundstückswert pro m² — Basis für Wertermittlung.</td></tr>
-          <tr><td><strong>GEG</strong></td><td>Gebäudeenergiegesetz, seit 29. Juli 2026 abgelöst durch das Gebäudemodernisierungsgesetz (GModG). Regelt Energieausweis und energetische Nachrüstpflichten.</td></tr>
-          <tr><td><strong>KfW/BAFA</strong></td><td>Staatliche Förderung für energetische Sanierung (Kredite und Zuschüsse).</td></tr>
-          <tr><td><strong>Grunderwerbsteuer</strong></td><td>Steuer beim Immobilienkauf, 3,5–6,5 % je Bundesland.</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Wohnfläche</strong></td><td role="cell" data-label="Bedeutung">Fläche nach Wohnflächenverordnung (WoFlV). Balkone zählen nur zu 25 %.</td></tr>
+          <tr role="row"><td role="cell"><strong>Nutzfläche</strong></td><td role="cell" data-label="Bedeutung">Gesamtfläche inkl. Keller, Dachboden etc. Nicht mit Wohnfläche verwechseln.</td></tr>
+          <tr role="row"><td role="cell"><strong>Hausgeld</strong></td><td role="cell" data-label="Bedeutung">Monatliche Vorauszahlung an die WEG für Betriebskosten und Rücklage.</td></tr>
+          <tr role="row"><td role="cell"><strong>Instandhaltungsrücklage</strong></td><td role="cell" data-label="Bedeutung">Sparkonto der Eigentümergemeinschaft für Reparaturen und Sanierungen.</td></tr>
+          <tr role="row"><td role="cell"><strong>Sonderumlage</strong></td><td role="cell" data-label="Bedeutung">Einmalzahlung wenn die Rücklage nicht reicht (z.B. für neues Dach).</td></tr>
+          <tr role="row"><td role="cell"><strong>Teilungserklärung</strong></td><td role="cell" data-label="Bedeutung">Dokument das festlegt, was Ihnen gehört und was der Gemeinschaft.</td></tr>
+          <tr role="row"><td role="cell"><strong>Bodenrichtwert</strong></td><td role="cell" data-label="Bedeutung">Offizieller Grundstückswert pro m² — Basis für Wertermittlung.</td></tr>
+          <tr role="row"><td role="cell"><strong>GEG</strong></td><td role="cell" data-label="Bedeutung">Gebäudeenergiegesetz, seit 29. Juli 2026 abgelöst durch das Gebäudemodernisierungsgesetz (GModG). Regelt Energieausweis und energetische Nachrüstpflichten.</td></tr>
+          <tr role="row"><td role="cell"><strong>KfW/BAFA</strong></td><td role="cell" data-label="Bedeutung">Staatliche Förderung für energetische Sanierung (Kredite und Zuschüsse).</td></tr>
+          <tr role="row"><td role="cell"><strong>Grunderwerbsteuer</strong></td><td role="cell" data-label="Bedeutung">Steuer beim Immobilienkauf, 3,5–6,5 % je Bundesland.</td></tr>
         </tbody>
       </table>
 

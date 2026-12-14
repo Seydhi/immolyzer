@@ -29,39 +29,39 @@ export default function ErschliessungskostenErschliessungsbeitrag() {
       <p>Diese Kosten entstehen für die Leitungen, die von der öffentlichen Versorgungsleitung bis auf Ihr Grundstück und an Ihr künftiges Gebäude geführt werden. Wie hoch sie ausfallen, hängt stark vom Einzelfall ab, etwa von der Entfernung zur Hauptleitung und von den örtlichen Tarifen der Versorger. Holen Sie hier am besten frühzeitig Auskünfte oder Angebote der zuständigen Versorger ein, damit Sie eine realistische Größenordnung haben.</p>
       <h2>Wer zahlt was: die Kostenübersicht</h2>
       <p>Die folgende Tabelle fasst zusammen, wie sich die beiden Kostenbereiche unterscheiden und wer jeweils abrechnet. So behalten Sie den Überblick, welche Posten getrennt zu betrachten sind.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Kostenbereich</th>
-      <th>Was dazugehört</th>
-      <th>Wer rechnet ab</th>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row">
+      <th role="columnheader">Kostenbereich</th>
+      <th role="columnheader">Was dazugehört</th>
+      <th role="columnheader">Wer rechnet ab</th>
       </tr>
       </thead>
-      <tbody>
-      <tr>
-      <td>Öffentliche Erschließung</td>
-      <td>Straße, Gehweg, Straßenbeleuchtung</td>
-      <td>Gemeinde (Erschließungsbeitrag nach BauGB, bis zu 90 Prozent auf Anlieger)</td>
+      <tbody role="rowgroup">
+      <tr role="row">
+      <td role="cell">Öffentliche Erschließung</td>
+      <td role="cell" data-label="Was dazugehört">Straße, Gehweg, Straßenbeleuchtung</td>
+      <td role="cell" data-label="Wer rechnet ab">Gemeinde (Erschließungsbeitrag nach BauGB, bis zu 90 Prozent auf Anlieger)</td>
       </tr>
-      <tr>
-      <td>Hausanschluss Wasser und Abwasser</td>
-      <td>Anschluss an Wasser- und Kanalnetz</td>
-      <td>Jeweiliger Ver- und Entsorger</td>
+      <tr role="row">
+      <td role="cell">Hausanschluss Wasser und Abwasser</td>
+      <td role="cell" data-label="Was dazugehört">Anschluss an Wasser- und Kanalnetz</td>
+      <td role="cell" data-label="Wer rechnet ab">Jeweiliger Ver- und Entsorger</td>
       </tr>
-      <tr>
-      <td>Hausanschluss Strom</td>
-      <td>Anschluss an das Stromnetz</td>
-      <td>Netzbetreiber oder Energieversorger</td>
+      <tr role="row">
+      <td role="cell">Hausanschluss Strom</td>
+      <td role="cell" data-label="Was dazugehört">Anschluss an das Stromnetz</td>
+      <td role="cell" data-label="Wer rechnet ab">Netzbetreiber oder Energieversorger</td>
       </tr>
-      <tr>
-      <td>Hausanschluss Gas oder Wärme</td>
-      <td>Anschluss an Gas- oder Wärmenetz (falls vorhanden)</td>
-      <td>Jeweiliger Versorger</td>
+      <tr role="row">
+      <td role="cell">Hausanschluss Gas oder Wärme</td>
+      <td role="cell" data-label="Was dazugehört">Anschluss an Gas- oder Wärmenetz (falls vorhanden)</td>
+      <td role="cell" data-label="Wer rechnet ab">Jeweiliger Versorger</td>
       </tr>
-      <tr>
-      <td>Telekommunikation</td>
-      <td>Anschluss an Telefon- oder Glasfasernetz</td>
-      <td>Telekommunikationsanbieter</td>
+      <tr role="row">
+      <td role="cell">Telekommunikation</td>
+      <td role="cell" data-label="Was dazugehört">Anschluss an Telefon- oder Glasfasernetz</td>
+      <td role="cell" data-label="Wer rechnet ab">Telekommunikationsanbieter</td>
       </tr>
       </tbody>
       </table>

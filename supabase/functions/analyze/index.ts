@@ -308,6 +308,7 @@ PFLICHT-HINWEISE:
 - KONSISTENZ ZWISCHEN DEN MODULEN (wird geprüft): Dieselbe Tatsache hat überall denselben Wert. Hochwasser-, Lärm- und Radon-Einstufung sind in standortanalyse, risikobewertung und (Premium) standortDossier identisch. Raten, Summen und Preise in Freitexten stimmen mit den Tabellenfeldern überein. Einordnungen müssen rechnerisch stimmen (ein Kaufpreisfaktor von 24 liegt INNERHALB der Spanne 20–25, nicht darüber). Der Vermögensvergleich Kaufen/Mieten wird vom System mit FESTEN Annahmen gerechnet (Wertsteigerung 2 % p.a., Mietsteigerung 2 % p.a., Wertpapier-Sparplan 6 % p.a.) — nenne in Freitexten keine anderen Annahmen.
 - kaufenVsMieten: IMMER berechnen. Vergleichsmiete per Web-Suche aus dem Mietpreisspiegel der Stadt recherchieren.
 - energieanalyse.gegPflicht: RECHTSSTAND seit 29.07.2026 (Gebäudemodernisierungsgesetz, GModG — hat das GEG abgelöst): Es gibt KEINE Austauschpflicht für alte Öl-/Gaskessel mehr (früher § 72 GEG) und KEINE 65-%-Erneuerbaren-Regel beim Heizungstausch mehr. besteht=true NUR für die Nachrüstpflichten nach Eigentümerwechsel bei Ein-/Zweifamilienhäusern (Dämmung oberste Geschossdecke bzw. Dach, Dämmung von Heizungs- und Warmwasserleitungen in unbeheizten Räumen, Frist 2 Jahre) und nur, wenn sie zum Objekt passen. Schreibe 'GModG (früher GEG)'. Behaupte NIE eine gesetzliche Pflicht zum Heizungstausch — auch nicht in risiken, verhandlungstipps oder premiumReport; ein alter Kessel ist ein Kostenrisiko, keine Rechtspflicht.
+- VORKAUFSRECHT (Rechtsstand, gilt für alle Felder und Freitexte): Beim Kauf einer EIGENTUMSWOHNUNG hat die Gemeinde KEIN Vorkaufsrecht (§ 24 Abs. 2 BauGB), auch nicht im Milieuschutzgebiet. Nur beim Kauf eines Hauses oder Grundstücks kann sie eines haben und es binnen drei Monaten nach Mitteilung des Kaufvertrags ausüben (§ 28 Abs. 2 BauGB). Davon zu trennen ist das Vorkaufsrecht des MIETERS bei einer vermieteten Wohnung, die nach seinem Einzug in Wohnungseigentum umgewandelt wurde (§ 577 BGB).
 - modernisierung.items: IMMER mindestens 6 Bauteile (Heizung, Fenster, Elektrik, Bad, Dach, Fassade). Alter NUR ableiten wenn Baujahr im Exposé steht.
 - gesamtkosten: Grunderwerbsteuer KORREKT je Bundesland (Stand 2026): Bayern 3,5%, BaWü 5,0%, Niedersachsen 5,0%, RLP 5,0%, Sachsen-Anhalt 5,0%, Thüringen 5,0%, Bremen 5,5% (seit 01.07.2025!), Hamburg 5,5%, Sachsen 5,5%, Berlin 6,0%, Hessen 6,0%, MV 6,0%, Brandenburg 6,5%, NRW 6,5%, SH 6,5%, Saarland 6,5%. Diese Tabelle (bzw. der im Nutzer-Prompt genannte Satz) ist VERBINDLICH — Web-Suchergebnisse zur Grunderwerbsteuer sind häufig veraltet und dürfen die Tabelle NICHT übersteuern. Denselben Satz in steuerlicheAspekte und marktdaten verwenden.
 - laufendeKosten: Diese Werte stehen FAST NIE im Exposé — sie müssen IMMER berechnet/recherchiert werden:
@@ -367,7 +368,7 @@ PREMIUM-REPORT — PFLICHT! Das JSON MUSS ein "premiumReport"-Objekt enthalten. 
       "laermbelastung": { "tags": "string (z.B. 58 dB(A))", "nachts": "string (z.B. 45 dB(A))", "quelle": "string (z.B. Hauptstraße B42, Bahnlinie 200m)", "bewertung": "string (2-3 Sätze)" },
       "radon": { "wert": "string (z.B. 40-60 kBq/m³)", "risiko": "niedrig|mittel|hoch" },
       "bebauungsplan": { "nutzung": "string (z.B. Allgemeines Wohngebiet WA)", "gfz": "string", "grz": "string", "besonderheiten": "string (z.B. Denkmalschutzzone, Milieuschutz etc.)" },
-      "sozialstruktur": { "beschreibung": "string (3-4 Sätze über die Nachbarschaft)", "milieuschutz": "boolean", "vorkaufsrecht": "boolean" }
+      "sozialstruktur": { "beschreibung": "string (3-4 Sätze über die Nachbarschaft)", "milieuschutz": "boolean", "vorkaufsrecht": "boolean (Vorkaufsrecht der Gemeinde; bei Eigentumswohnungen IMMER false, § 24 Abs. 2 BauGB)" }
     },
 
     "vermoegensvergleich": {
@@ -465,7 +466,7 @@ PREMIUM-REPORT — PFLICHT! Das JSON MUSS ein "premiumReport"-Objekt enthalten. 
     "staerkenSchwaechenNarrativ": {
       "staerken": [{ "punkt": "string (kurze Aussage)", "begruendung": "string (1-2 Sätze WARUM ist das eine Stärke, mit konkreten Zahlen aus der Analyse)", "einfluss": "hoch|mittel|niedrig" }],
       "schwaechen": [{ "punkt": "string", "begruendung": "string", "einfluss": "hoch|mittel|niedrig" }],
-      "empfehlung": "string (3-5 Sätze BERATER — konkrete Handlungsanweisung mit nummerierten Schritten z.B. '1) Schadstoffgutachten in Notarvertrag, 2) Verhandeln auf 375.000 €, 3) Vorkaufsrecht klären')"
+      "empfehlung": "string (3-5 Sätze BERATER — konkrete Handlungsanweisung mit nummerierten Schritten z.B. '1) Schadstoffgutachten in Notarvertrag, 2) Verhandeln auf 375.000 €, 3) WEG-Protokolle und Rücklage prüfen')"
     }
   }
 }
@@ -558,7 +559,7 @@ DATEN-FÜLLUNGS-HIERARCHIE (gilt für ALLE Markt-/Preis-/Renditedaten):
   * Wenn Heizung > 15 Jahre alt → kritische Frage zum Heizungstausch mit Bezug aufs Alter
   * Wenn ETW → WEG-Spezifika (Hausgeld, Rücklage, Sonderumlagen)
   * Wenn EFH → Grundstücks-Spezifika (Erschließung, Wegerechte, Baulasten)
-  * Wenn Lage in Milieuschutz → Vorkaufsrecht-Frage
+  * Wenn Lage in Milieuschutz → Frage nach der Genehmigungspflicht für Umbauten und Modernisierungen (§ 172 BauGB)
   Mindestens 3 Themen mit jeweils 3-5 Fragen. begruendung MUSS konkret sein mit Zahlen ("Heizungstausch kostet 15-30k€", "Asbest-Sanierung +30-50% Kosten") — keine vagen "wichtig zu wissen" Floskeln.
 
 - staerkenSchwaechenNarrativ: Mindestens 4 Stärken + 4 Schwächen. Jede MUSS sich auf konkrete Daten der Analyse beziehen.
@@ -1629,7 +1630,7 @@ function recomputeFinances(result: Record<string, unknown>, opts?: unknown): voi
 
       const altVw = parseSpan(vw.wert)
       const vwNeu: [number, number] = [lo, hi]
-      const vwGeaendert = !altVw || Math.abs(altVw[0] - lo) / lo > 0.03 || Math.abs(altVw[1] - hi) / hi > 0.03
+      const vwGeaendert = !altVw || altVw[0] !== lo || altVw[1] !== hi
       if (vwGeaendert) vw.wert = `${spanne(vwNeu)} €`
       if (typeof vw.methode === 'string') {
         vw.methode = vw.methode.replace(

@@ -9,16 +9,16 @@ export default function NebenkostenLaufendeKosten() {
       </p>
 
       <h2>Die zwei Kostenblöcke auf einen Blick</h2>
-      <table>
-        <thead>
-          <tr><th></th><th>Einmalige Kaufnebenkosten</th><th>Laufende Kosten</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader"></th><th role="columnheader">Einmalige Kaufnebenkosten</th><th role="columnheader">Laufende Kosten</th></tr>
         </thead>
-        <tbody>
-          <tr><td><strong>Wann</strong></td><td>Beim Kauf (einmalig)</td><td>Ab Einzug (monatlich, dauerhaft)</td></tr>
-          <tr><td><strong>Typische Höhe</strong></td><td>5,5 bis rund 12 % des Kaufpreises</td><td>400–1.200 €/Monat (zusätzlich zur Kreditrate)</td></tr>
-          <tr><td><strong>Finanzierbar?</strong></td><td>Selten — meist aus Eigenkapital</td><td>Muss vom laufenden Einkommen gedeckt sein</td></tr>
-          <tr><td><strong>Im Exposé?</strong></td><td>Teilweise (Provision)</td><td>Selten vollständig</td></tr>
-          <tr><td><strong>Beeinflussbar?</strong></td><td>Kaum (Steuersätze fest, Notar fest)</td><td>Teilweise (Energieverbrauch, Versicherungswahl)</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell"><strong>Wann</strong></td><td role="cell" data-label="Beim Kauf">Beim Kauf (einmalig)</td><td role="cell" data-label="Laufend">Ab Einzug (monatlich, dauerhaft)</td></tr>
+          <tr role="row"><td role="cell"><strong>Typische Höhe</strong></td><td role="cell" data-label="Beim Kauf">5,5 bis rund 12 % des Kaufpreises</td><td role="cell" data-label="Laufend">400–1.200 €/Monat (zusätzlich zur Kreditrate)</td></tr>
+          <tr role="row"><td role="cell"><strong>Finanzierbar?</strong></td><td role="cell" data-label="Beim Kauf">Selten — meist aus Eigenkapital</td><td role="cell" data-label="Laufend">Muss vom laufenden Einkommen gedeckt sein</td></tr>
+          <tr role="row"><td role="cell"><strong>Im Exposé?</strong></td><td role="cell" data-label="Beim Kauf">Teilweise (Provision)</td><td role="cell" data-label="Laufend">Selten vollständig</td></tr>
+          <tr role="row"><td role="cell"><strong>Beeinflussbar?</strong></td><td role="cell" data-label="Beim Kauf">Kaum (Steuersätze fest, Notar fest)</td><td role="cell" data-label="Laufend">Teilweise (Energieverbrauch, Versicherungswahl)</td></tr>
         </tbody>
       </table>
 
@@ -41,7 +41,7 @@ export default function NebenkostenLaufendeKosten() {
         </tbody>
       </table>
       <p>
-        In Bayern (3,5 % GrESt, provisionsfrei) kommen Sie mit 5 % davon. In Brandenburg (6,5 % GrESt, volle Provision) mit über 12 %. Das sind bei gleichem Kaufpreis 25.000 € Unterschied — nur durch den Standort.
+        In Bayern (3,5 % GrESt, provisionsfrei) kommen Sie mit 5,5 % davon. In Brandenburg (6,5 % GrESt, volle Provision) sind es rund 12 %. Das sind bei gleichem Kaufpreis rund 23.000 € Unterschied — durch Bundesland und Provision.
       </p>
 
       <h3>Die variablen Posten beim Kauf</h3>
@@ -95,7 +95,7 @@ export default function NebenkostenLaufendeKosten() {
           <tr><td>Internet/Telefon</td><td>—</td><td>30–50 €</td><td>360–600 €</td></tr>
           <tr><td>Rundfunkbeitrag</td><td>fest</td><td>18,36 €</td><td>220 €</td></tr>
           <tr><td>Gartenpflege</td><td>wenn vorhanden</td><td>20–50 €</td><td>240–600 €</td></tr>
-          <tr><td><strong>Summe EFH</strong></td><td></td><td><strong>618–1.205 €</strong></td><td><strong>7.420–14.460 €</strong></td></tr>
+          <tr><td><strong>Summe EFH</strong></td><td></td><td><strong>618–1.223 €</strong></td><td><strong>7.420–14.680 €</strong></td></tr>
         </tbody>
       </table>
       <p>
@@ -109,7 +109,7 @@ export default function NebenkostenLaufendeKosten() {
         </thead>
         <tbody>
           <tr><td>Kaufnebenkosten (einmalig)</td><td>ca. 30.000 €</td><td>ca. 35.000 €</td></tr>
-          <tr><td>Laufende Kosten × 20 Jahre</td><td>ca. 93.000–146.000 €</td><td>ca. 148.000–289.000 €</td></tr>
+          <tr><td>Laufende Kosten × 20 Jahre</td><td>ca. 93.000–146.000 €</td><td>ca. 148.000–294.000 €</td></tr>
           <tr><td><strong>Verhältnis</strong></td><td><strong>1 : 3–5</strong></td><td><strong>1 : 4–8</strong></td></tr>
         </tbody>
       </table>
@@ -121,18 +121,18 @@ export default function NebenkostenLaufendeKosten() {
       <p>
         Fast keine laufende Kostenposition wird im Exposé vollständig dargestellt:
       </p>
-      <table>
-        <thead>
-          <tr><th>Position</th><th>Im Exposé?</th><th>Warum es fehlt</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Position</th><th role="columnheader">Im Exposé?</th><th role="columnheader">Warum es fehlt</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Hausgeld (ETW)</td><td>Oft ja (Gesamtbetrag)</td><td>Aufschlüsselung fehlt meistens</td></tr>
-          <tr><td>Grundsteuer</td><td>Selten</td><td>Reform 2025 hat Werte stark verändert</td></tr>
-          <tr><td>Heizkosten</td><td>Indirekt (Energieausweis)</td><td>Muss berechnet werden</td></tr>
-          <tr><td>Gebäudeversicherung</td><td>Nie</td><td>Käufer muss selbst abschließen (EFH)</td></tr>
-          <tr><td>Instandhaltung</td><td>Nie (EFH)</td><td>Muss selbst kalkuliert werden</td></tr>
-          <tr><td>Wasser/Müll/Schornsteinfeger</td><td>Nie (EFH)</td><td>Kommunal unterschiedlich</td></tr>
-          <tr><td>Strom</td><td>Nie</td><td>Verbrauchsabhängig</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Hausgeld (ETW)</td><td role="cell" data-label="Im Exposé?">Oft ja (Gesamtbetrag)</td><td role="cell" data-label="Warum es fehlt">Aufschlüsselung fehlt meistens</td></tr>
+          <tr role="row"><td role="cell">Grundsteuer</td><td role="cell" data-label="Im Exposé?">Selten</td><td role="cell" data-label="Warum es fehlt">Reform 2025 hat Werte stark verändert</td></tr>
+          <tr role="row"><td role="cell">Heizkosten</td><td role="cell" data-label="Im Exposé?">Indirekt (Energieausweis)</td><td role="cell" data-label="Warum es fehlt">Muss berechnet werden</td></tr>
+          <tr role="row"><td role="cell">Gebäudeversicherung</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Warum es fehlt">Käufer muss selbst abschließen (EFH)</td></tr>
+          <tr role="row"><td role="cell">Instandhaltung</td><td role="cell" data-label="Im Exposé?">Nie (EFH)</td><td role="cell" data-label="Warum es fehlt">Muss selbst kalkuliert werden</td></tr>
+          <tr role="row"><td role="cell">Wasser/Müll/Schornsteinfeger</td><td role="cell" data-label="Im Exposé?">Nie (EFH)</td><td role="cell" data-label="Warum es fehlt">Kommunal unterschiedlich</td></tr>
+          <tr role="row"><td role="cell">Strom</td><td role="cell" data-label="Im Exposé?">Nie</td><td role="cell" data-label="Warum es fehlt">Verbrauchsabhängig</td></tr>
         </tbody>
       </table>
 

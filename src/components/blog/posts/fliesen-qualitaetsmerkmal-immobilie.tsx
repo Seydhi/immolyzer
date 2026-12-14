@@ -28,15 +28,15 @@ export default function FliesenQualitaetsmerkmalImmobilie() {
       <p>
         Das Material bestimmt Haltbarkeit, Wasserresistenz, Pflegeaufwand und Sanierungszyklus. Die vier gängigen Kategorien im Überblick:
       </p>
-      <table>
-        <thead>
-          <tr><th>Material</th><th>Typische Einsatzbereiche</th><th>Bewertungs-Relevanz</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Material</th><th role="columnheader">Typische Einsatzbereiche</th><th role="columnheader">Bewertungs-Relevanz</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Feinsteinzeug</td><td>Böden innen/außen, Nassbereiche, stark belastete Flächen</td><td>Hochwertig — geringe Wasseraufnahme &lt; 0,5 %, sehr belastbar, lange Lebensdauer</td></tr>
-          <tr><td>Steinzeug</td><td>Wohnbereiche, Küchen, Bäder</td><td>Solide — Wasseraufnahme 0,5–3 %, gute Alltagstauglichkeit</td></tr>
-          <tr><td>Steingutfliesen (Wandfliese)</td><td>Wände Bad, Küche, Dekor</td><td>Wandtauglich, aber nicht tragfähig für Böden — Wasseraufnahme bis 10 %</td></tr>
-          <tr><td>Naturstein (Marmor, Granit, Schiefer)</td><td>Repräsentative Böden, Wände, Außenbereiche</td><td>Hochwertig, aber pflegeintensiv — imprägnierungsabhängig, Säureempfindlichkeit bei Marmor</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Feinsteinzeug</td><td role="cell" data-label="Einsatz">Böden innen/außen, Nassbereiche, stark belastete Flächen</td><td role="cell" data-label="Bedeutung">Hochwertig — geringe Wasseraufnahme &lt; 0,5 %, sehr belastbar, lange Lebensdauer</td></tr>
+          <tr role="row"><td role="cell">Steinzeug</td><td role="cell" data-label="Einsatz">Wohnbereiche, Küchen, Bäder</td><td role="cell" data-label="Bedeutung">Solide — Wasseraufnahme 0,5–3 %, gute Alltagstauglichkeit</td></tr>
+          <tr role="row"><td role="cell">Steingutfliesen (Wandfliese)</td><td role="cell" data-label="Einsatz">Wände Bad, Küche, Dekor</td><td role="cell" data-label="Bedeutung">Wandtauglich, aber nicht tragfähig für Böden — Wasseraufnahme bis 10 %</td></tr>
+          <tr role="row"><td role="cell">Naturstein (Marmor, Granit, Schiefer)</td><td role="cell" data-label="Einsatz">Repräsentative Böden, Wände, Außenbereiche</td><td role="cell" data-label="Bedeutung">Hochwertig, aber pflegeintensiv — imprägnierungsabhängig, Säureempfindlichkeit bei Marmor</td></tr>
         </tbody>
       </table>
       <p>
@@ -139,16 +139,16 @@ export default function FliesenQualitaetsmerkmalImmobilie() {
       <p>
         Eine häufige Fehlannahme: Neu verfliest = Problem gelöst. Das stimmt nur, wenn auch die Substanz stimmt. Was frisch verfliest gerne überdeckt wird:
       </p>
-      <table>
-        <thead>
-          <tr><th>Überdecktes Problem</th><th>Hinweise bei der Besichtigung</th><th>Folgekosten, wenn sich das Problem zeigt</th></tr>
+      <table role="table" className="karten-handy">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader">Überdecktes Problem</th><th role="columnheader">Hinweise bei der Besichtigung</th><th role="columnheader">Folgekosten, wenn sich das Problem zeigt</th></tr>
         </thead>
-        <tbody>
-          <tr><td>Feuchteschäden / Wassereintritt</td><td>Muffiger Geruch, Flecken an der Decke unterhalb, Tapetenschimmel angrenzend</td><td>5.000–20.000 € (je nach Schadenbild)</td></tr>
-          <tr><td>Alte Abwasserleitungen</td><td>Gluckern beim Spülen, langsamer Ablauf, Geruch aus Siphons</td><td>2.000–8.000 € Rohrauswechslung</td></tr>
-          <tr><td>Fehlende Abdichtung (Dusche, Wanne)</td><td>Silikon-Schimmel schnell wieder, Feuchteflecken an Sockelleisten</td><td>3.000–6.000 € (Bad teilweise öffnen)</td></tr>
-          <tr><td>Schiefer Untergrund</td><td>Sichtbare Unebenheiten trotz neuer Fliesen, "wellige" Verlegung</td><td>Estrich-Sanierung 3.000–8.000 €</td></tr>
-          <tr><td>Asbesthaltiger Fliesenkleber (Bauten 1960er–90er)</td><td>Altbauten dieses Zeitraums, nicht sichtbar</td><td>Sanierungskosten verdoppeln sich — Fachfirma erforderlich</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">Feuchteschäden / Wassereintritt</td><td role="cell" data-label="Hinweise vor Ort">Muffiger Geruch, Flecken an der Decke unterhalb, Tapetenschimmel angrenzend</td><td role="cell" data-label="Folgekosten">5.000–20.000 € (je nach Schadenbild)</td></tr>
+          <tr role="row"><td role="cell">Alte Abwasserleitungen</td><td role="cell" data-label="Hinweise vor Ort">Gluckern beim Spülen, langsamer Ablauf, Geruch aus Siphons</td><td role="cell" data-label="Folgekosten">2.000–8.000 € Rohrauswechslung</td></tr>
+          <tr role="row"><td role="cell">Fehlende Abdichtung (Dusche, Wanne)</td><td role="cell" data-label="Hinweise vor Ort">Silikon-Schimmel schnell wieder, Feuchteflecken an Sockelleisten</td><td role="cell" data-label="Folgekosten">3.000–6.000 € (Bad teilweise öffnen)</td></tr>
+          <tr role="row"><td role="cell">Schiefer Untergrund</td><td role="cell" data-label="Hinweise vor Ort">Sichtbare Unebenheiten trotz neuer Fliesen, "wellige" Verlegung</td><td role="cell" data-label="Folgekosten">Estrich-Sanierung 3.000–8.000 €</td></tr>
+          <tr role="row"><td role="cell">Asbesthaltiger Fliesenkleber (Bauten 1960er–90er)</td><td role="cell" data-label="Hinweise vor Ort">Altbauten dieses Zeitraums, nicht sichtbar</td><td role="cell" data-label="Folgekosten">Sanierungskosten verdoppeln sich — Fachfirma erforderlich</td></tr>
         </tbody>
       </table>
       <p>

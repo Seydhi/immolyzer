@@ -5,16 +5,16 @@ export default function HausgeldProQm() {
       <p>Die Kurzantwort: <strong>3,00 bis 4,50 € je m² und Monat sind normal.</strong> Für die 80-m²-Wohnung also 240 bis 360 €. Spannender als der Durchschnitt sind die Ränder — dort stecken die Risiken. Wie Sie die dahinterliegenden WEG-Unterlagen systematisch prüfen, zeigt der Guide <a href="/blog/hausgeld-ruecklagen-sonderumlage">Hausgeld, Rücklagen, Sonderumlage</a>.</p>
 
       <h2>Der Benchmark: Hausgeld pro m² einordnen</h2>
-      <table>
-      <thead>
-      <tr><th>Hausgeld je m²/Monat</th><th>Einordnung</th><th>Was dahintersteckt</th></tr>
+      <table role="table" className="karten-handy">
+      <thead role="rowgroup">
+      <tr role="row"><th role="columnheader">Hausgeld je m²/Monat</th><th role="columnheader">Einordnung</th><th role="columnheader">Was dahintersteckt</th></tr>
       </thead>
-      <tbody>
-      <tr><td>unter 2,50 €</td><td>Verdächtig niedrig</td><td>Meist zu geringe Rücklagen-Zuführung — die Rechnung kommt später als Sonderumlage</td></tr>
-      <tr><td>2,50–3,00 €</td><td>Niedrig</td><td>Nur bei jungem, einfachem Gebäude ohne Aufzug plausibel; Rücklage prüfen</td></tr>
-      <tr><td>3,00–4,50 €</td><td><strong>Normalbereich</strong></td><td>Solide bewirtschaftetes Gebäude mit angemessener Rücklage</td></tr>
-      <tr><td>4,50–6,00 €</td><td>Erhöht</td><td>Aufzug, Tiefgarage, Fernwärme, aufwendige Anlage — oder beginnendes Kostenproblem</td></tr>
-      <tr><td>über 6,00 €</td><td>Hoch</td><td>Luxusausstattung (Concierge, Pool) oder Problemgebäude mit Sanierungsstau</td></tr>
+      <tbody role="rowgroup">
+      <tr role="row"><td role="cell" data-label="Hausgeld je m²:">unter 2,50 €</td><td role="cell" data-label="Einordnung">Verdächtig niedrig</td><td role="cell" data-label="Was dahintersteckt">Meist zu geringe Rücklagen-Zuführung — die Rechnung kommt später als Sonderumlage</td></tr>
+      <tr role="row"><td role="cell" data-label="Hausgeld je m²:">2,50–3,00 €</td><td role="cell" data-label="Einordnung">Niedrig</td><td role="cell" data-label="Was dahintersteckt">Nur bei jungem, einfachem Gebäude ohne Aufzug plausibel; Rücklage prüfen</td></tr>
+      <tr role="row"><td role="cell" data-label="Hausgeld je m²:">3,00–4,50 €</td><td role="cell" data-label="Einordnung"><strong>Normalbereich</strong></td><td role="cell" data-label="Was dahintersteckt">Solide bewirtschaftetes Gebäude mit angemessener Rücklage</td></tr>
+      <tr role="row"><td role="cell" data-label="Hausgeld je m²:">4,50–6,00 €</td><td role="cell" data-label="Einordnung">Erhöht</td><td role="cell" data-label="Was dahintersteckt">Aufzug, Tiefgarage, Fernwärme, aufwendige Anlage — oder beginnendes Kostenproblem</td></tr>
+      <tr role="row"><td role="cell" data-label="Hausgeld je m²:">über 6,00 €</td><td role="cell" data-label="Einordnung">Hoch</td><td role="cell" data-label="Was dahintersteckt">Luxusausstattung (Concierge, Pool) oder Problemgebäude mit Sanierungsstau</td></tr>
       </tbody>
       </table>
       <p>Wichtig: Der €/m²-Wert ist der Schnellcheck, nicht das Urteil. Ein „günstiges" Hausgeld mit ausgehungerter Rücklage ist teurer als ein ehrliches — die Differenz holt sich das Gebäude über <a href="/blog/zustand-folgekosten">Sonderumlagen</a> zurück.</p>
